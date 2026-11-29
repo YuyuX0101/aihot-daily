@@ -3,7 +3,7 @@
   "edition_date": "2026-11-29",
   "channel": "builder",
   "source": "builder-digest",
-  "generated_at": "2026-11-29T10:14:11+08:00",
+  "generated_at": "2026-11-29T22:12:18+08:00",
   "items": [
     {
       "verified_at": "2026-11-29T10:14:11+08:00",
@@ -151,11 +151,156 @@
       "author_claim": "做了网页小游戏《海底涂涂绘本》，画几笔再放进海洋，涂鸦就会活过来，可直接在浏览器试玩。",
       "verified_evidence": "本轮打开了试玩页，确认标题为「海底涂涂绘本」且页面可访问；未实际涂鸦试玩动画效果。",
       "score": 0
+    },
+    {
+      "verified_at": "2026-11-29T22:12:18+08:00",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "notes": "本轮打开了原帖给出的演示页或仓库页面，确认地址可访问；未实际试玩或安装，不把页面可打开当作功能已证实。",
+      "id": "builder:2126913472151925188",
+      "title": "耳镜清理 PRO：在浏览器里做一次 3D 掏耳朵",
+      "summary": "打开网页就能把耳镜伸进耳道，夹取不同质地的耳垢，还有背景音乐和痛感反馈。作者把它当成解压小游戏，不用安装，浏览器里直接玩。",
+      "source_url": "https://x.com/Hamburgerai/status/2126913472151925188",
+      "playable_url": "https://hamburger.best/ear-scope/",
+      "author": "@Hamburgerai",
+      "published_at": "2026-11-29T05:37:42.000Z",
+      "author_claim": "做了个挖耳屎的解压游戏，并给出可直接打开的试玩链接。",
+      "verified_evidence": "本轮打开了试玩页，确认标题为「耳镜清理 PRO — 3D 内窥镜耳道 ASMR」且页面可访问；未实际游玩清理流程或核验痛感反馈。",
+      "score": 37
+    },
+    {
+      "verified_at": "2026-11-29T22:12:18+08:00",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "notes": "本轮打开了原帖给出的演示页或仓库页面，确认地址可访问；未实际试玩或安装，不把页面可打开当作功能已证实。",
+      "id": "builder:2127011438950842748",
+      "title": "喫茶クリームソーダ：把奶油苏打堆到快要塌掉",
+      "summary": "在浏览器里往杯子倒苏打、叠冰淇淋和樱桃，再拍一张完成照。这是一款可直接打开的 3D 小游戏，日文和英文都能玩，不用下载。",
+      "source_url": "https://x.com/NikoMakes_Games/status/2127011438950842748",
+      "playable_url": "https://koyotap.com/browser_play/cream-soda/?lang=en",
+      "author": "@NikoMakes_Games",
+      "published_at": "2026-11-29T12:06:59.000Z",
+      "author_claim": "做了奶油苏打浏览器游戏，可以把苏打倒过杯沿、叠冰淇淋并拍照，并给出试玩链接。",
+      "verified_evidence": "本轮打开了试玩页，确认标题为「喫茶クリームソーダ」且页面可访问；未实际堆叠或拍照。",
+      "score": 4
+    },
+    {
+      "verified_at": "2026-11-29T22:12:18+08:00",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "notes": "本轮打开了原帖给出的演示页或仓库页面，确认地址可访问；未实际试玩或安装，不把页面可打开当作功能已证实。",
+      "id": "builder:2127005758311297308",
+      "title": "Tissue Box：像在餐巾纸上那样快速画讲义",
+      "summary": "作者是嵌入式课的老师，嫌现成白板不好用，做了这个可在浏览器里试用的无限画布。能手写、打光标、加 Markdown 和场景，数据只存在本地，也提供 Mac 应用安装包。",
+      "source_url": "https://x.com/_streetdogg/status/2127005758311297308",
+      "playable_url": "https://tissuebox.pyjamacafe.com/",
+      "repo_url": "https://github.com/pyjamacafe/Tissue-Box",
+      "author": "@_streetdogg",
+      "published_at": "2026-11-29T11:44:25.000Z",
+      "author_claim": "为讲嵌入式课做了这款开源白板，可在网页里试用，也提供 macOS 应用，数据保存在本地磁盘。",
+      "verified_evidence": "本轮打开了网页应用（由 draw.pyjamacafe.com 跳转到 tissuebox.pyjamacafe.com）和 GitHub 仓库与 Releases 页面，确认地址可访问、仓库存在；未实际绘图，也未安装 Mac 应用。",
+      "score": 8
+    },
+    {
+      "verified_at": "2026-11-29T22:12:18+08:00",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "notes": "本轮打开了原帖给出的演示页或仓库页面，确认地址可访问；未实际试玩或安装，不把页面可打开当作功能已证实。",
+      "id": "builder:2127000314645561473",
+      "title": "VibeLands：在浏览器里和朋友开车、飞行、搭世界",
+      "summary": "打开网页就能进入多人小世界，开车、飞行、搭建自己的地方，不用下载。作者说这是 vibe coding 做出来的，正在找人试玩并给反馈。",
+      "source_url": "https://x.com/NerijusVit/status/2127000314645561473",
+      "playable_url": "https://playvibelands.com/",
+      "author": "@NerijusVit",
+      "published_at": "2026-11-29T11:22:47.000Z",
+      "author_claim": "用 vibe coding 做了这款无需下载的多人小游戏，可以开车、飞行、探索和搭建，正在寻找试玩反馈。",
+      "verified_evidence": "本轮打开了官网，确认标题为「VibeLands — Explore, create, play together」且页面可访问；未注册或实际进入多人世界试玩。",
+      "score": 2
+    },
+    {
+      "verified_at": "2026-11-29T22:12:18+08:00",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "notes": "本轮打开了原帖给出的演示页或仓库页面，确认地址可访问；未实际试玩或安装，不把页面可打开当作功能已证实。",
+      "id": "builder:2127025803561202158",
+      "title": "Tiny Kingdom：像素风里把王国撑过血月",
+      "summary": "一款可以在 itch.io 打开的像素策略小游戏。建造王国、训练军队，再撑过血月。作者说是课程作业，想听人玩完后的意见。",
+      "source_url": "https://x.com/VinhPhan738882/status/2127025803561202158",
+      "playable_url": "https://superspecial95.itch.io/tiny-kingdom",
+      "author": "@VinhPhan738882",
+      "published_at": "2026-11-29T13:04:04.000Z",
+      "author_claim": "为自己的课程作业做了这款像素策略游戏，并给出 itch.io 试玩链接。",
+      "verified_evidence": "本轮打开了 itch.io 页面，确认标题为「Tiny Kingdom by superspecial95」且页面可访问；未实际游玩通关。",
+      "score": 1
+    },
+    {
+      "verified_at": "2026-11-29T22:12:18+08:00",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "notes": "本轮打开了原帖给出的演示页或仓库页面，确认地址可访问；未实际试玩或安装，不把页面可打开当作功能已证实。",
+      "id": "builder:2126894821780689179",
+      "title": "SnowTale：给 Mac 桌面下一场能玩的圣诞雪",
+      "summary": "开源的 macOS 桌面小工具，雪花会落在窗口和程序坞上，还能滚雪球、堆雪人、放出圣诞桌面宠物。作者刚做好并开源，说明安装包只在自己的电脑上试过。",
+      "source_url": "https://x.com/zhangzeyuu/status/2126894821780689179",
+      "repo_url": "https://github.com/zeyu-snowtale/SnowTale",
+      "author": "@zhangzeyuu",
+      "published_at": "2026-11-29T04:23:35.000Z",
+      "author_claim": "做了一个免费开源的 Mac 圣诞桌面小玩意，并给出 GitHub 仓库地址。",
+      "verified_evidence": "本轮打开了 GitHub 仓库页面，确认仓库存在，简介为 Mac 桌面降雪与圣诞桌面宠物、支持 macOS 13.0+；未在 Mac 上安装或实测积雪与桌面宠物效果。作者在说明里写安装包仅在自己的 MacBook Air 上测试过。",
+      "score": 0
+    },
+    {
+      "verified_at": "2026-11-29T22:12:18+08:00",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "notes": "本轮打开了原帖给出的演示页或仓库页面，确认地址可访问；未实际试玩或安装，不把页面可打开当作功能已证实。",
+      "id": "builder:2127036688795091014",
+      "title": "Dictum：按住说话，字直接落到光标处",
+      "summary": "面向 Apple Silicon Mac 的开源语音输入。按住 fn 键说话，松手后整理过的文字会贴到当前应用里，识别和清理默认都在本地做，想替代需要订阅的云端听写工具。",
+      "source_url": "https://x.com/MinhBernier/status/2127036688795091014",
+      "repo_url": "https://github.com/minhbernier/dictum",
+      "author": "@MinhBernier",
+      "published_at": "2026-11-29T13:47:19.000Z",
+      "author_claim": "做了 Dictum，想在不订阅、不上云的前提下实现类似 Wispr Flow 的按住说话听写，已开源，可在 Apple Silicon Mac 上本地运行。",
+      "verified_evidence": "本轮打开了 GitHub 仓库页面，确认仓库存在，简介为面向 Apple Silicon Mac 的本地、免费、开源按住说话听写；未在 Mac 上安装或实测听写和本地清理效果。",
+      "score": 0
+    },
+    {
+      "verified_at": "2026-11-29T22:12:18+08:00",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "notes": "本轮打开了原帖给出的演示页或仓库页面，确认地址可访问；未实际试玩或安装，不把页面可打开当作功能已证实。",
+      "id": "builder:2127020776121630800",
+      "title": "Komo：不会写代码也能做视觉小说",
+      "summary": "面向 Windows 的视觉小说制作工具，界面有英语、韩语和日语。作者说全部功能免费，只有去掉标志需要付费，用 vibe coding 做出来，官网可以了解和下载。",
+      "source_url": "https://x.com/KomoVN/status/2127020776121630800",
+      "playable_url": "https://komovn.com",
+      "author": "@KomoVN",
+      "published_at": "2026-11-29T12:44:05.000Z",
+      "author_claim": "发布了无需编程的视觉小说制作工具 Komo，支持 Windows 以及英、韩、日界面，全部功能免费，只有去掉标志需要付费。",
+      "verified_evidence": "本轮打开了官网，确认标题为「Komo — 코딩 없이 만드는 비주얼 노벨」且页面可访问；未下载 Windows 客户端，也未实际制作视觉小说。",
+      "score": 2
     }
   ],
   "source_meta": {
-    "ingest_note": "2026-11-29 morning window from 2026-11-28T22:16:06+08:00 to generation time; 8 first-hand builder items selected after X and page checks.",
-    "window_start": "2026-11-28T22:16:06+08:00",
-    "window_end": "2026-11-29T10:14:11+08:00"
+    "ingest_note": "2026-11-29 evening append: merged 8 new first-hand builder items into the existing morning edition; did not rewrite earlier items.",
+    "window_start": "2026-11-29T10:16:48+08:00",
+    "window_end": "2026-11-29T22:12:18+08:00"
   }
 }

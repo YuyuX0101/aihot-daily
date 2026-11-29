@@ -3,7 +3,7 @@
   "edition_url": "e/2026-11-29.html",
   "counts": {
     "daily": 1,
-    "builder": 8,
+    "builder": 16,
     "deals": 0
   },
   "builder_items": [
@@ -34,6 +34,19 @@
       ]
     },
     {
+      "id": "builder:2126913472151925188",
+      "title": "耳镜清理 PRO：在浏览器里做一次 3D 掏耳朵",
+      "author": "@Hamburgerai",
+      "source_url": "https://x.com/Hamburgerai/status/2126913472151925188",
+      "playable_url": "https://hamburger.best/ear-scope/",
+      "repo_url": null,
+      "published_beijing": "2026-11-29 13:37 北京时间",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ]
+    },
+    {
       "id": "builder:2126704495245594735",
       "title": "Agent Computer Use：让编程 agent 在后台操作你的 Chrome",
       "author": "@kostasbotonakis",
@@ -41,6 +54,19 @@
       "playable_url": null,
       "repo_url": "https://github.com/konstantinosbotonakis/agent-computer-use",
       "published_beijing": "2026-11-28 23:47 北京时间",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ]
+    },
+    {
+      "id": "builder:2127005758311297308",
+      "title": "Tissue Box：像在餐巾纸上那样快速画讲义",
+      "author": "@_streetdogg",
+      "source_url": "https://x.com/_streetdogg/status/2127005758311297308",
+      "playable_url": "https://tissuebox.pyjamacafe.com/",
+      "repo_url": "https://github.com/pyjamacafe/Tissue-Box",
+      "published_beijing": "2026-11-29 19:44 北京时间",
       "verification_tags": [
         "author_claim",
         "untested"
@@ -73,6 +99,19 @@
       ]
     },
     {
+      "id": "builder:2127011438950842748",
+      "title": "喫茶クリームソーダ：把奶油苏打堆到快要塌掉",
+      "author": "@NikoMakes_Games",
+      "source_url": "https://x.com/NikoMakes_Games/status/2127011438950842748",
+      "playable_url": "https://koyotap.com/browser_play/cream-soda/?lang=en",
+      "repo_url": null,
+      "published_beijing": "2026-11-29 20:06 北京时间",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ]
+    },
+    {
       "id": "builder:2126736876426174533",
       "title": "Mesh Repair MCP：让 agent 在本地试修三维网格",
       "author": "@liangdingNLP",
@@ -80,6 +119,45 @@
       "playable_url": null,
       "repo_url": "https://github.com/alphadl/mesh-repair-mcp",
       "published_beijing": "2026-11-29 01:55 北京时间",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ]
+    },
+    {
+      "id": "builder:2127000314645561473",
+      "title": "VibeLands：在浏览器里和朋友开车、飞行、搭世界",
+      "author": "@NerijusVit",
+      "source_url": "https://x.com/NerijusVit/status/2127000314645561473",
+      "playable_url": "https://playvibelands.com/",
+      "repo_url": null,
+      "published_beijing": "2026-11-29 19:22 北京时间",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ]
+    },
+    {
+      "id": "builder:2127020776121630800",
+      "title": "Komo：不会写代码也能做视觉小说",
+      "author": "@KomoVN",
+      "source_url": "https://x.com/KomoVN/status/2127020776121630800",
+      "playable_url": "https://komovn.com",
+      "repo_url": null,
+      "published_beijing": "2026-11-29 20:44 北京时间",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ]
+    },
+    {
+      "id": "builder:2127025803561202158",
+      "title": "Tiny Kingdom：像素风里把王国撑过血月",
+      "author": "@VinhPhan738882",
+      "source_url": "https://x.com/VinhPhan738882/status/2127025803561202158",
+      "playable_url": "https://superspecial95.itch.io/tiny-kingdom",
+      "repo_url": null,
+      "published_beijing": "2026-11-29 21:04 北京时间",
       "verification_tags": [
         "author_claim",
         "untested"
@@ -106,6 +184,32 @@
       "playable_url": "https://www.bilibili.com/toy/ddq1NQgNj2JhCGON/index.html",
       "repo_url": null,
       "published_beijing": "2026-11-29 10:05 北京时间",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ]
+    },
+    {
+      "id": "builder:2126894821780689179",
+      "title": "SnowTale：给 Mac 桌面下一场能玩的圣诞雪",
+      "author": "@zhangzeyuu",
+      "source_url": "https://x.com/zhangzeyuu/status/2126894821780689179",
+      "playable_url": null,
+      "repo_url": "https://github.com/zeyu-snowtale/SnowTale",
+      "published_beijing": "2026-11-29 12:23 北京时间",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ]
+    },
+    {
+      "id": "builder:2127036688795091014",
+      "title": "Dictum：按住说话，字直接落到光标处",
+      "author": "@MinhBernier",
+      "source_url": "https://x.com/MinhBernier/status/2127036688795091014",
+      "playable_url": null,
+      "repo_url": "https://github.com/minhbernier/dictum",
+      "published_beijing": "2026-11-29 21:47 北京时间",
       "verification_tags": [
         "author_claim",
         "untested"

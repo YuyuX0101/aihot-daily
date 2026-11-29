@@ -3,13 +3,15 @@
   "edition_date": "2026-11-29",
   "channel": "deals",
   "source": "local-inbox",
-  "generated_at": "2026-11-29T10:14:11+08:00",
+  "generated_at": "2026-11-29T22:12:18+08:00",
   "items": [],
   "channel_meta": {
     "empty_reason": "no_match_12h_verifiable",
     "empty_message": "本次未找到同时满足最近12小时新鲜度与可核验要求的新优惠（不等于全网无优惠）。"
   },
   "source_meta": {
-    "ingest_note": "Official/founder X account promo search in-window returned no new posts; standing student discounts, free tiers, and already-closed programs such as BOTOPIA registration were not added as new items."
+    "ingest_note": "Evening window official/founder account search and keyword/community checks found no new in-window, verifiable offers. Standing programs and earlier announcements such as Qoder Developer Pass (official forum 2026-11-27) were not added as new items.",
+    "window_start": "2026-11-29T10:16:48+08:00",
+    "window_end": "2026-11-29T22:12:18+08:00"
   }
 }
