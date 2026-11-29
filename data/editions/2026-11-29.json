@@ -1,0 +1,260 @@
+{
+  "edition_date": "2026-11-29",
+  "updated_at": "2026-11-29T02:14:28Z",
+  "channels": {
+    "daily": {
+      "items": [
+        {
+          "id": "daily:j903zx9d0v80rsxi3aw7yj12s",
+          "title": "MiniMax 评估内部模型逆向能力：200 万行 Rust 克隆知名二进制分析软件",
+          "summary": "【上游报道 · AIHOT 转载 · 未独立核验】MiniMax 发布对内部最智能模型逆向工程能力的内部评估报告，称模型可自主编排多智能体对闭源软件做端到端功能复刻，并绕过代码混淆与虚拟化保护。",
+          "author": "公众号：MiniMax（稀宇科技）",
+          "published_at": null,
+          "verified_at": "2026-11-29T10:14:28+08:00",
+          "verification_tags": [
+            "aihot_repost",
+            "unverified_upstream",
+            "untested",
+            "hearsay"
+          ],
+          "notes": "AIHOT 转载 / 未独立核验；上游来源名：公众号：MiniMax（稀宇科技）；上游栏目：论文研究；分类候选：模型发布/更新；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+          "score": 0,
+          "author_claim": "MiniMax 评估内部模型逆向能力：200 万行 Rust 克隆知名二进制分析软件\n\n上游摘要：MiniMax 发布对内部最智能模型逆向工程能力的内部评估报告，称模型可自主编排多智能体对闭源软件做端到端功能复刻，并绕过代码混淆与虚拟化保护。",
+          "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+          "source_url": "https://aihot.news/items/j903zx9d0v80rsxi3aw7yj12s",
+          "playable_url": "https://mp.weixin.qq.com/s/qUleB85D-VEQx4RO_Wfjsw"
+        }
+      ],
+      "sources": [
+        {
+          "source": "aihot-news-api-v1-dailies",
+          "generated_at": "2026-11-29T10:14:28+08:00",
+          "item_count": 1
+        }
+      ],
+      "meta": {
+        "honesty": "aihot_repost_unverified",
+        "section_disclaimer": "本栏目条目来自 AIHOT 第三方公开汇总（API 刊期 date=业务日）。API 刊期不等于原文发布时间；未提供 published_at 时不编造时间。标题与摘要均为上游报道转载，本站未独立核验其中的科学/安全等事实断言。",
+        "source_meta": {
+          "aihot_daily_date": "2026-11-29",
+          "aihot_generated_at": "2026-11-29T00:00:37.486Z",
+          "window_start": "2026-11-28T00:00:00.000Z",
+          "window_end": "2026-11-29T00:00:00.000Z",
+          "lead_title": "MiniMax 评估内部模型逆向能力：200 万行 Rust 克隆知名二进制分析软件",
+          "official_page": "https://aihot.news/daily/2026-11-29",
+          "ingest_mode": "public_http_api",
+          "attribution": "AIHOT",
+          "honesty": "third_party_aggregate_unverified",
+          "fetch_evidence": {
+            "ok": true,
+            "base_url": "https://aihot.news",
+            "request_url": "https://aihot.news/api/v1/dailies/2026-11-29",
+            "http_status": 200,
+            "etag": null,
+            "bytes": 3569,
+            "daily_date": "2026-11-29",
+            "item_count": 1,
+            "highlight_count": 3,
+            "section_labels": [
+              "论文研究"
+            ],
+            "source_urls": [
+              "https://aihot.news/items/j903zx9d0v80rsxi3aw7yj12s"
+            ],
+            "generated_at": "2026-11-29T00:00:37.486Z",
+            "window_start": "2026-11-28T00:00:00.000Z",
+            "window_end": "2026-11-29T00:00:00.000Z",
+            "error": null,
+            "fetched_at_beijing": "2026-11-29 10:14:26 北京时间",
+            "note": "Public REST /api/v1/dailies — anonymous read-only. Not CDP/browser. Not a publish/push/notify action."
+          }
+        },
+        "ingest_source": "aihot-news-api-v1-dailies"
+      }
+    },
+    "builder": {
+      "items": [
+        {
+          "verified_at": "2026-11-29T10:14:11+08:00",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "notes": "本轮打开了原帖给出的演示页或仓库页面，确认地址可访问；未实际试玩或安装，不把页面可打开当作功能已证实。",
+          "id": "builder:2126779203173617822",
+          "title": "Aura Clash UI：会回击的格斗风网页控件",
+          "summary": "十二个普通按钮、滑条、进度条和复选框，一点下去就会用 WebGL 画出冲击波、能量束和过驱动光环。每件控件单独一个文件、没有依赖，可直接放进网页里试。",
+          "source_url": "https://x.com/crtvTeknologist/status/2126779203173617822",
+          "playable_url": "https://aura-clash-ui.vercel.app/",
+          "repo_url": "https://github.com/finktheartist/aura-clash-ui",
+          "author": "@crtvTeknologist",
+          "published_at": "2026-11-28T20:44:10.000Z",
+          "author_claim": "十二个网页控件带有格斗游戏效果，全部用 WebGL2 现场绘制，无图片、无视频、无依赖，已开源并提供演示。",
+          "verified_evidence": "本轮打开了演示页和 GitHub 仓库页面，确认地址可访问；未点击试用各个控件，也未检查源码或浏览器兼容性。",
+          "score": 241
+        },
+        {
+          "verified_at": "2026-11-29T10:14:11+08:00",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "notes": "本轮打开了原帖给出的演示页或仓库页面，确认地址可访问；未实际试玩或安装，不把页面可打开当作功能已证实。",
+          "id": "builder:2126739903929065876",
+          "title": "NIX/FM：用本地 AI 办的 24 小时谈话电台",
+          "summary": "两个主持人全天在线，讲述 Nix 宇宙里正在发生的事。可以直接在浏览器收听，也可以把直播流地址丢进普通播放器。作者称节目跑在本地模型上。",
+          "source_url": "https://x.com/NixFred/status/2126739903929065876",
+          "playable_url": "https://radio.nixfred.com",
+          "author": "@NixFred",
+          "published_at": "2026-11-28T18:08:00.000Z",
+          "author_claim": "做了一座 24 小时谈话电台，在本地 AI 上运行，可在浏览器收听，也提供可放入播放器的直播流。",
+          "verified_evidence": "本轮打开了电台首页，确认页面可访问；未持续收听核验内容，也未核实是否真的跑在本地模型上。",
+          "score": 41
+        },
+        {
+          "verified_at": "2026-11-29T10:14:11+08:00",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "notes": "本轮打开了原帖给出的演示页或仓库页面，确认地址可访问；未实际试玩或安装，不把页面可打开当作功能已证实。",
+          "id": "builder:2126704495245594735",
+          "title": "Agent Computer Use：让编程 agent 在后台操作你的 Chrome",
+          "summary": "给 Codex、Claude Code、Cursor 等 MCP 客户端用的本地工具。每个 agent 在自己的后台标签组分头操作，不会抢走你正在用的鼠标和当前标签。macOS 或 Linux 上用 npx 安装即可。",
+          "source_url": "https://x.com/kostasbotonakis/status/2126704495245594735",
+          "repo_url": "https://github.com/konstantinosbotonakis/agent-computer-use",
+          "author": "@kostasbotonakis",
+          "published_at": "2026-11-28T15:47:18.000Z",
+          "author_claim": "开源了 Agent Computer Use，这是一个 MCP 服务，能让 Codex、Claude Code、Cursor 等 agent 在后台操作真实的 Chrome 和 Mac 应用。",
+          "verified_evidence": "本轮打开了 GitHub 仓库页面，确认仓库存在；未安装扩展或接入 MCP 客户端实测。",
+          "score": 11
+        },
+        {
+          "verified_at": "2026-11-29T10:14:11+08:00",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "notes": "本轮打开了原帖给出的演示页或仓库页面，确认地址可访问；未实际试玩或安装，不把页面可打开当作功能已证实。",
+          "id": "builder:2126714429089722817",
+          "title": "Lean Golf：比谁能写出最短的 Lean 4 证明",
+          "summary": "把 miniF2F、PutnamBench 等题库里尚未证明的定理做成排行榜，提交更短的 Lean 4 证明即可上榜。仓库里有检查脚本和可打开的定理目录，适合想练形式化证明的人照着做。",
+          "source_url": "https://x.com/rpinho_sci/status/2126714429089722817",
+          "playable_url": "https://rpinho.github.io/lean-golf/",
+          "repo_url": "https://github.com/rpinho/lean-golf",
+          "author": "@rpinho_sci",
+          "published_at": "2026-11-28T16:26:46.000Z",
+          "author_claim": "做了 Lean Golf，一个比拼最短 Lean 4 证明的排行榜。",
+          "verified_evidence": "本轮打开了仓库页面，确认仓库存在；未提交证明，也未核验排行榜数据是否实时更新。",
+          "score": 6
+        },
+        {
+          "verified_at": "2026-11-29T10:14:11+08:00",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "notes": "本轮打开了原帖给出的演示页或仓库页面，确认地址可访问；未实际试玩或安装，不把页面可打开当作功能已证实。",
+          "id": "builder:2126769955567997352",
+          "title": "Uncredited：在剪辑时间线上重排监控画面",
+          "summary": "一款可在 itch.io 直接开玩的解谜游戏。先看监控录像，再回到剪辑台拖动片段，改写房间里刚发生的事。内容含暴力和囚禁，默认会把暴力镜头模糊掉。",
+          "source_url": "https://x.com/lechattys/status/2126769955567997352",
+          "playable_url": "https://bauta-studio.itch.io/uncredited",
+          "author": "@lechattys",
+          "published_at": "2026-11-28T20:07:25.000Z",
+          "author_claim": "为 Epic MegaJam 做了这款游戏，并给出了 itch.io 试玩链接。",
+          "verified_evidence": "本轮打开了 itch.io 页面，确认游戏页可访问；未实际游玩通关。",
+          "score": 4
+        },
+        {
+          "verified_at": "2026-11-29T10:14:11+08:00",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "notes": "本轮打开了原帖给出的演示页或仓库页面，确认地址可访问；未实际试玩或安装，不把页面可打开当作功能已证实。",
+          "id": "builder:2126736876426174533",
+          "title": "Mesh Repair MCP：让 agent 在本地试修三维网格",
+          "summary": "先检查三角网格，再在副本上尝试修复，然后对照前后差异。命令行、Python 或 MCP 客户端都能用，接上 Blender 还可以处理场景里的物体和材质。作者用反转法线的模型演示过修复效果。",
+          "source_url": "https://x.com/liangdingNLP/status/2126736876426174533",
+          "repo_url": "https://github.com/alphadl/mesh-repair-mcp",
+          "author": "@liangdingNLP",
+          "published_at": "2026-11-28T17:55:58.000Z",
+          "author_claim": "做了 Mesh Repair MCP，让 AI agent 能在 Blender 里尝试修复三维网格，并展示修复前后的变化。",
+          "verified_evidence": "本轮打开了 GitHub 仓库页面，确认仓库存在；未在 Blender 或 MCP 客户端里实测修复流程。",
+          "score": 3
+        },
+        {
+          "verified_at": "2026-11-29T10:14:11+08:00",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "notes": "本轮打开了原帖给出的演示页或仓库页面，确认地址可访问；未实际试玩或安装，不把页面可打开当作功能已证实。",
+          "id": "builder:2126747824478212349",
+          "title": "GitVHS：把 GitHub 仓库当成一盘录像带倒带",
+          "summary": "浏览器里的一台 1986 年造型录像机，把公开仓库的每次提交变成可逐帧回放的画面，还能跳到可能泄露密钥的提交。为黑客松做的可玩演示，贴一个仓库地址就能试。",
+          "source_url": "https://x.com/chaibimustapha/status/2126747824478212349",
+          "playable_url": "https://git-vhs.onrender.com/",
+          "repo_url": "https://github.com/chaibi-mustapha/git-vhs",
+          "author": "@chaibimustapha",
+          "published_at": "2026-11-28T18:39:29.000Z",
+          "author_claim": "为 Kiroween 黑客松做了 GitVHS，把 GitHub 仓库做成一台 1986 年录像机时间机器和密钥泄漏检测器，并提供在线演示。",
+          "verified_evidence": "本轮打开了演示页和仓库页面，确认地址可访问；未贴入仓库实测倒带和密钥检测功能。",
+          "score": 0
+        },
+        {
+          "verified_at": "2026-11-29T10:14:11+08:00",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "notes": "本轮打开了原帖给出的演示页或仓库页面，确认地址可访问；未实际试玩或安装，不把页面可打开当作功能已证实。",
+          "id": "builder:2126859943567647140",
+          "title": "海底涂涂绘本：把随手涂鸦放进海里变成会动的生物",
+          "summary": "打开网页选一支笔，随便画几笔，点「放进海洋」，涂鸦就会自己游走。作者刚画了鱼、水母、石头和宝箱，浏览器里就能试玩，不用安装。",
+          "source_url": "https://x.com/XmomoXlele/status/2126859943567647140",
+          "playable_url": "https://www.bilibili.com/toy/ddq1NQgNj2JhCGON/index.html",
+          "author": "@XmomoXlele",
+          "published_at": "2026-11-29T02:05:00.000Z",
+          "author_claim": "做了网页小游戏《海底涂涂绘本》，画几笔再放进海洋，涂鸦就会活过来，可直接在浏览器试玩。",
+          "verified_evidence": "本轮打开了试玩页，确认标题为「海底涂涂绘本」且页面可访问；未实际涂鸦试玩动画效果。",
+          "score": 0
+        }
+      ],
+      "sources": [
+        {
+          "source": "builder-digest",
+          "generated_at": "2026-11-29T10:14:11+08:00",
+          "item_count": 8
+        }
+      ],
+      "meta": {
+        "source_meta": {
+          "ingest_note": "2026-11-29 morning window from 2026-11-28T22:16:06+08:00 to generation time; 8 first-hand builder items selected after X and page checks.",
+          "window_start": "2026-11-28T22:16:06+08:00",
+          "window_end": "2026-11-29T10:14:11+08:00"
+        },
+        "ingest_source": "builder-digest"
+      }
+    },
+    "deals": {
+      "items": [],
+      "sources": [
+        {
+          "source": "local-inbox",
+          "generated_at": "2026-11-29T10:14:11+08:00",
+          "item_count": 0
+        }
+      ],
+      "meta": {
+        "empty_reason": "no_match_12h_verifiable",
+        "empty_message": "本次未找到同时满足最近12小时新鲜度与可核验要求的新优惠（不等于全网无优惠）。",
+        "source_meta": {
+          "ingest_note": "Official/founder X account promo search in-window returned no new posts; standing student discounts, free tiers, and already-closed programs such as BOTOPIA registration were not added as new items."
+        },
+        "ingest_source": "local-inbox"
+      }
+    }
+  }
+}
