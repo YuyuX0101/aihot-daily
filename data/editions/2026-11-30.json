@@ -1,0 +1,220 @@
+{
+  "edition_date": "2026-11-30",
+  "updated_at": "2026-11-30T02:25:56Z",
+  "channels": {
+    "daily": {
+      "items": [],
+      "sources": [
+        {
+          "source": "aihot-news-api-v1-dailies",
+          "generated_at": "2026-11-30T10:25:51+08:00",
+          "item_count": 0
+        }
+      ],
+      "meta": {
+        "honesty": "aihot_repost_unverified",
+        "section_disclaimer": "本栏目条目来自 AIHOT 第三方公开汇总（API 刊期 date=业务日）。API 刊期不等于原文发布时间；未提供 published_at 时不编造时间。标题与摘要均为上游报道转载，本站未独立核验其中的科学/安全等事实断言。",
+        "source_meta": {
+          "aihot_daily_date": "2026-11-30",
+          "aihot_generated_at": "2026-11-30T00:00:18.808Z",
+          "window_start": "2026-11-29T00:00:00.000Z",
+          "window_end": "2026-11-30T00:00:00.000Z",
+          "lead_title": "今日安静，无大事发生",
+          "official_page": "https://aihot.news/daily/2026-11-30",
+          "ingest_mode": "public_http_api",
+          "attribution": "AIHOT",
+          "honesty": "third_party_aggregate_unverified",
+          "fetch_evidence": {
+            "ok": true,
+            "base_url": "https://aihot.news",
+            "request_url": "https://aihot.news/api/v1/dailies/2026-11-30",
+            "http_status": 200,
+            "etag": null,
+            "bytes": 498,
+            "daily_date": "2026-11-30",
+            "item_count": 0,
+            "highlight_count": 0,
+            "section_labels": [],
+            "source_urls": [],
+            "generated_at": "2026-11-30T00:00:18.808Z",
+            "window_start": "2026-11-29T00:00:00.000Z",
+            "window_end": "2026-11-30T00:00:00.000Z",
+            "error": null,
+            "fetched_at_beijing": "2026-11-30 10:24:42 北京时间",
+            "note": "Public REST /api/v1/dailies — anonymous read-only. Not CDP/browser. Not a publish/push/notify action."
+          }
+        },
+        "empty_reason": "official_quiet_day",
+        "empty_message": "官方日报今日刊出「今日安静，无大事发生」：北京时间 11 月 29 日 08:00 至 11 月 30 日 08:00，没有新的 AI 大事。本站未插入示例资讯。",
+        "ingest_source": "aihot-news-api-v1-dailies"
+      }
+    },
+    "builder": {
+      "items": [
+        {
+          "id": "builder:2127168978673942535",
+          "title": "Greek for Geist：给 Geist 补上可试写的希腊字母",
+          "summary": "希腊文界面用不了 Geist 的完整字重和斜体，作者补上了现代希腊字母，可在页面上改字体、字重、字号并直接试写或下载。面向做希腊语产品的人，页面标明这是非官方方案。",
+          "source_url": "https://x.com/anagstef/status/2127168978673942535",
+          "author": "@anagstef",
+          "published_at": "2026-11-29T22:33:00.000Z",
+          "verified_at": "2026-11-30T10:25:51+08:00",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "author_claim": "希腊文应用无法使用 Geist，因为缺少希腊字母；作者做了 Geist Sans 和 Mono 的希腊文字形，并给出可试用页面。",
+          "verified_evidence": "本轮打开了 https://greek-geist.stephanos.dev ，确认标题为 Greek for Geist (unofficial)，页面提供字族、字重、字号和试写区，并标明非官方、与 Vercel 无关；未实际下载字体或检查字形覆盖是否完整。",
+          "notes": "本轮打开了原帖给出的演示页或仓库页面，确认地址可访问；未实际试玩或安装，不把页面可打开当作功能已证实。",
+          "score": 36,
+          "playable_url": "https://greek-geist.stephanos.dev"
+        },
+        {
+          "id": "builder:2127067887580168688",
+          "title": "借风超车 DRAFTLINE：能在浏览器里打开的赛车小游戏",
+          "summary": "可以在浏览器里打开的赛车小游戏，作品名是「借风超车 DRAFTLINE」，放在 B 站 Toy 上，作者还配了视频演示。想随手开一局的人可以直接进入页面。",
+          "source_url": "https://x.com/Suu766/status/2127067887580168688",
+          "author": "@Suu766",
+          "published_at": "2026-11-29T15:51:18.000Z",
+          "verified_at": "2026-11-30T10:25:51+08:00",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "author_claim": "做了一个玩了就停不下来的网站，并给出站点链接和视频演示。",
+          "verified_evidence": "本轮打开了原帖给出的 B 站 Toy 链接，HTTP 200，页面标题为「借风超车 DRAFTLINE｜赛车小游戏」；未实际开赛，也不根据表情或宣传词推断玩法细节。",
+          "notes": "本轮打开了原帖给出的演示页或仓库页面，确认地址可访问；未实际试玩或安装，不把页面可打开当作功能已证实。",
+          "score": 28,
+          "playable_url": "https://www.bilibili.com/toy/jeea1BbEEA860Vrl/index.html"
+        },
+        {
+          "id": "builder:2127144483989098797",
+          "title": "Cities on Rails：在真实城市路网里铺轨并撑住线网",
+          "summary": "在浏览器里选一座真实城市，用 OpenStreetMap 的道路、河流和车站铺有轨电车、地铁和市郊铁路，并在城市扩张时把线网撑住。适合想随手试一局交通规划的人。",
+          "source_url": "https://x.com/theilgaz/status/2127144483989098797",
+          "author": "@theilgaz",
+          "published_at": "2026-11-29T20:55:40.000Z",
+          "verified_at": "2026-11-30T10:25:51+08:00",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "author_claim": "做了一款小型浏览器游戏：在真实城市里连接有轨电车、地铁和市郊铁路车站，并在城市扩张时跟上需求；道路、河流和车站来自 OpenStreetMap。",
+          "verified_evidence": "本轮打开了 https://cities-on-rails.ilg.az ，HTTP 200，标题为 Cities on Rails，页面描述为在 19 座真实城市里铺有轨电车、地铁和市郊铁路的交通游戏；未实际开局或检查地图数据来源。",
+          "notes": "本轮打开了原帖给出的演示页或仓库页面，确认地址可访问；未实际试玩或安装，不把页面可打开当作功能已证实。",
+          "score": 9,
+          "playable_url": "https://cities-on-rails.ilg.az"
+        },
+        {
+          "id": "builder:2127114041118298596",
+          "title": "remimem：只把需要的代码交给编程 agent",
+          "summary": "本地 MCP 服务器，只把编程 agent 需要的代码交给 Claude Code、Cursor 或 Copilot，减轻整文件重读和跨会话遗忘。适合日常用编程 agent 的人。",
+          "source_url": "https://x.com/jrxag_official/status/2127114041118298596",
+          "author": "@jrxag_official",
+          "published_at": "2026-11-29T18:54:41.000Z",
+          "verified_at": "2026-11-30T10:25:51+08:00",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "author_claim": "编程 agent 会整文件读取并在会话之间遗忘，作者做了本地 MCP 服务器 remimem，只把需要的代码交给 Claude Code、Cursor 和 Copilot，并称自己的基准中节省了 86% 的 token。",
+          "verified_evidence": "本轮打开了 https://remimem.remiel.in （HTTP 200，标题 remimem: codebase memory for coding agents）和 GitHub 仓库 https://github.com/JaswanthRemiel/remimem （HTTP 200）；未实际安装、接入 MCP 或复核 token 节省数据。",
+          "notes": "本轮打开了原帖给出的演示页或仓库页面，确认地址可访问；未实际试玩或安装，不把页面可打开当作功能已证实。",
+          "score": 4,
+          "playable_url": "https://remimem.remiel.in",
+          "repo_url": "https://github.com/JaswanthRemiel/remimem"
+        },
+        {
+          "id": "builder:2127221761410560387",
+          "title": "BrickGuard：积木防线加入武器升级和新地图",
+          "summary": "可在浏览器里玩的积木防线游戏。作者按建议加入了武器升级分支和新地图，并更新了宣传视频。适合想随手试一局塔防的人。",
+          "source_url": "https://x.com/huang18825/status/2127221761410560387",
+          "author": "@huang18825",
+          "published_at": "2026-11-30T02:02:44.000Z",
+          "verified_at": "2026-11-30T10:25:51+08:00",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "author_claim": "根据建议加入了武器升级分支和新地图，并让 neon 按新版本重新做了宣传视频；提供试玩链接，称全程用 antigravity 和 neon xhigh 制作。",
+          "verified_evidence": "本轮将原帖试玩短链解析为 https://brickguard.bel5217.workers.dev/ 并打开，HTTP 200，标题为 BrickGuard · 积木防线；未实际试玩升级或新地图，也未验证制作工具声明。",
+          "notes": "本轮打开了原帖给出的演示页或仓库页面，确认地址可访问；未实际试玩或安装，不把页面可打开当作功能已证实。",
+          "score": 3,
+          "playable_url": "https://brickguard.bel5217.workers.dev/"
+        },
+        {
+          "id": "builder:2127154151834706301",
+          "title": "Glass Divers：玻璃运动员弹跳翻转再摔碎",
+          "summary": "在浏览器里扮演玻璃做的跳水运动员，踩板弹跳、在空中翻转，落地再摔成碎片，看谁摔得最响。作者称用 Claude Code 四小时做成，打开即可玩。",
+          "source_url": "https://x.com/aarivbuildz/status/2127154151834706301",
+          "author": "@aarivbuildz",
+          "published_at": "2026-11-29T21:34:05.000Z",
+          "verified_at": "2026-11-30T10:25:51+08:00",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "author_claim": "一个奇怪的梦在四小时内做成了可玩网页游戏；在 Claude Code 帮助下做出 Glass Divers，玻璃运动员会弹跳、翻转并摔碎。",
+          "verified_evidence": "本轮打开了 https://bxfoundry.com/glassdivers/ ，HTTP 200，标题为 Glass Divers，页面描述为玻璃运动员弹跳、翻转并在落地摔碎；未实际点击游玩。",
+          "notes": "本轮打开了原帖给出的演示页或仓库页面，确认地址可访问；未实际试玩或安装，不把页面可打开当作功能已证实。",
+          "score": 0,
+          "playable_url": "https://bxfoundry.com/glassdivers/"
+        },
+        {
+          "id": "builder:2127208088314802600",
+          "title": "Outer Reach：在随机星系里保住飞船和船员",
+          "summary": "在 itch.io 上可运行的太空 roguelike：每次航行从一艘船和几名船员开始，在会变化的星系里设法保住飞船和船上的人。适合想随手开一局太空生存的人。",
+          "source_url": "https://x.com/_captainswish/status/2127208088314802600",
+          "author": "@_captainswish",
+          "published_at": "2026-11-30T01:08:24.000Z",
+          "verified_at": "2026-11-30T10:25:51+08:00",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "author_claim": "做了一款关于宇宙飞船的游戏，可免费试玩。",
+          "verified_evidence": "本轮将原帖短链解析为 https://captainswish.itch.io/outer-reach 并打开，HTTP 200，标题为 Outer Reach by CaptainSwish，页面将其描述为太空 roguelike，并有 Run Outer Reach 按钮；未实际运行开局。",
+          "notes": "本轮打开了原帖给出的演示页或仓库页面，确认地址可访问；未实际试玩或安装，不把页面可打开当作功能已证实。",
+          "score": 0,
+          "playable_url": "https://captainswish.itch.io/outer-reach"
+        }
+      ],
+      "sources": [
+        {
+          "source": "builder-digest",
+          "generated_at": "2026-11-30T10:25:51+08:00",
+          "item_count": 7
+        }
+      ],
+      "meta": {
+        "source_meta": {
+          "ingest_note": "2026-11-30 morning window from 2026-11-29T22:15:08+08:00 to generation time; 7 first-hand builder items selected after X and page checks.",
+          "window_start": "2026-11-29T22:15:08+08:00",
+          "window_end": "2026-11-30T10:25:51+08:00"
+        },
+        "ingest_source": "builder-digest"
+      }
+    },
+    "deals": {
+      "items": [],
+      "sources": [
+        {
+          "source": "local-inbox",
+          "generated_at": "2026-11-30T10:25:51+08:00",
+          "item_count": 0
+        }
+      ],
+      "meta": {
+        "empty_reason": "no_match_12h_verifiable",
+        "empty_message": "本次未找到同时满足最近12小时新鲜度与可核验要求的新优惠（不等于全网无优惠）。",
+        "source_meta": {
+          "ingest_note": "Official/founder X account promo search and official pricing page checks in-window returned no new verifiable offers; standing student discounts, annual plans, referral bonuses, aggregator dumps, resale posts, and earlier announcements such as Qoder Developer Pass were not added as new items.",
+          "window_start": "2026-11-29T22:15:08+08:00",
+          "window_end": "2026-11-30T10:25:51+08:00",
+          "research_note": "本窗口内未找到可核验的新羊毛，因此 items 为空。已验证并检索官方/创始人账号（@cognition、@factory、@cursor_ai、@amanrsanger、@Replit、@amasad、@Lovable、@antonosika、@boltdotnew、@v0、@vercel、@warpdotdev、@augmentcode、@AmpCode、@Sourcegraph、@kilocode、@cline、@zeddotdev、@OpenRouter、@alexatallah、@modal 等），官方账号的 Cyber Monday/Black Friday 检索结果为 0 条。窗口内官方帖只有 Factory 的 re:Invent 见面、OpenRouter 的全景模型试玩页、Zed 对贡献者致谢、amasad 的观点帖，均不是额度/折扣活动。本轮打开了 Cursor、Lovable、Warp、Bolt、v0/Devin 的官方定价页，均未见 Cyber Monday 新文案；Lovable 学生 50% 与年付赠月、Replit 年付折扣等属于既有常设优惠，不作为今日新条目。Replit 定价页从此环境返回 403（地区不可用），未能核对该页，但其官方账号窗口内无优惠帖。社区侧出现 Lovable 拉新送 10 credits、各类羊毛日报/合集、以及 Reddit 上的第三方转卖价，均未采用（拉新邀请不是官方新项目，合集未经验证，转卖/代充不在收录范围）。更早宣布且仍可能有效的项目（如 Qoder Developer Pass、2026-11-27 官方论坛信息、Cursor 校园活动/已停新的学生折扣、MLH 10 月活动）不作为本窗口新条目复活。"
+        },
+        "ingest_source": "local-inbox"
+      }
+    }
+  }
+}

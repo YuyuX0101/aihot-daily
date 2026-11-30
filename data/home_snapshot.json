@@ -1,215 +1,98 @@
 {
-  "edition_date": "2026-11-29",
-  "edition_url": "e/2026-11-29.html",
+  "edition_date": "2026-11-30",
+  "edition_url": "e/2026-11-30.html",
   "counts": {
-    "daily": 1,
-    "builder": 16,
+    "daily": 0,
+    "builder": 7,
     "deals": 0
   },
   "builder_items": [
     {
-      "id": "builder:2126779203173617822",
-      "title": "Aura Clash UI：会回击的格斗风网页控件",
-      "author": "@crtvTeknologist",
-      "source_url": "https://x.com/crtvTeknologist/status/2126779203173617822",
-      "playable_url": "https://aura-clash-ui.vercel.app/",
-      "repo_url": "https://github.com/finktheartist/aura-clash-ui",
-      "published_beijing": "2026-11-29 04:44 北京时间",
-      "verification_tags": [
-        "author_claim",
-        "untested"
-      ]
-    },
-    {
-      "id": "builder:2126739903929065876",
-      "title": "NIX/FM：用本地 AI 办的 24 小时谈话电台",
-      "author": "@NixFred",
-      "source_url": "https://x.com/NixFred/status/2126739903929065876",
-      "playable_url": "https://radio.nixfred.com",
+      "id": "builder:2127168978673942535",
+      "title": "Greek for Geist：给 Geist 补上可试写的希腊字母",
+      "author": "@anagstef",
+      "source_url": "https://x.com/anagstef/status/2127168978673942535",
+      "playable_url": "https://greek-geist.stephanos.dev",
       "repo_url": null,
-      "published_beijing": "2026-11-29 02:08 北京时间",
+      "published_beijing": "2026-11-30 06:33 北京时间",
       "verification_tags": [
         "author_claim",
         "untested"
       ]
     },
     {
-      "id": "builder:2126913472151925188",
-      "title": "耳镜清理 PRO：在浏览器里做一次 3D 掏耳朵",
-      "author": "@Hamburgerai",
-      "source_url": "https://x.com/Hamburgerai/status/2126913472151925188",
-      "playable_url": "https://hamburger.best/ear-scope/",
+      "id": "builder:2127067887580168688",
+      "title": "借风超车 DRAFTLINE：能在浏览器里打开的赛车小游戏",
+      "author": "@Suu766",
+      "source_url": "https://x.com/Suu766/status/2127067887580168688",
+      "playable_url": "https://www.bilibili.com/toy/jeea1BbEEA860Vrl/index.html",
       "repo_url": null,
-      "published_beijing": "2026-11-29 13:37 北京时间",
+      "published_beijing": "2026-11-29 23:51 北京时间",
       "verification_tags": [
         "author_claim",
         "untested"
       ]
     },
     {
-      "id": "builder:2126704495245594735",
-      "title": "Agent Computer Use：让编程 agent 在后台操作你的 Chrome",
-      "author": "@kostasbotonakis",
-      "source_url": "https://x.com/kostasbotonakis/status/2126704495245594735",
-      "playable_url": null,
-      "repo_url": "https://github.com/konstantinosbotonakis/agent-computer-use",
-      "published_beijing": "2026-11-28 23:47 北京时间",
-      "verification_tags": [
-        "author_claim",
-        "untested"
-      ]
-    },
-    {
-      "id": "builder:2127005758311297308",
-      "title": "Tissue Box：像在餐巾纸上那样快速画讲义",
-      "author": "@_streetdogg",
-      "source_url": "https://x.com/_streetdogg/status/2127005758311297308",
-      "playable_url": "https://tissuebox.pyjamacafe.com/",
-      "repo_url": "https://github.com/pyjamacafe/Tissue-Box",
-      "published_beijing": "2026-11-29 19:44 北京时间",
-      "verification_tags": [
-        "author_claim",
-        "untested"
-      ]
-    },
-    {
-      "id": "builder:2126714429089722817",
-      "title": "Lean Golf：比谁能写出最短的 Lean 4 证明",
-      "author": "@rpinho_sci",
-      "source_url": "https://x.com/rpinho_sci/status/2126714429089722817",
-      "playable_url": "https://rpinho.github.io/lean-golf/",
-      "repo_url": "https://github.com/rpinho/lean-golf",
-      "published_beijing": "2026-11-29 00:26 北京时间",
-      "verification_tags": [
-        "author_claim",
-        "untested"
-      ]
-    },
-    {
-      "id": "builder:2126769955567997352",
-      "title": "Uncredited：在剪辑时间线上重排监控画面",
-      "author": "@lechattys",
-      "source_url": "https://x.com/lechattys/status/2126769955567997352",
-      "playable_url": "https://bauta-studio.itch.io/uncredited",
+      "id": "builder:2127144483989098797",
+      "title": "Cities on Rails：在真实城市路网里铺轨并撑住线网",
+      "author": "@theilgaz",
+      "source_url": "https://x.com/theilgaz/status/2127144483989098797",
+      "playable_url": "https://cities-on-rails.ilg.az",
       "repo_url": null,
-      "published_beijing": "2026-11-29 04:07 北京时间",
+      "published_beijing": "2026-11-30 04:55 北京时间",
       "verification_tags": [
         "author_claim",
         "untested"
       ]
     },
     {
-      "id": "builder:2127011438950842748",
-      "title": "喫茶クリームソーダ：把奶油苏打堆到快要塌掉",
-      "author": "@NikoMakes_Games",
-      "source_url": "https://x.com/NikoMakes_Games/status/2127011438950842748",
-      "playable_url": "https://koyotap.com/browser_play/cream-soda/?lang=en",
+      "id": "builder:2127114041118298596",
+      "title": "remimem：只把需要的代码交给编程 agent",
+      "author": "@jrxag_official",
+      "source_url": "https://x.com/jrxag_official/status/2127114041118298596",
+      "playable_url": "https://remimem.remiel.in",
+      "repo_url": "https://github.com/JaswanthRemiel/remimem",
+      "published_beijing": "2026-11-30 02:54 北京时间",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ]
+    },
+    {
+      "id": "builder:2127221761410560387",
+      "title": "BrickGuard：积木防线加入武器升级和新地图",
+      "author": "@huang18825",
+      "source_url": "https://x.com/huang18825/status/2127221761410560387",
+      "playable_url": "https://brickguard.bel5217.workers.dev/",
       "repo_url": null,
-      "published_beijing": "2026-11-29 20:06 北京时间",
+      "published_beijing": "2026-11-30 10:02 北京时间",
       "verification_tags": [
         "author_claim",
         "untested"
       ]
     },
     {
-      "id": "builder:2126736876426174533",
-      "title": "Mesh Repair MCP：让 agent 在本地试修三维网格",
-      "author": "@liangdingNLP",
-      "source_url": "https://x.com/liangdingNLP/status/2126736876426174533",
-      "playable_url": null,
-      "repo_url": "https://github.com/alphadl/mesh-repair-mcp",
-      "published_beijing": "2026-11-29 01:55 北京时间",
-      "verification_tags": [
-        "author_claim",
-        "untested"
-      ]
-    },
-    {
-      "id": "builder:2127000314645561473",
-      "title": "VibeLands：在浏览器里和朋友开车、飞行、搭世界",
-      "author": "@NerijusVit",
-      "source_url": "https://x.com/NerijusVit/status/2127000314645561473",
-      "playable_url": "https://playvibelands.com/",
+      "id": "builder:2127154151834706301",
+      "title": "Glass Divers：玻璃运动员弹跳翻转再摔碎",
+      "author": "@aarivbuildz",
+      "source_url": "https://x.com/aarivbuildz/status/2127154151834706301",
+      "playable_url": "https://bxfoundry.com/glassdivers/",
       "repo_url": null,
-      "published_beijing": "2026-11-29 19:22 北京时间",
+      "published_beijing": "2026-11-30 05:34 北京时间",
       "verification_tags": [
         "author_claim",
         "untested"
       ]
     },
     {
-      "id": "builder:2127020776121630800",
-      "title": "Komo：不会写代码也能做视觉小说",
-      "author": "@KomoVN",
-      "source_url": "https://x.com/KomoVN/status/2127020776121630800",
-      "playable_url": "https://komovn.com",
+      "id": "builder:2127208088314802600",
+      "title": "Outer Reach：在随机星系里保住飞船和船员",
+      "author": "@_captainswish",
+      "source_url": "https://x.com/_captainswish/status/2127208088314802600",
+      "playable_url": "https://captainswish.itch.io/outer-reach",
       "repo_url": null,
-      "published_beijing": "2026-11-29 20:44 北京时间",
-      "verification_tags": [
-        "author_claim",
-        "untested"
-      ]
-    },
-    {
-      "id": "builder:2127025803561202158",
-      "title": "Tiny Kingdom：像素风里把王国撑过血月",
-      "author": "@VinhPhan738882",
-      "source_url": "https://x.com/VinhPhan738882/status/2127025803561202158",
-      "playable_url": "https://superspecial95.itch.io/tiny-kingdom",
-      "repo_url": null,
-      "published_beijing": "2026-11-29 21:04 北京时间",
-      "verification_tags": [
-        "author_claim",
-        "untested"
-      ]
-    },
-    {
-      "id": "builder:2126747824478212349",
-      "title": "GitVHS：把 GitHub 仓库当成一盘录像带倒带",
-      "author": "@chaibimustapha",
-      "source_url": "https://x.com/chaibimustapha/status/2126747824478212349",
-      "playable_url": "https://git-vhs.onrender.com/",
-      "repo_url": "https://github.com/chaibi-mustapha/git-vhs",
-      "published_beijing": "2026-11-29 02:39 北京时间",
-      "verification_tags": [
-        "author_claim",
-        "untested"
-      ]
-    },
-    {
-      "id": "builder:2126859943567647140",
-      "title": "海底涂涂绘本：把随手涂鸦放进海里变成会动的生物",
-      "author": "@XmomoXlele",
-      "source_url": "https://x.com/XmomoXlele/status/2126859943567647140",
-      "playable_url": "https://www.bilibili.com/toy/ddq1NQgNj2JhCGON/index.html",
-      "repo_url": null,
-      "published_beijing": "2026-11-29 10:05 北京时间",
-      "verification_tags": [
-        "author_claim",
-        "untested"
-      ]
-    },
-    {
-      "id": "builder:2126894821780689179",
-      "title": "SnowTale：给 Mac 桌面下一场能玩的圣诞雪",
-      "author": "@zhangzeyuu",
-      "source_url": "https://x.com/zhangzeyuu/status/2126894821780689179",
-      "playable_url": null,
-      "repo_url": "https://github.com/zeyu-snowtale/SnowTale",
-      "published_beijing": "2026-11-29 12:23 北京时间",
-      "verification_tags": [
-        "author_claim",
-        "untested"
-      ]
-    },
-    {
-      "id": "builder:2127036688795091014",
-      "title": "Dictum：按住说话，字直接落到光标处",
-      "author": "@MinhBernier",
-      "source_url": "https://x.com/MinhBernier/status/2127036688795091014",
-      "playable_url": null,
-      "repo_url": "https://github.com/minhbernier/dictum",
-      "published_beijing": "2026-11-29 21:47 北京时间",
+      "published_beijing": "2026-11-30 09:08 北京时间",
       "verification_tags": [
         "author_claim",
         "untested"
@@ -217,10 +100,10 @@
     }
   ],
   "deals_empty_message": "本次未找到同时满足最近12小时新鲜度与可核验要求的新优惠（不等于全网无优惠）。",
-  "daily_empty_message": "当日暂无 AI 动态生成结果。",
-  "legacy_daily_url": "2026-11-29.html",
-  "daily_source_date": "2026-11-29",
+  "daily_empty_message": "官方日报今日刊出「今日安静，无大事发生」：北京时间 11 月 29 日 08:00 至 11 月 30 日 08:00，没有新的 AI 大事。本站未插入示例资讯。",
+  "legacy_daily_url": "2026-11-29",
+  "daily_source_date": "2026-11-30",
   "daily_ingest_source": "aihot-news-api-v1-dailies",
-  "daily_official_page": "https://aihot.news/daily/2026-11-29",
-  "note": "网站预览：完整结果在期次页。日报栏目日期=2026-11-29（AIHOT 第三方汇总转载，未独立核验）；官方页=https://aihot.news/daily/2026-11-29。统一飞书摘要发送与生产切流尚未启用。"
+  "daily_official_page": "https://aihot.news/daily/2026-11-30",
+  "note": "网站预览：完整结果在期次页。日报栏目日期=2026-11-30（AIHOT 第三方汇总转载，未独立核验）；官方页=https://aihot.news/daily/2026-11-30。统一飞书摘要发送与生产切流尚未启用。"
 }
