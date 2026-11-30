@@ -3,7 +3,7 @@
   "edition_date": "2026-11-30",
   "channel": "builder",
   "source": "builder-digest",
-  "generated_at": "2026-11-30T10:25:51+08:00",
+  "generated_at": "2026-11-30T22:27:50+08:00",
   "items": [
     {
       "id": "builder:2127168978673942535",
@@ -131,11 +131,141 @@
       "notes": "本轮打开了原帖给出的演示页或仓库页面，确认地址可访问；未实际试玩或安装，不把页面可打开当作功能已证实。",
       "score": 0,
       "playable_url": "https://captainswish.itch.io/outer-reach"
+    },
+    {
+      "id": "builder:2127322549524856935",
+      "title": "你能赚到多少钱？：60 秒加密货币三消上榜",
+      "summary": "作者的第一款 B 站 Toy 小游戏：限时 60 秒三消赚钱、连击翻倍，还能刷最高分上排行榜。打开页面就能玩，适合想随手来一局休闲三消的人。",
+      "source_url": "https://x.com/duoduo95920292/status/2127322549524856935",
+      "author": "@duoduo95920292",
+      "published_at": "2026-11-30T08:43:14.000Z",
+      "verified_at": "2026-11-30T22:27:50+08:00",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "author_claim": "觉得自己太菜了，但还是硬着头皮做了第一个小游戏。最近在 B 站 Toy 慢慢学做游戏，做了一个加密货币消消乐游戏：你能赚到多少钱？60 秒限时，三消赚钱，连击翻倍，还能刷最高分、上排行榜。给出了视频演示和直接开玩链接。",
+      "verified_evidence": "本轮打开了 https://www.bilibili.com/toy/6Ey2f6CFFjpkSgiU/index.html ，HTTP 200，页面标题为「你能赚到多少钱？」，未出现「登录提示」或 login-gate；这是 B 站 Toy 的页面壳，未实际开局试玩。",
+      "notes": "本轮打开了原帖给出的演示页或仓库页面，确认地址可访问；未实际试玩或安装，不把页面可打开当作功能已证实。",
+      "score": 34,
+      "playable_url": "https://www.bilibili.com/toy/6Ey2f6CFFjpkSgiU/index.html"
+    },
+    {
+      "id": "builder:2127227858711887956",
+      "title": "BROOD：在浏览器沙盒里试自繁殖编程 agent",
+      "summary": "无需凭据的编程 agent 家族：失败的父代会交换能力摘要、变异，再过出生关卡。页面提供可点的交互沙盒，仓库里有源码和测试，面向想观察 agent 进化和失败即停机制的人。",
+      "source_url": "https://x.com/sammyXXIV/status/2127227858711887956",
+      "author": "@sammyXXIV",
+      "published_at": "2026-11-30T02:26:58.000Z",
+      "verified_at": "2026-11-30T22:27:50+08:00",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "author_claim": "BROOD 是一个无需凭据、可自繁殖的编程 agent 家族，搭建在 Fly Sprites 上。无法解题时，两个隔离的父代 Sprite 会交换签名后的能力摘要、交叉并做一次变异产生子代；子代必须通过独立评分才能接触 GitHub。",
+      "verified_evidence": "本轮打开了 https://sammy-xxiv.github.io/brood/ 与 https://sammy-xxiv.github.io/brood/app.html ，以及 https://github.com/sammy-XXIV/brood ；落地页标题为 BROOD — Credential-Free, Self-Reproducing Coding Agents，沙盒页标题为 BROOD — Self-Reproducing Coding Agents on Fly Sprites，可见 Interactive Sandbox、Spend cap 与 GitHub 链接；仓库页面可打开，README 摘要与帖文一致。未实际操作沙盒或运行测试。",
+      "notes": "本轮打开了原帖给出的演示页或仓库页面，确认地址可访问；未实际试玩或安装，不把页面可打开当作功能已证实。",
+      "score": 25,
+      "playable_url": "https://sammy-xxiv.github.io/brood/app.html",
+      "repo_url": "https://github.com/sammy-XXIV/brood"
+    },
+    {
+      "id": "builder:2127328167417274768",
+      "title": "Doodle Duel：把涂鸦对决做成浏览器游戏",
+      "summary": "作者把周末涂鸦比赛做成浏览器对战，可在页面里作画、开关声音并看排行榜。面向想立刻玩一局涂鸦对决的人；演示地址是 Firebase 预览链接。",
+      "source_url": "https://x.com/_mayamba/status/2127328167417274768",
+      "author": "@_mayamba",
+      "published_at": "2026-11-30T09:05:33.000Z",
+      "verified_at": "2026-11-30T22:27:50+08:00",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "author_claim": "周末在 Frame Fest Abuja 的涂鸦比赛里赢了奖，觉得游戏很好玩，于是自己做了一个浏览器游戏，并说如果有人能赢他，奖金就在线上。",
+      "verified_evidence": "本轮打开了 https://doodle-duel-f3f16--preview-5jmzq9p5.web.app/ ，HTTP 200，标题为 Doodle Duel，页面含声音开关、分享涂鸦说明和排行榜相关文案。该地址是 Firebase Hosting 预览频道，可能日后失效；未实际作画对战。同一作者稍早还有一条内容相近的帖子（2127325676382683486），本条点赞更高，作为条目来源。",
+      "notes": "本轮打开了原帖给出的演示页或仓库页面，确认地址可访问；未实际试玩或安装，不把页面可打开当作功能已证实。",
+      "score": 23,
+      "playable_url": "https://doodle-duel-f3f16--preview-5jmzq9p5.web.app/"
+    },
+    {
+      "id": "builder:2127231274356248859",
+      "title": "像素命运塔：在格子魔塔里爬楼打怪捡道具",
+      "summary": "作者在 B 站 Toy 做的第二件作品，是经典格子魔塔：从底层往上打怪、捡钥匙和道具、开门推箱子。怪物和道具按老味道配置，有商店和隐藏要素，打开页面即可玩。",
+      "source_url": "https://x.com/yangdayuya/status/2127231274356248859",
+      "author": "@yangdayuya",
+      "published_at": "2026-11-30T02:40:32.000Z",
+      "verified_at": "2026-11-30T22:27:50+08:00",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "author_claim": "第二次在 B 站 Toy 上做东西，这次做了个魔塔。从底层往上走，打怪、捡钥匙、拿道具、开门、推箱子、找隐藏门；怪物按常见魔塔数值，道具也包括红蓝宝石、药水、剑盾、钥匙、传送杖等，有的楼层还有商店和特殊事件。",
+      "verified_evidence": "本轮打开了 https://www.bilibili.com/toy/3XFXl0Hk83XWvsjF/index.html ，HTTP 200，页面标题为「像素命运塔：残响回廊」，未出现「登录提示」或 login-gate；原帖里的 http 链接会转到同一地址。未实际进入楼层游玩。",
+      "notes": "本轮打开了原帖给出的演示页或仓库页面，确认地址可访问；未实际试玩或安装，不把页面可打开当作功能已证实。",
+      "score": 6,
+      "playable_url": "https://www.bilibili.com/toy/3XFXl0Hk83XWvsjF/index.html"
+    },
+    {
+      "id": "builder:2127356968126083522",
+      "title": "How Far Can Cheese Stretch?：看你能把起司拉多长",
+      "summary": "作者把烤芝士拉丝做成浏览器小游戏，在页面里轻轻拉，看能拉多长才绷断。面向想玩一分钟轻松小游戏的人。",
+      "source_url": "https://x.com/NikoMakes_Games/status/2127356968126083522",
+      "author": "@NikoMakes_Games",
+      "published_at": "2026-11-30T11:00:00.000Z",
+      "verified_at": "2026-11-30T22:27:50+08:00",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "author_claim": "I made a browser game out of the best part of a toasted cheese sandwich. Pull gently and see how long you can make it. 给出了 Play 链接。",
+      "verified_evidence": "本轮打开了 https://koyotap.com/browser_play/cheese-pull/?lang=en ，HTTP 200，标题为 How Far Can Cheese Stretch?，页面是挂载 #game 的前端壳；同目录下的 JS（约 595KB）和 CSS 资源亦返回 200。未实际拉丝试玩。",
+      "notes": "本轮打开了原帖给出的演示页或仓库页面，确认地址可访问；未实际试玩或安装，不把页面可打开当作功能已证实。",
+      "score": 5,
+      "playable_url": "https://koyotap.com/browser_play/cheese-pull/?lang=en"
+    },
+    {
+      "id": "builder:2127399014685675842",
+      "title": "Wordfleet：用字母炮击把单词战舰打沉",
+      "summary": "把 Wordle 和 Battleship 合成海战猜词，可单人练习或在线对战，页面有玩法说明。作者说明仍在开发，欢迎试玩提意见。",
+      "source_url": "https://x.com/isekai_builder/status/2127399014685675842",
+      "author": "@isekai_builder",
+      "published_at": "2026-11-30T13:47:04.000Z",
+      "verified_at": "2026-11-30T22:27:50+08:00",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "author_claim": "My nephew loves Wordle and Battleship, so I made a game that mixes both. It's a work in progress, so please try it and tell me what you think. Built with Grok Bot and Claude Code.",
+      "verified_evidence": "本轮打开了 https://wordfleet.vercel.app/ ，HTTP 200，标题为 Wordfleet，页面可见 Play Online Friends、Practice vs Lysander、How to Play 等入口及 BUILD 0.7 字样。未实际开一局对战或练习。",
+      "notes": "本轮打开了原帖给出的演示页或仓库页面，确认地址可访问；未实际试玩或安装，不把页面可打开当作功能已证实。",
+      "score": 0,
+      "playable_url": "https://wordfleet.vercel.app/"
+    },
+    {
+      "id": "builder:2127395016632885574",
+      "title": "Meld：不用注册就能发起群投票和约时间",
+      "summary": "免费开源的群投票工具，支持排序投票、时间段和直播结果，网页不用注册，也有 Android 与离线用法。面向小组需要快速拍板的人。",
+      "source_url": "https://x.com/PrinceJosephDev/status/2127395016632885574",
+      "author": "@PrinceJosephDev",
+      "published_at": "2026-11-30T13:31:11.000Z",
+      "verified_at": "2026-11-30T22:27:50+08:00",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "author_claim": "So I built Meld. Free group polls, no sign-up. Ranked-choice voting, time-slot scheduling, live results. Works offline. Android + web. Open source.",
+      "verified_evidence": "本轮打开了 https://meld-one.vercel.app/ ，HTTP 200，标题为 Meld: Free Group Polls, Ranked-Choice Voting & Scheduling, No Sign-Up，页面提供 Start a poll 与 GitHub / Android 入口。同时打开了 https://github.com/PrinceJoseph-software/meld ，仓库说明与帖文一致（免费开源群投票，PWA/Android）。未实际创建投票或安装应用。",
+      "notes": "本轮打开了原帖给出的演示页或仓库页面，确认地址可访问；未实际试玩或安装，不把页面可打开当作功能已证实。",
+      "score": 0,
+      "playable_url": "https://meld-one.vercel.app/",
+      "repo_url": "https://github.com/PrinceJoseph-software/meld"
     }
   ],
   "source_meta": {
-    "ingest_note": "2026-11-30 morning window from 2026-11-29T22:15:08+08:00 to generation time; 7 first-hand builder items selected after X and page checks.",
+    "ingest_note": "2026-11-30 morning 7 first-hand builder items retained; evening window 2026-11-30T10:25:51+08:00 to 2026-11-30T22:27:50+08:00 appended 7 more after X and page checks.",
     "window_start": "2026-11-29T22:15:08+08:00",
-    "window_end": "2026-11-30T10:25:51+08:00"
+    "window_end": "2026-11-30T22:27:50+08:00",
+    "evening_window_start": "2026-11-30T10:25:51+08:00",
+    "evening_added": 7
   }
 }

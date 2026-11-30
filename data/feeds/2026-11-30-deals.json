@@ -3,16 +3,17 @@
   "edition_date": "2026-11-30",
   "channel": "deals",
   "source": "local-inbox",
-  "generated_at": "2026-11-30T10:25:51+08:00",
+  "generated_at": "2026-11-30T22:27:50+08:00",
   "items": [],
   "channel_meta": {
     "empty_reason": "no_match_12h_verifiable",
     "empty_message": "本次未找到同时满足最近12小时新鲜度与可核验要求的新优惠（不等于全网无优惠）。"
   },
   "source_meta": {
-    "ingest_note": "Official/founder X account promo search and official pricing page checks in-window returned no new verifiable offers; standing student discounts, annual plans, referral bonuses, aggregator dumps, resale posts, and earlier announcements such as Qoder Developer Pass were not added as new items.",
+    "ingest_note": "Morning and evening official/founder X promo searches and official pricing page checks returned no new verifiable offers; standing student discounts, annual plans, referral bonuses, aggregator dumps, resale posts, and earlier announcements such as Qoder Developer Pass were not added as new items.",
     "window_start": "2026-11-29T22:15:08+08:00",
-    "window_end": "2026-11-30T10:25:51+08:00",
-    "research_note": "本窗口内未找到可核验的新羊毛，因此 items 为空。已验证并检索官方/创始人账号（@cognition、@factory、@cursor_ai、@amanrsanger、@Replit、@amasad、@Lovable、@antonosika、@boltdotnew、@v0、@vercel、@warpdotdev、@augmentcode、@AmpCode、@Sourcegraph、@kilocode、@cline、@zeddotdev、@OpenRouter、@alexatallah、@modal 等），官方账号的 Cyber Monday/Black Friday 检索结果为 0 条。窗口内官方帖只有 Factory 的 re:Invent 见面、OpenRouter 的全景模型试玩页、Zed 对贡献者致谢、amasad 的观点帖，均不是额度/折扣活动。本轮打开了 Cursor、Lovable、Warp、Bolt、v0/Devin 的官方定价页，均未见 Cyber Monday 新文案；Lovable 学生 50% 与年付赠月、Replit 年付折扣等属于既有常设优惠，不作为今日新条目。Replit 定价页从此环境返回 403（地区不可用），未能核对该页，但其官方账号窗口内无优惠帖。社区侧出现 Lovable 拉新送 10 credits、各类羊毛日报/合集、以及 Reddit 上的第三方转卖价，均未采用（拉新邀请不是官方新项目，合集未经验证，转卖/代充不在收录范围）。更早宣布且仍可能有效的项目（如 Qoder Developer Pass、2026-11-27 官方论坛信息、Cursor 校园活动/已停新的学生折扣、MLH 10 月活动）不作为本窗口新条目复活。"
+    "window_end": "2026-11-30T22:27:50+08:00",
+    "research_note": "本窗口内未找到可核验的新羊毛，因此 items 为空。已按 recency 检索官方/创始人账号（@cognition、@DevinAI、@FactoryAI、@factory、@cursor_ai、@amanrsanger、@Replit、@amasad、@Lovable、@antonosika、@boltdotnew、@stackblitz、@v0、@vercel、@warpdotdev、@augmentcode、@AmpCode、@Sourcegraph、@kilocode、@cline、@zeddotdev、@OpenRouter、@alexatallah、@modal），官方账号 Cyber Monday/Black Friday 定向检索结果为 0 条。窗口内官方帖主要是 @antonosika 关于 taste 的观点帖及 @Lovable 回复、@zeddotdev 的祝贺与回复、@kilocode 的产品界面说明及其转述 OpenAI「上周」账单勘误/赠一次 banked reset（发生在上周、且非 Kilo 自身额度活动，未当作本窗口官方新项目）。本轮打开了 Cursor、Lovable、Warp、Bolt、v0、Replit、Devin 的官方定价页，均未见 Cyber Monday 新文案；Lovable 学生 50%、Bolt 年付约 28%、Replit 年付最多 10%、v0 新用户一次性 $5 credits 属于既有常设优惠，不作为今日新条目。windsurf.com/pricing 本轮连接超时，未能核对。Cursor 创作者计划页是常设 Monthly Creator Program，官方账号窗口内无新公告，社区所述 $3,000 Instagram 报酬未在该页出现。社区侧出现 Lovable 拉新送 10 credits、各类学生优惠合集、香港学生优惠讨论、Claude 大使申请转述、第三方 30% 打包订阅、买卖额度/成品号、以及「Devin startup program 送 DoorDash credits」口头回复，均未采用（拉新邀请不是官方新项目，合集与转卖不在收录范围，未经验证的社区转述不作为条目）。更早宣布且仍可能有效的项目（如 Qoder Developer Pass、Grok Premium 买一送一且自 11-28 已在传播、GitHub Copilot Fusion 折扣、Kiroween / 既有学生折扣与年付优惠）不作为本窗口新条目复活。",
+    "evening_window_start": "2026-11-30T10:25:51+08:00"
   }
 }

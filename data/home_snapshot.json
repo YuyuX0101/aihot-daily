@@ -3,7 +3,7 @@
   "edition_url": "e/2026-11-30.html",
   "counts": {
     "daily": 0,
-    "builder": 7,
+    "builder": 14,
     "deals": 0
   },
   "builder_items": [
@@ -15,6 +15,19 @@
       "playable_url": "https://greek-geist.stephanos.dev",
       "repo_url": null,
       "published_beijing": "2026-11-30 06:33 北京时间",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ]
+    },
+    {
+      "id": "builder:2127322549524856935",
+      "title": "你能赚到多少钱？：60 秒加密货币三消上榜",
+      "author": "@duoduo95920292",
+      "source_url": "https://x.com/duoduo95920292/status/2127322549524856935",
+      "playable_url": "https://www.bilibili.com/toy/6Ey2f6CFFjpkSgiU/index.html",
+      "repo_url": null,
+      "published_beijing": "2026-11-30 16:43 北京时间",
       "verification_tags": [
         "author_claim",
         "untested"
@@ -34,6 +47,32 @@
       ]
     },
     {
+      "id": "builder:2127227858711887956",
+      "title": "BROOD：在浏览器沙盒里试自繁殖编程 agent",
+      "author": "@sammyXXIV",
+      "source_url": "https://x.com/sammyXXIV/status/2127227858711887956",
+      "playable_url": "https://sammy-xxiv.github.io/brood/app.html",
+      "repo_url": "https://github.com/sammy-XXIV/brood",
+      "published_beijing": "2026-11-30 10:26 北京时间",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ]
+    },
+    {
+      "id": "builder:2127328167417274768",
+      "title": "Doodle Duel：把涂鸦对决做成浏览器游戏",
+      "author": "@_mayamba",
+      "source_url": "https://x.com/_mayamba/status/2127328167417274768",
+      "playable_url": "https://doodle-duel-f3f16--preview-5jmzq9p5.web.app/",
+      "repo_url": null,
+      "published_beijing": "2026-11-30 17:05 北京时间",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ]
+    },
+    {
       "id": "builder:2127144483989098797",
       "title": "Cities on Rails：在真实城市路网里铺轨并撑住线网",
       "author": "@theilgaz",
@@ -41,6 +80,32 @@
       "playable_url": "https://cities-on-rails.ilg.az",
       "repo_url": null,
       "published_beijing": "2026-11-30 04:55 北京时间",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ]
+    },
+    {
+      "id": "builder:2127231274356248859",
+      "title": "像素命运塔：在格子魔塔里爬楼打怪捡道具",
+      "author": "@yangdayuya",
+      "source_url": "https://x.com/yangdayuya/status/2127231274356248859",
+      "playable_url": "https://www.bilibili.com/toy/3XFXl0Hk83XWvsjF/index.html",
+      "repo_url": null,
+      "published_beijing": "2026-11-30 10:40 北京时间",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ]
+    },
+    {
+      "id": "builder:2127356968126083522",
+      "title": "How Far Can Cheese Stretch?：看你能把起司拉多长",
+      "author": "@NikoMakes_Games",
+      "source_url": "https://x.com/NikoMakes_Games/status/2127356968126083522",
+      "playable_url": "https://koyotap.com/browser_play/cheese-pull/?lang=en",
+      "repo_url": null,
+      "published_beijing": "2026-11-30 19:00 北京时间",
       "verification_tags": [
         "author_claim",
         "untested"
@@ -93,6 +158,32 @@
       "playable_url": "https://captainswish.itch.io/outer-reach",
       "repo_url": null,
       "published_beijing": "2026-11-30 09:08 北京时间",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ]
+    },
+    {
+      "id": "builder:2127395016632885574",
+      "title": "Meld：不用注册就能发起群投票和约时间",
+      "author": "@PrinceJosephDev",
+      "source_url": "https://x.com/PrinceJosephDev/status/2127395016632885574",
+      "playable_url": "https://meld-one.vercel.app/",
+      "repo_url": "https://github.com/PrinceJoseph-software/meld",
+      "published_beijing": "2026-11-30 21:31 北京时间",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ]
+    },
+    {
+      "id": "builder:2127399014685675842",
+      "title": "Wordfleet：用字母炮击把单词战舰打沉",
+      "author": "@isekai_builder",
+      "source_url": "https://x.com/isekai_builder/status/2127399014685675842",
+      "playable_url": "https://wordfleet.vercel.app/",
+      "repo_url": null,
+      "published_beijing": "2026-11-30 21:47 北京时间",
       "verification_tags": [
         "author_claim",
         "untested"
