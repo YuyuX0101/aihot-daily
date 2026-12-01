@@ -1,0 +1,158 @@
+{
+  "schema_version": "1.0",
+  "edition_date": "2026-12-01",
+  "channel": "builder",
+  "source": "builder-digest",
+  "generated_at": "2026-12-01T10:20:17+08:00",
+  "items": [
+    {
+      "id": "builder:2127458804149162375",
+      "title": "Portale：在浏览器里免费试玩像素海岛 RPG 演示",
+      "summary": "作者用 AI 工具做的像素回合制 RPG，自称不是一键生成的概念稿。官网可在电脑或手机浏览器直接开演示，无需下载。",
+      "source_url": "https://x.com/cemnahit/status/2127458804149162375",
+      "author": "@cemnahit",
+      "published_at": "2026-11-30T17:44:39.000Z",
+      "verified_at": "2026-12-01T10:20:17+08:00",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "author_claim": "I built games for 15 years and now I am building a passionate cozy RPG game with the help of AI tools. I promise, it's not an another single prompt proof of concept game ;) You can play the demo in your browser now! Link in the bio",
+      "verified_evidence": "本轮打开了作者主页链接 https://portalegame.com/（原帖写明 Link in the bio；资料里的网址为 portalegame.com），页面标题为 Portale: a cozy pixel-art island RPG | Play the free demo，并写明可在浏览器免费试玩、无需下载；未实际进入关卡。",
+      "notes": "本轮打开了原帖给出的演示页或仓库页面，确认地址可访问；未实际试玩或安装，不把页面可打开当作功能已证实。",
+      "score": 928,
+      "playable_url": "https://portalegame.com/"
+    },
+    {
+      "id": "builder:2127533442044961086",
+      "title": "COO：在漫画风的多伦多里开机器鸽执行任务",
+      "summary": "作者把整座多伦多做成可进入的漫画世界，玩家操纵机器鸽接任务或四处捣乱。浏览器即可打开，作者建议用游戏电脑运行。",
+      "source_url": "https://x.com/yegor/status/2127533442044961086",
+      "author": "@yegor",
+      "published_at": "2026-11-30T22:41:14.000Z",
+      "verified_at": "2026-12-01T10:20:17+08:00",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "author_claim": "I built all of Toronto as a living comic book and turned it into a pigeon spy game. v1.0 is officially live. Try it here (gaming computer recommended): https://coo.mx/  You play a robotic pigeon taking missions from a handler, or you just fly around and cause havoc.",
+      "verified_evidence": "本轮打开了 https://coo.mx/，页面标题为 COO · Covert Ornithological Operations，可见开场加载与场景界面文案；未实际操作飞行或任务。",
+      "notes": "本轮打开了原帖给出的演示页或仓库页面，确认地址可访问；未实际试玩或安装，不把页面可打开当作功能已证实。",
+      "score": 378,
+      "playable_url": "https://coo.mx/"
+    },
+    {
+      "id": "builder:2127414329855324319",
+      "title": "绳结港：用有限缆绳绕桩把船拖进港",
+      "summary": "在 B 站 Toy 上可玩的解谜小游戏。三张港口地图里要借木桩改变拉力方向、避开浅滩，潮位和船长还会影响路线。",
+      "source_url": "https://x.com/LaoA_AI/status/2127414329855324319",
+      "author": "@LaoA_AI",
+      "published_at": "2026-11-30T14:47:56.000Z",
+      "verified_at": "2026-12-01T10:20:17+08:00",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "author_claim": "最近在 B 站 Toy 做了一款创意解谜小游戏——《绳结港》。你需要利用有限长度的缆绳，借助木桩改变牵引方向，避开浅滩，将船安全拖入港口。游戏设计了三张不同的港口地图。",
+      "verified_evidence": "本轮打开了 B 站 Toy 可玩页 https://www.bilibili.com/toy/RWYwDFxnrdyNy1HA/index.html，标题为「绳结港」，为 pc-detail 作品壳，未见登录门；未实际开局。",
+      "notes": "本轮打开了原帖给出的演示页或仓库页面，确认地址可访问；未实际试玩或安装，不把页面可打开当作功能已证实。",
+      "score": 24,
+      "playable_url": "https://www.bilibili.com/toy/RWYwDFxnrdyNy1HA/index.html"
+    },
+    {
+      "id": "builder:2127409087319310787",
+      "title": "啪！拖鞋俱乐部：用拖鞋和喷雾打蟑螂解压",
+      "summary": "作者用 Codex、Three.js 和 Tripo 做成网页解压游戏，电脑和手机都能玩。四个场景里有拍击、喷雾和电击等道具，已放到 B 站 Toy。",
+      "source_url": "https://x.com/yyyole/status/2127409087319310787",
+      "author": "@yyyole",
+      "published_at": "2026-11-30T14:27:06.000Z",
+      "verified_at": "2026-12-01T10:20:17+08:00",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "author_claim": "最近用Codex+Three.js+Tripo做了一款解压小游戏，而且电脑和手机都能玩！！整个游戏已经部署到了B站Toy平台！随时点开链接就能玩。",
+      "verified_evidence": "本轮打开了 B 站 Toy 可玩页 https://www.bilibili.com/toy/my-slippergame/index.html，标题为「啪！拖鞋俱乐部」，为 pc-detail 作品壳，未见登录门；未实际开局。",
+      "notes": "本轮打开了原帖给出的演示页或仓库页面，确认地址可访问；未实际试玩或安装，不把页面可打开当作功能已证实。",
+      "score": 16,
+      "playable_url": "https://www.bilibili.com/toy/my-slippergame/index.html"
+    },
+    {
+      "id": "builder:2127416683543564470",
+      "title": "叠宠大冒险：把捡到的宠物叠到头上一起打怪",
+      "summary": "像素肉鸽网页游戏：开局选宠物，过关再救新宠叠到头顶并肩作战，再靠走位、经验和强化卡推进。作者说目前有 3 个大关和 5 只宠物。",
+      "source_url": "https://x.com/fufu_web3/status/2127416683543564470",
+      "author": "@fufu_web3",
+      "published_at": "2026-11-30T14:57:17.000Z",
+      "verified_at": "2026-12-01T10:20:17+08:00",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "author_claim": "如果捡到的宠物都往头上叠，最后会变成什么样？我把这个点子做成了一个像素肉鸽小游戏，叫《叠宠大冒险》。现在的网页 Demo 做了 3 个大关、9 个小关、5 只宠物。",
+      "verified_evidence": "本轮打开了 B 站 Toy 可玩页 https://www.bilibili.com/toy/diechongdamaoxian/index.html，标题为「叠宠大冒险」，为 pc-detail 作品壳，未见登录门；未实际开局。",
+      "notes": "本轮打开了原帖给出的演示页或仓库页面，确认地址可访问；未实际试玩或安装，不把页面可打开当作功能已证实。",
+      "score": 0,
+      "playable_url": "https://www.bilibili.com/toy/diechongdamaoxian/index.html"
+    },
+    {
+      "id": "builder:2127460647671619608",
+      "title": "HUTLEGS：开着鸡腿小屋在森林里赶女巫的租",
+      "summary": "免费 1 到 4 人合作网页游戏，玩家驾驶摇晃的鸡腿小屋在童话森林里搜刮，并在每第三个夜晚向女巫交租。可在 itch.io 直接开玩。",
+      "source_url": "https://x.com/Hutlegs/status/2127460647671619608",
+      "author": "@Hutlegs",
+      "published_at": "2026-11-30T17:51:59.000Z",
+      "verified_at": "2026-12-01T10:20:17+08:00",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "author_claim": "HUTLEGS is a free co-op browser game for 1–4 players: steer a wobbly hut on chicken legs through a cursed fairy-tale forest, grab loot by day and pay the witch's rent every third night. Play for Free.",
+      "verified_evidence": "本轮打开了 https://prinzofthecoast.itch.io/hutlegs，页面标题为 Hutlegs by POTC，可见 Run game 及驾驶鸡腿小屋的说明；未实际开局或联机。",
+      "notes": "本轮打开了原帖给出的演示页或仓库页面，确认地址可访问；未实际试玩或安装，不把页面可打开当作功能已证实。",
+      "score": 2,
+      "playable_url": "https://prinzofthecoast.itch.io/hutlegs"
+    },
+    {
+      "id": "builder:2127429118954279055",
+      "title": "Yo-Yo Yokocho：像素横版网页小游戏",
+      "summary": "作者用 Grok Bot 做成的像素横版浏览器游戏，主要为桌面操作。手机也可全屏试玩，作者建议先加到主屏幕再打开。",
+      "source_url": "https://x.com/smelsopol/status/2127429118954279055",
+      "author": "@smelsopol",
+      "published_at": "2026-11-30T15:46:42.000Z",
+      "verified_at": "2026-12-01T10:20:17+08:00",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "author_claim": "Made a little pixel-art, side-scroller, web browser game with @bot. It is made for desktop but you could play on mobile in full screen if you Save to Home Screen.",
+      "verified_evidence": "本轮打开了 https://yo-yo-yokocho.vercel.app/，HTTP 200，页面标题为 Yo-Yo Yokocho；未实际开局。",
+      "notes": "本轮打开了原帖给出的演示页或仓库页面，确认地址可访问；未实际试玩或安装，不把页面可打开当作功能已证实。",
+      "score": 1,
+      "playable_url": "https://yo-yo-yokocho.vercel.app/"
+    },
+    {
+      "id": "builder:2127493339113300317",
+      "title": "First Five：用 AI 试玩并汇报网页游戏卡关点",
+      "summary": "开源的浏览器游戏 AI 试玩工具：提交可玩网址后，它会摸索操作、追目标并在卡住时重试，再给出进度报告和输入回放，方便开发者检查关卡。",
+      "source_url": "https://x.com/daveytea/status/2127493339113300317",
+      "author": "@daveytea",
+      "published_at": "2026-11-30T20:01:53.000Z",
+      "verified_at": "2026-12-01T10:20:17+08:00",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "author_claim": "New project: First Five is an AI playtester for browser game developers. Give it a playable URL and watch it figure out the controls, pursue the goal it sees on screen, and try again when it gets stuck. You get a report showing how far it got and what went wrong, with a replay of the exact input behind each finding. Opensource.",
+      "verified_evidence": "本轮打开了仓库 https://github.com/mrdavey/first-five，HTTP 200，页面标题为 GitHub - mrdavey/first-five: playtesting at scale；未实际安装或运行试玩流程。",
+      "notes": "本轮打开了原帖给出的演示页或仓库页面，确认地址可访问；未实际试玩或安装，不把页面可打开当作功能已证实。",
+      "score": 0,
+      "repo_url": "https://github.com/mrdavey/first-five"
+    }
+  ],
+  "source_meta": {
+    "ingest_note": "2026-12-01 morning window from 2026-11-30T22:04:00+08:00 to generation time; 8 first-hand builder items selected after X and page checks.",
+    "window_start": "2026-11-30T22:04:00+08:00",
+    "window_end": "2026-12-01T10:20:17+08:00"
+  }
+}

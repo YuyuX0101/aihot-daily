@@ -1,0 +1,495 @@
+{
+  "edition_date": "2026-12-01",
+  "updated_at": "2026-12-01T02:20:22Z",
+  "channels": {
+    "daily": {
+      "items": [
+        {
+          "id": "daily:a2cu897elot1wbp3w267u0hgz",
+          "title": "GitHub Copilot code review 重建 Lite 与 Balanced 档位并推出新 Max 档",
+          "summary": "【上游报道 · AIHOT 转载 · 未独立核验】GitHub Copilot code review 用多个独立互补的审查智能体重建了 Lite 和 Balanced 档位，并推出面向高风险 pull request 的 Max 档。",
+          "author": "GitHub Blog",
+          "published_at": null,
+          "verified_at": "2026-12-01T10:05:35+08:00",
+          "verification_tags": [
+            "aihot_repost",
+            "unverified_upstream",
+            "untested",
+            "hearsay"
+          ],
+          "notes": "AIHOT 转载 / 未独立核验；上游来源名：GitHub Blog；上游栏目：产品发布/更新；分类候选：产品发布/更新；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+          "score": 0,
+          "author_claim": "GitHub Copilot code review 重建 Lite 与 Balanced 档位并推出新 Max 档\n\n上游摘要：GitHub Copilot code review 用多个独立互补的审查智能体重建了 Lite 和 Balanced 档位，并推出面向高风险 pull request 的 Max 档。",
+          "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+          "source_url": "https://aihot.news/items/a2cu897elot1wbp3w267u0hgz",
+          "playable_url": "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/"
+        },
+        {
+          "id": "daily:bkytfrcd1r0w2h67we96xfsiy",
+          "title": "NVIDIA 扩大国家安全与出口管制合规计划",
+          "summary": "【上游报道 · AIHOT 转载 · 未独立核验】NVIDIA 宣布扩大其国家安全与出口管制合规计划，加强对芯片销售、部署和访问的全球监管。",
+          "author": "NVIDIA：Newsroom（RSS）",
+          "published_at": null,
+          "verified_at": "2026-12-01T10:05:35+08:00",
+          "verification_tags": [
+            "aihot_repost",
+            "unverified_upstream",
+            "untested",
+            "hearsay"
+          ],
+          "notes": "AIHOT 转载 / 未独立核验；上游来源名：NVIDIA：Newsroom（RSS）；上游栏目：行业动态；分类候选：行业动态；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+          "score": 0,
+          "author_claim": "NVIDIA 扩大国家安全与出口管制合规计划\n\n上游摘要：NVIDIA 宣布扩大其国家安全与出口管制合规计划，加强对芯片销售、部署和访问的全球监管。",
+          "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+          "source_url": "https://aihot.news/items/bkytfrcd1r0w2h67we96xfsiy",
+          "playable_url": "https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs"
+        },
+        {
+          "id": "daily:iofe1mxlvbgk8liiwyrcs5ew3",
+          "title": "字节 Seed 发布 Seed Audio 1.5，支持视频参考、音频分轨与 6 分钟长生成",
+          "summary": "【上游报道 · AIHOT 转载 · 未独立核验】字节 Seed 正式发布音频生成模型 Seed Audio 1.5，面向影视、广告、有声书等专业生产场景，已上线即梦、剪映，API 将于本周上线火山引擎。新模型新增视频模态参考并支持 30 多个语种的视频翻配，可独立输出人声、音效、环境声等分轨，单次生成时长从约 2 分钟提升至 6 分钟，时间戳控制扩展到全部音频要素；官方评测显示纯人声分轨可用率超过 96%，各时间戳控制任务可用率均超过 85%。",
+          "author": "字节 Seed：Research Feed（网页内嵌数据）",
+          "published_at": null,
+          "verified_at": "2026-12-01T10:05:35+08:00",
+          "verification_tags": [
+            "aihot_repost",
+            "unverified_upstream",
+            "untested",
+            "hearsay"
+          ],
+          "notes": "AIHOT 转载 / 未独立核验；上游来源名：字节 Seed：Research Feed（网页内嵌数据）；上游栏目：模型发布/更新；分类候选：模型发布/更新；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+          "score": 0,
+          "author_claim": "字节 Seed 发布 Seed Audio 1.5，支持视频参考、音频分轨与 6 分钟长生成\n\n上游摘要：字节 Seed 正式发布音频生成模型 Seed Audio 1.5，面向影视、广告、有声书等专业生产场景，已上线即梦、剪映，API 将于本周上线火山引擎。新模型新增视频模态参考并支持 30 多个语种的视频翻配，可独立输出人声、音效、环境声等分轨，单次生成时长从约 2 分钟提升至 6 分钟，时间戳控制扩展到全部音频要素；官方评测显示纯人声分轨可用率超过 96%，各时间戳控制任务可用率均超过 85%。",
+          "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+          "source_url": "https://aihot.news/items/iofe1mxlvbgk8liiwyrcs5ew3",
+          "playable_url": "https://seed.bytedance.com/zh/blog/%E4%BB%8E%E9%9F%B3%E9%A2%91%E5%88%9B%E4%BD%9C%E8%B5%B0%E5%90%91%E4%B8%93%E4%B8%9A%E7%94%9F%E4%BA%A7-seed-audio-1-5-%E6%AD%A3%E5%BC%8F%E5%8F%91%E5%B8%83"
+        },
+        {
+          "id": "daily:juzhhwdu7zm960v01gtvy9hrd",
+          "title": "Ai2 发布全开源混合架构小模型套件 Olmicro，含 275M 至 2.7B 五个尺寸",
+          "summary": "【上游报道 · AIHOT 转载 · 未独立核验】Ai2 发布 Olmicro，一套五个全开源基座语言模型，参数量从 275M 到 2.7B，采用 80% Gated DeltaNet 循环层加 20% 全注意力层的混合架构，支持 64K 上下文，65,536 token 时上下文内存约 1.55 GiB，远低于同等全注意力模型。",
+          "author": "Ai2 / Allen Institute for AI（RSS）",
+          "published_at": null,
+          "verified_at": "2026-12-01T10:05:35+08:00",
+          "verification_tags": [
+            "aihot_repost",
+            "unverified_upstream",
+            "untested",
+            "hearsay"
+          ],
+          "notes": "AIHOT 转载 / 未独立核验；上游来源名：Ai2 / Allen Institute for AI（RSS）；上游栏目：模型发布/更新；分类候选：模型发布/更新；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+          "score": 0,
+          "author_claim": "Ai2 发布全开源混合架构小模型套件 Olmicro，含 275M 至 2.7B 五个尺寸\n\n上游摘要：Ai2 发布 Olmicro，一套五个全开源基座语言模型，参数量从 275M 到 2.7B，采用 80% Gated DeltaNet 循环层加 20% 全注意力层的混合架构，支持 64K 上下文，65,536 token 时上下文内存约 1.55 GiB，远低于同等全注意力模型。",
+          "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+          "source_url": "https://aihot.news/items/juzhhwdu7zm960v01gtvy9hrd",
+          "playable_url": "https://allenai.org/blog/olmicro"
+        },
+        {
+          "id": "daily:m8c24apq027wraj5ahmyt15v7",
+          "title": "Cursor 桌面端更名为 Grok Build，品牌统一但保留 Cursor 标志",
+          "summary": "【上游报道 · AIHOT 转载 · 未独立核验】Cursor 官方宣布将两个品牌统一为 Grok Build 名称，并保留 Cursor 标志。Cursor 桌面应用现更名为 Grok Build，终端中由 Grok Build TUI 运行 Cursor 的 agent harness；IDE、云端 agents 和第三方模型均照常工作。",
+          "author": "X：Cursor (@build)",
+          "published_at": null,
+          "verified_at": "2026-12-01T10:05:35+08:00",
+          "verification_tags": [
+            "aihot_repost",
+            "unverified_upstream",
+            "untested",
+            "hearsay"
+          ],
+          "notes": "AIHOT 转载 / 未独立核验；上游来源名：X：Cursor (@build)；上游栏目：行业动态；分类候选：模型发布/更新；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+          "score": 0,
+          "author_claim": "Cursor 桌面端更名为 Grok Build，品牌统一但保留 Cursor 标志\n\n上游摘要：Cursor 官方宣布将两个品牌统一为 Grok Build 名称，并保留 Cursor 标志。Cursor 桌面应用现更名为 Grok Build，终端中由 Grok Build TUI 运行 Cursor 的 agent harness；IDE、云端 agents 和第三方模型均照常工作。",
+          "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+          "source_url": "https://aihot.news/items/m8c24apq027wraj5ahmyt15v7",
+          "playable_url": "https://x.com/build/status/2127470306210312323"
+        },
+        {
+          "id": "daily:onefohprc1sh702nivqdhtywq",
+          "title": "METR 试点测量固定研究任务上的 AI 提升：Fable 5 较 Opus 4.6 达约 2 倍改善",
+          "summary": "【上游报道 · AIHOT 转载 · 未独立核验】METR 试点了一种测量 AI 研究员提升的方法：17 名开发者随机使用 Fable 5 或 Opus 4.6，在 8 小时人机协作下优化微调脚本运行时。",
+          "author": "METR：Notes（网页）",
+          "published_at": null,
+          "verified_at": "2026-12-01T10:05:35+08:00",
+          "verification_tags": [
+            "aihot_repost",
+            "unverified_upstream",
+            "untested",
+            "hearsay"
+          ],
+          "notes": "AIHOT 转载 / 未独立核验；上游来源名：METR：Notes（网页）；上游栏目：论文研究；分类候选：论文研究；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+          "score": 0,
+          "author_claim": "METR 试点测量固定研究任务上的 AI 提升：Fable 5 较 Opus 4.6 达约 2 倍改善\n\n上游摘要：METR 试点了一种测量 AI 研究员提升的方法：17 名开发者随机使用 Fable 5 或 Opus 4.6，在 8 小时人机协作下优化微调脚本运行时。",
+          "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+          "source_url": "https://aihot.news/items/onefohprc1sh702nivqdhtywq",
+          "playable_url": "https://metr.org/notes/2026-11-30-measuring-ai-uplift-on-a-fixed-research-task/"
+        },
+        {
+          "id": "daily:plfyu8038vg1p0ghs9zbakkdu",
+          "title": "Claude projects 在 Team 和 Enterprise 套餐开启 beta",
+          "summary": "【上游报道 · AIHOT 转载 · 未独立核验】Anthropic 将重新设计的 projects 体验以 beta 形式带到 Team 和 Enterprise 套餐。每个项目有一个 coordinator 主对话，Claude 会把请求拆分到独立线程并行运行，云端线程可借助项目记忆在合上电脑后继续工作；旧项目更名为 classic projects 仍可使用，升级为可选且仅创建者能操作。",
+          "author": "Claude：Blog（网页）",
+          "published_at": null,
+          "verified_at": "2026-12-01T10:05:35+08:00",
+          "verification_tags": [
+            "aihot_repost",
+            "unverified_upstream",
+            "untested",
+            "hearsay"
+          ],
+          "notes": "AIHOT 转载 / 未独立核验；上游来源名：Claude：Blog（网页）；上游栏目：产品发布/更新；分类候选：模型发布/更新；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+          "score": 0,
+          "author_claim": "Claude projects 在 Team 和 Enterprise 套餐开启 beta\n\n上游摘要：Anthropic 将重新设计的 projects 体验以 beta 形式带到 Team 和 Enterprise 套餐。每个项目有一个 coordinator 主对话，Claude 会把请求拆分到独立线程并行运行，云端线程可借助项目记忆在合上电脑后继续工作；旧项目更名为 classic projects 仍可使用，升级为可选且仅创建者能操作。",
+          "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+          "source_url": "https://aihot.news/items/plfyu8038vg1p0ghs9zbakkdu",
+          "playable_url": "https://claude.com/blog/claude-projects-beta-on-team-and-enterprise"
+        },
+        {
+          "id": "daily:qvgc3ulngg9nhw6zficn3kikp",
+          "title": "Google Antigravity 负责人 Varun Mohan 谈智能体如何重塑软件工程",
+          "summary": "【上游报道 · AIHOT 转载 · 未独立核验】Google 博客专访 Google Antigravity 负责人 Varun Mohan，介绍团队近期在 Antigravity 中推出 Gemini 4 Neon、Hydrogen、Carbon 及 Orchestrator、/swarm、Remote Agents 等智能体功能。",
+          "author": "Google Blog：AI（RSS）",
+          "published_at": null,
+          "verified_at": "2026-12-01T10:05:35+08:00",
+          "verification_tags": [
+            "aihot_repost",
+            "unverified_upstream",
+            "untested",
+            "hearsay"
+          ],
+          "notes": "AIHOT 转载 / 未独立核验；上游来源名：Google Blog：AI（RSS）；上游栏目：技巧与观点；分类候选：行业动态；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+          "score": 0,
+          "author_claim": "Google Antigravity 负责人 Varun Mohan 谈智能体如何重塑软件工程\n\n上游摘要：Google 博客专访 Google Antigravity 负责人 Varun Mohan，介绍团队近期在 Antigravity 中推出 Gemini 4 Neon、Hydrogen、Carbon 及 Orchestrator、/swarm、Remote Agents 等智能体功能。",
+          "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+          "source_url": "https://aihot.news/items/qvgc3ulngg9nhw6zficn3kikp",
+          "playable_url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/"
+        },
+        {
+          "id": "daily:t3z2660xynyi9i8muqb28juns",
+          "title": "Mistral 发布开源多模态嵌入模型 Mistral Multimodal Embed（Clipstral）",
+          "summary": "【上游报道 · AIHOT 转载 · 未独立核验】Mistral 发布开源权重多模态嵌入模型 Mistral Multimodal Embed（Clipstral），参数量 1.24B，将图像、视频和多语言文本统一嵌入共享向量空间，在 4B 参数以内的开放模型中取得最强的图像与视频检索表现。",
+          "author": "Mistral AI：News（网页）",
+          "published_at": null,
+          "verified_at": "2026-12-01T10:05:35+08:00",
+          "verification_tags": [
+            "aihot_repost",
+            "unverified_upstream",
+            "untested",
+            "hearsay"
+          ],
+          "notes": "AIHOT 转载 / 未独立核验；上游来源名：Mistral AI：News（网页）；上游栏目：模型发布/更新；分类候选：模型发布/更新；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+          "score": 0,
+          "author_claim": "Mistral 发布开源多模态嵌入模型 Mistral Multimodal Embed（Clipstral）\n\n上游摘要：Mistral 发布开源权重多模态嵌入模型 Mistral Multimodal Embed（Clipstral），参数量 1.24B，将图像、视频和多语言文本统一嵌入共享向量空间，在 4B 参数以内的开放模型中取得最强的图像与视频检索表现。",
+          "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+          "source_url": "https://aihot.news/items/t3z2660xynyi9i8muqb28juns",
+          "playable_url": "https://mistral.ai/news/mistral-multimodal-embed/"
+        },
+        {
+          "id": "daily:udpvvb1vrmslfa84tgx93t2ku",
+          "title": "Apple 与多家新闻机构合作扩展 Siri AI 回答中的新闻内容",
+          "summary": "【上游报道 · AIHOT 转载 · 未独立核验】Apple 宣布与 Associated Press、BBC、CNN、The Guardian、The Washington Post 等多家新闻机构建立商业合作，将选定出版机构的历史与实时报道整合进 Siri AI 的通用知识回答中。回答会附带所引用来源的链接，用户可点入出版方平台深入了解；随着 Siri AI 向全球用户推出，Apple 还将与更多全球和地区出版机构合作提供本地化新闻内容。",
+          "author": "Apple：Newsroom（RSS）",
+          "published_at": null,
+          "verified_at": "2026-12-01T10:05:35+08:00",
+          "verification_tags": [
+            "aihot_repost",
+            "unverified_upstream",
+            "untested",
+            "hearsay"
+          ],
+          "notes": "AIHOT 转载 / 未独立核验；上游来源名：Apple：Newsroom（RSS）；上游栏目：行业动态；分类候选：产品发布/更新；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+          "score": 0,
+          "author_claim": "Apple 与多家新闻机构合作扩展 Siri AI 回答中的新闻内容\n\n上游摘要：Apple 宣布与 Associated Press、BBC、CNN、The Guardian、The Washington Post 等多家新闻机构建立商业合作，将选定出版机构的历史与实时报道整合进 Siri AI 的通用知识回答中。回答会附带所引用来源的链接，用户可点入出版方平台深入了解；随着 Siri AI 向全球用户推出，Apple 还将与更多全球和地区出版机构合作提供本地化新闻内容。",
+          "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+          "source_url": "https://aihot.news/items/udpvvb1vrmslfa84tgx93t2ku",
+          "playable_url": "https://www.apple.com/newsroom/2026/11/apple-partnerships-expand-access-to-news-content-in-siri-ai-responses/"
+        },
+        {
+          "id": "daily:v8ll2kxqcobo35vsfut7bu42i",
+          "title": "Dario Amodei 提出五项前沿 AI 立法原则并披露 Anthropic 自愿安全行动",
+          "summary": "【上游报道 · AIHOT 转载 · 未独立核验】Dario Amodei 发布《We Must Pace the Frontier, Part 2》，提出五项 AI 立法原则：风险评估要求、政府测试与审计、员工级权限的嵌入评估员、防止完全 RSI 的速度限制、以及基于能力门槛的前沿发展限速。文章同时披露 Anthropic 已采取的自愿行动，包括对内部训练与部署开展风险评估、因误用分类器未达标而推迟新模型发布、为下一代模型预训练设置至少六周延迟以提升安全与对齐水平、以及设立 14 天 RSI 等待期等。",
+          "author": "Dario Amodei：Blog（网页）",
+          "published_at": null,
+          "verified_at": "2026-12-01T10:05:35+08:00",
+          "verification_tags": [
+            "aihot_repost",
+            "unverified_upstream",
+            "untested",
+            "hearsay"
+          ],
+          "notes": "AIHOT 转载 / 未独立核验；上游来源名：Dario Amodei：Blog（网页）；上游栏目：技巧与观点；分类候选：行业动态；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+          "score": 0,
+          "author_claim": "Dario Amodei 提出五项前沿 AI 立法原则并披露 Anthropic 自愿安全行动\n\n上游摘要：Dario Amodei 发布《We Must Pace the Frontier, Part 2》，提出五项 AI 立法原则：风险评估要求、政府测试与审计、员工级权限的嵌入评估员、防止完全 RSI 的速度限制、以及基于能力门槛的前沿发展限速。文章同时披露 Anthropic 已采取的自愿行动，包括对内部训练与部署开展风险评估、因误用分类器未达标而推迟新模型发布、为下一代模型预训练设置至少六周延迟以提升安全与对齐水平、以及设立 14 天 RSI 等待期等。",
+          "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+          "source_url": "https://aihot.news/items/v8ll2kxqcobo35vsfut7bu42i",
+          "playable_url": "https://www.darioamodei.com/post/we-must-pace-the-frontier-part-2"
+        },
+        {
+          "id": "daily:yyd2gojnyx854l0x6zjzmgrq4",
+          "title": "OpenAI 提出超级智能控制原则：人必须掌握未来",
+          "summary": "【上游报道 · AIHOT 转载 · 未独立核验】OpenAI 发文阐述核心立场，即 AI 应最大化人类赋能、确保人类掌控未来，并呼吁各前沿实验室共同制定超级智能的共享安全标准。文章提出两条原则：对超级智能相对人类智能的水平设可演进的上限，以及跨越能力阈值需先证明具备足够防护措施；OpenAI 认为 perplexity 结合其他评估是建立能力阈值标准的最有希望的基础，并宣布将公开其 perplexity 进展。",
+          "author": "OpenAI：官网动态（RSS · 排除企业/客户案例）",
+          "published_at": null,
+          "verified_at": "2026-12-01T10:05:35+08:00",
+          "verification_tags": [
+            "aihot_repost",
+            "unverified_upstream",
+            "untested",
+            "hearsay"
+          ],
+          "notes": "AIHOT 转载 / 未独立核验；上游来源名：OpenAI：官网动态（RSS · 排除企业/客户案例）；上游栏目：技巧与观点；分类候选：行业动态；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+          "score": 0,
+          "author_claim": "OpenAI 提出超级智能控制原则：人必须掌握未来\n\n上游摘要：OpenAI 发文阐述核心立场，即 AI 应最大化人类赋能、确保人类掌控未来，并呼吁各前沿实验室共同制定超级智能的共享安全标准。文章提出两条原则：对超级智能相对人类智能的水平设可演进的上限，以及跨越能力阈值需先证明具备足够防护措施；OpenAI 认为 perplexity 结合其他评估是建立能力阈值标准的最有希望的基础，并宣布将公开其 perplexity 进展。",
+          "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+          "source_url": "https://aihot.news/items/yyd2gojnyx854l0x6zjzmgrq4",
+          "playable_url": "https://openai.com/index/people-must-remain-in-control-of-the-future"
+        }
+      ],
+      "sources": [
+        {
+          "source": "aihot-news-api-v1-dailies",
+          "generated_at": "2026-12-01T10:05:35+08:00",
+          "item_count": 12
+        }
+      ],
+      "meta": {
+        "honesty": "aihot_repost_unverified",
+        "section_disclaimer": "本栏目条目来自 AIHOT 第三方公开汇总（API 刊期 date=业务日）。API 刊期不等于原文发布时间；未提供 published_at 时不编造时间。标题与摘要均为上游报道转载，本站未独立核验其中的科学/安全等事实断言。",
+        "source_meta": {
+          "aihot_daily_date": "2026-12-01",
+          "aihot_generated_at": "2026-12-01T00:00:34.759Z",
+          "window_start": "2026-11-30T00:00:00.000Z",
+          "window_end": "2026-12-01T00:00:00.000Z",
+          "lead_title": "Dario Amodei 提出五项前沿 AI 立法原则并披露 Anthropic 自愿安全行动",
+          "official_page": "https://aihot.news/daily/2026-12-01",
+          "ingest_mode": "public_http_api",
+          "attribution": "AIHOT",
+          "honesty": "third_party_aggregate_unverified",
+          "fetch_evidence": {
+            "ok": true,
+            "base_url": "https://aihot.news",
+            "request_url": "https://aihot.news/api/v1/dailies/2026-12-01",
+            "http_status": 200,
+            "etag": null,
+            "bytes": 14306,
+            "daily_date": "2026-12-01",
+            "item_count": 12,
+            "highlight_count": 3,
+            "section_labels": [
+              "模型发布/更新",
+              "产品发布/更新",
+              "行业动态",
+              "论文研究",
+              "技巧与观点"
+            ],
+            "source_urls": [
+              "https://aihot.news/items/iofe1mxlvbgk8liiwyrcs5ew3",
+              "https://aihot.news/items/t3z2660xynyi9i8muqb28juns",
+              "https://aihot.news/items/juzhhwdu7zm960v01gtvy9hrd",
+              "https://aihot.news/items/plfyu8038vg1p0ghs9zbakkdu",
+              "https://aihot.news/items/a2cu897elot1wbp3w267u0hgz",
+              "https://aihot.news/items/m8c24apq027wraj5ahmyt15v7",
+              "https://aihot.news/items/udpvvb1vrmslfa84tgx93t2ku",
+              "https://aihot.news/items/bkytfrcd1r0w2h67we96xfsiy",
+              "https://aihot.news/items/onefohprc1sh702nivqdhtywq",
+              "https://aihot.news/items/v8ll2kxqcobo35vsfut7bu42i",
+              "https://aihot.news/items/yyd2gojnyx854l0x6zjzmgrq4",
+              "https://aihot.news/items/qvgc3ulngg9nhw6zficn3kikp"
+            ],
+            "generated_at": "2026-12-01T00:00:34.759Z",
+            "window_start": "2026-11-30T00:00:00.000Z",
+            "window_end": "2026-12-01T00:00:00.000Z",
+            "error": null,
+            "fetched_at_beijing": "2026-12-01 10:05:33 北京时间",
+            "note": "Public REST /api/v1/dailies — anonymous read-only. Not CDP/browser. Not a publish/push/notify action."
+          }
+        },
+        "ingest_source": "aihot-news-api-v1-dailies"
+      }
+    },
+    "builder": {
+      "items": [
+        {
+          "id": "builder:2127458804149162375",
+          "title": "Portale：在浏览器里免费试玩像素海岛 RPG 演示",
+          "summary": "作者用 AI 工具做的像素回合制 RPG，自称不是一键生成的概念稿。官网可在电脑或手机浏览器直接开演示，无需下载。",
+          "source_url": "https://x.com/cemnahit/status/2127458804149162375",
+          "author": "@cemnahit",
+          "published_at": "2026-11-30T17:44:39.000Z",
+          "verified_at": "2026-12-01T10:20:17+08:00",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "author_claim": "I built games for 15 years and now I am building a passionate cozy RPG game with the help of AI tools. I promise, it's not an another single prompt proof of concept game ;) You can play the demo in your browser now! Link in the bio",
+          "verified_evidence": "本轮打开了作者主页链接 https://portalegame.com/（原帖写明 Link in the bio；资料里的网址为 portalegame.com），页面标题为 Portale: a cozy pixel-art island RPG | Play the free demo，并写明可在浏览器免费试玩、无需下载；未实际进入关卡。",
+          "notes": "本轮打开了原帖给出的演示页或仓库页面，确认地址可访问；未实际试玩或安装，不把页面可打开当作功能已证实。",
+          "score": 928,
+          "playable_url": "https://portalegame.com/"
+        },
+        {
+          "id": "builder:2127533442044961086",
+          "title": "COO：在漫画风的多伦多里开机器鸽执行任务",
+          "summary": "作者把整座多伦多做成可进入的漫画世界，玩家操纵机器鸽接任务或四处捣乱。浏览器即可打开，作者建议用游戏电脑运行。",
+          "source_url": "https://x.com/yegor/status/2127533442044961086",
+          "author": "@yegor",
+          "published_at": "2026-11-30T22:41:14.000Z",
+          "verified_at": "2026-12-01T10:20:17+08:00",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "author_claim": "I built all of Toronto as a living comic book and turned it into a pigeon spy game. v1.0 is officially live. Try it here (gaming computer recommended): https://coo.mx/  You play a robotic pigeon taking missions from a handler, or you just fly around and cause havoc.",
+          "verified_evidence": "本轮打开了 https://coo.mx/，页面标题为 COO · Covert Ornithological Operations，可见开场加载与场景界面文案；未实际操作飞行或任务。",
+          "notes": "本轮打开了原帖给出的演示页或仓库页面，确认地址可访问；未实际试玩或安装，不把页面可打开当作功能已证实。",
+          "score": 378,
+          "playable_url": "https://coo.mx/"
+        },
+        {
+          "id": "builder:2127414329855324319",
+          "title": "绳结港：用有限缆绳绕桩把船拖进港",
+          "summary": "在 B 站 Toy 上可玩的解谜小游戏。三张港口地图里要借木桩改变拉力方向、避开浅滩，潮位和船长还会影响路线。",
+          "source_url": "https://x.com/LaoA_AI/status/2127414329855324319",
+          "author": "@LaoA_AI",
+          "published_at": "2026-11-30T14:47:56.000Z",
+          "verified_at": "2026-12-01T10:20:17+08:00",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "author_claim": "最近在 B 站 Toy 做了一款创意解谜小游戏——《绳结港》。你需要利用有限长度的缆绳，借助木桩改变牵引方向，避开浅滩，将船安全拖入港口。游戏设计了三张不同的港口地图。",
+          "verified_evidence": "本轮打开了 B 站 Toy 可玩页 https://www.bilibili.com/toy/RWYwDFxnrdyNy1HA/index.html，标题为「绳结港」，为 pc-detail 作品壳，未见登录门；未实际开局。",
+          "notes": "本轮打开了原帖给出的演示页或仓库页面，确认地址可访问；未实际试玩或安装，不把页面可打开当作功能已证实。",
+          "score": 24,
+          "playable_url": "https://www.bilibili.com/toy/RWYwDFxnrdyNy1HA/index.html"
+        },
+        {
+          "id": "builder:2127409087319310787",
+          "title": "啪！拖鞋俱乐部：用拖鞋和喷雾打蟑螂解压",
+          "summary": "作者用 Codex、Three.js 和 Tripo 做成网页解压游戏，电脑和手机都能玩。四个场景里有拍击、喷雾和电击等道具，已放到 B 站 Toy。",
+          "source_url": "https://x.com/yyyole/status/2127409087319310787",
+          "author": "@yyyole",
+          "published_at": "2026-11-30T14:27:06.000Z",
+          "verified_at": "2026-12-01T10:20:17+08:00",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "author_claim": "最近用Codex+Three.js+Tripo做了一款解压小游戏，而且电脑和手机都能玩！！整个游戏已经部署到了B站Toy平台！随时点开链接就能玩。",
+          "verified_evidence": "本轮打开了 B 站 Toy 可玩页 https://www.bilibili.com/toy/my-slippergame/index.html，标题为「啪！拖鞋俱乐部」，为 pc-detail 作品壳，未见登录门；未实际开局。",
+          "notes": "本轮打开了原帖给出的演示页或仓库页面，确认地址可访问；未实际试玩或安装，不把页面可打开当作功能已证实。",
+          "score": 16,
+          "playable_url": "https://www.bilibili.com/toy/my-slippergame/index.html"
+        },
+        {
+          "id": "builder:2127460647671619608",
+          "title": "HUTLEGS：开着鸡腿小屋在森林里赶女巫的租",
+          "summary": "免费 1 到 4 人合作网页游戏，玩家驾驶摇晃的鸡腿小屋在童话森林里搜刮，并在每第三个夜晚向女巫交租。可在 itch.io 直接开玩。",
+          "source_url": "https://x.com/Hutlegs/status/2127460647671619608",
+          "author": "@Hutlegs",
+          "published_at": "2026-11-30T17:51:59.000Z",
+          "verified_at": "2026-12-01T10:20:17+08:00",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "author_claim": "HUTLEGS is a free co-op browser game for 1–4 players: steer a wobbly hut on chicken legs through a cursed fairy-tale forest, grab loot by day and pay the witch's rent every third night. Play for Free.",
+          "verified_evidence": "本轮打开了 https://prinzofthecoast.itch.io/hutlegs，页面标题为 Hutlegs by POTC，可见 Run game 及驾驶鸡腿小屋的说明；未实际开局或联机。",
+          "notes": "本轮打开了原帖给出的演示页或仓库页面，确认地址可访问；未实际试玩或安装，不把页面可打开当作功能已证实。",
+          "score": 2,
+          "playable_url": "https://prinzofthecoast.itch.io/hutlegs"
+        },
+        {
+          "id": "builder:2127429118954279055",
+          "title": "Yo-Yo Yokocho：像素横版网页小游戏",
+          "summary": "作者用 Grok Bot 做成的像素横版浏览器游戏，主要为桌面操作。手机也可全屏试玩，作者建议先加到主屏幕再打开。",
+          "source_url": "https://x.com/smelsopol/status/2127429118954279055",
+          "author": "@smelsopol",
+          "published_at": "2026-11-30T15:46:42.000Z",
+          "verified_at": "2026-12-01T10:20:17+08:00",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "author_claim": "Made a little pixel-art, side-scroller, web browser game with @bot. It is made for desktop but you could play on mobile in full screen if you Save to Home Screen.",
+          "verified_evidence": "本轮打开了 https://yo-yo-yokocho.vercel.app/，HTTP 200，页面标题为 Yo-Yo Yokocho；未实际开局。",
+          "notes": "本轮打开了原帖给出的演示页或仓库页面，确认地址可访问；未实际试玩或安装，不把页面可打开当作功能已证实。",
+          "score": 1,
+          "playable_url": "https://yo-yo-yokocho.vercel.app/"
+        },
+        {
+          "id": "builder:2127416683543564470",
+          "title": "叠宠大冒险：把捡到的宠物叠到头上一起打怪",
+          "summary": "像素肉鸽网页游戏：开局选宠物，过关再救新宠叠到头顶并肩作战，再靠走位、经验和强化卡推进。作者说目前有 3 个大关和 5 只宠物。",
+          "source_url": "https://x.com/fufu_web3/status/2127416683543564470",
+          "author": "@fufu_web3",
+          "published_at": "2026-11-30T14:57:17.000Z",
+          "verified_at": "2026-12-01T10:20:17+08:00",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "author_claim": "如果捡到的宠物都往头上叠，最后会变成什么样？我把这个点子做成了一个像素肉鸽小游戏，叫《叠宠大冒险》。现在的网页 Demo 做了 3 个大关、9 个小关、5 只宠物。",
+          "verified_evidence": "本轮打开了 B 站 Toy 可玩页 https://www.bilibili.com/toy/diechongdamaoxian/index.html，标题为「叠宠大冒险」，为 pc-detail 作品壳，未见登录门；未实际开局。",
+          "notes": "本轮打开了原帖给出的演示页或仓库页面，确认地址可访问；未实际试玩或安装，不把页面可打开当作功能已证实。",
+          "score": 0,
+          "playable_url": "https://www.bilibili.com/toy/diechongdamaoxian/index.html"
+        },
+        {
+          "id": "builder:2127493339113300317",
+          "title": "First Five：用 AI 试玩并汇报网页游戏卡关点",
+          "summary": "开源的浏览器游戏 AI 试玩工具：提交可玩网址后，它会摸索操作、追目标并在卡住时重试，再给出进度报告和输入回放，方便开发者检查关卡。",
+          "source_url": "https://x.com/daveytea/status/2127493339113300317",
+          "author": "@daveytea",
+          "published_at": "2026-11-30T20:01:53.000Z",
+          "verified_at": "2026-12-01T10:20:17+08:00",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "author_claim": "New project: First Five is an AI playtester for browser game developers. Give it a playable URL and watch it figure out the controls, pursue the goal it sees on screen, and try again when it gets stuck. You get a report showing how far it got and what went wrong, with a replay of the exact input behind each finding. Opensource.",
+          "verified_evidence": "本轮打开了仓库 https://github.com/mrdavey/first-five，HTTP 200，页面标题为 GitHub - mrdavey/first-five: playtesting at scale；未实际安装或运行试玩流程。",
+          "notes": "本轮打开了原帖给出的演示页或仓库页面，确认地址可访问；未实际试玩或安装，不把页面可打开当作功能已证实。",
+          "score": 0,
+          "repo_url": "https://github.com/mrdavey/first-five"
+        }
+      ],
+      "sources": [
+        {
+          "source": "builder-digest",
+          "generated_at": "2026-12-01T10:20:17+08:00",
+          "item_count": 8
+        }
+      ],
+      "meta": {
+        "source_meta": {
+          "ingest_note": "2026-12-01 morning window from 2026-11-30T22:04:00+08:00 to generation time; 8 first-hand builder items selected after X and page checks.",
+          "window_start": "2026-11-30T22:04:00+08:00",
+          "window_end": "2026-12-01T10:20:17+08:00"
+        },
+        "ingest_source": "builder-digest"
+      }
+    },
+    "deals": {
+      "items": [],
+      "sources": [
+        {
+          "source": "local-inbox",
+          "generated_at": "2026-12-01T10:20:17+08:00",
+          "item_count": 0
+        }
+      ],
+      "meta": {
+        "empty_reason": "no_match_12h_verifiable",
+        "empty_message": "本次未找到同时满足最近12小时新鲜度与可核验要求的新优惠（不等于全网无优惠）。",
+        "source_meta": {
+          "ingest_note": "Official/founder X account promo search and official pricing page checks in-window returned no new verifiable offers suitable as 羊毛 entries; standing student discounts, annual plans, referral bonuses, aggregator dumps, resale posts, and earlier announcements were not added as new items.",
+          "window_start": "2026-11-30T22:04:00+08:00",
+          "window_end": "2026-12-01T10:20:17+08:00",
+          "research_note": "本窗口内未找到可核验、且适合作为新羊毛条目发布的优惠，因此 items 为空。已按 recency 检索官方/创始人账号（@cognition、@DevinAI、@FactoryAI、@factory、@cursor_ai、@amanrsanger、@Replit、@amasad、@Lovable、@antonosika、@boltdotnew、@stackblitz、@v0、@vercel、@warpdotdev、@augmentcode、@AmpCode、@Sourcegraph、@kilocode、@cline、@zeddotdev、@OpenRouter、@alexatallah、@modal），未再单独跑官方 Cyber Monday 定向查询；官方账号窗口内也没有独立的 Cursor/Replit/Lovable/Bolt/Warp/v0 等促销帖。窗口内官方帖主要是：@AmpCode 转发/宣传 Boundless 注册送一个月 Amp Megawatt（2026-11-30T20:14:05.000Z）；@BoundlessHQ 原帖（2026-11-30T18:50:25.000Z）写明 Boundless Mega 上线（每月 $500 含 $1,250 开源模型用量），优惠码 CYBERMONDAY 首月 50% off 至周二太平洋时间上午 10 点，且「The first 50 buyers get a free month of @ampcode Megawatt」。本轮打开了 https://boundless.network/pricing（跳转到中文定价页），确认页面写有「优惠码 CYBERMONDAY，太平洋时间周二上午 10 点结束」，以及「购买 Boundless Mega，免费获得一个月 Amp……前 50 个 Boundless Mega 套餐均包含。」该 Amp 赠送需购买 Boundless Mega（官方标价约 $500/月，首月可用 CYBERMONDAY 五折），不是面向普通用户的独立额度发放，因此不作为本站羊毛条目；CYBERMONDAY 本身也属于窗口前已启动的促销码，仅因 Mega/Amp 捆绑在窗口内官宣而复核，仍不单列。@Replit 是上周功能更新；@Lovable 是「In case you missed it」产品回顾；@OpenRouter / @modal 是用量里程碑、ZDR 审计及 Halo 竞赛算力说明（Halo 申请已于 11-30 截止，且不是 Modal 自身的通用赠额）；@kilocode / @zeddotdev 为产品与模型说明，未见新的官方额度活动。本轮还打开了 Amp 定价页与 https://ampcode.com/edu（学生/教师 Megawatt 五折为既有教育优惠）、Lovable 定价页与学生页（Pro 五折为既有项目）。cursor.com/pricing 本轮被重定向到 grok.com/pricing，未能核对此次 Cursor 定价页；replit.com/edu/students 返回 403（Replit is not available in your country）。社区侧出现羊毛合集（如 @KevinWwwrz、@milesfroqx 的日报）、智谱 7 天 GLM-5.4 编程额度转述、Claude Duet 排队传闻、以及家庭组/代充售卖，均未采用（合集与转售不在收录范围，未经验证的社区转述不作为条目）。更早宣布且仍可能有效的项目（Qoder Developer Pass、Kiroween 参赛者领取 4,000 credits 至 12 月 1 日 12:00 PT、Lovable/Replit/Zed 等既有学生折扣与免费档、年付优惠、推荐奖励，以及更早窗口的 Cyber Monday 余波）不作为本窗口新条目复活。LaunchGood 活动页提到录取者可获一个月 Replit Core、申请截止 12 月 4 日，未见本窗口内 Replit 官方新公告，未收录。"
+        },
+        "ingest_source": "local-inbox"
+      }
+    }
+  }
+}

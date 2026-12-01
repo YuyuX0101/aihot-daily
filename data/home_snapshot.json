@@ -1,189 +1,111 @@
 {
-  "edition_date": "2026-11-30",
-  "edition_url": "e/2026-11-30.html",
+  "edition_date": "2026-12-01",
+  "edition_url": "e/2026-12-01.html",
   "counts": {
-    "daily": 0,
-    "builder": 14,
+    "daily": 12,
+    "builder": 8,
     "deals": 0
   },
   "builder_items": [
     {
-      "id": "builder:2127168978673942535",
-      "title": "Greek for Geist：给 Geist 补上可试写的希腊字母",
-      "author": "@anagstef",
-      "source_url": "https://x.com/anagstef/status/2127168978673942535",
-      "playable_url": "https://greek-geist.stephanos.dev",
+      "id": "builder:2127458804149162375",
+      "title": "Portale：在浏览器里免费试玩像素海岛 RPG 演示",
+      "author": "@cemnahit",
+      "source_url": "https://x.com/cemnahit/status/2127458804149162375",
+      "playable_url": "https://portalegame.com/",
       "repo_url": null,
-      "published_beijing": "2026-11-30 06:33 北京时间",
+      "published_beijing": "2026-12-01 01:44 北京时间",
       "verification_tags": [
         "author_claim",
         "untested"
       ]
     },
     {
-      "id": "builder:2127322549524856935",
-      "title": "你能赚到多少钱？：60 秒加密货币三消上榜",
-      "author": "@duoduo95920292",
-      "source_url": "https://x.com/duoduo95920292/status/2127322549524856935",
-      "playable_url": "https://www.bilibili.com/toy/6Ey2f6CFFjpkSgiU/index.html",
+      "id": "builder:2127533442044961086",
+      "title": "COO：在漫画风的多伦多里开机器鸽执行任务",
+      "author": "@yegor",
+      "source_url": "https://x.com/yegor/status/2127533442044961086",
+      "playable_url": "https://coo.mx/",
       "repo_url": null,
-      "published_beijing": "2026-11-30 16:43 北京时间",
+      "published_beijing": "2026-12-01 06:41 北京时间",
       "verification_tags": [
         "author_claim",
         "untested"
       ]
     },
     {
-      "id": "builder:2127067887580168688",
-      "title": "借风超车 DRAFTLINE：能在浏览器里打开的赛车小游戏",
-      "author": "@Suu766",
-      "source_url": "https://x.com/Suu766/status/2127067887580168688",
-      "playable_url": "https://www.bilibili.com/toy/jeea1BbEEA860Vrl/index.html",
+      "id": "builder:2127414329855324319",
+      "title": "绳结港：用有限缆绳绕桩把船拖进港",
+      "author": "@LaoA_AI",
+      "source_url": "https://x.com/LaoA_AI/status/2127414329855324319",
+      "playable_url": "https://www.bilibili.com/toy/RWYwDFxnrdyNy1HA/index.html",
       "repo_url": null,
-      "published_beijing": "2026-11-29 23:51 北京时间",
+      "published_beijing": "2026-11-30 22:47 北京时间",
       "verification_tags": [
         "author_claim",
         "untested"
       ]
     },
     {
-      "id": "builder:2127227858711887956",
-      "title": "BROOD：在浏览器沙盒里试自繁殖编程 agent",
-      "author": "@sammyXXIV",
-      "source_url": "https://x.com/sammyXXIV/status/2127227858711887956",
-      "playable_url": "https://sammy-xxiv.github.io/brood/app.html",
-      "repo_url": "https://github.com/sammy-XXIV/brood",
-      "published_beijing": "2026-11-30 10:26 北京时间",
-      "verification_tags": [
-        "author_claim",
-        "untested"
-      ]
-    },
-    {
-      "id": "builder:2127328167417274768",
-      "title": "Doodle Duel：把涂鸦对决做成浏览器游戏",
-      "author": "@_mayamba",
-      "source_url": "https://x.com/_mayamba/status/2127328167417274768",
-      "playable_url": "https://doodle-duel-f3f16--preview-5jmzq9p5.web.app/",
+      "id": "builder:2127409087319310787",
+      "title": "啪！拖鞋俱乐部：用拖鞋和喷雾打蟑螂解压",
+      "author": "@yyyole",
+      "source_url": "https://x.com/yyyole/status/2127409087319310787",
+      "playable_url": "https://www.bilibili.com/toy/my-slippergame/index.html",
       "repo_url": null,
-      "published_beijing": "2026-11-30 17:05 北京时间",
+      "published_beijing": "2026-11-30 22:27 北京时间",
       "verification_tags": [
         "author_claim",
         "untested"
       ]
     },
     {
-      "id": "builder:2127144483989098797",
-      "title": "Cities on Rails：在真实城市路网里铺轨并撑住线网",
-      "author": "@theilgaz",
-      "source_url": "https://x.com/theilgaz/status/2127144483989098797",
-      "playable_url": "https://cities-on-rails.ilg.az",
+      "id": "builder:2127460647671619608",
+      "title": "HUTLEGS：开着鸡腿小屋在森林里赶女巫的租",
+      "author": "@Hutlegs",
+      "source_url": "https://x.com/Hutlegs/status/2127460647671619608",
+      "playable_url": "https://prinzofthecoast.itch.io/hutlegs",
       "repo_url": null,
-      "published_beijing": "2026-11-30 04:55 北京时间",
+      "published_beijing": "2026-12-01 01:51 北京时间",
       "verification_tags": [
         "author_claim",
         "untested"
       ]
     },
     {
-      "id": "builder:2127231274356248859",
-      "title": "像素命运塔：在格子魔塔里爬楼打怪捡道具",
-      "author": "@yangdayuya",
-      "source_url": "https://x.com/yangdayuya/status/2127231274356248859",
-      "playable_url": "https://www.bilibili.com/toy/3XFXl0Hk83XWvsjF/index.html",
+      "id": "builder:2127429118954279055",
+      "title": "Yo-Yo Yokocho：像素横版网页小游戏",
+      "author": "@smelsopol",
+      "source_url": "https://x.com/smelsopol/status/2127429118954279055",
+      "playable_url": "https://yo-yo-yokocho.vercel.app/",
       "repo_url": null,
-      "published_beijing": "2026-11-30 10:40 北京时间",
+      "published_beijing": "2026-11-30 23:46 北京时间",
       "verification_tags": [
         "author_claim",
         "untested"
       ]
     },
     {
-      "id": "builder:2127356968126083522",
-      "title": "How Far Can Cheese Stretch?：看你能把起司拉多长",
-      "author": "@NikoMakes_Games",
-      "source_url": "https://x.com/NikoMakes_Games/status/2127356968126083522",
-      "playable_url": "https://koyotap.com/browser_play/cheese-pull/?lang=en",
+      "id": "builder:2127416683543564470",
+      "title": "叠宠大冒险：把捡到的宠物叠到头上一起打怪",
+      "author": "@fufu_web3",
+      "source_url": "https://x.com/fufu_web3/status/2127416683543564470",
+      "playable_url": "https://www.bilibili.com/toy/diechongdamaoxian/index.html",
       "repo_url": null,
-      "published_beijing": "2026-11-30 19:00 北京时间",
+      "published_beijing": "2026-11-30 22:57 北京时间",
       "verification_tags": [
         "author_claim",
         "untested"
       ]
     },
     {
-      "id": "builder:2127114041118298596",
-      "title": "remimem：只把需要的代码交给编程 agent",
-      "author": "@jrxag_official",
-      "source_url": "https://x.com/jrxag_official/status/2127114041118298596",
-      "playable_url": "https://remimem.remiel.in",
-      "repo_url": "https://github.com/JaswanthRemiel/remimem",
-      "published_beijing": "2026-11-30 02:54 北京时间",
-      "verification_tags": [
-        "author_claim",
-        "untested"
-      ]
-    },
-    {
-      "id": "builder:2127221761410560387",
-      "title": "BrickGuard：积木防线加入武器升级和新地图",
-      "author": "@huang18825",
-      "source_url": "https://x.com/huang18825/status/2127221761410560387",
-      "playable_url": "https://brickguard.bel5217.workers.dev/",
-      "repo_url": null,
-      "published_beijing": "2026-11-30 10:02 北京时间",
-      "verification_tags": [
-        "author_claim",
-        "untested"
-      ]
-    },
-    {
-      "id": "builder:2127154151834706301",
-      "title": "Glass Divers：玻璃运动员弹跳翻转再摔碎",
-      "author": "@aarivbuildz",
-      "source_url": "https://x.com/aarivbuildz/status/2127154151834706301",
-      "playable_url": "https://bxfoundry.com/glassdivers/",
-      "repo_url": null,
-      "published_beijing": "2026-11-30 05:34 北京时间",
-      "verification_tags": [
-        "author_claim",
-        "untested"
-      ]
-    },
-    {
-      "id": "builder:2127208088314802600",
-      "title": "Outer Reach：在随机星系里保住飞船和船员",
-      "author": "@_captainswish",
-      "source_url": "https://x.com/_captainswish/status/2127208088314802600",
-      "playable_url": "https://captainswish.itch.io/outer-reach",
-      "repo_url": null,
-      "published_beijing": "2026-11-30 09:08 北京时间",
-      "verification_tags": [
-        "author_claim",
-        "untested"
-      ]
-    },
-    {
-      "id": "builder:2127395016632885574",
-      "title": "Meld：不用注册就能发起群投票和约时间",
-      "author": "@PrinceJosephDev",
-      "source_url": "https://x.com/PrinceJosephDev/status/2127395016632885574",
-      "playable_url": "https://meld-one.vercel.app/",
-      "repo_url": "https://github.com/PrinceJoseph-software/meld",
-      "published_beijing": "2026-11-30 21:31 北京时间",
-      "verification_tags": [
-        "author_claim",
-        "untested"
-      ]
-    },
-    {
-      "id": "builder:2127399014685675842",
-      "title": "Wordfleet：用字母炮击把单词战舰打沉",
-      "author": "@isekai_builder",
-      "source_url": "https://x.com/isekai_builder/status/2127399014685675842",
-      "playable_url": "https://wordfleet.vercel.app/",
-      "repo_url": null,
-      "published_beijing": "2026-11-30 21:47 北京时间",
+      "id": "builder:2127493339113300317",
+      "title": "First Five：用 AI 试玩并汇报网页游戏卡关点",
+      "author": "@daveytea",
+      "source_url": "https://x.com/daveytea/status/2127493339113300317",
+      "playable_url": null,
+      "repo_url": "https://github.com/mrdavey/first-five",
+      "published_beijing": "2026-12-01 04:01 北京时间",
       "verification_tags": [
         "author_claim",
         "untested"
@@ -191,10 +113,10 @@
     }
   ],
   "deals_empty_message": "本次未找到同时满足最近12小时新鲜度与可核验要求的新优惠（不等于全网无优惠）。",
-  "daily_empty_message": "官方日报今日刊出「今日安静，无大事发生」：北京时间 11 月 29 日 08:00 至 11 月 30 日 08:00，没有新的 AI 大事。本站未插入示例资讯。",
-  "legacy_daily_url": "2026-11-29",
-  "daily_source_date": "2026-11-30",
+  "daily_empty_message": "当日暂无 AI 动态生成结果。",
+  "legacy_daily_url": "2026-12-01.html",
+  "daily_source_date": "2026-12-01",
   "daily_ingest_source": "aihot-news-api-v1-dailies",
-  "daily_official_page": "https://aihot.news/daily/2026-11-30",
-  "note": "网站预览：完整结果在期次页。日报栏目日期=2026-11-30（AIHOT 第三方汇总转载，未独立核验）；官方页=https://aihot.news/daily/2026-11-30。统一飞书摘要发送与生产切流尚未启用。"
+  "daily_official_page": "https://aihot.news/daily/2026-12-01",
+  "note": "网站预览：完整结果在期次页。日报栏目日期=2026-12-01（AIHOT 第三方汇总转载，未独立核验）；官方页=https://aihot.news/daily/2026-12-01。统一飞书摘要发送与生产切流尚未启用。"
 }

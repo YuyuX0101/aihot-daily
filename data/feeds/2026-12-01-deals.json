@@ -1,0 +1,18 @@
+{
+  "schema_version": "1.0",
+  "edition_date": "2026-12-01",
+  "channel": "deals",
+  "source": "local-inbox",
+  "generated_at": "2026-12-01T10:20:17+08:00",
+  "items": [],
+  "channel_meta": {
+    "empty_reason": "no_match_12h_verifiable",
+    "empty_message": "本次未找到同时满足最近12小时新鲜度与可核验要求的新优惠（不等于全网无优惠）。"
+  },
+  "source_meta": {
+    "ingest_note": "Official/founder X account promo search and official pricing page checks in-window returned no new verifiable offers suitable as 羊毛 entries; standing student discounts, annual plans, referral bonuses, aggregator dumps, resale posts, and earlier announcements were not added as new items.",
+    "window_start": "2026-11-30T22:04:00+08:00",
+    "window_end": "2026-12-01T10:20:17+08:00",
+    "research_note": "本窗口内未找到可核验、且适合作为新羊毛条目发布的优惠，因此 items 为空。已按 recency 检索官方/创始人账号（@cognition、@DevinAI、@FactoryAI、@factory、@cursor_ai、@amanrsanger、@Replit、@amasad、@Lovable、@antonosika、@boltdotnew、@stackblitz、@v0、@vercel、@warpdotdev、@augmentcode、@AmpCode、@Sourcegraph、@kilocode、@cline、@zeddotdev、@OpenRouter、@alexatallah、@modal），未再单独跑官方 Cyber Monday 定向查询；官方账号窗口内也没有独立的 Cursor/Replit/Lovable/Bolt/Warp/v0 等促销帖。窗口内官方帖主要是：@AmpCode 转发/宣传 Boundless 注册送一个月 Amp Megawatt（2026-11-30T20:14:05.000Z）；@BoundlessHQ 原帖（2026-11-30T18:50:25.000Z）写明 Boundless Mega 上线（每月 $500 含 $1,250 开源模型用量），优惠码 CYBERMONDAY 首月 50% off 至周二太平洋时间上午 10 点，且「The first 50 buyers get a free month of @ampcode Megawatt」。本轮打开了 https://boundless.network/pricing（跳转到中文定价页），确认页面写有「优惠码 CYBERMONDAY，太平洋时间周二上午 10 点结束」，以及「购买 Boundless Mega，免费获得一个月 Amp……前 50 个 Boundless Mega 套餐均包含。」该 Amp 赠送需购买 Boundless Mega（官方标价约 $500/月，首月可用 CYBERMONDAY 五折），不是面向普通用户的独立额度发放，因此不作为本站羊毛条目；CYBERMONDAY 本身也属于窗口前已启动的促销码，仅因 Mega/Amp 捆绑在窗口内官宣而复核，仍不单列。@Replit 是上周功能更新；@Lovable 是「In case you missed it」产品回顾；@OpenRouter / @modal 是用量里程碑、ZDR 审计及 Halo 竞赛算力说明（Halo 申请已于 11-30 截止，且不是 Modal 自身的通用赠额）；@kilocode / @zeddotdev 为产品与模型说明，未见新的官方额度活动。本轮还打开了 Amp 定价页与 https://ampcode.com/edu（学生/教师 Megawatt 五折为既有教育优惠）、Lovable 定价页与学生页（Pro 五折为既有项目）。cursor.com/pricing 本轮被重定向到 grok.com/pricing，未能核对此次 Cursor 定价页；replit.com/edu/students 返回 403（Replit is not available in your country）。社区侧出现羊毛合集（如 @KevinWwwrz、@milesfroqx 的日报）、智谱 7 天 GLM-5.4 编程额度转述、Claude Duet 排队传闻、以及家庭组/代充售卖，均未采用（合集与转售不在收录范围，未经验证的社区转述不作为条目）。更早宣布且仍可能有效的项目（Qoder Developer Pass、Kiroween 参赛者领取 4,000 credits 至 12 月 1 日 12:00 PT、Lovable/Replit/Zed 等既有学生折扣与免费档、年付优惠、推荐奖励，以及更早窗口的 Cyber Monday 余波）不作为本窗口新条目复活。LaunchGood 活动页提到录取者可获一个月 Replit Core、申请截止 12 月 4 日，未见本窗口内 Replit 官方新公告，未收录。"
+  }
+}
