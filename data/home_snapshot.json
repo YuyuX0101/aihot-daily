@@ -3,7 +3,7 @@
   "edition_url": "e/2026-12-01.html",
   "counts": {
     "daily": 12,
-    "builder": 8,
+    "builder": 16,
     "deals": 0
   },
   "builder_items": [
@@ -34,6 +34,32 @@
       ]
     },
     {
+      "id": "builder:2127734470660792478",
+      "title": "Elemental Sandbox：在浏览器里实时调试元素技能特效",
+      "author": "@chirovisuals",
+      "source_url": "https://x.com/chirovisuals/status/2127734470660792478",
+      "playable_url": "https://vfxplayground2.chirostudio.xyz",
+      "repo_url": null,
+      "published_beijing": "2026-12-01 20:00 北京时间",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ]
+    },
+    {
+      "id": "builder:2127722381078855974",
+      "title": "赛博狗：在小屋里领养、喂养并带出门玩",
+      "author": "@x_sanjin",
+      "source_url": "https://x.com/x_sanjin/status/2127722381078855974",
+      "playable_url": "https://www.bilibili.com/toy/OYKqGRRkpO1TqXwu/index.html",
+      "repo_url": null,
+      "published_beijing": "2026-12-01 19:12 北京时间",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ]
+    },
+    {
       "id": "builder:2127414329855324319",
       "title": "绳结港：用有限缆绳绕桩把船拖进港",
       "author": "@LaoA_AI",
@@ -47,6 +73,19 @@
       ]
     },
     {
+      "id": "builder:2127591812659581250",
+      "title": "鱼了个鱼：三层叠牌、三个一样就消掉",
+      "author": "@yangqisniper",
+      "source_url": "https://x.com/yangqisniper/status/2127591812659581250",
+      "playable_url": "https://www.bilibili.com/toy/yulegeyu-toy/index.html",
+      "repo_url": null,
+      "published_beijing": "2026-12-01 10:33 北京时间",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ]
+    },
+    {
       "id": "builder:2127409087319310787",
       "title": "啪！拖鞋俱乐部：用拖鞋和喷雾打蟑螂解压",
       "author": "@yyyole",
@@ -54,6 +93,19 @@
       "playable_url": "https://www.bilibili.com/toy/my-slippergame/index.html",
       "repo_url": null,
       "published_beijing": "2026-11-30 22:27 北京时间",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ]
+    },
+    {
+      "id": "builder:2127724389638742299",
+      "title": "小旅鼠的寻物信：提着灯找齐物件的十关像素解谜",
+      "author": "@ProofOfVibe_HQ",
+      "source_url": "https://x.com/ProofOfVibe_HQ/status/2127724389638742299",
+      "playable_url": "https://www.bilibili.com/toy/bD5ZD409DA5J6sYN/index.html",
+      "repo_url": null,
+      "published_beijing": "2026-12-01 19:20 北京时间",
       "verification_tags": [
         "author_claim",
         "untested"
@@ -106,6 +158,58 @@
       "playable_url": null,
       "repo_url": "https://github.com/mrdavey/first-five",
       "published_beijing": "2026-12-01 04:01 北京时间",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ]
+    },
+    {
+      "id": "builder:2127603440276971958",
+      "title": "Meow Stack：把小猫叠成塔并用三消加宽塔身",
+      "author": "@pan84405640",
+      "source_url": "https://x.com/pan84405640/status/2127603440276971958",
+      "playable_url": "https://pan-yee.itch.io/meow-stack",
+      "repo_url": null,
+      "published_beijing": "2026-12-01 11:19 北京时间",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ]
+    },
+    {
+      "id": "builder:2127720626383438153",
+      "title": "The Lighthouse Never Goes Dark：黄昏建防、夜间守住灯塔",
+      "author": "@yonha74",
+      "source_url": "https://x.com/yonha74/status/2127720626383438153",
+      "playable_url": "https://yonha74-code.itch.io/lighthouse",
+      "repo_url": null,
+      "published_beijing": "2026-12-01 19:05 北京时间",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ]
+    },
+    {
+      "id": "builder:2127761129044889736",
+      "title": "VibeChisel：把网页上的可视化修改变成给 AI 的指令",
+      "author": "@drrrinnn",
+      "source_url": "https://x.com/drrrinnn/status/2127761129044889736",
+      "playable_url": "https://vibechisel.com/",
+      "repo_url": null,
+      "published_beijing": "2026-12-01 21:45 北京时间",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ]
+    },
+    {
+      "id": "builder:2127762121639309736",
+      "title": "Steam & Spark：铺管子烧锅炉给边境小镇供电",
+      "author": "@sybergoosejr",
+      "source_url": "https://x.com/sybergoosejr/status/2127762121639309736",
+      "playable_url": "https://syber-labs.com/experiments/steam/",
+      "repo_url": null,
+      "published_beijing": "2026-12-01 21:49 北京时间",
       "verification_tags": [
         "author_claim",
         "untested"

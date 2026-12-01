@@ -1,6 +1,6 @@
 {
   "edition_date": "2026-12-01",
-  "updated_at": "2026-12-01T02:20:22Z",
+  "updated_at": "2026-12-01T14:17:10Z",
   "channels": {
     "daily": {
       "items": [
@@ -346,6 +346,42 @@
           "playable_url": "https://coo.mx/"
         },
         {
+          "id": "builder:2127734470660792478",
+          "title": "Elemental Sandbox：在浏览器里实时调试元素技能特效",
+          "summary": "作者用 Three.js 做的开源特效沙盒，可在浏览器里实时查看并调节多种元素技能。本轮打开的演示页标题是 VFX Shots，未见登录门槛。",
+          "source_url": "https://x.com/chirovisuals/status/2127734470660792478",
+          "author": "@chirovisuals",
+          "published_at": "2026-12-01T12:00:03.000Z",
+          "verified_at": "2026-12-01T22:17:04+08:00",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "author_claim": "I've built a new opensource Elemental Sandbox, VFX playground built with @threejs . i've added 10 customizable abilities to it. Everything you see is working realtime on browser. Source code & Live demo :",
+          "verified_evidence": "本轮打开了 https://vfxplayground2.chirostudio.xyz ，HTTP 200，页面标题为 VFX Shots — Three.js Spell Showcase，可见“Preparing the arena…”加载文案；未实际操作技能或调节参数。工作室站点另有 2026-08-10 发布的 6 技能版本页，本条只记录本轮给出的 vfxplayground2 演示页。",
+          "notes": "本轮打开了原帖给出的演示页，确认地址可访问；未实际试玩或安装，不把页面可打开当作功能已证实。未把未能一一对应的仓库地址写成 repo_url。",
+          "score": 56,
+          "playable_url": "https://vfxplayground2.chirostudio.xyz"
+        },
+        {
+          "id": "builder:2127722381078855974",
+          "title": "赛博狗：在小屋里领养、喂养并带出门玩",
+          "summary": "作者用 Codex 和 Three.js 做的养狗养成小游戏，可领养小狗、布置房间，还能带它接球或跑公园障碍。已放到 B 站 Toy，点开即可玩。",
+          "source_url": "https://x.com/x_sanjin/status/2127722381078855974",
+          "author": "@x_sanjin",
+          "published_at": "2026-12-01T11:12:01.000Z",
+          "verified_at": "2026-12-01T22:17:04+08:00",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "author_claim": "一个不会做游戏的普通人，和 AI 聊着聊着，做出了一款养狗游戏。最近用 Codex 和 Three.js 做了一款养狗小游戏，叫《赛博狗》。给小狗准备了一间温暖的小屋，你可以领养喜欢的小狗，给它喂食、洗澡、陪它玩，看着它慢慢长大。目前游戏已经提交 B 站 Toy。",
+          "verified_evidence": "本轮打开了 B 站 Toy 可玩页 https://www.bilibili.com/toy/OYKqGRRkpO1TqXwu/index.html ，HTTP 200，标题为「赛博狗」，为 toy 作品页，未见「登录提示」；未实际领养或操作养成。",
+          "notes": "本轮打开了原帖给出的演示页或仓库页面，确认地址可访问；未实际试玩或安装，不把页面可打开当作功能已证实。",
+          "score": 38,
+          "playable_url": "https://www.bilibili.com/toy/OYKqGRRkpO1TqXwu/index.html"
+        },
+        {
           "id": "builder:2127414329855324319",
           "title": "绳结港：用有限缆绳绕桩把船拖进港",
           "summary": "在 B 站 Toy 上可玩的解谜小游戏。三张港口地图里要借木桩改变拉力方向、避开浅滩，潮位和船长还会影响路线。",
@@ -364,6 +400,24 @@
           "playable_url": "https://www.bilibili.com/toy/RWYwDFxnrdyNy1HA/index.html"
         },
         {
+          "id": "builder:2127591812659581250",
+          "title": "鱼了个鱼：三层叠牌、三个一样就消掉",
+          "summary": "作者做的解压三消：牌分三层，只能点露出来的，点进下面七个格子，三个相同即可消除。一共三关，还带洗牌、撤回和移出。",
+          "source_url": "https://x.com/yangqisniper/status/2127591812659581250",
+          "author": "@yangqisniper",
+          "published_at": "2026-12-01T02:33:11.000Z",
+          "verified_at": "2026-12-01T22:17:04+08:00",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "author_claim": "我做了一个解压小游戏，鱼了个鱼！三层牌叠在一起，只能点上面露出来的，点进下面七个格子，三个一样的就消掉。一共三关，第一关 51 张，第二关 72 张，第三关 90 张，越往后越难。卡住的时候还有洗牌、撤回和移出三个小帮手，能救一下。",
+          "verified_evidence": "本轮打开了 B 站 Toy 可玩页 https://www.bilibili.com/toy/yulegeyu-toy/index.html ，HTTP 200，标题为「鱼了个鱼」，为 toy 作品页，未见「登录提示」；未实际开局或通关。",
+          "notes": "本轮打开了原帖给出的演示页或仓库页面，确认地址可访问；未实际试玩或安装，不把页面可打开当作功能已证实。",
+          "score": 23,
+          "playable_url": "https://www.bilibili.com/toy/yulegeyu-toy/index.html"
+        },
+        {
           "id": "builder:2127409087319310787",
           "title": "啪！拖鞋俱乐部：用拖鞋和喷雾打蟑螂解压",
           "summary": "作者用 Codex、Three.js 和 Tripo 做成网页解压游戏，电脑和手机都能玩。四个场景里有拍击、喷雾和电击等道具，已放到 B 站 Toy。",
@@ -380,6 +434,24 @@
           "notes": "本轮打开了原帖给出的演示页或仓库页面，确认地址可访问；未实际试玩或安装，不把页面可打开当作功能已证实。",
           "score": 16,
           "playable_url": "https://www.bilibili.com/toy/my-slippergame/index.html"
+        },
+        {
+          "id": "builder:2127724389638742299",
+          "title": "小旅鼠的寻物信：提着灯找齐物件的十关像素解谜",
+          "summary": "作者用 Codex 做的复古像素解谜，扮演小旅鼠提着灯四处找东西，一共十关。已放到 B 站 Toy，不用下载，点开就能玩。",
+          "source_url": "https://x.com/ProofOfVibe_HQ/status/2127724389638742299",
+          "author": "@ProofOfVibe_HQ",
+          "published_at": "2026-12-01T11:20:00.000Z",
+          "verified_at": "2026-12-01T22:17:04+08:00",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "author_claim": "我用 Codex 做了《小旅鼠的寻物信》，让你扮演一只可爱的小旅鼠，提着灯四处寻物解谜，一共 10 关。已发布在 B 站 Toy，不用下载，点开就能直接玩！",
+          "verified_evidence": "本轮打开了 B 站 Toy 可玩页 https://www.bilibili.com/toy/bD5ZD409DA5J6sYN/index.html ，HTTP 200，标题为「寻物·解谜 | 复古像素游戏《小旅鼠的寻物信》」，为 toy 作品页，未见「登录提示」；未实际进入关卡。",
+          "notes": "本轮打开了原帖给出的演示页或仓库页面，确认地址可访问；未实际试玩或安装，不把页面可打开当作功能已证实。",
+          "score": 3,
+          "playable_url": "https://www.bilibili.com/toy/bD5ZD409DA5J6sYN/index.html"
         },
         {
           "id": "builder:2127460647671619608",
@@ -452,6 +524,78 @@
           "notes": "本轮打开了原帖给出的演示页或仓库页面，确认地址可访问；未实际试玩或安装，不把页面可打开当作功能已证实。",
           "score": 0,
           "repo_url": "https://github.com/mrdavey/first-five"
+        },
+        {
+          "id": "builder:2127603440276971958",
+          "title": "Meow Stack：把小猫叠成塔并用三消加宽塔身",
+          "summary": "作者做的单键叠猫网页游戏，共 50 关，支持中英文。点按时机把摆动的小猫放下，三个同色可三消，也有元素猫和篮子小游戏。itch.io 可直接运行。",
+          "source_url": "https://x.com/pan84405640/status/2127603440276971958",
+          "author": "@pan84405640",
+          "published_at": "2026-12-01T03:19:23.000Z",
+          "verified_at": "2026-12-01T22:17:04+08:00",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "author_claim": "I built a cozy one-tap cat-stacking & Match-3 browser game (50 stages, EN/中文)! Global Web / CN: TapTap / WeChat: 喵塔叠叠乐",
+          "verified_evidence": "本轮打开了 https://pan-yee.itch.io/meow-stack ，HTTP 200，页面标题为 Meow Stack (喵塔叠叠乐) by pan-yee，写明 50 关、HTML5、单击或空格放下小猫及三消规则，并有 Run game；未实际开局。微信与 TapTap 渠道未在本轮逐一试玩。",
+          "notes": "本轮打开了原帖给出的演示页或仓库页面，确认地址可访问；未实际试玩或安装，不把页面可打开当作功能已证实。",
+          "score": 0,
+          "playable_url": "https://pan-yee.itch.io/meow-stack"
+        },
+        {
+          "id": "builder:2127720626383438153",
+          "title": "The Lighthouse Never Goes Dark：黄昏建防、夜间守住灯塔",
+          "summary": "作者做的免费网页原型：黄昏时摆墙和炮塔，夜里亲自开枪守发电机，天亮再解锁武器。自称有 24 种武器，每五夜出现泰坦，无需安装。",
+          "source_url": "https://x.com/yonha74/status/2127720626383438153",
+          "author": "@yonha74",
+          "published_at": "2026-12-01T11:05:03.000Z",
+          "verified_at": "2026-12-01T22:17:04+08:00",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "author_claim": "I made a browser game where you keep one lighthouse lit until dawn. Build walls and turrets at dusk, shoot through the night. 24 weapons, a Titan every fifth night. Prototype, free, no install.",
+          "verified_evidence": "本轮打开了 https://yonha74-code.itch.io/lighthouse ，HTTP 200，页面标题为 The Lighthouse Never Goes Dark by yonha74-code，正文写有黄昏建造、夜间作战、黎明成长，以及 24 种武器等说明；未实际进入一晚流程。",
+          "notes": "本轮打开了原帖给出的演示页或仓库页面，确认地址可访问；未实际试玩或安装，不把页面可打开当作功能已证实。",
+          "score": 0,
+          "playable_url": "https://yonha74-code.itch.io/lighthouse"
+        },
+        {
+          "id": "builder:2127761129044889736",
+          "title": "VibeChisel：把网页上的可视化修改变成给 AI 的指令",
+          "summary": "作者做的可视化编辑器，用来微调 AI 生成的网站，并把你的改动写成更精确的提示。官网页写明可先免费试用，粘贴网址、上传文件或连接仓库，无需注册。",
+          "source_url": "https://x.com/drrrinnn/status/2127761129044889736",
+          "author": "@drrrinnn",
+          "published_at": "2026-12-01T13:45:59.000Z",
+          "verified_at": "2026-12-01T22:17:04+08:00",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "author_claim": "So I built VibeChisel — a visual editor that lets you refine existing websites and turn your edits into precise instructions for your AI. You can try it directly on the homepage. No registration required.",
+          "verified_evidence": "本轮打开了 https://vibechisel.com/ ，HTTP 200，页面标题为 Vibe Coding: Edit and Verify AI-Built Sites，正文写有 Visually refine your AI-built website，以及 Free to start — paste a URL, upload your files, or connect a GitHub repo；未实际上传网站或验证修改效果。",
+          "notes": "本轮打开了原帖给出的演示页或仓库页面，确认地址可访问；未实际试玩或安装，不把页面可打开当作功能已证实。",
+          "score": 0,
+          "playable_url": "https://vibechisel.com/"
+        },
+        {
+          "id": "builder:2127762121639309736",
+          "title": "Steam & Spark：铺管子烧锅炉给边境小镇供电",
+          "summary": "免费网页游戏。用木头给发电机续火，沿电线杆架线给帐篷和房屋送电，电压会随距离衰减。本轮还加了可见水流的管子、加速木板路和商栈。",
+          "source_url": "https://x.com/sybergoosejr/status/2127762121639309736",
+          "author": "@sybergoosejr",
+          "published_at": "2026-12-01T13:49:56.000Z",
+          "verified_at": "2026-12-01T22:17:04+08:00",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "author_claim": "I made a free browser game: lay pipes, fire boilers, power a frontier town. New in Steam & Spark: Pipes that fill, drain & show flow; Wooden paths for +20% walk speed; Trading Post so you never get stuck.",
+          "verified_evidence": "本轮打开了 https://syber-labs.com/experiments/steam/ ，HTTP 200，页面标题为 Steam & Spark: Frontier Grid - Syber Labs，可见 Keep the starter generator fed with wood, wire power to the starting tent 等玩法说明；未实际铺管或供电。",
+          "notes": "本轮打开了原帖给出的演示页或仓库页面，确认地址可访问；未实际试玩或安装，不把页面可打开当作功能已证实。",
+          "score": 0,
+          "playable_url": "https://syber-labs.com/experiments/steam/"
         }
       ],
       "sources": [
@@ -459,13 +603,20 @@
           "source": "builder-digest",
           "generated_at": "2026-12-01T10:20:17+08:00",
           "item_count": 8
+        },
+        {
+          "source": "builder-digest",
+          "generated_at": "2026-12-01T22:17:04+08:00",
+          "item_count": 16
         }
       ],
       "meta": {
         "source_meta": {
-          "ingest_note": "2026-12-01 morning window from 2026-11-30T22:04:00+08:00 to generation time; 8 first-hand builder items selected after X and page checks.",
+          "ingest_note": "2026-12-01 morning 8 first-hand builder items retained; evening window 2026-12-01T10:08:00+08:00 to 2026-12-01T22:17:04+08:00 appended 8 more after X and page checks.",
           "window_start": "2026-11-30T22:04:00+08:00",
-          "window_end": "2026-12-01T10:20:17+08:00"
+          "window_end": "2026-12-01T22:17:04+08:00",
+          "evening_window_start": "2026-12-01T10:08:00+08:00",
+          "evening_added": 8
         },
         "ingest_source": "builder-digest"
       }
@@ -477,16 +628,22 @@
           "source": "local-inbox",
           "generated_at": "2026-12-01T10:20:17+08:00",
           "item_count": 0
+        },
+        {
+          "source": "local-inbox",
+          "generated_at": "2026-12-01T22:17:04+08:00",
+          "item_count": 0
         }
       ],
       "meta": {
         "empty_reason": "no_match_12h_verifiable",
         "empty_message": "本次未找到同时满足最近12小时新鲜度与可核验要求的新优惠（不等于全网无优惠）。",
         "source_meta": {
-          "ingest_note": "Official/founder X account promo search and official pricing page checks in-window returned no new verifiable offers suitable as 羊毛 entries; standing student discounts, annual plans, referral bonuses, aggregator dumps, resale posts, and earlier announcements were not added as new items.",
+          "ingest_note": "Morning and evening official/founder X promo searches and official page checks returned no new verifiable offers; standing student discounts, annual plans, referral bonuses, aggregator dumps, resale posts, and earlier announcements were not added as new items.",
           "window_start": "2026-11-30T22:04:00+08:00",
-          "window_end": "2026-12-01T10:20:17+08:00",
-          "research_note": "本窗口内未找到可核验、且适合作为新羊毛条目发布的优惠，因此 items 为空。已按 recency 检索官方/创始人账号（@cognition、@DevinAI、@FactoryAI、@factory、@cursor_ai、@amanrsanger、@Replit、@amasad、@Lovable、@antonosika、@boltdotnew、@stackblitz、@v0、@vercel、@warpdotdev、@augmentcode、@AmpCode、@Sourcegraph、@kilocode、@cline、@zeddotdev、@OpenRouter、@alexatallah、@modal），未再单独跑官方 Cyber Monday 定向查询；官方账号窗口内也没有独立的 Cursor/Replit/Lovable/Bolt/Warp/v0 等促销帖。窗口内官方帖主要是：@AmpCode 转发/宣传 Boundless 注册送一个月 Amp Megawatt（2026-11-30T20:14:05.000Z）；@BoundlessHQ 原帖（2026-11-30T18:50:25.000Z）写明 Boundless Mega 上线（每月 $500 含 $1,250 开源模型用量），优惠码 CYBERMONDAY 首月 50% off 至周二太平洋时间上午 10 点，且「The first 50 buyers get a free month of @ampcode Megawatt」。本轮打开了 https://boundless.network/pricing（跳转到中文定价页），确认页面写有「优惠码 CYBERMONDAY，太平洋时间周二上午 10 点结束」，以及「购买 Boundless Mega，免费获得一个月 Amp……前 50 个 Boundless Mega 套餐均包含。」该 Amp 赠送需购买 Boundless Mega（官方标价约 $500/月，首月可用 CYBERMONDAY 五折），不是面向普通用户的独立额度发放，因此不作为本站羊毛条目；CYBERMONDAY 本身也属于窗口前已启动的促销码，仅因 Mega/Amp 捆绑在窗口内官宣而复核，仍不单列。@Replit 是上周功能更新；@Lovable 是「In case you missed it」产品回顾；@OpenRouter / @modal 是用量里程碑、ZDR 审计及 Halo 竞赛算力说明（Halo 申请已于 11-30 截止，且不是 Modal 自身的通用赠额）；@kilocode / @zeddotdev 为产品与模型说明，未见新的官方额度活动。本轮还打开了 Amp 定价页与 https://ampcode.com/edu（学生/教师 Megawatt 五折为既有教育优惠）、Lovable 定价页与学生页（Pro 五折为既有项目）。cursor.com/pricing 本轮被重定向到 grok.com/pricing，未能核对此次 Cursor 定价页；replit.com/edu/students 返回 403（Replit is not available in your country）。社区侧出现羊毛合集（如 @KevinWwwrz、@milesfroqx 的日报）、智谱 7 天 GLM-5.4 编程额度转述、Claude Duet 排队传闻、以及家庭组/代充售卖，均未采用（合集与转售不在收录范围，未经验证的社区转述不作为条目）。更早宣布且仍可能有效的项目（Qoder Developer Pass、Kiroween 参赛者领取 4,000 credits 至 12 月 1 日 12:00 PT、Lovable/Replit/Zed 等既有学生折扣与免费档、年付优惠、推荐奖励，以及更早窗口的 Cyber Monday 余波）不作为本窗口新条目复活。LaunchGood 活动页提到录取者可获一个月 Replit Core、申请截止 12 月 4 日，未见本窗口内 Replit 官方新公告，未收录。"
+          "window_end": "2026-12-01T22:17:04+08:00",
+          "research_note": "本轮窗口（北京时间 2026-12-01 10:08 至 2026-12-01T22:16:43+08:00）内未找到新出现或有重大更新、且可核验的羊毛，因此 items 为空；未把仍有效的旧优惠当作新条目追加。已按 recency 检索官方/创始人账号（@cognition、@DevinAI、@FactoryAI、@factory、@cursor_ai、@amanrsanger、@Replit、@amasad、@Lovable、@antonosika、@boltdotnew、@stackblitz、@v0、@vercel、@warpdotdev、@augmentcode、@AmpCode、@Sourcegraph、@kilocode、@cline、@zeddotdev、@OpenRouter、@alexatallah、@modal），窗口内可见官帖主要是观点、产品说明和用量统计：@OpenRouter 介绍 Gemini 4 Neon 在其平台上的编程用量占比，@alexatallah 分享 RealPCB 基准，@amasad 讨论自动化与预测，@antonosika 回复产品品味，@kilocode / @zeddotdev 为产品说明与回复，均未见新的官方额度、试用或折扣公告。关键词检索里出现的 $QUAI 质押换 AI credits、Bolt Steroids 邀请盘、学生优惠合集、社区转发的既有 Gemini/GitHub 学生计划等，不属于本站收录的官方/可核验新羊毛；Linux.do 当日有用户把线下 Meetup 剩余兑换资格做成 2 人抽奖（Grok Premium 1 个月 / Cursor $30 credits，截止 12 月 2 日 20:00 北京时间），来源是个人转赠而非官网或创始人公告，未收录。V2EX《Claude 送了一周的 fable5.2 独立额度》（t/1255722）发于 11 月 10 日，不在本窗口；Cursor 学生折扣已于 2026-06-25 停止新用户报名，属于旧政策。LaunchGood 录取者获一个月 Replit Core、申请截止 12 月 4 日，上午已因未见本窗口内 Replit 官方新公告而未收录，本轮官方账号仍无新帖，不复活。K-Dub Hacks 提供的 Cursor/Grok credits 已于 11 月 29 日结束；Hack Cats（12 月 4-6 日）若有 Cursor/Grok 抽奖，未见本窗口内目标官号的新公告，未作为新条目。更早宣布且仍可能有效的项目（Qoder Developer Pass、Lovable/Replit/Zed 等既有学生折扣与免费档、年付优惠、推荐奖励、Amp 教育五折、以及上午已复核过的 Boundless Mega + CYBERMONDAY / 前 50 名送一个月 Amp Megawatt）不作为本窗口新条目复活。",
+          "evening_window_start": "2026-12-01T10:08:00+08:00"
         },
         "ingest_source": "local-inbox"
       }
