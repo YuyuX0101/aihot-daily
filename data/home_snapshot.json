@@ -3,7 +3,7 @@
   "edition_url": "e/2026-12-02.html",
   "counts": {
     "daily": 12,
-    "builder": 8,
+    "builder": 15,
     "deals": 0
   },
   "builder_items": [
@@ -41,6 +41,45 @@
       "playable_url": "https://g1ft3d.art/datamosh-simulator",
       "repo_url": null,
       "published_beijing": "2026-12-02 02:33 北京时间",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ]
+    },
+    {
+      "id": "builder:2127974747527160223",
+      "title": "RoDesigner：让编程助手给 Roblox 游戏做特效和界面",
+      "author": "@rodesignerai",
+      "source_url": "https://x.com/rodesignerai/status/2127974747527160223",
+      "playable_url": "https://rodesigner.com",
+      "repo_url": null,
+      "published_beijing": "2026-12-02 11:54 北京时间",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ]
+    },
+    {
+      "id": "builder:2127984377485508789",
+      "title": "Bureau of Echoes：走进停用的建筑，查失踪者留下的档案",
+      "author": "@yonha74",
+      "source_url": "https://x.com/yonha74/status/2127984377485508789",
+      "playable_url": "https://yonha74-code.itch.io/bureau-of-echoes",
+      "repo_url": null,
+      "published_beijing": "2026-12-02 12:33 北京时间",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ]
+    },
+    {
+      "id": "builder:2128105761717043308",
+      "title": "Gulliver's Travels：先在小人国当巨人，再在大人国当老鼠",
+      "author": "@Jasper_sjk",
+      "source_url": "https://x.com/Jasper_sjk/status/2128105761717043308",
+      "playable_url": "https://www.meshy.ai/3d-games/gulliver",
+      "repo_url": null,
+      "published_beijing": "2026-12-02 20:35 北京时间",
       "verification_tags": [
         "author_claim",
         "untested"
@@ -106,6 +145,58 @@
       "playable_url": "https://www.bilibili.com/toy/1BK7HUNsVYDR7Rkg/index.html",
       "repo_url": null,
       "published_beijing": "2026-12-02 09:54 北京时间",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ]
+    },
+    {
+      "id": "builder:2127951933034160167",
+      "title": "LLM API 费用计算器：拖滑条比较缓存时长和模型路由成本",
+      "author": "@donovancoledev",
+      "source_url": "https://x.com/donovancoledev/status/2127951933034160167",
+      "playable_url": "https://diagramreply.com/examples/llm-api-token-cost-calculator",
+      "repo_url": null,
+      "published_beijing": "2026-12-02 10:24 北京时间",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ]
+    },
+    {
+      "id": "builder:2128012658528112952",
+      "title": "赛博烧纸模拟器：在浏览器里点开就能烧纸",
+      "author": "@Formulasearch",
+      "source_url": "https://x.com/Formulasearch/status/2128012658528112952",
+      "playable_url": "https://www.bilibili.com/toy/cyber-shaozhi/index.html",
+      "repo_url": null,
+      "published_beijing": "2026-12-02 14:25 北京时间",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ]
+    },
+    {
+      "id": "builder:2128120505194426851",
+      "title": "Cloudfall: Expeditions：先悄悄规划，再同时开步的六边形远征",
+      "author": "@discomonk88",
+      "source_url": "https://x.com/discomonk88/status/2128120505194426851",
+      "playable_url": "https://expeditions.thegreatcloudgame.life/demo/",
+      "repo_url": null,
+      "published_beijing": "2026-12-02 21:34 北京时间",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ]
+    },
+    {
+      "id": "builder:2128121817252626848",
+      "title": "graveyard-shift：额度用尽后等到重置，再接上同一轮编程会话",
+      "author": "@goldengoose98",
+      "source_url": "https://x.com/goldengoose98/status/2128121817252626848",
+      "playable_url": null,
+      "repo_url": "https://github.com/boscofoulsham/graveyard-shift",
+      "published_beijing": "2026-12-02 21:39 北京时间",
       "verification_tags": [
         "author_claim",
         "untested"

@@ -1,6 +1,6 @@
 {
   "edition_date": "2026-12-02",
-  "updated_at": "2026-12-02T02:12:54Z",
+  "updated_at": "2026-12-02T14:17:20Z",
   "channels": {
     "daily": {
       "items": [
@@ -363,6 +363,60 @@
           "notes": "本轮打开了原帖给出的演示页或仓库页面，确认地址可访问；未实际试玩或安装，不把页面可打开当作功能已证实。"
         },
         {
+          "id": "builder:2127974747527160223",
+          "title": "RoDesigner：让编程助手给 Roblox 游戏做特效和界面",
+          "summary": "作者在做自己的 Roblox 游戏时写了这个 MCP 服务，可接到 Claude Code、Codex 或 Cursor 里，让助手生成特效、界面和图标。特效套件免费，不用绑卡。",
+          "source_url": "https://x.com/rodesignerai/status/2127974747527160223",
+          "author": "@rodesignerai",
+          "published_at": "2026-12-02T03:54:50.000Z",
+          "verified_at": "2026-12-02T22:17:14+08:00",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "author_claim": "I built RoDesigner while making my own Roblox game. I'm using it on that game right now. Just add it as an MCP server in Claude Code, Codex or Cursor and try it. The effects kit is free, no card needed.",
+          "verified_evidence": "本轮打开了 https://rodesigner.com，页面标题为 RoDesigner - Roblox game UI design for AI coding agents (MCP)，写明面向 AI agent 的 MCP 服务，可免费开始；未实际接入或生成特效。",
+          "notes": "本轮打开了原帖给出的演示页或仓库页面，确认地址可访问；未实际试玩或安装，不把页面可打开当作功能已证实。",
+          "score": 2,
+          "playable_url": "https://rodesigner.com"
+        },
+        {
+          "id": "builder:2127984377485508789",
+          "title": "Bureau of Echoes：走进停用的建筑，查失踪者留下的档案",
+          "summary": "免费的第一人称恐怖调查，在浏览器里玩，不用安装。你走进停用的邮局、养老院等建筑，翻文件和物证，查找失踪者留下的记录。目前有五宗案件，适合键鼠操作。",
+          "source_url": "https://x.com/yonha74/status/2127984377485508789",
+          "author": "@yonha74",
+          "published_at": "2026-12-02T04:33:06.000Z",
+          "verified_at": "2026-12-02T22:17:14+08:00",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "author_claim": "\"Recovery Year 19. You gave up your name and received a staff number.\" That's the premise of Bureau of Echoes, a first-person horror game I made for the browser. You search shut-down buildings for the records of people who went missing. Five cases. Free, no install.",
+          "verified_evidence": "原帖说明了游戏设定，并写明免费、不用安装。本轮打开了作者 itch 页 https://yonha74-code.itch.io/bureau-of-echoes，页面标题为 Bureau of Echoes by yonha74-code，正文与原帖设定一致，可见 Run game、五宗案件和键鼠操作说明；itch 页显示 Published 为 02 December 2026 @ 04:29 UTC。未实际开局。",
+          "notes": "本轮打开了与原帖对应的作者演示页，确认地址可访问；未实际试玩或安装，不把页面可打开当作功能已证实。",
+          "score": 2,
+          "playable_url": "https://yonha74-code.itch.io/bureau-of-echoes"
+        },
+        {
+          "id": "builder:2128105761717043308",
+          "title": "Gulliver's Travels：先在小人国当巨人，再在大人国当老鼠",
+          "summary": "免费的三维浏览器游戏，先在小人国当巨人拖走敌舰，再在大人国的餐桌上当老鼠求生。键鼠或手机都能玩，进度存在浏览器里。",
+          "source_url": "https://x.com/Jasper_sjk/status/2128105761717043308",
+          "author": "@Jasper_sjk",
+          "published_at": "2026-12-02T12:35:26.000Z",
+          "verified_at": "2026-12-02T22:17:14+08:00",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "author_claim": "I made Gulliver's Travels as a 3D browser game without writing a line of code. Book I: I capsize a boat by walking into it. Book II: I hide under a bench from hailstones bigger than my head. Claude Code + 76 Meshy models. Build notes in the reply. Play: https://www.meshy.ai/3d-games/gulliver",
+          "verified_evidence": "本轮打开了 https://www.meshy.ai/3d-games/gulliver，页面标题为 Gulliver's Travels – Free 3D Adventure Game Online | Meshy，可见两卷玩法说明、键鼠和手机操作，并写明免费、可在浏览器游玩；未实际开局。",
+          "notes": "本轮打开了原帖给出的演示页或仓库页面，确认地址可访问；未实际试玩或安装，不把页面可打开当作功能已证实。",
+          "score": 2,
+          "playable_url": "https://www.meshy.ai/3d-games/gulliver"
+        },
+        {
           "id": "builder:2127780931222282243",
           "title": "Heroes Keep Coming：反向弹幕里当终局 Boss 挡住英雄",
           "summary": "反向弹幕游戏里你是终局 Boss，英雄会一波波涌上来。倒下后还能变成 Legend，去入侵别人的对局。可在浏览器免费玩。",
@@ -451,6 +505,78 @@
             "untested"
           ],
           "notes": "本轮打开了原帖给出的演示页或仓库页面，确认地址可访问；未实际试玩或安装，不把页面可打开当作功能已证实。"
+        },
+        {
+          "id": "builder:2127951933034160167",
+          "title": "LLM API 费用计算器：拖滑条比较缓存时长和模型路由成本",
+          "summary": "作者做了一个不用登录就能打开的费用计算器，用来比较提示缓存时长和模型路由的花费。也可以作为 MCP 小部件嵌进 Cursor、Claude 或 Codex。",
+          "source_url": "https://x.com/donovancoledev/status/2127951933034160167",
+          "author": "@donovancoledev",
+          "published_at": "2026-12-02T02:24:10.000Z",
+          "verified_at": "2026-12-02T22:17:14+08:00",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "author_claim": "Everyone on HN is debating 5-min vs 30-min prompt cache TTLs today. I built a live LLM API token cost & model-routing slider calculator that runs inline in Cursor, Claude & Codex via MCP. Try it live (no login).",
+          "verified_evidence": "本轮打开了 https://diagramreply.com/examples/llm-api-token-cost-calculator，页面标题为 LLM API Token Cost & Model Routing Calculator — Interactive MCP Widget · DiagramReply，可见在线计算器；页眉有登录入口，该示例页本身未见必须登录才能查看。未实际拖动滑条或接入 MCP。",
+          "notes": "本轮打开了原帖给出的演示页或仓库页面，确认地址可访问；未实际试玩或安装，不把页面可打开当作功能已证实。",
+          "score": 0,
+          "playable_url": "https://diagramreply.com/examples/llm-api-token-cost-calculator"
+        },
+        {
+          "id": "builder:2128012658528112952",
+          "title": "赛博烧纸模拟器：在浏览器里点开就能烧纸",
+          "summary": "作者做了一个可在浏览器里烧纸的小游戏，已放到 B 站 Toy。打开页面就能看纸钱燃烧，不用下载或登录。",
+          "source_url": "https://x.com/Formulasearch/status/2128012658528112952",
+          "author": "@Formulasearch",
+          "published_at": "2026-12-02T06:25:29.000Z",
+          "verified_at": "2026-12-02T22:17:14+08:00",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "author_claim": "我还做了个烧纸的小游戏 https://t.co/f203wdNKSU",
+          "verified_evidence": "本轮打开了 B 站 Toy 可玩页 https://www.bilibili.com/toy/cyber-shaozhi/index.html，标题为「赛博烧纸模拟器」，为 pc-detail 作品壳，未见登录门；未实际开局。",
+          "notes": "本轮打开了原帖给出的演示页或仓库页面，确认地址可访问；未实际试玩或安装，不把页面可打开当作功能已证实。",
+          "score": 0,
+          "playable_url": "https://www.bilibili.com/toy/cyber-shaozhi/index.html"
+        },
+        {
+          "id": "builder:2128120505194426851",
+          "title": "Cloudfall: Expeditions：先悄悄规划，再同时开步的六边形远征",
+          "summary": "免费的回合制六边形策略游戏。各方先悄悄规划，再同时迈步，适合瞄一眼再回来。浏览器演示页打开就能进对局，不用登录。",
+          "source_url": "https://x.com/discomonk88/status/2128120505194426851",
+          "author": "@discomonk88",
+          "published_at": "2026-12-02T13:34:01.000Z",
+          "verified_at": "2026-12-02T22:17:14+08:00",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "author_claim": "Turn-based is the sweet spot for TV, you can glance up and come back without missing anything. I made a hex strategy where everyone plans in secret, then moves at once. Free to try, no ads. Android app, browser demo elsewhere.",
+          "verified_evidence": "本轮打开了原帖短链解析后的演示页 https://expeditions.thegreatcloudgame.life/demo/，页面标题为 Cloudfall: Expeditions，可见远征大厅、回合和单位等对局界面；未实际打完整局。",
+          "notes": "本轮打开了原帖给出的演示页或仓库页面，确认地址可访问；未实际试玩或安装，不把页面可打开当作功能已证实。",
+          "score": 0,
+          "playable_url": "https://expeditions.thegreatcloudgame.life/demo/"
+        },
+        {
+          "id": "builder:2128121817252626848",
+          "title": "graveyard-shift：额度用尽后等到重置，再接上同一轮编程会话",
+          "summary": "命令行小工具，盯着 Claude Code 或 Codex 的会话。碰到用量上限就等到重置，再接上同一轮，直到测试通过或天亮。可用 npx graveyard-shift demo 试用。",
+          "source_url": "https://x.com/goldengoose98/status/2128121817252626848",
+          "author": "@goldengoose98",
+          "published_at": "2026-12-02T13:39:14.000Z",
+          "verified_at": "2026-12-02T22:17:14+08:00",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "author_claim": "kept waking up to agents that hit their usage limit at 1am and sat there all night so i made graveyard-shift. it waits for the reset and picks the same claude code / codex session back up until your tests pass or it's morning  npx graveyard-shift demo",
+          "verified_evidence": "本轮打开了 https://github.com/boscofoulsham/graveyard-shift，仓库说明为让 Claude Code 或 Codex 在碰到用量上限后等待重置并恢复同一会话；GitHub API 显示创建于 2026-12-01T16:27:15Z，本轮窗口内有新提交。未实际安装或运行 npx demo。",
+          "notes": "本轮打开了原帖给出的演示页或仓库页面，确认地址可访问；未实际试玩或安装，不把页面可打开当作功能已证实。",
+          "score": 0,
+          "repo_url": "https://github.com/boscofoulsham/graveyard-shift"
         }
       ],
       "sources": [
@@ -458,10 +584,22 @@
           "source": "builder-digest",
           "generated_at": "2026-12-02T10:12:31+08:00",
           "item_count": 8
+        },
+        {
+          "source": "builder-digest",
+          "generated_at": "2026-12-02T22:17:14+08:00",
+          "item_count": 15
         }
       ],
       "meta": {
-        "ingest_source": "builder-digest"
+        "ingest_source": "builder-digest",
+        "source_meta": {
+          "ingest_note": "2026-12-02 morning 8 first-hand builder items retained; evening window 2026-12-02T10:10:00+08:00 to 2026-12-02T22:17:14+08:00 appended 7 more after X and page checks.",
+          "window_start": "2026-12-01T22:16:43+08:00",
+          "window_end": "2026-12-02T22:17:14+08:00",
+          "evening_window_start": "2026-12-02T10:10:00+08:00",
+          "evening_added": 7
+        }
       }
     },
     "deals": {
@@ -471,16 +609,22 @@
           "source": "local-inbox",
           "generated_at": "2026-12-02T10:12:31+08:00",
           "item_count": 0
+        },
+        {
+          "source": "local-inbox",
+          "generated_at": "2026-12-02T22:17:14+08:00",
+          "item_count": 0
         }
       ],
       "meta": {
         "empty_reason": "no_match_12h_verifiable",
         "empty_message": "本次未找到同时满足最近12小时新鲜度与可核验要求的新优惠（不等于全网无优惠）。",
         "source_meta": {
-          "ingest_note": "Morning official/founder X promo searches and official page checks returned no new verifiable offers meeting the 40%+ or official-quota giveaway bar; standing student discounts, annual plans, referral bonuses, aggregator dumps, resale posts, and earlier announcements were not added as new items.",
+          "ingest_note": "Morning and evening official/founder X promo searches and official page checks returned no new verifiable offers; standing student discounts, annual plans, referral bonuses, aggregator dumps, resale posts, and earlier announcements were not added as new items.",
           "window_start": "2026-12-01T22:16:43+08:00",
-          "window_end": "2026-12-02T10:10:00+08:00",
-          "research_note": "本轮窗口（北京时间 2026-12-01T22:16:43+08:00 至 2026-12-02T10:10:00+08:00）内未找到新出现或有重大更新、且同时满足约 40% 以上差价或官方白送付费额度、并可核验的羊毛，因此 items 为空；未把仍有效的旧优惠当作新条目追加。已按 recency 检索官方/创始人账号（@cognition、@DevinAI、@FactoryAI、@factory、@cursor_ai、@amanrsanger、@Replit、@amasad、@Lovable、@antonosika、@boltdotnew、@stackblitz、@v0、@vercel、@warpdotdev、@augmentcode、@AmpCode、@Sourcegraph、@kilocode、@cline、@zeddotdev、@OpenRouter、@alexatallah、@modal）。@factory 于 2026-12-01T17:03:37.000Z 宣布 Gemini 4 Neon 已接入 Factory，至 2026-12-06（周日）六折优惠（30% off），并给出 https://app.factory.ai/ ；因幅度未达到本站「约 40% 以上」的收录门槛，且属于限时折扣而非白送付费额度，故未作为新条目。窗口内其他官帖多为产品说明、观点或用量统计，未见新的官方额度、试用或符合门槛的折扣公告。关键词与社区检索中出现的智谱 GLM Coding Plan 7 天体验卡（2000 积分）可指向 https://bigmodel.cn/activity/trial-card，但公开资料显示该活动至少自 2026-10 月起已有介绍，不属于本窗口新出现或重大更新；七牛云 Conatus Free、硅基流动 Xing4.1-Preview 限免、ChatGPT Business 截止延期、GitHub Copilot Fusion 折扣、Devin SWE-2.1 限时免费、LaunchGood 录取者获一个月 Replit Core、MLH/Cursor 学生旧活动、Google Jio 家庭组解锁等，或为旧政策/聚合转载/传闻，或未见目标官号在本窗口的新公告，均未收录。Linux.do、V2EX、Reddit、Hacker News 与黑客松页面亦未发现本窗口内可核验的新官方羊毛。更早宣布且仍可能有效的项目（Qoder Developer Pass、Lovable/Replit/Zed 等既有学生折扣与免费档、年付优惠、推荐奖励、Amp 教育五折等）不作为本窗口新条目复活。"
+          "window_end": "2026-12-02T22:17:14+08:00",
+          "research_note": "本轮窗口（北京时间 2026-12-02T10:10:00+08:00 至晚上检索结束）内未找到新出现或有重大更新、且同时满足约 40% 以上差价或官方白送付费额度、并可核验的羊毛，因此 items 为空；未把仍有效的旧优惠当作新条目追加。已按 recency 检索官方/创始人账号（@cognition、@DevinAI、@FactoryAI、@factory、@cursor_ai、@amanrsanger、@Replit、@amasad、@Lovable、@antonosika、@boltdotnew、@stackblitz、@v0、@vercel、@warpdotdev、@augmentcode、@AmpCode、@Sourcegraph、@kilocode、@cline、@zeddotdev、@OpenRouter、@alexatallah、@modal）。官帖多为产品说明、文化介绍或模型上架（如 OpenRouter/Modal 上线 GLM 5.4），未见新的官方额度、试用或符合门槛的折扣公告。关键词检索中大量 Lovable/Replit 推荐奖励为既有邀请机制，不作为新条目。社区聚合帖提到阶跃星辰 Step Code 桌面端登录送 200M credits、当天有效且称截止北京时间 2026-12-02 23:59，但官方文档和产品页未见对应活动说明，且称无网页活动页，故未收录。Bright Data MCP 每月 5000 次请求的免费档、阿里云学生 300 元券、Lovable/Replit 等既有学生折扣与年付/推荐奖励，均为既有或未在本窗口由目标官号新宣布的政策，不复活。Linux.do 帖（2026-12-01 发布，截止 21:30）为个人转送线下 Meetup 剩余兑换资格的抽奖，不在本窗口且非官方活动页，未收录。V2EX、Reddit、Hacker News 与黑客松页面亦未发现本窗口内可核验的新官方羊毛。",
+          "evening_window_start": "2026-12-02T10:10:00+08:00"
         },
         "ingest_source": "local-inbox"
       }
