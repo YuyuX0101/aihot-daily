@@ -1,0 +1,349 @@
+{
+  "schema_version": "1.0",
+  "edition_date": "2026-12-02",
+  "channel": "daily",
+  "source": "aihot-news-api-v1-dailies",
+  "generated_at": "2026-12-02T10:05:49+08:00",
+  "items": [
+    {
+      "id": "daily:dty6g0cbqyqw94lwnyc6r6qg2",
+      "title": "Google DeepMind 开源 CellGemma 细胞响应预测模型",
+      "summary": "【上游报道 · AIHOT 转载 · 未独立核验】Google DeepMind 发布开源基础模型 CellGemma，用于预测人类细胞对候选治疗的响应，采用 Apache 2.0 许可。模型基于 Gemma 4 E4B 架构，训练超过 5.64 亿个细胞状态，可在单张工作站 GPU 上本地运行，覆盖小分子药物、细胞因子、CRISPR 基因扰动和真实治疗四类干预。",
+      "author": "Google DeepMind：Blog（RSS）",
+      "published_at": null,
+      "verified_at": "2026-12-02T10:05:49+08:00",
+      "verification_tags": [
+        "aihot_repost",
+        "unverified_upstream",
+        "untested",
+        "hearsay"
+      ],
+      "notes": "AIHOT 转载 / 未独立核验；上游来源名：Google DeepMind：Blog（RSS）；上游栏目：模型发布/更新；分类候选：模型发布/更新；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+      "score": 0,
+      "author_claim": "Google DeepMind 开源 CellGemma 细胞响应预测模型\n\n上游摘要：Google DeepMind 发布开源基础模型 CellGemma，用于预测人类细胞对候选治疗的响应，采用 Apache 2.0 许可。模型基于 Gemma 4 E4B 架构，训练超过 5.64 亿个细胞状态，可在单张工作站 GPU 上本地运行，覆盖小分子药物、细胞因子、CRISPR 基因扰动和真实治疗四类干预。",
+      "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+      "source_url": "https://aihot.news/items/dty6g0cbqyqw94lwnyc6r6qg2",
+      "playable_url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/"
+    },
+    {
+      "id": "daily:v3h3v8b98rs158cldei2dgxf4",
+      "title": "阶跃星辰发布 Step 5 旗舰模型，600B 参数 Sparse MoE 架构",
+      "summary": "【上游报道 · AIHOT 转载 · 未独立核验】阶跃星辰（StepFun）正式发布旗舰模型 Step 5，主打智能体与日常生产力场景，早期版本曾以 HungerG 名称内测。",
+      "author": "X：阶跃星辰 StepFun (@StepFun_ai)",
+      "published_at": null,
+      "verified_at": "2026-12-02T10:05:49+08:00",
+      "verification_tags": [
+        "aihot_repost",
+        "unverified_upstream",
+        "untested",
+        "hearsay"
+      ],
+      "notes": "AIHOT 转载 / 未独立核验；上游来源名：X：阶跃星辰 StepFun (@StepFun_ai)；上游栏目：模型发布/更新；分类候选：模型发布/更新；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+      "score": 0,
+      "author_claim": "阶跃星辰发布 Step 5 旗舰模型，600B 参数 Sparse MoE 架构\n\n上游摘要：阶跃星辰（StepFun）正式发布旗舰模型 Step 5，主打智能体与日常生产力场景，早期版本曾以 HungerG 名称内测。",
+      "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+      "source_url": "https://aihot.news/items/v3h3v8b98rs158cldei2dgxf4",
+      "playable_url": "https://x.com/StepFun_ai/status/2127593712020799889"
+    },
+    {
+      "id": "daily:iecwhia75qmpmniw0x32d4rst",
+      "title": "Ai2 发布开源深度研究智能体 DR Tulu 2 及模拟训练框架 DR-Anything",
+      "summary": "【上游报道 · AIHOT 转载 · 未独立核验】Ai2 发布 DR Tulu 2 开源深度研究智能体及自动构建模拟搜索环境的 DR-Anything 框架。",
+      "author": "Ai2 / Allen Institute for AI（RSS）",
+      "published_at": null,
+      "verified_at": "2026-12-02T10:05:49+08:00",
+      "verification_tags": [
+        "aihot_repost",
+        "unverified_upstream",
+        "untested",
+        "hearsay"
+      ],
+      "notes": "AIHOT 转载 / 未独立核验；上游来源名：Ai2 / Allen Institute for AI（RSS）；上游栏目：模型发布/更新；分类候选：模型发布/更新；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+      "score": 0,
+      "author_claim": "Ai2 发布开源深度研究智能体 DR Tulu 2 及模拟训练框架 DR-Anything\n\n上游摘要：Ai2 发布 DR Tulu 2 开源深度研究智能体及自动构建模拟搜索环境的 DR-Anything 框架。",
+      "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+      "source_url": "https://aihot.news/items/iecwhia75qmpmniw0x32d4rst",
+      "playable_url": "https://allenai.org/blog/dr-tulu2"
+    },
+    {
+      "id": "daily:cgrb73k4azcri6c69f3iu066h",
+      "title": "SGLang 与 Miles 为 Amazon FMR 开源权重模型 Ergo 提供 Day-0 支持",
+      "summary": "【上游报道 · AIHOT 转载 · 未独立核验】Amazon Frontier Model Research 在 AWS re:Invent 发布首个开源权重 MoE 模型 Ergo（1.1T 总参数 / 55B 激活，面向 agentic coding 与专业工作，1M 上下文），SGLang 与 Miles 当天即支持推理和 RL 后训练。",
+      "author": "LMSYS Blog",
+      "published_at": null,
+      "verified_at": "2026-12-02T10:05:49+08:00",
+      "verification_tags": [
+        "aihot_repost",
+        "unverified_upstream",
+        "untested",
+        "hearsay"
+      ],
+      "notes": "AIHOT 转载 / 未独立核验；上游来源名：LMSYS Blog；上游栏目：产品发布/更新；分类候选：模型发布/更新；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+      "score": 0,
+      "author_claim": "SGLang 与 Miles 为 Amazon FMR 开源权重模型 Ergo 提供 Day-0 支持\n\n上游摘要：Amazon Frontier Model Research 在 AWS re:Invent 发布首个开源权重 MoE 模型 Ergo（1.1T 总参数 / 55B 激活，面向 agentic coding 与专业工作，1M 上下文），SGLang 与 Miles 当天即支持推理和 RL 后训练。",
+      "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+      "source_url": "https://aihot.news/items/cgrb73k4azcri6c69f3iu066h",
+      "playable_url": "https://www.lmsys.org/blog/2026-12-01-amazon-ergo"
+    },
+    {
+      "id": "daily:ad7vg3afd3adoivb1d5xzzqcz",
+      "title": "DeepSeek 开源 DeepInfer 在华为昇腾上的生产级推理代码",
+      "summary": "【上游报道 · AIHOT 转载 · 未独立核验】深度求索开源 DeepInfer 在华为昇腾平台上的生产级推理代码，系统性优化核心算子、通信与内存管理、推理流程与任务调度，并已承接 DeepSeek V4.1 Flash 的大规模用户流量。",
+      "author": "公众号：DeepSeek（深度求索）",
+      "published_at": null,
+      "verified_at": "2026-12-02T10:05:49+08:00",
+      "verification_tags": [
+        "aihot_repost",
+        "unverified_upstream",
+        "untested",
+        "hearsay"
+      ],
+      "notes": "AIHOT 转载 / 未独立核验；上游来源名：公众号：DeepSeek（深度求索）；上游栏目：产品发布/更新；分类候选：模型发布/更新；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+      "score": 0,
+      "author_claim": "DeepSeek 开源 DeepInfer 在华为昇腾上的生产级推理代码\n\n上游摘要：深度求索开源 DeepInfer 在华为昇腾平台上的生产级推理代码，系统性优化核心算子、通信与内存管理、推理流程与任务调度，并已承接 DeepSeek V4.1 Flash 的大规模用户流量。",
+      "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+      "source_url": "https://aihot.news/items/ad7vg3afd3adoivb1d5xzzqcz",
+      "playable_url": "https://mp.weixin.qq.com/s/8Y1J1SYx3F6qTCtIlD3pWg"
+    },
+    {
+      "id": "daily:ffrrvz6zmq5axo865jlny7d6w",
+      "title": "NVIDIA 联合 SpaceX 发布 Vera Rubin NVL72 太空计算平台",
+      "summary": "【上游报道 · AIHOT 转载 · 未独立核验】NVIDIA 在 GTC Washington, D.C. 宣布推出 NVIDIA Space Computing 平台，与 SpaceX 合作设计 Kyber Galaxy 轨道数据中心基础设施，把 Vera Rubin NVL72 计算能力带入轨道。",
+      "author": "NVIDIA：Newsroom（RSS）",
+      "published_at": null,
+      "verified_at": "2026-12-02T10:05:49+08:00",
+      "verification_tags": [
+        "aihot_repost",
+        "unverified_upstream",
+        "untested",
+        "hearsay"
+      ],
+      "notes": "AIHOT 转载 / 未独立核验；上游来源名：NVIDIA：Newsroom（RSS）；上游栏目：产品发布/更新；分类候选：产品发布/更新；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+      "score": 0,
+      "author_claim": "NVIDIA 联合 SpaceX 发布 Vera Rubin NVL72 太空计算平台\n\n上游摘要：NVIDIA 在 GTC Washington, D.C. 宣布推出 NVIDIA Space Computing 平台，与 SpaceX 合作设计 Kyber Galaxy 轨道数据中心基础设施，把 Vera Rubin NVL72 计算能力带入轨道。",
+      "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+      "source_url": "https://aihot.news/items/ffrrvz6zmq5axo865jlny7d6w",
+      "playable_url": "https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex"
+    },
+    {
+      "id": "daily:sjeh2vj0mhhup2ktj4echfxxp",
+      "title": "OpenAI 2000 亿美元融资推进受阻，上季度亏损约 135 亿美元令投资者迟疑",
+      "summary": "【上游报道 · AIHOT 转载 · 未独立核验】据 Financial Times 报道，OpenAI 计划中的 2000 亿美元融资推进困难，目标已从最初的 3000 亿美元下调，估值从至少 1.4 万亿美元降至 1.25 万亿美元，并延长了投资者的决定期限。",
+      "author": "The Decoder：AI News（RSS）",
+      "published_at": null,
+      "verified_at": "2026-12-02T10:05:49+08:00",
+      "verification_tags": [
+        "aihot_repost",
+        "unverified_upstream",
+        "untested",
+        "hearsay"
+      ],
+      "notes": "AIHOT 转载 / 未独立核验；上游来源名：The Decoder：AI News（RSS）；上游栏目：行业动态；分类候选：行业动态；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+      "score": 0,
+      "author_claim": "OpenAI 2000 亿美元融资推进受阻，上季度亏损约 135 亿美元令投资者迟疑\n\n上游摘要：据 Financial Times 报道，OpenAI 计划中的 2000 亿美元融资推进困难，目标已从最初的 3000 亿美元下调，估值从至少 1.4 万亿美元降至 1.25 万亿美元，并延长了投资者的决定期限。",
+      "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+      "source_url": "https://aihot.news/items/sjeh2vj0mhhup2ktj4echfxxp",
+      "playable_url": "https://the-decoder.com/openai-struggles-to-close-20-billion-funding-round-as-investors-balk-at-its-valuation-and-13-5-billion-loss/"
+    },
+    {
+      "id": "daily:x2ksebjgu4ea86lagfzjt2rjq",
+      "title": "The Information：OpenAI 预计今年现金消耗达 450 亿美元，比 2 月预测高出 80%",
+      "summary": "【上游报道 · AIHOT 转载 · 未独立核验】据 The Information 报道，OpenAI 现预计今年现金消耗 450 亿美元，比 2 月预测的 250 亿美元高出 80%。主要驱动是到 2030 年约 7500 亿美元的计算支出计划，以及 Jalapeno 定制芯片和一款消费设备；营收也在增长，2026 年预测 350 亿美元，2027 年约 1050 亿美元。",
+      "author": "X：Rohan Paul (@rohanpaul_ai)",
+      "published_at": null,
+      "verified_at": "2026-12-02T10:05:49+08:00",
+      "verification_tags": [
+        "aihot_repost",
+        "unverified_upstream",
+        "untested",
+        "hearsay"
+      ],
+      "notes": "AIHOT 转载 / 未独立核验；上游来源名：X：Rohan Paul (@rohanpaul_ai)；上游栏目：行业动态；分类候选：行业动态；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+      "score": 0,
+      "author_claim": "The Information：OpenAI 预计今年现金消耗达 450 亿美元，比 2 月预测高出 80%\n\n上游摘要：据 The Information 报道，OpenAI 现预计今年现金消耗 450 亿美元，比 2 月预测的 250 亿美元高出 80%。主要驱动是到 2030 年约 7500 亿美元的计算支出计划，以及 Jalapeno 定制芯片和一款消费设备；营收也在增长，2026 年预测 350 亿美元，2027 年约 1050 亿美元。",
+      "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+      "source_url": "https://aihot.news/items/x2ksebjgu4ea86lagfzjt2rjq",
+      "playable_url": "https://x.com/rohanpaul_ai/status/2127863965296595330"
+    },
+    {
+      "id": "daily:m5k2bdm2cm6fp01pjso1w4hxi",
+      "title": "NVIDIA 与 Cerebras 达成多年期合作，用分离式推理加速 Agent",
+      "summary": "【上游报道 · AIHOT 转载 · 未独立核验】NVIDIA 与 Cerebras 宣布多年期战略合作，将 NVIDIA 加速计算与 Dynamo 推理软件同 Cerebras Wafer Scale Engine 结合，通过分离式推理加速 Agent。",
+      "author": "NVIDIA：Newsroom（RSS）",
+      "published_at": null,
+      "verified_at": "2026-12-02T10:05:49+08:00",
+      "verification_tags": [
+        "aihot_repost",
+        "unverified_upstream",
+        "untested",
+        "hearsay"
+      ],
+      "notes": "AIHOT 转载 / 未独立核验；上游来源名：NVIDIA：Newsroom（RSS）；上游栏目：行业动态；分类候选：行业动态；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+      "score": 0,
+      "author_claim": "NVIDIA 与 Cerebras 达成多年期合作，用分离式推理加速 Agent\n\n上游摘要：NVIDIA 与 Cerebras 宣布多年期战略合作，将 NVIDIA 加速计算与 Dynamo 推理软件同 Cerebras Wafer Scale Engine 结合，通过分离式推理加速 Agent。",
+      "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+      "source_url": "https://aihot.news/items/m5k2bdm2cm6fp01pjso1w4hxi",
+      "playable_url": "https://nvidianews.nvidia.com/news/cerebras-and-nvidia-collaborate-to-accelerate-agentic-inference"
+    },
+    {
+      "id": "daily:ealhuizdzcr8zma4n3sb315qg",
+      "title": "AISI：GPT-6 Astra 与 GPT-6.2 Astra 攻破迄今最难网络靶场 Zero Energy",
+      "summary": "【上游报道 · AIHOT 转载 · 未独立核验】英国 AI Security Institute 发布博客称，GPT-6 Astra 和 GPT-6.2 Astra 在所有完成的运行中攻破其迄今最难的仿真网络靶场 Zero Energy，该靶场无预设攻击路径并与 NCSC 协商设计，GPT-5.6 Sol 则全部尝试失败。",
+      "author": "英国 AI Security Institute：Blog（网页）",
+      "published_at": null,
+      "verified_at": "2026-12-02T10:05:49+08:00",
+      "verification_tags": [
+        "aihot_repost",
+        "unverified_upstream",
+        "untested",
+        "hearsay"
+      ],
+      "notes": "AIHOT 转载 / 未独立核验；上游来源名：英国 AI Security Institute：Blog（网页）；上游栏目：论文研究；分类候选：模型发布/更新；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+      "score": 0,
+      "author_claim": "AISI：GPT-6 Astra 与 GPT-6.2 Astra 攻破迄今最难网络靶场 Zero Energy\n\n上游摘要：英国 AI Security Institute 发布博客称，GPT-6 Astra 和 GPT-6.2 Astra 在所有完成的运行中攻破其迄今最难的仿真网络靶场 Zero Energy，该靶场无预设攻击路径并与 NCSC 协商设计，GPT-5.6 Sol 则全部尝试失败。",
+      "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+      "source_url": "https://aihot.news/items/ealhuizdzcr8zma4n3sb315qg",
+      "playable_url": "https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date"
+    },
+    {
+      "id": "daily:z4eqhh1qy74gpxp4ipt3pk2yo",
+      "title": "Google Gemini 4 求解 3D Hadwiger 覆盖猜想，证明 8 个小副本足够覆盖任意 3D 凸体",
+      "summary": "【上游报道 · AIHOT 转载 · 未独立核验】Google Research 宣布 3D Hadwiger 覆盖猜想被解决：8 个更小副本总能覆盖任意 3D 凸体，此前的最优上界为 14，该问题自 1957 年开放至今。",
+      "author": "X：Rohan Paul (@rohanpaul_ai)",
+      "published_at": null,
+      "verified_at": "2026-12-02T10:05:49+08:00",
+      "verification_tags": [
+        "aihot_repost",
+        "unverified_upstream",
+        "untested",
+        "hearsay"
+      ],
+      "notes": "AIHOT 转载 / 未独立核验；上游来源名：X：Rohan Paul (@rohanpaul_ai)；上游栏目：论文研究；分类候选：模型发布/更新；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+      "score": 0,
+      "author_claim": "Google Gemini 4 求解 3D Hadwiger 覆盖猜想，证明 8 个小副本足够覆盖任意 3D 凸体\n\n上游摘要：Google Research 宣布 3D Hadwiger 覆盖猜想被解决：8 个更小副本总能覆盖任意 3D 凸体，此前的最优上界为 14，该问题自 1957 年开放至今。",
+      "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+      "source_url": "https://aihot.news/items/z4eqhh1qy74gpxp4ipt3pk2yo",
+      "playable_url": "https://x.com/rohanpaul_ai/status/2127574901578207365"
+    },
+    {
+      "id": "daily:ozkgyrhgjproaq8kp1mpin5gf",
+      "title": "Cloudflare 解释 Anthropic 格密码研究为何不影响现有后量子加密安全",
+      "summary": "【上游报道 · AIHOT 转载 · 未独立核验】Cloudflare 发文解释 Anthropic 关于格密码的四篇论文与 Lean 形式化结果为何不构成现实威胁，指出相关研究纯属理论，不影响已部署的 ML-KEM 和 ML-DSA 等后量子密码系统安全。",
+      "author": "Cloudflare AI 博客",
+      "published_at": null,
+      "verified_at": "2026-12-02T10:05:49+08:00",
+      "verification_tags": [
+        "aihot_repost",
+        "unverified_upstream",
+        "untested",
+        "hearsay"
+      ],
+      "notes": "AIHOT 转载 / 未独立核验；上游来源名：Cloudflare AI 博客；上游栏目：论文研究；分类候选：论文研究；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+      "score": 0,
+      "author_claim": "Cloudflare 解释 Anthropic 格密码研究为何不影响现有后量子加密安全\n\n上游摘要：Cloudflare 发文解释 Anthropic 关于格密码的四篇论文与 Lean 形式化结果为何不构成现实威胁，指出相关研究纯属理论，不影响已部署的 ML-KEM 和 ML-DSA 等后量子密码系统安全。",
+      "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+      "source_url": "https://aihot.news/items/ozkgyrhgjproaq8kp1mpin5gf",
+      "playable_url": "https://blog.cloudflare.com/pq-is-still-safe/"
+    }
+  ],
+  "channel_meta": {
+    "honesty": "aihot_repost_unverified",
+    "section_disclaimer": "本栏目条目来自 AIHOT 第三方公开汇总（API 刊期 date=业务日）。API 刊期不等于原文发布时间；未提供 published_at 时不编造时间。标题与摘要均为上游报道转载，本站未独立核验其中的科学/安全等事实断言。",
+    "source_meta": {
+      "aihot_daily_date": "2026-12-02",
+      "aihot_generated_at": "2026-12-02T00:00:20.105Z",
+      "window_start": "2026-12-01T00:00:00.000Z",
+      "window_end": "2026-12-02T00:00:00.000Z",
+      "lead_title": "SGLang 与 Miles 为 Amazon FMR 开源权重模型 Ergo 提供 Day-0 支持",
+      "official_page": "https://aihot.news/daily/2026-12-02",
+      "ingest_mode": "public_http_api",
+      "attribution": "AIHOT",
+      "honesty": "third_party_aggregate_unverified",
+      "fetch_evidence": {
+        "ok": true,
+        "base_url": "https://aihot.news",
+        "request_url": "https://aihot.news/api/v1/dailies/2026-12-02",
+        "http_status": 200,
+        "etag": null,
+        "bytes": 16300,
+        "daily_date": "2026-12-02",
+        "item_count": 12,
+        "highlight_count": 3,
+        "section_labels": [
+          "模型发布/更新",
+          "产品发布/更新",
+          "行业动态",
+          "论文研究"
+        ],
+        "source_urls": [
+          "https://aihot.news/items/dty6g0cbqyqw94lwnyc6r6qg2",
+          "https://aihot.news/items/v3h3v8b98rs158cldei2dgxf4",
+          "https://aihot.news/items/iecwhia75qmpmniw0x32d4rst",
+          "https://aihot.news/items/cgrb73k4azcri6c69f3iu066h",
+          "https://aihot.news/items/ad7vg3afd3adoivb1d5xzzqcz",
+          "https://aihot.news/items/ffrrvz6zmq5axo865jlny7d6w",
+          "https://aihot.news/items/sjeh2vj0mhhup2ktj4echfxxp",
+          "https://aihot.news/items/x2ksebjgu4ea86lagfzjt2rjq",
+          "https://aihot.news/items/m5k2bdm2cm6fp01pjso1w4hxi",
+          "https://aihot.news/items/ealhuizdzcr8zma4n3sb315qg",
+          "https://aihot.news/items/z4eqhh1qy74gpxp4ipt3pk2yo",
+          "https://aihot.news/items/ozkgyrhgjproaq8kp1mpin5gf"
+        ],
+        "generated_at": "2026-12-02T00:00:20.105Z",
+        "window_start": "2026-12-01T00:00:00.000Z",
+        "window_end": "2026-12-02T00:00:00.000Z",
+        "error": null,
+        "fetched_at_beijing": "2026-12-02 10:05:46 北京时间",
+        "note": "Public REST /api/v1/dailies — anonymous read-only. Not CDP/browser. Not a publish/push/notify action."
+      }
+    }
+  },
+  "source_meta": {
+    "aihot_daily_date": "2026-12-02",
+    "aihot_generated_at": "2026-12-02T00:00:20.105Z",
+    "window_start": "2026-12-01T00:00:00.000Z",
+    "window_end": "2026-12-02T00:00:00.000Z",
+    "lead_title": "SGLang 与 Miles 为 Amazon FMR 开源权重模型 Ergo 提供 Day-0 支持",
+    "official_page": "https://aihot.news/daily/2026-12-02",
+    "ingest_mode": "public_http_api",
+    "attribution": "AIHOT",
+    "honesty": "third_party_aggregate_unverified",
+    "fetch_evidence": {
+      "ok": true,
+      "base_url": "https://aihot.news",
+      "request_url": "https://aihot.news/api/v1/dailies/2026-12-02",
+      "http_status": 200,
+      "etag": null,
+      "bytes": 16300,
+      "daily_date": "2026-12-02",
+      "item_count": 12,
+      "highlight_count": 3,
+      "section_labels": [
+        "模型发布/更新",
+        "产品发布/更新",
+        "行业动态",
+        "论文研究"
+      ],
+      "source_urls": [
+        "https://aihot.news/items/dty6g0cbqyqw94lwnyc6r6qg2",
+        "https://aihot.news/items/v3h3v8b98rs158cldei2dgxf4",
+        "https://aihot.news/items/iecwhia75qmpmniw0x32d4rst",
+        "https://aihot.news/items/cgrb73k4azcri6c69f3iu066h",
+        "https://aihot.news/items/ad7vg3afd3adoivb1d5xzzqcz",
+        "https://aihot.news/items/ffrrvz6zmq5axo865jlny7d6w",
+        "https://aihot.news/items/sjeh2vj0mhhup2ktj4echfxxp",
+        "https://aihot.news/items/x2ksebjgu4ea86lagfzjt2rjq",
+        "https://aihot.news/items/m5k2bdm2cm6fp01pjso1w4hxi",
+        "https://aihot.news/items/ealhuizdzcr8zma4n3sb315qg",
+        "https://aihot.news/items/z4eqhh1qy74gpxp4ipt3pk2yo",
+        "https://aihot.news/items/ozkgyrhgjproaq8kp1mpin5gf"
+      ],
+      "generated_at": "2026-12-02T00:00:20.105Z",
+      "window_start": "2026-12-01T00:00:00.000Z",
+      "window_end": "2026-12-02T00:00:00.000Z",
+      "error": null,
+      "fetched_at_beijing": "2026-12-02 10:05:46 北京时间",
+      "note": "Public REST /api/v1/dailies — anonymous read-only. Not CDP/browser. Not a publish/push/notify action."
+    }
+  }
+}

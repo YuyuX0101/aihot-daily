@@ -1,215 +1,111 @@
 {
-  "edition_date": "2026-12-01",
-  "edition_url": "e/2026-12-01.html",
+  "edition_date": "2026-12-02",
+  "edition_url": "e/2026-12-02.html",
   "counts": {
     "daily": 12,
-    "builder": 16,
+    "builder": 8,
     "deals": 0
   },
   "builder_items": [
     {
-      "id": "builder:2127458804149162375",
-      "title": "Portale：在浏览器里免费试玩像素海岛 RPG 演示",
-      "author": "@cemnahit",
-      "source_url": "https://x.com/cemnahit/status/2127458804149162375",
-      "playable_url": "https://portalegame.com/",
+      "id": "builder:2127771409703440491",
+      "title": "黄油滑锅：在时限内把融化的黄油涂满锅底",
+      "author": "@Moblacksoil",
+      "source_url": "https://x.com/Moblacksoil/status/2127771409703440491",
+      "playable_url": "https://potebo.com/games/butter-glide/",
       "repo_url": null,
-      "published_beijing": "2026-12-01 01:44 北京时间",
+      "published_beijing": "2026-12-01 22:26 北京时间",
       "verification_tags": [
         "author_claim",
         "untested"
       ]
     },
     {
-      "id": "builder:2127533442044961086",
-      "title": "COO：在漫画风的多伦多里开机器鸽执行任务",
-      "author": "@yegor",
-      "source_url": "https://x.com/yegor/status/2127533442044961086",
-      "playable_url": "https://coo.mx/",
+      "id": "builder:2127908866507579467",
+      "title": "Sandy：在无尽沙漠里当沙虫猎兵砸哨站",
+      "author": "@verylazypixels",
+      "source_url": "https://x.com/verylazypixels/status/2127908866507579467",
+      "playable_url": "https://sandy.verylazypixels.com/",
       "repo_url": null,
-      "published_beijing": "2026-12-01 06:41 北京时间",
+      "published_beijing": "2026-12-02 07:33 北京时间",
       "verification_tags": [
         "author_claim",
         "untested"
       ]
     },
     {
-      "id": "builder:2127734470660792478",
-      "title": "Elemental Sandbox：在浏览器里实时调试元素技能特效",
-      "author": "@chirovisuals",
-      "source_url": "https://x.com/chirovisuals/status/2127734470660792478",
-      "playable_url": "https://vfxplayground2.chirostudio.xyz",
+      "id": "builder:2127833478301667750",
+      "title": "Datamosh Simulator：在浏览器里给画面涂上故障毛刺",
+      "author": "@g1ft3d_",
+      "source_url": "https://x.com/g1ft3d_/status/2127833478301667750",
+      "playable_url": "https://g1ft3d.art/datamosh-simulator",
       "repo_url": null,
-      "published_beijing": "2026-12-01 20:00 北京时间",
+      "published_beijing": "2026-12-02 02:33 北京时间",
       "verification_tags": [
         "author_claim",
         "untested"
       ]
     },
     {
-      "id": "builder:2127722381078855974",
-      "title": "赛博狗：在小屋里领养、喂养并带出门玩",
-      "author": "@x_sanjin",
-      "source_url": "https://x.com/x_sanjin/status/2127722381078855974",
-      "playable_url": "https://www.bilibili.com/toy/OYKqGRRkpO1TqXwu/index.html",
+      "id": "builder:2127780931222282243",
+      "title": "Heroes Keep Coming：反向弹幕里当终局 Boss 挡住英雄",
+      "author": "@morimoli_777",
+      "source_url": "https://x.com/morimoli_777/status/2127780931222282243",
+      "playable_url": "https://heroes-keep-coming-37fd1c53.base44.app/",
       "repo_url": null,
-      "published_beijing": "2026-12-01 19:12 北京时间",
+      "published_beijing": "2026-12-01 23:04 北京时间",
       "verification_tags": [
         "author_claim",
         "untested"
       ]
     },
     {
-      "id": "builder:2127414329855324319",
-      "title": "绳结港：用有限缆绳绕桩把船拖进港",
-      "author": "@LaoA_AI",
-      "source_url": "https://x.com/LaoA_AI/status/2127414329855324319",
-      "playable_url": "https://www.bilibili.com/toy/RWYwDFxnrdyNy1HA/index.html",
+      "id": "builder:2127884041227837892",
+      "title": "蓝靛扎染：折叠捆扎后浸染，展开看花纹",
+      "author": "@pixelarenaapp",
+      "source_url": "https://x.com/pixelarenaapp/status/2127884041227837892",
+      "playable_url": "https://pixelarena.app/aishibori/zh/",
       "repo_url": null,
-      "published_beijing": "2026-11-30 22:47 北京时间",
+      "published_beijing": "2026-12-02 05:54 北京时间",
       "verification_tags": [
         "author_claim",
         "untested"
       ]
     },
     {
-      "id": "builder:2127591812659581250",
-      "title": "鱼了个鱼：三层叠牌、三个一样就消掉",
-      "author": "@yangqisniper",
-      "source_url": "https://x.com/yangqisniper/status/2127591812659581250",
-      "playable_url": "https://www.bilibili.com/toy/yulegeyu-toy/index.html",
+      "id": "builder:2127919005818310956",
+      "title": "Rain Call：当主审决定这场球因雨停还是继续",
+      "author": "@shinedesk1",
+      "source_url": "https://x.com/shinedesk1/status/2127919005818310956",
+      "playable_url": "https://shinedesk.itch.io/rain-call",
       "repo_url": null,
-      "published_beijing": "2026-12-01 10:33 北京时间",
+      "published_beijing": "2026-12-02 08:13 北京时间",
       "verification_tags": [
         "author_claim",
         "untested"
       ]
     },
     {
-      "id": "builder:2127409087319310787",
-      "title": "啪！拖鞋俱乐部：用拖鞋和喷雾打蟑螂解压",
-      "author": "@yyyole",
-      "source_url": "https://x.com/yyyole/status/2127409087319310787",
-      "playable_url": "https://www.bilibili.com/toy/my-slippergame/index.html",
+      "id": "builder:2127934799914656148",
+      "title": "牛马鸭：在工位上三消 KPI 和背锅侠",
+      "author": "@dpppps123",
+      "source_url": "https://x.com/dpppps123/status/2127934799914656148",
+      "playable_url": "https://www.bilibili.com/toy/IBQAsQdkReYWDD80/index.html",
       "repo_url": null,
-      "published_beijing": "2026-11-30 22:27 北京时间",
+      "published_beijing": "2026-12-02 09:16 北京时间",
       "verification_tags": [
         "author_claim",
         "untested"
       ]
     },
     {
-      "id": "builder:2127724389638742299",
-      "title": "小旅鼠的寻物信：提着灯找齐物件的十关像素解谜",
-      "author": "@ProofOfVibe_HQ",
-      "source_url": "https://x.com/ProofOfVibe_HQ/status/2127724389638742299",
-      "playable_url": "https://www.bilibili.com/toy/bD5ZD409DA5J6sYN/index.html",
+      "id": "builder:2127944460365611286",
+      "title": "蒸汽管网泄压：给过压的锅炉管网泄压发电",
+      "author": "@xxyl888",
+      "source_url": "https://x.com/xxyl888/status/2127944460365611286",
+      "playable_url": "https://www.bilibili.com/toy/1BK7HUNsVYDR7Rkg/index.html",
       "repo_url": null,
-      "published_beijing": "2026-12-01 19:20 北京时间",
-      "verification_tags": [
-        "author_claim",
-        "untested"
-      ]
-    },
-    {
-      "id": "builder:2127460647671619608",
-      "title": "HUTLEGS：开着鸡腿小屋在森林里赶女巫的租",
-      "author": "@Hutlegs",
-      "source_url": "https://x.com/Hutlegs/status/2127460647671619608",
-      "playable_url": "https://prinzofthecoast.itch.io/hutlegs",
-      "repo_url": null,
-      "published_beijing": "2026-12-01 01:51 北京时间",
-      "verification_tags": [
-        "author_claim",
-        "untested"
-      ]
-    },
-    {
-      "id": "builder:2127429118954279055",
-      "title": "Yo-Yo Yokocho：像素横版网页小游戏",
-      "author": "@smelsopol",
-      "source_url": "https://x.com/smelsopol/status/2127429118954279055",
-      "playable_url": "https://yo-yo-yokocho.vercel.app/",
-      "repo_url": null,
-      "published_beijing": "2026-11-30 23:46 北京时间",
-      "verification_tags": [
-        "author_claim",
-        "untested"
-      ]
-    },
-    {
-      "id": "builder:2127416683543564470",
-      "title": "叠宠大冒险：把捡到的宠物叠到头上一起打怪",
-      "author": "@fufu_web3",
-      "source_url": "https://x.com/fufu_web3/status/2127416683543564470",
-      "playable_url": "https://www.bilibili.com/toy/diechongdamaoxian/index.html",
-      "repo_url": null,
-      "published_beijing": "2026-11-30 22:57 北京时间",
-      "verification_tags": [
-        "author_claim",
-        "untested"
-      ]
-    },
-    {
-      "id": "builder:2127493339113300317",
-      "title": "First Five：用 AI 试玩并汇报网页游戏卡关点",
-      "author": "@daveytea",
-      "source_url": "https://x.com/daveytea/status/2127493339113300317",
-      "playable_url": null,
-      "repo_url": "https://github.com/mrdavey/first-five",
-      "published_beijing": "2026-12-01 04:01 北京时间",
-      "verification_tags": [
-        "author_claim",
-        "untested"
-      ]
-    },
-    {
-      "id": "builder:2127603440276971958",
-      "title": "Meow Stack：把小猫叠成塔并用三消加宽塔身",
-      "author": "@pan84405640",
-      "source_url": "https://x.com/pan84405640/status/2127603440276971958",
-      "playable_url": "https://pan-yee.itch.io/meow-stack",
-      "repo_url": null,
-      "published_beijing": "2026-12-01 11:19 北京时间",
-      "verification_tags": [
-        "author_claim",
-        "untested"
-      ]
-    },
-    {
-      "id": "builder:2127720626383438153",
-      "title": "The Lighthouse Never Goes Dark：黄昏建防、夜间守住灯塔",
-      "author": "@yonha74",
-      "source_url": "https://x.com/yonha74/status/2127720626383438153",
-      "playable_url": "https://yonha74-code.itch.io/lighthouse",
-      "repo_url": null,
-      "published_beijing": "2026-12-01 19:05 北京时间",
-      "verification_tags": [
-        "author_claim",
-        "untested"
-      ]
-    },
-    {
-      "id": "builder:2127761129044889736",
-      "title": "VibeChisel：把网页上的可视化修改变成给 AI 的指令",
-      "author": "@drrrinnn",
-      "source_url": "https://x.com/drrrinnn/status/2127761129044889736",
-      "playable_url": "https://vibechisel.com/",
-      "repo_url": null,
-      "published_beijing": "2026-12-01 21:45 北京时间",
-      "verification_tags": [
-        "author_claim",
-        "untested"
-      ]
-    },
-    {
-      "id": "builder:2127762121639309736",
-      "title": "Steam & Spark：铺管子烧锅炉给边境小镇供电",
-      "author": "@sybergoosejr",
-      "source_url": "https://x.com/sybergoosejr/status/2127762121639309736",
-      "playable_url": "https://syber-labs.com/experiments/steam/",
-      "repo_url": null,
-      "published_beijing": "2026-12-01 21:49 北京时间",
+      "published_beijing": "2026-12-02 09:54 北京时间",
       "verification_tags": [
         "author_claim",
         "untested"
@@ -218,9 +114,9 @@
   ],
   "deals_empty_message": "本次未找到同时满足最近12小时新鲜度与可核验要求的新优惠（不等于全网无优惠）。",
   "daily_empty_message": "当日暂无 AI 动态生成结果。",
-  "legacy_daily_url": "2026-12-01.html",
-  "daily_source_date": "2026-12-01",
+  "legacy_daily_url": "2026-12-02.html",
+  "daily_source_date": "2026-12-02",
   "daily_ingest_source": "aihot-news-api-v1-dailies",
-  "daily_official_page": "https://aihot.news/daily/2026-12-01",
-  "note": "网站预览：完整结果在期次页。日报栏目日期=2026-12-01（AIHOT 第三方汇总转载，未独立核验）；官方页=https://aihot.news/daily/2026-12-01。统一飞书摘要发送与生产切流尚未启用。"
+  "daily_official_page": "https://aihot.news/daily/2026-12-02",
+  "note": "网站预览：完整结果在期次页。日报栏目日期=2026-12-02（AIHOT 第三方汇总转载，未独立核验）；官方页=https://aihot.news/daily/2026-12-02。统一飞书摘要发送与生产切流尚未启用。"
 }

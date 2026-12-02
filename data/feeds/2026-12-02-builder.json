@@ -1,0 +1,153 @@
+{
+  "schema_version": "1.0",
+  "edition_date": "2026-12-02",
+  "channel": "builder",
+  "source": "builder-digest",
+  "generated_at": "2026-12-02T10:12:31+08:00",
+  "items": [
+    {
+      "id": "builder:2127771409703440491",
+      "title": "黄油滑锅：在时限内把融化的黄油涂满锅底",
+      "summary": "作者用 GPT 仿了一款在日本很火的黄油小游戏。要在黄油融尽前，用拖动或方向键把锅底涂满。打开网页就能玩。",
+      "source_url": "https://x.com/Moblacksoil/status/2127771409703440491",
+      "author": "@Moblacksoil",
+      "published_at": "2026-12-01T14:26:50.000Z",
+      "author_claim": "听说这个黄油小游戏在日本很火？让gpt做了个差不多的，感兴趣的推友可以来体验下看看有没有那味 游戏链接：https://potebo.com/games/butter-glide/",
+      "verified_evidence": "本轮打开了 https://potebo.com/games/butter-glide/，页面标题为「黄油滑锅 · Butter Glide」，可见锅底覆盖、融尽倒计时和拖动/方向键操作说明；未实际开局。",
+      "score": 31,
+      "playable_url": "https://potebo.com/games/butter-glide/",
+      "verified_at": "2026-12-02T10:12:31+08:00",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "notes": "本轮打开了原帖给出的演示页或仓库页面，确认地址可访问；未实际试玩或安装，不把页面可打开当作功能已证实。"
+    },
+    {
+      "id": "builder:2127908866507579467",
+      "title": "Sandy：在无尽沙漠里当沙虫猎兵砸哨站",
+      "summary": "作者把沙粒模拟做成可玩的沙虫游戏，在沙漠里猎兵、砸哨站。电脑或手机浏览器都能玩，免费、不用下载。",
+      "source_url": "https://x.com/verylazypixels/status/2127908866507579467",
+      "author": "@verylazypixels",
+      "published_at": "2026-12-01T23:33:03.000Z",
+      "author_claim": "I made a silly little game where you play as a sandworm! 2 weeks ago I saw @thomasma_labs post his amazing sand simulation. With Dune: Part Three coming up I thought there was just one thing missing :) Try it here: https://sandy.verylazypixels.com",
+      "verified_evidence": "本轮打开了 https://sandy.verylazypixels.com/，页面标题为 Sandy: your friendly neighborhood sandworm，写明可在浏览器或手机免费游玩，并可见「Press any key to begin / Tap to begin」和 Level 1 操作提示；未实际进入关卡。",
+      "score": 18,
+      "playable_url": "https://sandy.verylazypixels.com/",
+      "verified_at": "2026-12-02T10:12:31+08:00",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "notes": "本轮打开了原帖给出的演示页或仓库页面，确认地址可访问；未实际试玩或安装，不把页面可打开当作功能已证实。"
+    },
+    {
+      "id": "builder:2127833478301667750",
+      "title": "Datamosh Simulator：在浏览器里给画面涂上故障毛刺",
+      "summary": "免费的浏览器故障艺术工具。按住鼠标在画面上涂毛刺，也可用 Unmosh 擦除，还能加上扫描和混乱效果，并录下最多 20 秒导出。",
+      "source_url": "https://x.com/g1ft3d_/status/2127833478301667750",
+      "author": "@g1ft3d_",
+      "published_at": "2026-12-01T18:33:29.000Z",
+      "author_claim": "I made a free Datamosh Simulator that runs right in your browser. Hold left-click to paint glitches, toggle Unmosh to erase, built-in Scan & Chaos effects, record & download up to 20s. Try it here: https://g1ft3d.art/datamosh-simulator",
+      "verified_evidence": "本轮打开了 https://g1ft3d.art/datamosh-simulator，页面标题为 Datamosh Simulator | G1ft3D，确认为作者站点上的在线工具页；未实际涂抹、录制或导出。",
+      "score": 2,
+      "playable_url": "https://g1ft3d.art/datamosh-simulator",
+      "verified_at": "2026-12-02T10:12:31+08:00",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "notes": "本轮打开了原帖给出的演示页或仓库页面，确认地址可访问；未实际试玩或安装，不把页面可打开当作功能已证实。"
+    },
+    {
+      "id": "builder:2127780931222282243",
+      "title": "Heroes Keep Coming：反向弹幕里当终局 Boss 挡住英雄",
+      "summary": "反向弹幕游戏里你是终局 Boss，英雄会一波波涌上来。倒下后还能变成 Legend，去入侵别人的对局。可在浏览器免费玩。",
+      "source_url": "https://x.com/morimoli_777/status/2127780931222282243",
+      "author": "@morimoli_777",
+      "published_at": "2026-12-01T15:04:40.000Z",
+      "author_claim": "I built a reverse bullet hell where YOU are the final boss for the Base44 x Nitro Web Game Contest! The heroes keep coming. When you fall, you rise as a Legend and invade other players' games. Play free in your browser: https://heroes-keep-coming-37fd1c53.base44.app",
+      "verified_evidence": "本轮打开了 https://heroes-keep-coming-37fd1c53.base44.app/，页面标题为 HEROES KEEP COMING — You are the final boss，可见「SUMMONING THE BOSS…」加载文案；未实际开局或联机。",
+      "score": 1,
+      "playable_url": "https://heroes-keep-coming-37fd1c53.base44.app/",
+      "verified_at": "2026-12-02T10:12:31+08:00",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "notes": "本轮打开了原帖给出的演示页或仓库页面，确认地址可访问；未实际试玩或安装，不把页面可打开当作功能已证实。"
+    },
+    {
+      "id": "builder:2127884041227837892",
+      "title": "蓝靛扎染：折叠捆扎后浸染，展开看花纹",
+      "summary": "在浏览器里把棉布折叠、捆扎，再浸进蓝靛缸里染色，展开后看花纹。免费、不用注册，手机也能玩，没有计时和分数。",
+      "source_url": "https://x.com/pixelarenaapp/status/2127884041227837892",
+      "author": "@pixelarenaapp",
+      "published_at": "2026-12-01T21:54:24.000Z",
+      "author_claim": "我做了一个浏览器里的蓝靛扎染小游戏：折叠、捆扎、染色、展开。免费、无需注册，手机也能玩：https://pixelarena.app/aishibori/zh/",
+      "verified_evidence": "本轮打开了 https://pixelarena.app/aishibori/zh/，页面标题为「扎染游戏在线玩 · 蓝靛扎染 | 扎染：Shibori」，可见折叠、捆扎、染色、展开的玩法说明，并写明免费、可在手机或电脑游玩；未实际完成一次扎染。",
+      "score": 0,
+      "playable_url": "https://pixelarena.app/aishibori/zh/",
+      "verified_at": "2026-12-02T10:12:31+08:00",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "notes": "本轮打开了原帖给出的演示页或仓库页面，确认地址可访问；未实际试玩或安装，不把页面可打开当作功能已证实。"
+    },
+    {
+      "id": "builder:2127919005818310956",
+      "title": "Rain Call：当主审决定这场球因雨停还是继续",
+      "summary": "免费网页游戏里你是主审，要看场地积水和下一个阵雨，决定比赛继续还是中止。可在 itch.io 用 Run game 打开，作者提供前五局试玩。",
+      "source_url": "https://x.com/shinedesk1/status/2127919005818310956",
+      "author": "@shinedesk1",
+      "published_at": "2026-12-02T00:13:20.000Z",
+      "author_claim": "The rain stops. The grounds crew rolls a ball through left field. It dies in a puddle. You're the ump. Play ball or call it off? I made Rain Call, a free browser game. Try the first five games and tell me which call had you second-guessing yourself.",
+      "verified_evidence": "本轮打开了 https://shinedesk.itch.io/rain-call，页面标题为 Rain Call by shinedesk，可见 Run game 及场地积水、由你当主审的说明；itch 页显示 Published 为 01 December 2026 @ 23:32 UTC。未实际开局。",
+      "score": 0,
+      "playable_url": "https://shinedesk.itch.io/rain-call",
+      "verified_at": "2026-12-02T10:12:31+08:00",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "notes": "本轮打开了原帖给出的演示页或仓库页面，确认地址可访问；未实际试玩或安装，不把页面可打开当作功能已证实。"
+    },
+    {
+      "id": "builder:2127934799914656148",
+      "title": "牛马鸭：在工位上三消 KPI 和背锅侠",
+      "summary": "工位上堆着 KPI、周报和背锅侠，三个一样就消掉，托盘只有七格，越往后越加班。顶不住可以长按蓄力清场。已放到 B 站 Toy。",
+      "source_url": "https://x.com/dpppps123/status/2127934799914656148",
+      "author": "@dpppps123",
+      "published_at": "2026-12-02T01:16:06.000Z",
+      "author_claim": "打工人不做牛马。用 AI 做了个三消小游戏《早报鸭·牛马解放》：工位上堆满 KPI、周报、背锅侠，三个一样就消掉，托盘只有 7 格，越往后越加班。实在顶不住了？长按蓄力，一拳清场。来 Toy 玩一局，看你能解放几关。",
+      "verified_evidence": "本轮打开了 B 站 Toy 可玩页 https://www.bilibili.com/toy/IBQAsQdkReYWDD80/index.html，标题为「牛马鸭」，为 pc-detail 作品壳，未见登录门；未实际开局。",
+      "score": 0,
+      "playable_url": "https://www.bilibili.com/toy/IBQAsQdkReYWDD80/index.html",
+      "verified_at": "2026-12-02T10:12:31+08:00",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "notes": "本轮打开了原帖给出的演示页或仓库页面，确认地址可访问；未实际试玩或安装，不把页面可打开当作功能已证实。"
+    },
+    {
+      "id": "builder:2127944460365611286",
+      "title": "蒸汽管网泄压：给过压的锅炉管网泄压发电",
+      "summary": "把高压锅限压阀的原理做成管网关卡：点三通阀把蒸汽送进涡轮，顶不住就长按泄压，还要护住最不耐压的锈管。已放到 B 站 Toy。",
+      "source_url": "https://x.com/xxyl888/status/2127944460365611286",
+      "author": "@xxyl888",
+      "published_at": "2026-12-02T01:54:29.000Z",
+      "author_claim": "我开发的新小游戏蒸汽管网泄压上B站 Toy了。灵感来自高压锅：限压阀之所以呼呼冒气，是因为压力一过线就得放掉一点。游戏把它放大成一整张管网：锅炉压力一路往上冲，点三通阀把蒸汽送进涡轮发电，顶不住就长按泄压阀，还得护住那根耐压最低的锈蚀红管。第三关阀门会卡死，第四关两台锅炉轮流冲顶。",
+      "verified_evidence": "本轮打开了 B 站 Toy 可玩页 https://www.bilibili.com/toy/1BK7HUNsVYDR7Rkg/index.html，标题为「蒸汽管网泄压」，为 pc-detail 作品壳，未见登录门；未实际开局。",
+      "score": 0,
+      "playable_url": "https://www.bilibili.com/toy/1BK7HUNsVYDR7Rkg/index.html",
+      "verified_at": "2026-12-02T10:12:31+08:00",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "notes": "本轮打开了原帖给出的演示页或仓库页面，确认地址可访问；未实际试玩或安装，不把页面可打开当作功能已证实。"
+    }
+  ]
+}

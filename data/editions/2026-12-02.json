@@ -1,0 +1,489 @@
+{
+  "edition_date": "2026-12-02",
+  "updated_at": "2026-12-02T02:12:54Z",
+  "channels": {
+    "daily": {
+      "items": [
+        {
+          "id": "daily:ad7vg3afd3adoivb1d5xzzqcz",
+          "title": "DeepSeek 开源 DeepInfer 在华为昇腾上的生产级推理代码",
+          "summary": "【上游报道 · AIHOT 转载 · 未独立核验】深度求索开源 DeepInfer 在华为昇腾平台上的生产级推理代码，系统性优化核心算子、通信与内存管理、推理流程与任务调度，并已承接 DeepSeek V4.1 Flash 的大规模用户流量。",
+          "author": "公众号：DeepSeek（深度求索）",
+          "published_at": null,
+          "verified_at": "2026-12-02T10:12:54+08:00",
+          "verification_tags": [
+            "aihot_repost",
+            "unverified_upstream",
+            "untested",
+            "hearsay"
+          ],
+          "notes": "AIHOT 转载 / 未独立核验；上游来源名：公众号：DeepSeek（深度求索）；上游栏目：产品发布/更新；分类候选：模型发布/更新；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+          "score": 0,
+          "author_claim": "DeepSeek 开源 DeepInfer 在华为昇腾上的生产级推理代码\n\n上游摘要：深度求索开源 DeepInfer 在华为昇腾平台上的生产级推理代码，系统性优化核心算子、通信与内存管理、推理流程与任务调度，并已承接 DeepSeek V4.1 Flash 的大规模用户流量。",
+          "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+          "source_url": "https://aihot.news/items/ad7vg3afd3adoivb1d5xzzqcz",
+          "playable_url": "https://mp.weixin.qq.com/s/8Y1J1SYx3F6qTCtIlD3pWg"
+        },
+        {
+          "id": "daily:cgrb73k4azcri6c69f3iu066h",
+          "title": "SGLang 与 Miles 为 Amazon FMR 开源权重模型 Ergo 提供 Day-0 支持",
+          "summary": "【上游报道 · AIHOT 转载 · 未独立核验】Amazon Frontier Model Research 在 AWS re:Invent 发布首个开源权重 MoE 模型 Ergo（1.1T 总参数 / 55B 激活，面向 agentic coding 与专业工作，1M 上下文），SGLang 与 Miles 当天即支持推理和 RL 后训练。",
+          "author": "LMSYS Blog",
+          "published_at": null,
+          "verified_at": "2026-12-02T10:12:54+08:00",
+          "verification_tags": [
+            "aihot_repost",
+            "unverified_upstream",
+            "untested",
+            "hearsay"
+          ],
+          "notes": "AIHOT 转载 / 未独立核验；上游来源名：LMSYS Blog；上游栏目：产品发布/更新；分类候选：模型发布/更新；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+          "score": 0,
+          "author_claim": "SGLang 与 Miles 为 Amazon FMR 开源权重模型 Ergo 提供 Day-0 支持\n\n上游摘要：Amazon Frontier Model Research 在 AWS re:Invent 发布首个开源权重 MoE 模型 Ergo（1.1T 总参数 / 55B 激活，面向 agentic coding 与专业工作，1M 上下文），SGLang 与 Miles 当天即支持推理和 RL 后训练。",
+          "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+          "source_url": "https://aihot.news/items/cgrb73k4azcri6c69f3iu066h",
+          "playable_url": "https://www.lmsys.org/blog/2026-12-01-amazon-ergo"
+        },
+        {
+          "id": "daily:dty6g0cbqyqw94lwnyc6r6qg2",
+          "title": "Google DeepMind 开源 CellGemma 细胞响应预测模型",
+          "summary": "【上游报道 · AIHOT 转载 · 未独立核验】Google DeepMind 发布开源基础模型 CellGemma，用于预测人类细胞对候选治疗的响应，采用 Apache 2.0 许可。模型基于 Gemma 4 E4B 架构，训练超过 5.64 亿个细胞状态，可在单张工作站 GPU 上本地运行，覆盖小分子药物、细胞因子、CRISPR 基因扰动和真实治疗四类干预。",
+          "author": "Google DeepMind：Blog（RSS）",
+          "published_at": null,
+          "verified_at": "2026-12-02T10:12:54+08:00",
+          "verification_tags": [
+            "aihot_repost",
+            "unverified_upstream",
+            "untested",
+            "hearsay"
+          ],
+          "notes": "AIHOT 转载 / 未独立核验；上游来源名：Google DeepMind：Blog（RSS）；上游栏目：模型发布/更新；分类候选：模型发布/更新；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+          "score": 0,
+          "author_claim": "Google DeepMind 开源 CellGemma 细胞响应预测模型\n\n上游摘要：Google DeepMind 发布开源基础模型 CellGemma，用于预测人类细胞对候选治疗的响应，采用 Apache 2.0 许可。模型基于 Gemma 4 E4B 架构，训练超过 5.64 亿个细胞状态，可在单张工作站 GPU 上本地运行，覆盖小分子药物、细胞因子、CRISPR 基因扰动和真实治疗四类干预。",
+          "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+          "source_url": "https://aihot.news/items/dty6g0cbqyqw94lwnyc6r6qg2",
+          "playable_url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/"
+        },
+        {
+          "id": "daily:ealhuizdzcr8zma4n3sb315qg",
+          "title": "AISI：GPT-6 Astra 与 GPT-6.2 Astra 攻破迄今最难网络靶场 Zero Energy",
+          "summary": "【上游报道 · AIHOT 转载 · 未独立核验】英国 AI Security Institute 发布博客称，GPT-6 Astra 和 GPT-6.2 Astra 在所有完成的运行中攻破其迄今最难的仿真网络靶场 Zero Energy，该靶场无预设攻击路径并与 NCSC 协商设计，GPT-5.6 Sol 则全部尝试失败。",
+          "author": "英国 AI Security Institute：Blog（网页）",
+          "published_at": null,
+          "verified_at": "2026-12-02T10:12:54+08:00",
+          "verification_tags": [
+            "aihot_repost",
+            "unverified_upstream",
+            "untested",
+            "hearsay"
+          ],
+          "notes": "AIHOT 转载 / 未独立核验；上游来源名：英国 AI Security Institute：Blog（网页）；上游栏目：论文研究；分类候选：模型发布/更新；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+          "score": 0,
+          "author_claim": "AISI：GPT-6 Astra 与 GPT-6.2 Astra 攻破迄今最难网络靶场 Zero Energy\n\n上游摘要：英国 AI Security Institute 发布博客称，GPT-6 Astra 和 GPT-6.2 Astra 在所有完成的运行中攻破其迄今最难的仿真网络靶场 Zero Energy，该靶场无预设攻击路径并与 NCSC 协商设计，GPT-5.6 Sol 则全部尝试失败。",
+          "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+          "source_url": "https://aihot.news/items/ealhuizdzcr8zma4n3sb315qg",
+          "playable_url": "https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date"
+        },
+        {
+          "id": "daily:ffrrvz6zmq5axo865jlny7d6w",
+          "title": "NVIDIA 联合 SpaceX 发布 Vera Rubin NVL72 太空计算平台",
+          "summary": "【上游报道 · AIHOT 转载 · 未独立核验】NVIDIA 在 GTC Washington, D.C. 宣布推出 NVIDIA Space Computing 平台，与 SpaceX 合作设计 Kyber Galaxy 轨道数据中心基础设施，把 Vera Rubin NVL72 计算能力带入轨道。",
+          "author": "NVIDIA：Newsroom（RSS）",
+          "published_at": null,
+          "verified_at": "2026-12-02T10:12:54+08:00",
+          "verification_tags": [
+            "aihot_repost",
+            "unverified_upstream",
+            "untested",
+            "hearsay"
+          ],
+          "notes": "AIHOT 转载 / 未独立核验；上游来源名：NVIDIA：Newsroom（RSS）；上游栏目：产品发布/更新；分类候选：产品发布/更新；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+          "score": 0,
+          "author_claim": "NVIDIA 联合 SpaceX 发布 Vera Rubin NVL72 太空计算平台\n\n上游摘要：NVIDIA 在 GTC Washington, D.C. 宣布推出 NVIDIA Space Computing 平台，与 SpaceX 合作设计 Kyber Galaxy 轨道数据中心基础设施，把 Vera Rubin NVL72 计算能力带入轨道。",
+          "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+          "source_url": "https://aihot.news/items/ffrrvz6zmq5axo865jlny7d6w",
+          "playable_url": "https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex"
+        },
+        {
+          "id": "daily:iecwhia75qmpmniw0x32d4rst",
+          "title": "Ai2 发布开源深度研究智能体 DR Tulu 2 及模拟训练框架 DR-Anything",
+          "summary": "【上游报道 · AIHOT 转载 · 未独立核验】Ai2 发布 DR Tulu 2 开源深度研究智能体及自动构建模拟搜索环境的 DR-Anything 框架。",
+          "author": "Ai2 / Allen Institute for AI（RSS）",
+          "published_at": null,
+          "verified_at": "2026-12-02T10:12:54+08:00",
+          "verification_tags": [
+            "aihot_repost",
+            "unverified_upstream",
+            "untested",
+            "hearsay"
+          ],
+          "notes": "AIHOT 转载 / 未独立核验；上游来源名：Ai2 / Allen Institute for AI（RSS）；上游栏目：模型发布/更新；分类候选：模型发布/更新；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+          "score": 0,
+          "author_claim": "Ai2 发布开源深度研究智能体 DR Tulu 2 及模拟训练框架 DR-Anything\n\n上游摘要：Ai2 发布 DR Tulu 2 开源深度研究智能体及自动构建模拟搜索环境的 DR-Anything 框架。",
+          "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+          "source_url": "https://aihot.news/items/iecwhia75qmpmniw0x32d4rst",
+          "playable_url": "https://allenai.org/blog/dr-tulu2"
+        },
+        {
+          "id": "daily:m5k2bdm2cm6fp01pjso1w4hxi",
+          "title": "NVIDIA 与 Cerebras 达成多年期合作，用分离式推理加速 Agent",
+          "summary": "【上游报道 · AIHOT 转载 · 未独立核验】NVIDIA 与 Cerebras 宣布多年期战略合作，将 NVIDIA 加速计算与 Dynamo 推理软件同 Cerebras Wafer Scale Engine 结合，通过分离式推理加速 Agent。",
+          "author": "NVIDIA：Newsroom（RSS）",
+          "published_at": null,
+          "verified_at": "2026-12-02T10:12:54+08:00",
+          "verification_tags": [
+            "aihot_repost",
+            "unverified_upstream",
+            "untested",
+            "hearsay"
+          ],
+          "notes": "AIHOT 转载 / 未独立核验；上游来源名：NVIDIA：Newsroom（RSS）；上游栏目：行业动态；分类候选：行业动态；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+          "score": 0,
+          "author_claim": "NVIDIA 与 Cerebras 达成多年期合作，用分离式推理加速 Agent\n\n上游摘要：NVIDIA 与 Cerebras 宣布多年期战略合作，将 NVIDIA 加速计算与 Dynamo 推理软件同 Cerebras Wafer Scale Engine 结合，通过分离式推理加速 Agent。",
+          "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+          "source_url": "https://aihot.news/items/m5k2bdm2cm6fp01pjso1w4hxi",
+          "playable_url": "https://nvidianews.nvidia.com/news/cerebras-and-nvidia-collaborate-to-accelerate-agentic-inference"
+        },
+        {
+          "id": "daily:ozkgyrhgjproaq8kp1mpin5gf",
+          "title": "Cloudflare 解释 Anthropic 格密码研究为何不影响现有后量子加密安全",
+          "summary": "【上游报道 · AIHOT 转载 · 未独立核验】Cloudflare 发文解释 Anthropic 关于格密码的四篇论文与 Lean 形式化结果为何不构成现实威胁，指出相关研究纯属理论，不影响已部署的 ML-KEM 和 ML-DSA 等后量子密码系统安全。",
+          "author": "Cloudflare AI 博客",
+          "published_at": null,
+          "verified_at": "2026-12-02T10:12:54+08:00",
+          "verification_tags": [
+            "aihot_repost",
+            "unverified_upstream",
+            "untested",
+            "hearsay"
+          ],
+          "notes": "AIHOT 转载 / 未独立核验；上游来源名：Cloudflare AI 博客；上游栏目：论文研究；分类候选：论文研究；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+          "score": 0,
+          "author_claim": "Cloudflare 解释 Anthropic 格密码研究为何不影响现有后量子加密安全\n\n上游摘要：Cloudflare 发文解释 Anthropic 关于格密码的四篇论文与 Lean 形式化结果为何不构成现实威胁，指出相关研究纯属理论，不影响已部署的 ML-KEM 和 ML-DSA 等后量子密码系统安全。",
+          "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+          "source_url": "https://aihot.news/items/ozkgyrhgjproaq8kp1mpin5gf",
+          "playable_url": "https://blog.cloudflare.com/pq-is-still-safe/"
+        },
+        {
+          "id": "daily:sjeh2vj0mhhup2ktj4echfxxp",
+          "title": "OpenAI 2000 亿美元融资推进受阻，上季度亏损约 135 亿美元令投资者迟疑",
+          "summary": "【上游报道 · AIHOT 转载 · 未独立核验】据 Financial Times 报道，OpenAI 计划中的 2000 亿美元融资推进困难，目标已从最初的 3000 亿美元下调，估值从至少 1.4 万亿美元降至 1.25 万亿美元，并延长了投资者的决定期限。",
+          "author": "The Decoder：AI News（RSS）",
+          "published_at": null,
+          "verified_at": "2026-12-02T10:12:54+08:00",
+          "verification_tags": [
+            "aihot_repost",
+            "unverified_upstream",
+            "untested",
+            "hearsay"
+          ],
+          "notes": "AIHOT 转载 / 未独立核验；上游来源名：The Decoder：AI News（RSS）；上游栏目：行业动态；分类候选：行业动态；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+          "score": 0,
+          "author_claim": "OpenAI 2000 亿美元融资推进受阻，上季度亏损约 135 亿美元令投资者迟疑\n\n上游摘要：据 Financial Times 报道，OpenAI 计划中的 2000 亿美元融资推进困难，目标已从最初的 3000 亿美元下调，估值从至少 1.4 万亿美元降至 1.25 万亿美元，并延长了投资者的决定期限。",
+          "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+          "source_url": "https://aihot.news/items/sjeh2vj0mhhup2ktj4echfxxp",
+          "playable_url": "https://the-decoder.com/openai-struggles-to-close-20-billion-funding-round-as-investors-balk-at-its-valuation-and-13-5-billion-loss/"
+        },
+        {
+          "id": "daily:v3h3v8b98rs158cldei2dgxf4",
+          "title": "阶跃星辰发布 Step 5 旗舰模型，600B 参数 Sparse MoE 架构",
+          "summary": "【上游报道 · AIHOT 转载 · 未独立核验】阶跃星辰（StepFun）正式发布旗舰模型 Step 5，主打智能体与日常生产力场景，早期版本曾以 HungerG 名称内测。",
+          "author": "X：阶跃星辰 StepFun (@StepFun_ai)",
+          "published_at": null,
+          "verified_at": "2026-12-02T10:12:54+08:00",
+          "verification_tags": [
+            "aihot_repost",
+            "unverified_upstream",
+            "untested",
+            "hearsay"
+          ],
+          "notes": "AIHOT 转载 / 未独立核验；上游来源名：X：阶跃星辰 StepFun (@StepFun_ai)；上游栏目：模型发布/更新；分类候选：模型发布/更新；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+          "score": 0,
+          "author_claim": "阶跃星辰发布 Step 5 旗舰模型，600B 参数 Sparse MoE 架构\n\n上游摘要：阶跃星辰（StepFun）正式发布旗舰模型 Step 5，主打智能体与日常生产力场景，早期版本曾以 HungerG 名称内测。",
+          "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+          "source_url": "https://aihot.news/items/v3h3v8b98rs158cldei2dgxf4",
+          "playable_url": "https://x.com/StepFun_ai/status/2127593712020799889"
+        },
+        {
+          "id": "daily:x2ksebjgu4ea86lagfzjt2rjq",
+          "title": "The Information：OpenAI 预计今年现金消耗达 450 亿美元，比 2 月预测高出 80%",
+          "summary": "【上游报道 · AIHOT 转载 · 未独立核验】据 The Information 报道，OpenAI 现预计今年现金消耗 450 亿美元，比 2 月预测的 250 亿美元高出 80%。主要驱动是到 2030 年约 7500 亿美元的计算支出计划，以及 Jalapeno 定制芯片和一款消费设备；营收也在增长，2026 年预测 350 亿美元，2027 年约 1050 亿美元。",
+          "author": "X：Rohan Paul (@rohanpaul_ai)",
+          "published_at": null,
+          "verified_at": "2026-12-02T10:12:54+08:00",
+          "verification_tags": [
+            "aihot_repost",
+            "unverified_upstream",
+            "untested",
+            "hearsay"
+          ],
+          "notes": "AIHOT 转载 / 未独立核验；上游来源名：X：Rohan Paul (@rohanpaul_ai)；上游栏目：行业动态；分类候选：行业动态；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+          "score": 0,
+          "author_claim": "The Information：OpenAI 预计今年现金消耗达 450 亿美元，比 2 月预测高出 80%\n\n上游摘要：据 The Information 报道，OpenAI 现预计今年现金消耗 450 亿美元，比 2 月预测的 250 亿美元高出 80%。主要驱动是到 2030 年约 7500 亿美元的计算支出计划，以及 Jalapeno 定制芯片和一款消费设备；营收也在增长，2026 年预测 350 亿美元，2027 年约 1050 亿美元。",
+          "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+          "source_url": "https://aihot.news/items/x2ksebjgu4ea86lagfzjt2rjq",
+          "playable_url": "https://x.com/rohanpaul_ai/status/2127863965296595330"
+        },
+        {
+          "id": "daily:z4eqhh1qy74gpxp4ipt3pk2yo",
+          "title": "Google Gemini 4 求解 3D Hadwiger 覆盖猜想，证明 8 个小副本足够覆盖任意 3D 凸体",
+          "summary": "【上游报道 · AIHOT 转载 · 未独立核验】Google Research 宣布 3D Hadwiger 覆盖猜想被解决：8 个更小副本总能覆盖任意 3D 凸体，此前的最优上界为 14，该问题自 1957 年开放至今。",
+          "author": "X：Rohan Paul (@rohanpaul_ai)",
+          "published_at": null,
+          "verified_at": "2026-12-02T10:12:54+08:00",
+          "verification_tags": [
+            "aihot_repost",
+            "unverified_upstream",
+            "untested",
+            "hearsay"
+          ],
+          "notes": "AIHOT 转载 / 未独立核验；上游来源名：X：Rohan Paul (@rohanpaul_ai)；上游栏目：论文研究；分类候选：模型发布/更新；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+          "score": 0,
+          "author_claim": "Google Gemini 4 求解 3D Hadwiger 覆盖猜想，证明 8 个小副本足够覆盖任意 3D 凸体\n\n上游摘要：Google Research 宣布 3D Hadwiger 覆盖猜想被解决：8 个更小副本总能覆盖任意 3D 凸体，此前的最优上界为 14，该问题自 1957 年开放至今。",
+          "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+          "source_url": "https://aihot.news/items/z4eqhh1qy74gpxp4ipt3pk2yo",
+          "playable_url": "https://x.com/rohanpaul_ai/status/2127574901578207365"
+        }
+      ],
+      "sources": [
+        {
+          "source": "aihot-news-api-v1-dailies",
+          "generated_at": "2026-12-02T10:12:54+08:00",
+          "item_count": 12
+        }
+      ],
+      "meta": {
+        "honesty": "aihot_repost_unverified",
+        "section_disclaimer": "本栏目条目来自 AIHOT 第三方公开汇总（API 刊期 date=业务日）。API 刊期不等于原文发布时间；未提供 published_at 时不编造时间。标题与摘要均为上游报道转载，本站未独立核验其中的科学/安全等事实断言。",
+        "source_meta": {
+          "aihot_daily_date": "2026-12-02",
+          "aihot_generated_at": "2026-12-02T00:00:20.105Z",
+          "window_start": "2026-12-01T00:00:00.000Z",
+          "window_end": "2026-12-02T00:00:00.000Z",
+          "lead_title": "SGLang 与 Miles 为 Amazon FMR 开源权重模型 Ergo 提供 Day-0 支持",
+          "official_page": "https://aihot.news/daily/2026-12-02",
+          "ingest_mode": "public_http_api",
+          "attribution": "AIHOT",
+          "honesty": "third_party_aggregate_unverified",
+          "fetch_evidence": {
+            "ok": true,
+            "base_url": "https://aihot.news",
+            "request_url": "https://aihot.news/api/v1/dailies/2026-12-02",
+            "http_status": 200,
+            "etag": null,
+            "bytes": 16300,
+            "daily_date": "2026-12-02",
+            "item_count": 12,
+            "highlight_count": 3,
+            "section_labels": [
+              "模型发布/更新",
+              "产品发布/更新",
+              "行业动态",
+              "论文研究"
+            ],
+            "source_urls": [
+              "https://aihot.news/items/dty6g0cbqyqw94lwnyc6r6qg2",
+              "https://aihot.news/items/v3h3v8b98rs158cldei2dgxf4",
+              "https://aihot.news/items/iecwhia75qmpmniw0x32d4rst",
+              "https://aihot.news/items/cgrb73k4azcri6c69f3iu066h",
+              "https://aihot.news/items/ad7vg3afd3adoivb1d5xzzqcz",
+              "https://aihot.news/items/ffrrvz6zmq5axo865jlny7d6w",
+              "https://aihot.news/items/sjeh2vj0mhhup2ktj4echfxxp",
+              "https://aihot.news/items/x2ksebjgu4ea86lagfzjt2rjq",
+              "https://aihot.news/items/m5k2bdm2cm6fp01pjso1w4hxi",
+              "https://aihot.news/items/ealhuizdzcr8zma4n3sb315qg",
+              "https://aihot.news/items/z4eqhh1qy74gpxp4ipt3pk2yo",
+              "https://aihot.news/items/ozkgyrhgjproaq8kp1mpin5gf"
+            ],
+            "generated_at": "2026-12-02T00:00:20.105Z",
+            "window_start": "2026-12-01T00:00:00.000Z",
+            "window_end": "2026-12-02T00:00:00.000Z",
+            "error": null,
+            "fetched_at_beijing": "2026-12-02 10:12:51 北京时间",
+            "note": "Public REST /api/v1/dailies — anonymous read-only. Not CDP/browser. Not a publish/push/notify action."
+          }
+        },
+        "ingest_source": "aihot-news-api-v1-dailies"
+      }
+    },
+    "builder": {
+      "items": [
+        {
+          "id": "builder:2127771409703440491",
+          "title": "黄油滑锅：在时限内把融化的黄油涂满锅底",
+          "summary": "作者用 GPT 仿了一款在日本很火的黄油小游戏。要在黄油融尽前，用拖动或方向键把锅底涂满。打开网页就能玩。",
+          "source_url": "https://x.com/Moblacksoil/status/2127771409703440491",
+          "author": "@Moblacksoil",
+          "published_at": "2026-12-01T14:26:50.000Z",
+          "author_claim": "听说这个黄油小游戏在日本很火？让gpt做了个差不多的，感兴趣的推友可以来体验下看看有没有那味 游戏链接：https://potebo.com/games/butter-glide/",
+          "verified_evidence": "本轮打开了 https://potebo.com/games/butter-glide/，页面标题为「黄油滑锅 · Butter Glide」，可见锅底覆盖、融尽倒计时和拖动/方向键操作说明；未实际开局。",
+          "score": 31,
+          "playable_url": "https://potebo.com/games/butter-glide/",
+          "verified_at": "2026-12-02T10:12:31+08:00",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "notes": "本轮打开了原帖给出的演示页或仓库页面，确认地址可访问；未实际试玩或安装，不把页面可打开当作功能已证实。"
+        },
+        {
+          "id": "builder:2127908866507579467",
+          "title": "Sandy：在无尽沙漠里当沙虫猎兵砸哨站",
+          "summary": "作者把沙粒模拟做成可玩的沙虫游戏，在沙漠里猎兵、砸哨站。电脑或手机浏览器都能玩，免费、不用下载。",
+          "source_url": "https://x.com/verylazypixels/status/2127908866507579467",
+          "author": "@verylazypixels",
+          "published_at": "2026-12-01T23:33:03.000Z",
+          "author_claim": "I made a silly little game where you play as a sandworm! 2 weeks ago I saw @thomasma_labs post his amazing sand simulation. With Dune: Part Three coming up I thought there was just one thing missing :) Try it here: https://sandy.verylazypixels.com",
+          "verified_evidence": "本轮打开了 https://sandy.verylazypixels.com/，页面标题为 Sandy: your friendly neighborhood sandworm，写明可在浏览器或手机免费游玩，并可见「Press any key to begin / Tap to begin」和 Level 1 操作提示；未实际进入关卡。",
+          "score": 18,
+          "playable_url": "https://sandy.verylazypixels.com/",
+          "verified_at": "2026-12-02T10:12:31+08:00",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "notes": "本轮打开了原帖给出的演示页或仓库页面，确认地址可访问；未实际试玩或安装，不把页面可打开当作功能已证实。"
+        },
+        {
+          "id": "builder:2127833478301667750",
+          "title": "Datamosh Simulator：在浏览器里给画面涂上故障毛刺",
+          "summary": "免费的浏览器故障艺术工具。按住鼠标在画面上涂毛刺，也可用 Unmosh 擦除，还能加上扫描和混乱效果，并录下最多 20 秒导出。",
+          "source_url": "https://x.com/g1ft3d_/status/2127833478301667750",
+          "author": "@g1ft3d_",
+          "published_at": "2026-12-01T18:33:29.000Z",
+          "author_claim": "I made a free Datamosh Simulator that runs right in your browser. Hold left-click to paint glitches, toggle Unmosh to erase, built-in Scan & Chaos effects, record & download up to 20s. Try it here: https://g1ft3d.art/datamosh-simulator",
+          "verified_evidence": "本轮打开了 https://g1ft3d.art/datamosh-simulator，页面标题为 Datamosh Simulator | G1ft3D，确认为作者站点上的在线工具页；未实际涂抹、录制或导出。",
+          "score": 2,
+          "playable_url": "https://g1ft3d.art/datamosh-simulator",
+          "verified_at": "2026-12-02T10:12:31+08:00",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "notes": "本轮打开了原帖给出的演示页或仓库页面，确认地址可访问；未实际试玩或安装，不把页面可打开当作功能已证实。"
+        },
+        {
+          "id": "builder:2127780931222282243",
+          "title": "Heroes Keep Coming：反向弹幕里当终局 Boss 挡住英雄",
+          "summary": "反向弹幕游戏里你是终局 Boss，英雄会一波波涌上来。倒下后还能变成 Legend，去入侵别人的对局。可在浏览器免费玩。",
+          "source_url": "https://x.com/morimoli_777/status/2127780931222282243",
+          "author": "@morimoli_777",
+          "published_at": "2026-12-01T15:04:40.000Z",
+          "author_claim": "I built a reverse bullet hell where YOU are the final boss for the Base44 x Nitro Web Game Contest! The heroes keep coming. When you fall, you rise as a Legend and invade other players' games. Play free in your browser: https://heroes-keep-coming-37fd1c53.base44.app",
+          "verified_evidence": "本轮打开了 https://heroes-keep-coming-37fd1c53.base44.app/，页面标题为 HEROES KEEP COMING — You are the final boss，可见「SUMMONING THE BOSS…」加载文案；未实际开局或联机。",
+          "score": 1,
+          "playable_url": "https://heroes-keep-coming-37fd1c53.base44.app/",
+          "verified_at": "2026-12-02T10:12:31+08:00",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "notes": "本轮打开了原帖给出的演示页或仓库页面，确认地址可访问；未实际试玩或安装，不把页面可打开当作功能已证实。"
+        },
+        {
+          "id": "builder:2127884041227837892",
+          "title": "蓝靛扎染：折叠捆扎后浸染，展开看花纹",
+          "summary": "在浏览器里把棉布折叠、捆扎，再浸进蓝靛缸里染色，展开后看花纹。免费、不用注册，手机也能玩，没有计时和分数。",
+          "source_url": "https://x.com/pixelarenaapp/status/2127884041227837892",
+          "author": "@pixelarenaapp",
+          "published_at": "2026-12-01T21:54:24.000Z",
+          "author_claim": "我做了一个浏览器里的蓝靛扎染小游戏：折叠、捆扎、染色、展开。免费、无需注册，手机也能玩：https://pixelarena.app/aishibori/zh/",
+          "verified_evidence": "本轮打开了 https://pixelarena.app/aishibori/zh/，页面标题为「扎染游戏在线玩 · 蓝靛扎染 | 扎染：Shibori」，可见折叠、捆扎、染色、展开的玩法说明，并写明免费、可在手机或电脑游玩；未实际完成一次扎染。",
+          "score": 0,
+          "playable_url": "https://pixelarena.app/aishibori/zh/",
+          "verified_at": "2026-12-02T10:12:31+08:00",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "notes": "本轮打开了原帖给出的演示页或仓库页面，确认地址可访问；未实际试玩或安装，不把页面可打开当作功能已证实。"
+        },
+        {
+          "id": "builder:2127919005818310956",
+          "title": "Rain Call：当主审决定这场球因雨停还是继续",
+          "summary": "免费网页游戏里你是主审，要看场地积水和下一个阵雨，决定比赛继续还是中止。可在 itch.io 用 Run game 打开，作者提供前五局试玩。",
+          "source_url": "https://x.com/shinedesk1/status/2127919005818310956",
+          "author": "@shinedesk1",
+          "published_at": "2026-12-02T00:13:20.000Z",
+          "author_claim": "The rain stops. The grounds crew rolls a ball through left field. It dies in a puddle. You're the ump. Play ball or call it off? I made Rain Call, a free browser game. Try the first five games and tell me which call had you second-guessing yourself.",
+          "verified_evidence": "本轮打开了 https://shinedesk.itch.io/rain-call，页面标题为 Rain Call by shinedesk，可见 Run game 及场地积水、由你当主审的说明；itch 页显示 Published 为 01 December 2026 @ 23:32 UTC。未实际开局。",
+          "score": 0,
+          "playable_url": "https://shinedesk.itch.io/rain-call",
+          "verified_at": "2026-12-02T10:12:31+08:00",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "notes": "本轮打开了原帖给出的演示页或仓库页面，确认地址可访问；未实际试玩或安装，不把页面可打开当作功能已证实。"
+        },
+        {
+          "id": "builder:2127934799914656148",
+          "title": "牛马鸭：在工位上三消 KPI 和背锅侠",
+          "summary": "工位上堆着 KPI、周报和背锅侠，三个一样就消掉，托盘只有七格，越往后越加班。顶不住可以长按蓄力清场。已放到 B 站 Toy。",
+          "source_url": "https://x.com/dpppps123/status/2127934799914656148",
+          "author": "@dpppps123",
+          "published_at": "2026-12-02T01:16:06.000Z",
+          "author_claim": "打工人不做牛马。用 AI 做了个三消小游戏《早报鸭·牛马解放》：工位上堆满 KPI、周报、背锅侠，三个一样就消掉，托盘只有 7 格，越往后越加班。实在顶不住了？长按蓄力，一拳清场。来 Toy 玩一局，看你能解放几关。",
+          "verified_evidence": "本轮打开了 B 站 Toy 可玩页 https://www.bilibili.com/toy/IBQAsQdkReYWDD80/index.html，标题为「牛马鸭」，为 pc-detail 作品壳，未见登录门；未实际开局。",
+          "score": 0,
+          "playable_url": "https://www.bilibili.com/toy/IBQAsQdkReYWDD80/index.html",
+          "verified_at": "2026-12-02T10:12:31+08:00",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "notes": "本轮打开了原帖给出的演示页或仓库页面，确认地址可访问；未实际试玩或安装，不把页面可打开当作功能已证实。"
+        },
+        {
+          "id": "builder:2127944460365611286",
+          "title": "蒸汽管网泄压：给过压的锅炉管网泄压发电",
+          "summary": "把高压锅限压阀的原理做成管网关卡：点三通阀把蒸汽送进涡轮，顶不住就长按泄压，还要护住最不耐压的锈管。已放到 B 站 Toy。",
+          "source_url": "https://x.com/xxyl888/status/2127944460365611286",
+          "author": "@xxyl888",
+          "published_at": "2026-12-02T01:54:29.000Z",
+          "author_claim": "我开发的新小游戏蒸汽管网泄压上B站 Toy了。灵感来自高压锅：限压阀之所以呼呼冒气，是因为压力一过线就得放掉一点。游戏把它放大成一整张管网：锅炉压力一路往上冲，点三通阀把蒸汽送进涡轮发电，顶不住就长按泄压阀，还得护住那根耐压最低的锈蚀红管。第三关阀门会卡死，第四关两台锅炉轮流冲顶。",
+          "verified_evidence": "本轮打开了 B 站 Toy 可玩页 https://www.bilibili.com/toy/1BK7HUNsVYDR7Rkg/index.html，标题为「蒸汽管网泄压」，为 pc-detail 作品壳，未见登录门；未实际开局。",
+          "score": 0,
+          "playable_url": "https://www.bilibili.com/toy/1BK7HUNsVYDR7Rkg/index.html",
+          "verified_at": "2026-12-02T10:12:31+08:00",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "notes": "本轮打开了原帖给出的演示页或仓库页面，确认地址可访问；未实际试玩或安装，不把页面可打开当作功能已证实。"
+        }
+      ],
+      "sources": [
+        {
+          "source": "builder-digest",
+          "generated_at": "2026-12-02T10:12:31+08:00",
+          "item_count": 8
+        }
+      ],
+      "meta": {
+        "ingest_source": "builder-digest"
+      }
+    },
+    "deals": {
+      "items": [],
+      "sources": [
+        {
+          "source": "local-inbox",
+          "generated_at": "2026-12-02T10:12:31+08:00",
+          "item_count": 0
+        }
+      ],
+      "meta": {
+        "empty_reason": "no_match_12h_verifiable",
+        "empty_message": "本次未找到同时满足最近12小时新鲜度与可核验要求的新优惠（不等于全网无优惠）。",
+        "source_meta": {
+          "ingest_note": "Morning official/founder X promo searches and official page checks returned no new verifiable offers meeting the 40%+ or official-quota giveaway bar; standing student discounts, annual plans, referral bonuses, aggregator dumps, resale posts, and earlier announcements were not added as new items.",
+          "window_start": "2026-12-01T22:16:43+08:00",
+          "window_end": "2026-12-02T10:10:00+08:00",
+          "research_note": "本轮窗口（北京时间 2026-12-01T22:16:43+08:00 至 2026-12-02T10:10:00+08:00）内未找到新出现或有重大更新、且同时满足约 40% 以上差价或官方白送付费额度、并可核验的羊毛，因此 items 为空；未把仍有效的旧优惠当作新条目追加。已按 recency 检索官方/创始人账号（@cognition、@DevinAI、@FactoryAI、@factory、@cursor_ai、@amanrsanger、@Replit、@amasad、@Lovable、@antonosika、@boltdotnew、@stackblitz、@v0、@vercel、@warpdotdev、@augmentcode、@AmpCode、@Sourcegraph、@kilocode、@cline、@zeddotdev、@OpenRouter、@alexatallah、@modal）。@factory 于 2026-12-01T17:03:37.000Z 宣布 Gemini 4 Neon 已接入 Factory，至 2026-12-06（周日）六折优惠（30% off），并给出 https://app.factory.ai/ ；因幅度未达到本站「约 40% 以上」的收录门槛，且属于限时折扣而非白送付费额度，故未作为新条目。窗口内其他官帖多为产品说明、观点或用量统计，未见新的官方额度、试用或符合门槛的折扣公告。关键词与社区检索中出现的智谱 GLM Coding Plan 7 天体验卡（2000 积分）可指向 https://bigmodel.cn/activity/trial-card，但公开资料显示该活动至少自 2026-10 月起已有介绍，不属于本窗口新出现或重大更新；七牛云 Conatus Free、硅基流动 Xing4.1-Preview 限免、ChatGPT Business 截止延期、GitHub Copilot Fusion 折扣、Devin SWE-2.1 限时免费、LaunchGood 录取者获一个月 Replit Core、MLH/Cursor 学生旧活动、Google Jio 家庭组解锁等，或为旧政策/聚合转载/传闻，或未见目标官号在本窗口的新公告，均未收录。Linux.do、V2EX、Reddit、Hacker News 与黑客松页面亦未发现本窗口内可核验的新官方羊毛。更早宣布且仍可能有效的项目（Qoder Developer Pass、Lovable/Replit/Zed 等既有学生折扣与免费档、年付优惠、推荐奖励、Amp 教育五折等）不作为本窗口新条目复活。"
+        },
+        "ingest_source": "local-inbox"
+      }
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "schema_version": "1.0",
+  "edition_date": "2026-12-02",
+  "channel": "deals",
+  "source": "local-inbox",
+  "generated_at": "2026-12-02T10:12:31+08:00",
+  "items": [],
+  "channel_meta": {
+    "empty_reason": "no_match_12h_verifiable",
+    "empty_message": "本次未找到同时满足最近12小时新鲜度与可核验要求的新优惠（不等于全网无优惠）。"
+  },
+  "source_meta": {
+    "ingest_note": "Morning official/founder X promo searches and official page checks returned no new verifiable offers meeting the 40%+ or official-quota giveaway bar; standing student discounts, annual plans, referral bonuses, aggregator dumps, resale posts, and earlier announcements were not added as new items.",
+    "window_start": "2026-12-01T22:16:43+08:00",
+    "window_end": "2026-12-02T10:10:00+08:00",
+    "research_note": "本轮窗口（北京时间 2026-12-01T22:16:43+08:00 至 2026-12-02T10:10:00+08:00）内未找到新出现或有重大更新、且同时满足约 40% 以上差价或官方白送付费额度、并可核验的羊毛，因此 items 为空；未把仍有效的旧优惠当作新条目追加。已按 recency 检索官方/创始人账号（@cognition、@DevinAI、@FactoryAI、@factory、@cursor_ai、@amanrsanger、@Replit、@amasad、@Lovable、@antonosika、@boltdotnew、@stackblitz、@v0、@vercel、@warpdotdev、@augmentcode、@AmpCode、@Sourcegraph、@kilocode、@cline、@zeddotdev、@OpenRouter、@alexatallah、@modal）。@factory 于 2026-12-01T17:03:37.000Z 宣布 Gemini 4 Neon 已接入 Factory，至 2026-12-06（周日）六折优惠（30% off），并给出 https://app.factory.ai/ ；因幅度未达到本站「约 40% 以上」的收录门槛，且属于限时折扣而非白送付费额度，故未作为新条目。窗口内其他官帖多为产品说明、观点或用量统计，未见新的官方额度、试用或符合门槛的折扣公告。关键词与社区检索中出现的智谱 GLM Coding Plan 7 天体验卡（2000 积分）可指向 https://bigmodel.cn/activity/trial-card，但公开资料显示该活动至少自 2026-10 月起已有介绍，不属于本窗口新出现或重大更新；七牛云 Conatus Free、硅基流动 Xing4.1-Preview 限免、ChatGPT Business 截止延期、GitHub Copilot Fusion 折扣、Devin SWE-2.1 限时免费、LaunchGood 录取者获一个月 Replit Core、MLH/Cursor 学生旧活动、Google Jio 家庭组解锁等，或为旧政策/聚合转载/传闻，或未见目标官号在本窗口的新公告，均未收录。Linux.do、V2EX、Reddit、Hacker News 与黑客松页面亦未发现本窗口内可核验的新官方羊毛。更早宣布且仍可能有效的项目（Qoder Developer Pass、Lovable/Replit/Zed 等既有学生折扣与免费档、年付优惠、推荐奖励、Amp 教育五折等）不作为本窗口新条目复活。"
+  }
+}
