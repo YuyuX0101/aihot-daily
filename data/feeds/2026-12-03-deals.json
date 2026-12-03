@@ -3,7 +3,7 @@
   "edition_date": "2026-12-03",
   "channel": "deals",
   "source": "local-inbox",
-  "generated_at": "2026-12-03T10:17:35+08:00",
+  "generated_at": "2026-12-03T22:07:40+08:00",
   "items": [
     {
       "id": "deal:2128179689420169619",
@@ -56,7 +56,10 @@
   ],
   "source_meta": {
     "window_start": "2026-12-02T22:17:08+08:00",
-    "window_end": "2026-12-03T10:17:35+08:00",
-    "ingest_note": "Morning official/founder X searches plus official page checks. Two new official programs included; standing referrals, aggregator dumps, and unverified regional price posts were not added."
+    "window_end": "2026-12-03T22:07:40+08:00",
+    "ingest_note": "Morning two official deals retained (Devin Indie Devs, Modal Cyber Defense). Evening official/founder X searches, keyword searches, and public web checks found no new verifiable offers in this window; standing referrals, aggregator dumps, unofficial regional workarounds, and resale posts were not added.",
+    "evening_window_start": "2026-12-03T10:17:35+08:00",
+    "evening_added": 0,
+    "research_note": "Evening window official/founder account searches (Cognition/Devin/Factory, Cursor, Replit, Lovable/Bolt, v0/Vercel, Warp/Augment/Amp, Kilo/Cline/Zed, OpenRouter/Modal) plus keyword searches for credits, hackathons, 羊毛/额度 and education discounts, and public web checks of HN, Reddit, V2EX, Linux.do, Devpost, MLH and Luma, found no new verifiable offers in this window. Morning Devin Indie Devs and Modal Cyber Defense items were kept and not re-added. Standing referrals (e.g. Lovable 10 credits), aggregator student-benefit roundups, unofficial regional Ultra/Gemini workarounds, 代充 and resale posts were excluded. ALFRD Hackathon (London, 5 Dec) offers Devin Max to participants but was not shown to be newly announced in this window, so it was not added."
   }
 }

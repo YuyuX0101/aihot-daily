@@ -3,7 +3,7 @@
   "edition_date": "2026-12-03",
   "channel": "builder",
   "source": "local-inbox",
-  "generated_at": "2026-12-03T10:17:35+08:00",
+  "generated_at": "2026-12-03T22:07:40+08:00",
   "items": [
     {
       "id": "builder:2128150227664175455",
@@ -148,11 +148,142 @@
         "untested"
       ],
       "notes": "本轮打开了原帖给出的演示页或仓库页面，确认地址可访问；未实际试玩或安装，不把页面可打开当作功能已证实。"
+    },
+    {
+      "id": "builder:2128425406113992948",
+      "title": "Amos Kito：在尼日利亚卧室里当蚊子求生",
+      "summary": "作者做的免费浏览器小游戏：你要当一只蚊子，在昏暗的尼日利亚卧室里躲开包装纸、床柱和蚊香烟。电一来，麻烦也跟着来。打开网页就能玩。",
+      "source_url": "https://x.com/zamai_banje/status/2128425406113992948",
+      "author": "@zamai_banje",
+      "published_at": "2026-12-03T09:45:35.000Z",
+      "verified_at": "2026-12-03T22:07:40+08:00",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "author_claim": "For once, you get to be the mosquito. Amos Kito: E No Let Me Sleep! is a small browser game I made. Dodge wrappers, bedposts and coil smoke in a dark Nigerian bedroom. When NEPA brings light, wahala begins. Play free: https://amoskito.app",
+      "verified_evidence": "本轮请求了 https://amoskito.app，HTTP 200，页面标题为「Amos Kito: E No Let Me Sleep!」。页面依赖 JavaScript，未在无脚本环境下看到完整对局，也未实际开局。",
+      "notes": "本轮打开了原帖给出的演示页或仓库页面，确认地址可访问；未实际试玩或安装，不把页面可打开当作功能已证实。",
+      "score": 0,
+      "playable_url": "https://amoskito.app"
+    },
+    {
+      "id": "builder:2128320203805380888",
+      "title": "Tibo Clicker：从第一代 GPT 点到超级智能",
+      "summary": "免费浏览器点击游戏。点出代币、雇研究人员、建数据中心，沿着从第一代 GPT 到超级智能的研究树往前点。打开就能玩。",
+      "source_url": "https://x.com/tafutafune/status/2128320203805380888",
+      "author": "@tafutafune",
+      "published_at": "2026-12-03T02:47:33.000Z",
+      "verified_at": "2026-12-03T22:07:40+08:00",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "author_claim": "I made Tibo Clicker, a free browser game. Click to earn tokens, hire Tibos, and build data centers as you research your way from the first GPT model to ASI. Play here: https://tiboclicker.com/",
+      "verified_evidence": "本轮打开了 https://tiboclicker.com/，页面可见标题「Tibo Clicker」，以及研究记录、研究エージェント、持有数量等点击游戏界面；未实际点完整棵研究树。",
+      "notes": "本轮打开了原帖给出的演示页或仓库页面，确认地址可访问；未实际试玩或安装，不把页面可打开当作功能已证实。",
+      "score": 2,
+      "playable_url": "https://tiboclicker.com/"
+    },
+    {
+      "id": "builder:2128479028608925726",
+      "title": "Instagram Wrapped：在本地浏览器里看你的年度刷屏",
+      "summary": "把 Instagram 导出包在自己的浏览器里打开，生成年度回顾卡片，不用注册，也不会把数据上传到服务器。作者写明数字只来自你的导出文件。",
+      "source_url": "https://x.com/HariharannSJ/status/2128479028608925726",
+      "author": "@HariharannSJ",
+      "published_at": "2026-12-03T13:18:40.000Z",
+      "verified_at": "2026-12-03T22:07:40+08:00",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "author_claim": "It's Wrapped season. Why should Spotify have all the fun? I built Instagram Wrapped. No sign-ups. No data uploads. Everything is processed right in your browser. Your data never leaves your device. Try it out: https://wrapped.hariharansj.com",
+      "verified_evidence": "本轮打开了 https://wrapped.hariharansj.com，页面标题为「IG Wrapped — your year in scrolling」，可见「Your ZIP is opened inside this browser tab. No uploads, no accounts, no tracking」等说明，以及示例卡片；未用真实导出包生成回顾。",
+      "notes": "本轮打开了原帖给出的演示页或仓库页面，确认地址可访问；未实际试玩或安装，不把页面可打开当作功能已证实。",
+      "score": 0,
+      "playable_url": "https://wrapped.hariharansj.com"
+    },
+    {
+      "id": "builder:2128464034181816801",
+      "title": "PetIsland：让一只像素宠物住进 Mac 刘海",
+      "summary": "免费、MIT 开源的 macOS 小应用，让一只像素宠物住在 MacBook 刘海里，会随时间长大，还能跟着音乐晃。作者说这是自己做的第一个应用，预编译安装包面向 Apple Silicon，Intel 需自行编译。",
+      "source_url": "https://x.com/67bruh67/status/2128464034181816801",
+      "author": "@67bruh67",
+      "published_at": "2026-12-03T12:19:05.000Z",
+      "verified_at": "2026-12-03T22:07:40+08:00",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "author_claim": "I made my MacBook notch a house for a pixel pet. PetIsland is free, MIT, <1MB, and no 3rd-party libraries. It lives in the Dynamic Island, grows with you, and can vibe to your music! 1st app I ever shipped, vibe-coded. Try it and tell me what to add! https://github.com/ccpwas/PetIsland",
+      "verified_evidence": "本轮打开了 https://github.com/ccpwas/PetIsland 仓库和 README。仓库创建于 2026-12-02T18:23:04Z，许可证为 MIT，README 写明面向 macOS 14+，预编译 dmg 面向 Apple Silicon，可用 SwiftUI 在刘海或屏幕顶部显示像素宠物；本轮未实际安装或运行。",
+      "notes": "本轮打开了原帖给出的演示页或仓库页面，确认地址可访问；未实际试玩或安装，不把页面可打开当作功能已证实。",
+      "score": 0,
+      "playable_url": "https://github.com/ccpwas/PetIsland",
+      "repo_url": "https://github.com/ccpwas/PetIsland"
+    },
+    {
+      "id": "builder:2128469196837437603",
+      "title": "Ukiyo：用一句话心情拿到三部可看的片",
+      "summary": "用英语、印地语或 Hinglish 说今晚的心情或一部喜欢的电影，网站会给出三部推荐，并标出在印度各平台的观看入口。还有每日盲排影片的小游戏。打开就能试。",
+      "source_url": "https://x.com/priyanshup7363/status/2128469196837437603",
+      "author": "@priyanshup7363",
+      "published_at": "2026-12-03T12:39:36.000Z",
+      "verified_at": "2026-12-03T22:07:40+08:00",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "author_claim": "30 minutes scrolling Netflix, Prime and JioHotstar. Then you rewatch The Office again. I built Ukiyo to fix that. Say your mood in English, Hindi or Hinglish and get 3 picks with where to stream them. Try it free.",
+      "verified_evidence": "本轮打开了 https://ukiyo-five.vercel.app，页面标题为「Ukiyo: step into another world」，可见用一句话要三部推荐、标注印度流媒体入口，以及「Today’s Blind Rank」每日排片玩法；未实际提交心情或完成一轮盲排。",
+      "notes": "本轮打开了原帖给出的演示页或仓库页面，确认地址可访问；未实际试玩或安装，不把页面可打开当作功能已证实。",
+      "score": 2,
+      "playable_url": "https://ukiyo-five.vercel.app"
+    },
+    {
+      "id": "builder:2128471632759124273",
+      "title": "Chirrelay：用声波或二维码在附近手机间传留言",
+      "summary": "把短留言先存在自己的设备上，再通过二维码或像老式声波调制解调器那样的声音，传给旁边的手机。作者为黑客松制作，打开 GitHub Pages 就能试，页面写明这不是应急通信工具。",
+      "source_url": "https://x.com/aarnavvguptaa/status/2128471632759124273",
+      "author": "@aarnavvguptaa",
+      "published_at": "2026-12-03T12:49:16.000Z",
+      "verified_at": "2026-12-03T22:07:40+08:00",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "author_claim": "#KiroweenHackathon26 I built Chirrelay with @kirodotdev: an offline bulletin board that sends short messages between nearby phones as sound, like an old acoustic modem, or by QR code. Relay them on, carry receipts back. Try it: https://arnavgupta2004.github.io/chirrelay/",
+      "verified_evidence": "本轮打开了 https://arnavgupta2004.github.io/chirrelay/，页面标题为「Chirrelay」，可见本地留言板、用二维码或声波传递、以及「Not for emergencies」的说明；未在两台设备间实际传信。",
+      "notes": "本轮打开了原帖给出的演示页或仓库页面，确认地址可访问；未实际试玩或安装，不把页面可打开当作功能已证实。",
+      "score": 0,
+      "playable_url": "https://arnavgupta2004.github.io/chirrelay/",
+      "repo_url": "https://github.com/arnavgupta2004/chirrelay"
+    },
+    {
+      "id": "builder:2128478854440247674",
+      "title": "modelsniff：加载模型文件前先检查有没有夹带",
+      "summary": "开源命令行工具，按文件真实格式而不是扩展名来检查模型文件，看有没有附加可执行内容、危险的 pickle，或 GGUF 聊天模板里的可疑指令。可用 pip install modelsniff 安装，MIT 许可。",
+      "source_url": "https://x.com/rpdthelol/status/2128478854440247674",
+      "author": "@rpdthelol",
+      "published_at": "2026-12-03T13:17:58.000Z",
+      "verified_at": "2026-12-03T22:07:40+08:00",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "author_claim": "Loading a random model file is basically running a stranger's code, so I built modelsniff, an open-source scanner that checks it before you load it. pip install modelsniff https://github.com/rafaelrpd/modelsniff",
+      "verified_evidence": "本轮打开了 https://github.com/rafaelrpd/modelsniff 仓库和 README。仓库为 MIT 许可，README 说明可检查 safetensors、GGUF、pickle 等格式，以及附加载荷和聊天模板，并给出 pip install modelsniff 与 audit 命令示例；本轮未实际安装或扫描文件。今日仓库仍有提交。",
+      "notes": "本轮打开了原帖给出的演示页或仓库页面，确认地址可访问；未实际试玩或安装，不把页面可打开当作功能已证实。",
+      "score": 1,
+      "playable_url": "https://github.com/rafaelrpd/modelsniff",
+      "repo_url": "https://github.com/rafaelrpd/modelsniff"
     }
   ],
   "source_meta": {
     "window_start": "2026-12-02T22:17:08+08:00",
-    "window_end": "2026-12-03T10:17:35+08:00",
-    "ingest_note": "Morning run: 8 first-hand playable builder items selected from the 12h window after official/founder and keyword X searches."
+    "window_end": "2026-12-03T22:07:40+08:00",
+    "ingest_note": "2026-12-03 morning 8 first-hand builder items retained; evening window 2026-12-03T10:17:35+08:00 to 2026-12-03T22:07:40+08:00 appended 7 more after X and page checks.",
+    "evening_window_start": "2026-12-03T10:17:35+08:00",
+    "evening_added": 7
   }
 }

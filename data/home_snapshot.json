@@ -3,7 +3,7 @@
   "edition_url": "e/2026-12-03.html",
   "counts": {
     "daily": 12,
-    "builder": 8,
+    "builder": 15,
     "deals": 2
   },
   "builder_items": [
@@ -60,6 +60,32 @@
       ]
     },
     {
+      "id": "builder:2128320203805380888",
+      "title": "Tibo Clicker：从第一代 GPT 点到超级智能",
+      "author": "@tafutafune",
+      "source_url": "https://x.com/tafutafune/status/2128320203805380888",
+      "playable_url": "https://tiboclicker.com/",
+      "repo_url": null,
+      "published_beijing": "2026-12-03 10:47 北京时间",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ]
+    },
+    {
+      "id": "builder:2128469196837437603",
+      "title": "Ukiyo：用一句话心情拿到三部可看的片",
+      "author": "@priyanshup7363",
+      "source_url": "https://x.com/priyanshup7363/status/2128469196837437603",
+      "playable_url": "https://ukiyo-five.vercel.app",
+      "repo_url": null,
+      "published_beijing": "2026-12-03 20:39 北京时间",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ]
+    },
+    {
       "id": "builder:2128192274425385124",
       "title": "Mafia: The Game：围着一部手机玩的桌面狼人杀",
       "author": "@rehanrahim",
@@ -67,6 +93,19 @@
       "playable_url": "https://mafia-the-game-six.vercel.app",
       "repo_url": null,
       "published_beijing": "2026-12-03 02:19 北京时间",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ]
+    },
+    {
+      "id": "builder:2128478854440247674",
+      "title": "modelsniff：加载模型文件前先检查有没有夹带",
+      "author": "@rpdthelol",
+      "source_url": "https://x.com/rpdthelol/status/2128478854440247674",
+      "playable_url": "https://github.com/rafaelrpd/modelsniff",
+      "repo_url": "https://github.com/rafaelrpd/modelsniff",
+      "published_beijing": "2026-12-03 21:17 北京时间",
       "verification_tags": [
         "author_claim",
         "untested"
@@ -106,6 +145,58 @@
       "playable_url": "https://adamant-beam-guide-glow.base44.app",
       "repo_url": null,
       "published_beijing": "2026-12-03 09:18 北京时间",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ]
+    },
+    {
+      "id": "builder:2128425406113992948",
+      "title": "Amos Kito：在尼日利亚卧室里当蚊子求生",
+      "author": "@zamai_banje",
+      "source_url": "https://x.com/zamai_banje/status/2128425406113992948",
+      "playable_url": "https://amoskito.app",
+      "repo_url": null,
+      "published_beijing": "2026-12-03 17:45 北京时间",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ]
+    },
+    {
+      "id": "builder:2128464034181816801",
+      "title": "PetIsland：让一只像素宠物住进 Mac 刘海",
+      "author": "@67bruh67",
+      "source_url": "https://x.com/67bruh67/status/2128464034181816801",
+      "playable_url": "https://github.com/ccpwas/PetIsland",
+      "repo_url": "https://github.com/ccpwas/PetIsland",
+      "published_beijing": "2026-12-03 20:19 北京时间",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ]
+    },
+    {
+      "id": "builder:2128471632759124273",
+      "title": "Chirrelay：用声波或二维码在附近手机间传留言",
+      "author": "@aarnavvguptaa",
+      "source_url": "https://x.com/aarnavvguptaa/status/2128471632759124273",
+      "playable_url": "https://arnavgupta2004.github.io/chirrelay/",
+      "repo_url": "https://github.com/arnavgupta2004/chirrelay",
+      "published_beijing": "2026-12-03 20:49 北京时间",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ]
+    },
+    {
+      "id": "builder:2128479028608925726",
+      "title": "Instagram Wrapped：在本地浏览器里看你的年度刷屏",
+      "author": "@HariharannSJ",
+      "source_url": "https://x.com/HariharannSJ/status/2128479028608925726",
+      "playable_url": "https://wrapped.hariharansj.com",
+      "repo_url": null,
+      "published_beijing": "2026-12-03 21:18 北京时间",
       "verification_tags": [
         "author_claim",
         "untested"
