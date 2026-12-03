@@ -1,213 +1,122 @@
 {
-  "edition_date": "2026-12-02",
-  "edition_url": "e/2026-12-02.html",
+  "edition_date": "2026-12-03",
+  "edition_url": "e/2026-12-03.html",
   "counts": {
     "daily": 12,
-    "builder": 15,
-    "deals": 0
+    "builder": 8,
+    "deals": 2
   },
   "builder_items": [
     {
-      "id": "builder:2127771409703440491",
-      "title": "黄油滑锅：在时限内把融化的黄油涂满锅底",
-      "author": "@Moblacksoil",
-      "source_url": "https://x.com/Moblacksoil/status/2127771409703440491",
-      "playable_url": "https://potebo.com/games/butter-glide/",
+      "id": "builder:2128226677985628468",
+      "title": "Wavelength：用一句话心情生成可试听的歌单",
+      "author": "@Deee__Ya",
+      "source_url": "https://x.com/Deee__Ya/status/2128226677985628468",
+      "playable_url": "https://wavelength-6rf.pages.dev",
       "repo_url": null,
-      "published_beijing": "2026-12-01 22:26 北京时间",
+      "published_beijing": "2026-12-03 04:35 北京时间",
       "verification_tags": [
         "author_claim",
         "untested"
       ]
     },
     {
-      "id": "builder:2127908866507579467",
-      "title": "Sandy：在无尽沙漠里当沙虫猎兵砸哨站",
-      "author": "@verylazypixels",
-      "source_url": "https://x.com/verylazypixels/status/2127908866507579467",
-      "playable_url": "https://sandy.verylazypixels.com/",
+      "id": "builder:2128150227664175455",
+      "title": "Station Unknown：用德国真实火车站玩捉迷藏",
+      "author": "@yumyumsuppe",
+      "source_url": "https://x.com/yumyumsuppe/status/2128150227664175455",
+      "playable_url": "https://station-unknown.xyz",
       "repo_url": null,
-      "published_beijing": "2026-12-02 07:33 北京时间",
+      "published_beijing": "2026-12-02 23:32 北京时间",
       "verification_tags": [
         "author_claim",
         "untested"
       ]
     },
     {
-      "id": "builder:2127833478301667750",
-      "title": "Datamosh Simulator：在浏览器里给画面涂上故障毛刺",
-      "author": "@g1ft3d_",
-      "source_url": "https://x.com/g1ft3d_/status/2127833478301667750",
-      "playable_url": "https://g1ft3d.art/datamosh-simulator",
+      "id": "builder:2128184135739220110",
+      "title": "POGZ：在浏览器里玩 3D 奶盖 POG",
+      "author": "@JimiPlouffe",
+      "source_url": "https://x.com/JimiPlouffe/status/2128184135739220110",
+      "playable_url": "https://playpogz.com",
       "repo_url": null,
-      "published_beijing": "2026-12-02 02:33 北京时间",
+      "published_beijing": "2026-12-03 01:46 北京时间",
       "verification_tags": [
         "author_claim",
         "untested"
       ]
     },
     {
-      "id": "builder:2127974747527160223",
-      "title": "RoDesigner：让编程助手给 Roblox 游戏做特效和界面",
-      "author": "@rodesignerai",
-      "source_url": "https://x.com/rodesignerai/status/2127974747527160223",
-      "playable_url": "https://rodesigner.com",
+      "id": "builder:2128304712953078166",
+      "title": "foam：跟着海浪节奏做呼吸练习",
+      "author": "@Amina_io",
+      "source_url": "https://x.com/Amina_io/status/2128304712953078166",
+      "playable_url": "https://amina-io.com/foam",
       "repo_url": null,
-      "published_beijing": "2026-12-02 11:54 北京时间",
+      "published_beijing": "2026-12-03 09:46 北京时间",
       "verification_tags": [
         "author_claim",
         "untested"
       ]
     },
     {
-      "id": "builder:2127984377485508789",
-      "title": "Bureau of Echoes：走进停用的建筑，查失踪者留下的档案",
-      "author": "@yonha74",
-      "source_url": "https://x.com/yonha74/status/2127984377485508789",
-      "playable_url": "https://yonha74-code.itch.io/bureau-of-echoes",
+      "id": "builder:2128192274425385124",
+      "title": "Mafia: The Game：围着一部手机玩的桌面狼人杀",
+      "author": "@rehanrahim",
+      "source_url": "https://x.com/rehanrahim/status/2128192274425385124",
+      "playable_url": "https://mafia-the-game-six.vercel.app",
       "repo_url": null,
-      "published_beijing": "2026-12-02 12:33 北京时间",
+      "published_beijing": "2026-12-03 02:19 北京时间",
       "verification_tags": [
         "author_claim",
         "untested"
       ]
     },
     {
-      "id": "builder:2128105761717043308",
-      "title": "Gulliver's Travels：先在小人国当巨人，再在大人国当老鼠",
-      "author": "@Jasper_sjk",
-      "source_url": "https://x.com/Jasper_sjk/status/2128105761717043308",
-      "playable_url": "https://www.meshy.ai/3d-games/gulliver",
+      "id": "builder:2128278307456106932",
+      "title": "限界メジャー：把卷尺尽量伸出，在折断前松开",
+      "author": "@yokeina_gimon",
+      "source_url": "https://x.com/yokeina_gimon/status/2128278307456106932",
+      "playable_url": "https://genkai-measure.pages.dev/",
       "repo_url": null,
-      "published_beijing": "2026-12-02 20:35 北京时间",
+      "published_beijing": "2026-12-03 08:01 北京时间",
       "verification_tags": [
         "author_claim",
         "untested"
       ]
     },
     {
-      "id": "builder:2127780931222282243",
-      "title": "Heroes Keep Coming：反向弹幕里当终局 Boss 挡住英雄",
-      "author": "@morimoli_777",
-      "source_url": "https://x.com/morimoli_777/status/2127780931222282243",
-      "playable_url": "https://heroes-keep-coming-37fd1c53.base44.app/",
+      "id": "builder:2128294417412800891",
+      "title": "You're The Committee：当季后赛遴选委员会主席",
+      "author": "@mgbaum89",
+      "source_url": "https://x.com/mgbaum89/status/2128294417412800891",
+      "playable_url": "https://greenbombergaming.com/committee/",
       "repo_url": null,
-      "published_beijing": "2026-12-01 23:04 北京时间",
+      "published_beijing": "2026-12-03 09:05 北京时间",
       "verification_tags": [
         "author_claim",
         "untested"
       ]
     },
     {
-      "id": "builder:2127884041227837892",
-      "title": "蓝靛扎染：折叠捆扎后浸染，展开看花纹",
-      "author": "@pixelarenaapp",
-      "source_url": "https://x.com/pixelarenaapp/status/2127884041227837892",
-      "playable_url": "https://pixelarena.app/aishibori/zh/",
+      "id": "builder:2128297800492593481",
+      "title": "Lighthouse Keeper：用灯塔光束把船引进雾港",
+      "author": "@URSAprotocol",
+      "source_url": "https://x.com/URSAprotocol/status/2128297800492593481",
+      "playable_url": "https://adamant-beam-guide-glow.base44.app",
       "repo_url": null,
-      "published_beijing": "2026-12-02 05:54 北京时间",
-      "verification_tags": [
-        "author_claim",
-        "untested"
-      ]
-    },
-    {
-      "id": "builder:2127919005818310956",
-      "title": "Rain Call：当主审决定这场球因雨停还是继续",
-      "author": "@shinedesk1",
-      "source_url": "https://x.com/shinedesk1/status/2127919005818310956",
-      "playable_url": "https://shinedesk.itch.io/rain-call",
-      "repo_url": null,
-      "published_beijing": "2026-12-02 08:13 北京时间",
-      "verification_tags": [
-        "author_claim",
-        "untested"
-      ]
-    },
-    {
-      "id": "builder:2127934799914656148",
-      "title": "牛马鸭：在工位上三消 KPI 和背锅侠",
-      "author": "@dpppps123",
-      "source_url": "https://x.com/dpppps123/status/2127934799914656148",
-      "playable_url": "https://www.bilibili.com/toy/IBQAsQdkReYWDD80/index.html",
-      "repo_url": null,
-      "published_beijing": "2026-12-02 09:16 北京时间",
-      "verification_tags": [
-        "author_claim",
-        "untested"
-      ]
-    },
-    {
-      "id": "builder:2127944460365611286",
-      "title": "蒸汽管网泄压：给过压的锅炉管网泄压发电",
-      "author": "@xxyl888",
-      "source_url": "https://x.com/xxyl888/status/2127944460365611286",
-      "playable_url": "https://www.bilibili.com/toy/1BK7HUNsVYDR7Rkg/index.html",
-      "repo_url": null,
-      "published_beijing": "2026-12-02 09:54 北京时间",
-      "verification_tags": [
-        "author_claim",
-        "untested"
-      ]
-    },
-    {
-      "id": "builder:2127951933034160167",
-      "title": "LLM API 费用计算器：拖滑条比较缓存时长和模型路由成本",
-      "author": "@donovancoledev",
-      "source_url": "https://x.com/donovancoledev/status/2127951933034160167",
-      "playable_url": "https://diagramreply.com/examples/llm-api-token-cost-calculator",
-      "repo_url": null,
-      "published_beijing": "2026-12-02 10:24 北京时间",
-      "verification_tags": [
-        "author_claim",
-        "untested"
-      ]
-    },
-    {
-      "id": "builder:2128012658528112952",
-      "title": "赛博烧纸模拟器：在浏览器里点开就能烧纸",
-      "author": "@Formulasearch",
-      "source_url": "https://x.com/Formulasearch/status/2128012658528112952",
-      "playable_url": "https://www.bilibili.com/toy/cyber-shaozhi/index.html",
-      "repo_url": null,
-      "published_beijing": "2026-12-02 14:25 北京时间",
-      "verification_tags": [
-        "author_claim",
-        "untested"
-      ]
-    },
-    {
-      "id": "builder:2128120505194426851",
-      "title": "Cloudfall: Expeditions：先悄悄规划，再同时开步的六边形远征",
-      "author": "@discomonk88",
-      "source_url": "https://x.com/discomonk88/status/2128120505194426851",
-      "playable_url": "https://expeditions.thegreatcloudgame.life/demo/",
-      "repo_url": null,
-      "published_beijing": "2026-12-02 21:34 北京时间",
-      "verification_tags": [
-        "author_claim",
-        "untested"
-      ]
-    },
-    {
-      "id": "builder:2128121817252626848",
-      "title": "graveyard-shift：额度用尽后等到重置，再接上同一轮编程会话",
-      "author": "@goldengoose98",
-      "source_url": "https://x.com/goldengoose98/status/2128121817252626848",
-      "playable_url": null,
-      "repo_url": "https://github.com/boscofoulsham/graveyard-shift",
-      "published_beijing": "2026-12-02 21:39 北京时间",
+      "published_beijing": "2026-12-03 09:18 北京时间",
       "verification_tags": [
         "author_claim",
         "untested"
       ]
     }
   ],
-  "deals_empty_message": "本次未找到同时满足最近12小时新鲜度与可核验要求的新优惠（不等于全网无优惠）。",
+  "deals_empty_message": "本期暂无同时满足新鲜度与可核验要求的优惠。",
   "daily_empty_message": "当日暂无 AI 动态生成结果。",
-  "legacy_daily_url": "2026-12-02.html",
-  "daily_source_date": "2026-12-02",
+  "legacy_daily_url": "2026-12-03.html",
+  "daily_source_date": "2026-12-03",
   "daily_ingest_source": "aihot-news-api-v1-dailies",
-  "daily_official_page": "https://aihot.news/daily/2026-12-02",
-  "note": "网站预览：完整结果在期次页。日报栏目日期=2026-12-02（AIHOT 第三方汇总转载，未独立核验）；官方页=https://aihot.news/daily/2026-12-02。统一飞书摘要发送与生产切流尚未启用。"
+  "daily_official_page": "https://aihot.news/daily/2026-12-03",
+  "note": "网站预览：完整结果在期次页。日报栏目日期=2026-12-03（AIHOT 第三方汇总转载，未独立核验）；官方页=https://aihot.news/daily/2026-12-03。统一飞书摘要发送与生产切流尚未启用。"
 }

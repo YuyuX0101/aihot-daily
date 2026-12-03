@@ -1,0 +1,158 @@
+{
+  "schema_version": "1.0",
+  "edition_date": "2026-12-03",
+  "channel": "builder",
+  "source": "local-inbox",
+  "generated_at": "2026-12-03T10:17:35+08:00",
+  "items": [
+    {
+      "id": "builder:2128150227664175455",
+      "title": "Station Unknown：用德国真实火车站玩捉迷藏",
+      "summary": "根据德国 6782 个真实站点数据提问和乘车，缩小藏身位置。有每日挑战、对决、练习和教程，打开网页就能玩，不用注册。",
+      "source_url": "https://x.com/yumyumsuppe/status/2128150227664175455",
+      "playable_url": "https://station-unknown.xyz",
+      "author": "@yumyumsuppe",
+      "published_at": "2026-12-02T15:32:08.000Z",
+      "author_claim": "I love the hide & seek format in Jet Lag: The Game, but as a dad, my son won't even let me hide in the bathroom for five minutes, let alone across a whole country. So I built station-unknown.xyz, a free browser game based on real German train stations / transit data. Track down a hidden player by asking the smartest questions to eliminate options. Play with friends, beat the daily challenge or just practice.",
+      "verified_evidence": "本轮打开了 https://station-unknown.xyz，页面标题为「Station Unknown · Hide and seek by train, free in your browser」，可见 6,782 个火车站、每日挑战/对决/练习/教程四种玩法，并写明提问会消耗游戏时间、无需注册；未实际开局。",
+      "score": 5,
+      "verified_at": "2026-12-03T10:17:35+08:00",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "notes": "本轮打开了原帖给出的演示页或仓库页面，确认地址可访问；未实际试玩或安装，不把页面可打开当作功能已证实。"
+    },
+    {
+      "id": "builder:2128278307456106932",
+      "title": "限界メジャー：把卷尺尽量伸出，在折断前松开",
+      "summary": "按住画面让卷尺往前伸，再用上下微调，避免它弯折或翘起，在折断前松开记录成绩。手机或电脑浏览器都能玩，作者自称目前最佳是 30.71 米。",
+      "source_url": "https://x.com/yokeina_gimon/status/2128278307456106932",
+      "playable_url": "https://genkai-measure.pages.dev/",
+      "author": "@yokeina_gimon",
+      "published_at": "2026-12-03T00:01:04.000Z",
+      "author_claim": "I made a free browser game about pushing a tape measure way too far. Hold to extend it. Drag to steer. Let go before it buckles. Can you beat 30.71 m?",
+      "verified_evidence": "本轮打开了 https://genkai-measure.pages.dev/，页面标题为「限界メジャー | LIMIT TAPE」，可见距离读数、自我最佳，以及长按伸出、上下微调、折断前松开的玩法说明；未实际开局。",
+      "score": 0,
+      "verified_at": "2026-12-03T10:17:35+08:00",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "notes": "本轮打开了原帖给出的演示页或仓库页面，确认地址可访问；未实际试玩或安装，不把页面可打开当作功能已证实。"
+    },
+    {
+      "id": "builder:2128184135739220110",
+      "title": "POGZ：在浏览器里玩 3D 奶盖 POG",
+      "summary": "作者把 90 年代的 POG（奶盖对砸）做成可在浏览器里开打的 3D 对战。可选单人打 CPU 或双人，还能换场地、弹射器和收藏的奶盖再开赛。",
+      "source_url": "https://x.com/JimiPlouffe/status/2128184135739220110",
+      "playable_url": "https://playpogz.com",
+      "author": "@JimiPlouffe",
+      "published_at": "2026-12-02T17:46:52.000Z",
+      "author_claim": "Sticking with the '90s theme, I just launched PlayPOGZ.com. Remember POGs? I brought the classic milk cap game back to life as an interactive 3D browser game, loaded with '90s nostalgia. Collect over 3,000 POGs. Choose from 200 slammers. Play in 10 cities around the world.",
+      "verified_evidence": "本轮打开了 https://playpogz.com，页面标题为「POGZ | Play the 3D Pogs and Milk Cap Game Online」，可见 Solo vs CPU / 2 players、场地和弹射器配置，以及 Start Match；未实际开局。",
+      "score": 4,
+      "verified_at": "2026-12-03T10:17:35+08:00",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "notes": "本轮打开了原帖给出的演示页或仓库页面，确认地址可访问；未实际试玩或安装，不把页面可打开当作功能已证实。"
+    },
+    {
+      "id": "builder:2128297800492593481",
+      "title": "Lighthouse Keeper：用灯塔光束把船引进雾港",
+      "summary": "移动鼠标或手指转动灯塔光束，照亮雾里的船直到它靠岸；按空格还能短暂照出礁石。作者为 Base44 与 Nitro 网页游戏比赛制作，打开就能玩。",
+      "source_url": "https://x.com/URSAprotocol/status/2128297800492593481",
+      "playable_url": "https://adamant-beam-guide-glow.base44.app",
+      "author": "@URSAprotocol",
+      "published_at": "2026-12-03T01:18:32.000Z",
+      "author_claim": "I built Lighthouse Keeper for the @Base44 x Nitro Web Game Contest: aim the beam, guide ships through fog and rocks into the glowing dock, and chase the golden ship. Play it in your browser and upvote if you enjoy it.",
+      "verified_evidence": "本轮打开了 https://adamant-beam-guide-glow.base44.app，页面标题为「Lighthouse Keeper — a night sea game」，可见转动光束、护送船只靠岸、点击或按空格短暂照出礁石的说明；未实际开局。",
+      "score": 0,
+      "verified_at": "2026-12-03T10:17:35+08:00",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "notes": "本轮打开了原帖给出的演示页或仓库页面，确认地址可访问；未实际试玩或安装，不把页面可打开当作功能已证实。"
+    },
+    {
+      "id": "builder:2128192274425385124",
+      "title": "Mafia: The Game：围着一部手机玩的桌面狼人杀",
+      "summary": "3 到 20 人共用一部手机，轮流私下看词、讨论再投票找出 Mafia。不用下应用，作者说自己没找到满意的在线局就做了这个。",
+      "source_url": "https://x.com/rehanrahim/status/2128192274425385124",
+      "playable_url": "https://mafia-the-game-six.vercel.app",
+      "author": "@rehanrahim",
+      "published_at": "2026-12-02T18:19:12.000Z",
+      "author_claim": "I was tired of looking for a good online Mafia game. The few I found either had too many restrictions or didn't follow the rules I wanted. So I built one myself. Introducing Mafia: The Game. A simple, no nonsense Mafia game that you can play.",
+      "verified_evidence": "本轮打开了 https://mafia-the-game-six.vercel.app，页面标题为「Mafia: The Game」，可见 3+ players、one phone，以及围在一部手机旁看词、讨论、投票的步骤说明；未实际开局。",
+      "score": 1,
+      "verified_at": "2026-12-03T10:17:35+08:00",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "notes": "本轮打开了原帖给出的演示页或仓库页面，确认地址可访问；未实际试玩或安装，不把页面可打开当作功能已证实。"
+    },
+    {
+      "id": "builder:2128294417412800891",
+      "title": "You're The Committee：当季后赛遴选委员会主席",
+      "summary": "在浏览器里扮演季后赛遴选委员会主席，作者称也可以重玩历史赛季，无广告。页面是前端应用，打开需启用 JavaScript。",
+      "source_url": "https://x.com/mgbaum89/status/2128294417412800891",
+      "playable_url": "https://greenbombergaming.com/committee/",
+      "author": "@mgbaum89",
+      "published_at": "2026-12-03T01:05:05.000Z",
+      "author_claim": "Also I made a free web game with no ads where you're the playoff committee chair. Can do historical seasons too. Check it out!",
+      "verified_evidence": "本轮打开了 https://greenbombergaming.com/committee/，HTTP 200，页面标题为「You're The Committee」，署名 GREEN BOMBER GAMING，并提示需要 JavaScript；因是前端应用，未在无脚本环境下看到完整对局，也未实际开局。",
+      "score": 0,
+      "verified_at": "2026-12-03T10:17:35+08:00",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "notes": "本轮打开了原帖给出的演示页或仓库页面，确认地址可访问；未实际试玩或安装，不把页面可打开当作功能已证实。"
+    },
+    {
+      "id": "builder:2128304712953078166",
+      "title": "foam：跟着海浪节奏做呼吸练习",
+      "summary": "按住屏幕吸气、松开呼气，页面把呼吸练习做成海边泡沫的视觉。作者提供英语和日语，手机或电脑浏览器都能打开。",
+      "source_url": "https://x.com/Amina_io/status/2128304712953078166",
+      "playable_url": "https://amina-io.com/foam",
+      "author": "@Amina_io",
+      "published_at": "2026-12-03T01:46:00.000Z",
+      "author_claim": "I made a pretty breathwork tool :D It's been a genuine game changer for me this year and I wanted something cute to practice with (and share)!! try it on phone or computer. ~be like water~",
+      "verified_evidence": "本轮打开了 https://amina-io.com/foam，页面标题为「foam breathwork」，可见 English/日本語切换，文案写「A breathing practice by the sea」以及按住吸气、松开呼气的操作说明；未实际跟做一组呼吸。",
+      "score": 3,
+      "verified_at": "2026-12-03T10:17:35+08:00",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "notes": "本轮打开了原帖给出的演示页或仓库页面，确认地址可访问；未实际试玩或安装，不把页面可打开当作功能已证实。"
+    },
+    {
+      "id": "builder:2128226677985628468",
+      "title": "Wavelength：用一句话心情生成可试听的歌单",
+      "summary": "输入一句心情或场景，例如深夜开车或周日下雨喝咖啡，页面会给出歌单。可在浏览器里试听片段，再跳到 Spotify 完整播放。",
+      "source_url": "https://x.com/Deee__Ya/status/2128226677985628468",
+      "playable_url": "https://wavelength-6rf.pages.dev",
+      "author": "@Deee__Ya",
+      "published_at": "2026-12-02T20:35:55.000Z",
+      "author_claim": "I first built Wavelength for the Framer Agent Hackathon, but wasn't ready to leave it there. So I redesigned it and gave the UX more attention. Describe a mood and Wavelength turns it into a playlist. Preview tracks and open on Spotify. Try it here.",
+      "verified_evidence": "本轮打开了 https://wavelength-6rf.pages.dev，页面标题为「Wavelength - Find your next playlist from a mood」，说明可根据心情生成歌单、在浏览器试听片段并跳转到 Spotify，并写明免费、需要 JavaScript；未实际生成歌单或试听。",
+      "score": 8,
+      "verified_at": "2026-12-03T10:17:35+08:00",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "notes": "本轮打开了原帖给出的演示页或仓库页面，确认地址可访问；未实际试玩或安装，不把页面可打开当作功能已证实。"
+    }
+  ],
+  "source_meta": {
+    "window_start": "2026-12-02T22:17:08+08:00",
+    "window_end": "2026-12-03T10:17:35+08:00",
+    "ingest_note": "Morning run: 8 first-hand playable builder items selected from the 12h window after official/founder and keyword X searches."
+  }
+}

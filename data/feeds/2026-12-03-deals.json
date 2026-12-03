@@ -1,0 +1,62 @@
+{
+  "schema_version": "1.0",
+  "edition_date": "2026-12-03",
+  "channel": "deals",
+  "source": "local-inbox",
+  "generated_at": "2026-12-03T10:17:35+08:00",
+  "items": [
+    {
+      "id": "deal:2128179689420169619",
+      "title": "Devin for Indie Devs：独立游戏开发者可申请 Devin credits",
+      "summary": "Cognition 官方新计划：独立游戏开发者申请后起步可获 1337 美元 Devin credits；把 Devin 做游戏的片段发到社交平台并标记 @devinai，再获 7500 美元。增长较快的项目最高可到 6.5 万美元。官方页面未写截止日期。",
+      "source_url": "https://x.com/cognition/status/2128179689420169619",
+      "playable_url": "https://devin.ai/gaming-credits",
+      "author": "@cognition",
+      "published_at": "2026-12-02T17:29:12.000Z",
+      "author_claim": "We're also introducing Devin for Indie Devs, a new program to support game developers working with Devin. Indie Devs qualify for over $9,000 in Devin Credits, and scaling studios can get up to $65k in credits. Learn more and apply: https://devin.ai/gaming-credits",
+      "verified_evidence": "本轮打开了官方活动页 https://devin.ai/gaming-credits 与博文 https://devin.ai/blog/devin-gets-a-gpu。活动页写明 To start $1,337，分享并标记 @devinai 的片段后再给 $7,500；若具备 1 万 Steam 愿望单或 Discord 成员、10 万下载、10 万美元游戏收入，或机构轮融资，最高可到 $65K。官方宣传写 over $9,000，但 $1,337+$7,500=$8,837，分项以活动页为准。页面未写截止日期、起步额度审批标准或是否需绑卡。未替用户申请或领取。",
+      "verified_at": "2026-12-03T10:17:35+08:00",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "notes": "官方账号 @cognition 于本窗口内宣布，并已打开官方活动页核对门槛；截止日期未公布，标为页面未写明。",
+      "score": 71,
+      "deal": {
+        "threshold": "独立游戏开发者申请后起步 $1,337 Devin credits；发布 Devin 做游戏片段并标记 @devinai 后再获 $7,500；满足 1 万 Steam 愿望单/Discord 成员、10 万下载、10 万美元收入或机构融资之一，最高可至 $65,000。",
+        "deadline": "官方活动页未写明截止日期",
+        "regions": [],
+        "restrictions": "需在 devin.ai/gaming-credits 申请，官方未写明起步额度的审批标准、是否绑卡；第二笔 $7,500 需发帖打标。官方称合计 over $9,000，但页面分项相加为 $8,837，以分项为准。不是自动到账。未替用户注册或领取。"
+      }
+    },
+    {
+      "id": "deal:2128232489407877360",
+      "title": "Modal Cyber Defense Program：安全团队可申请最高 10 万美元 credits",
+      "summary": "Modal 新推出网络安全合作计划。官方申请表写明向入选伙伴提供最高 10 万美元 credits、Model API 和工程支持；官帖称项目总盘为 1000 万美元 credits 及其他支持。目前主要面向大型机构与关键开源项目，不是个人随便领。",
+      "source_url": "https://x.com/modal/status/2128232489407877360",
+      "playable_url": "https://modal.com/blog/introducing-cyber-defense-program",
+      "author": "@modal",
+      "published_at": "2026-12-02T20:59:00.000Z",
+      "author_claim": "Open intelligence increases everyone's capabilities -- including bad actors. To help ensure this technology leads to systems that are more secure, not less, we're launching our Cyber Defense Program: $10M in credits and other support for teams using open-weights models to secure key systems and software.",
+      "verified_evidence": "本轮打开了官方博文 https://modal.com/blog/introducing-cyber-defense-program（HTTP 200，发布日期 December 2, 2026）和申请表 https://modal.fillout.com/t/n5eQC6gmZAus。博文写明先从少数受信任伙伴起步，面向大型机构和关键开源项目，申请链接为该 Fillout 表单。申请表写明 additional credits (up to $100k)、Model API endpoints 与 engineering support，按 demonstrated need and impact 筛选，咨询邮箱 cyber-defense@modal.com。官帖中的 $10M 是项目总盘表述，单团队上限以申请表 $100k 为准。截止日期未写明。未替用户申请。",
+      "verified_at": "2026-12-03T10:17:35+08:00",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "notes": "官方账号 @modal 于本窗口内宣布；已打开官方博文和申请表。门槛高，不是面向普通个人订阅用户的普遍白送。",
+      "score": 90,
+      "deal": {
+        "threshold": "入选合作方可获最高 $100,000 Modal credits，以及 Model API 与工程支持；官方 X 帖称项目总盘为 $10M credits 及其他支持。",
+        "deadline": "官方博文和申请表未写明截止日期",
+        "regions": [],
+        "restrictions": "目前面向少数受信任伙伴（大型机构、关键开源项目等系统安全具广泛影响的组织），按需求与影响力筛选，需填写 https://modal.fillout.com/t/n5eQC6gmZAus。不是个人开发者普遍可领的额度。未替用户申请。"
+      }
+    }
+  ],
+  "source_meta": {
+    "window_start": "2026-12-02T22:17:08+08:00",
+    "window_end": "2026-12-03T10:17:35+08:00",
+    "ingest_note": "Morning official/founder X searches plus official page checks. Two new official programs included; standing referrals, aggregator dumps, and unverified regional price posts were not added."
+  }
+}

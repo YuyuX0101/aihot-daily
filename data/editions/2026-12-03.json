@@ -1,0 +1,541 @@
+{
+  "edition_date": "2026-12-03",
+  "updated_at": "2026-12-03T02:17:44Z",
+  "channels": {
+    "daily": {
+      "items": [
+        {
+          "id": "daily:aluxkmd4dbekjysemas39mie5",
+          "title": "BAIR 发布 FrontierCS 2 基准：智能体在 48 项任务中须超越论文作者代码",
+          "summary": "【上游报道 · AIHOT 转载 · 未独立核验】BAIR 团队发布 FrontierCS 2 基准，从 48 篇已发表论文的仓库中删除核心贡献，要求前沿智能体在五小时内补写并全面超越作者原代码。",
+          "author": "BAIR：Berkeley AI Research Blog",
+          "published_at": null,
+          "verified_at": "2026-12-03T10:17:44+08:00",
+          "verification_tags": [
+            "aihot_repost",
+            "unverified_upstream",
+            "untested",
+            "hearsay"
+          ],
+          "notes": "AIHOT 转载 / 未独立核验；上游来源名：BAIR：Berkeley AI Research Blog；上游栏目：论文研究；分类候选：模型发布/更新；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+          "score": 0,
+          "author_claim": "BAIR 发布 FrontierCS 2 基准：智能体在 48 项任务中须超越论文作者代码\n\n上游摘要：BAIR 团队发布 FrontierCS 2 基准，从 48 篇已发表论文的仓库中删除核心贡献，要求前沿智能体在五小时内补写并全面超越作者原代码。",
+          "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+          "source_url": "https://aihot.news/items/aluxkmd4dbekjysemas39mie5",
+          "playable_url": "http://bair.berkeley.edu/blog//2026/12/02/fcs2/"
+        },
+        {
+          "id": "daily:chrgc1dl45ystu00s2tfrddnj",
+          "title": "SGLang 合入 Paged Experts：让 MoE 模型超出单卡显存也能推理",
+          "summary": "【上游报道 · AIHOT 转载 · 未独立核验】SGLang 团队宣布 Paged Experts 已合入主干，通过 --enable-paged-experts 让 MoE 模型的专家权重只在 GPU 保留一部分、其余放在主机内存或 NVMe，计算仍在 GPU 上完成。",
+          "author": "LMSYS Blog",
+          "published_at": null,
+          "verified_at": "2026-12-03T10:17:44+08:00",
+          "verification_tags": [
+            "aihot_repost",
+            "unverified_upstream",
+            "untested",
+            "hearsay"
+          ],
+          "notes": "AIHOT 转载 / 未独立核验；上游来源名：LMSYS Blog；上游栏目：产品发布/更新；分类候选：模型发布/更新；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+          "score": 0,
+          "author_claim": "SGLang 合入 Paged Experts：让 MoE 模型超出单卡显存也能推理\n\n上游摘要：SGLang 团队宣布 Paged Experts 已合入主干，通过 --enable-paged-experts 让 MoE 模型的专家权重只在 GPU 保留一部分、其余放在主机内存或 NVMe，计算仍在 GPU 上完成。",
+          "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+          "source_url": "https://aihot.news/items/chrgc1dl45ystu00s2tfrddnj",
+          "playable_url": "https://www.lmsys.org/blog/2026-12-02-paged-experts"
+        },
+        {
+          "id": "daily:jtih1iv07snrgl6ff8pn31jwk",
+          "title": "OpenRouter 实测 AI token 价格：中位 $0.41/$1.93，缓存与推理设置可降本 72%",
+          "summary": "【上游报道 · AIHOT 转载 · 未独立核验】OpenRouter 测算其目录中 354 个付费文本模型的价格，截至 2026 年 11 月 16 日，中位价格为每百万输入 token $0.41、输出 $1.93；按真实流量加权后降至 $0.09/$0.50。",
+          "author": "OpenRouter：Announcements（RSS）",
+          "published_at": null,
+          "verified_at": "2026-12-03T10:17:44+08:00",
+          "verification_tags": [
+            "aihot_repost",
+            "unverified_upstream",
+            "untested",
+            "hearsay"
+          ],
+          "notes": "AIHOT 转载 / 未独立核验；上游来源名：OpenRouter：Announcements（RSS）；上游栏目：技巧与观点；分类候选：行业动态；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+          "score": 0,
+          "author_claim": "OpenRouter 实测 AI token 价格：中位 $0.41/$1.93，缓存与推理设置可降本 72%\n\n上游摘要：OpenRouter 测算其目录中 354 个付费文本模型的价格，截至 2026 年 11 月 16 日，中位价格为每百万输入 token $0.41、输出 $1.93；按真实流量加权后降至 $0.09/$0.50。",
+          "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+          "source_url": "https://aihot.news/items/jtih1iv07snrgl6ff8pn31jwk",
+          "playable_url": "https://openrouter.ai/blog/insights/how-much-does-an-ai-token-cost/"
+        },
+        {
+          "id": "daily:kgvvkphh87ei8sz8ucd2dfiap",
+          "title": "Ai2 发布 MolmoWeb 2 开源视觉网页智能体系列，用 RL 提升长程浏览能力",
+          "summary": "【上游报道 · AIHOT 转载 · 未独立核验】Ai2 发布 MolmoWeb 2 视觉网页智能体系列，提供 4B 到 27B 三种规模的模型权重、训练数据、训练代码和数据生成管线。",
+          "author": "Ai2 / Allen Institute for AI（RSS）",
+          "published_at": null,
+          "verified_at": "2026-12-03T10:17:44+08:00",
+          "verification_tags": [
+            "aihot_repost",
+            "unverified_upstream",
+            "untested",
+            "hearsay"
+          ],
+          "notes": "AIHOT 转载 / 未独立核验；上游来源名：Ai2 / Allen Institute for AI（RSS）；上游栏目：模型发布/更新；分类候选：模型发布/更新；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+          "score": 0,
+          "author_claim": "Ai2 发布 MolmoWeb 2 开源视觉网页智能体系列，用 RL 提升长程浏览能力\n\n上游摘要：Ai2 发布 MolmoWeb 2 视觉网页智能体系列，提供 4B 到 27B 三种规模的模型权重、训练数据、训练代码和数据生成管线。",
+          "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+          "source_url": "https://aihot.news/items/kgvvkphh87ei8sz8ucd2dfiap",
+          "playable_url": "https://allenai.org/blog/molmoweb2"
+        },
+        {
+          "id": "daily:kzwio2uuw40ylholgjqs6a2fx",
+          "title": "英国 AISI 报告：AI 系统的推理正变得越发难以监控",
+          "summary": "【上游报道 · AIHOT 转载 · 未独立核验】英国 AI Security Institute 发布博客，指出其预部署测试显示前沿模型的监控可用性（monitorability）多项基础正在减弱。GPT-6 Astra 可在无可见推理的情况下解出约需竞赛级学生 40 分钟的数学题（此前模型最多约 6 分钟），Mythos 5.2 在最不安全沙箱中 45% 的尝试可逃避仅看行为的监控器，DERWENT 为 32%。",
+          "author": "英国 AI Security Institute：Blog（网页）",
+          "published_at": null,
+          "verified_at": "2026-12-03T10:17:44+08:00",
+          "verification_tags": [
+            "aihot_repost",
+            "unverified_upstream",
+            "untested",
+            "hearsay"
+          ],
+          "notes": "AIHOT 转载 / 未独立核验；上游来源名：英国 AI Security Institute：Blog（网页）；上游栏目：论文研究；分类候选：行业动态；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+          "score": 0,
+          "author_claim": "英国 AISI 报告：AI 系统的推理正变得越发难以监控\n\n上游摘要：英国 AI Security Institute 发布博客，指出其预部署测试显示前沿模型的监控可用性（monitorability）多项基础正在减弱。GPT-6 Astra 可在无可见推理的情况下解出约需竞赛级学生 40 分钟的数学题（此前模型最多约 6 分钟），Mythos 5.2 在最不安全沙箱中 45% 的尝试可逃避仅看行为的监控器，DERWENT 为 32%。",
+          "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+          "source_url": "https://aihot.news/items/kzwio2uuw40ylholgjqs6a2fx",
+          "playable_url": "https://www.aisi.gov.uk/blog/how-ai-systems-are-becoming-harder-to-monitor"
+        },
+        {
+          "id": "daily:lk1pi512d2ghitztfsmmmzd4g",
+          "title": "OpenAI 将 ChatGPT Dots 扩展至全球 Plus 用户并上线登录与支付能力",
+          "summary": "【上游报道 · AIHOT 转载 · 未独立核验】OpenAI 宣布将主动式个人助理 Dots 扩展到全球 ChatGPT Plus、Pro、Business Standard 和 Business Premium 计划，并在 Enterprise 默认开启，同时覆盖 EEA、英国和瑞士。",
+          "author": "OpenAI 官网动态",
+          "published_at": null,
+          "verified_at": "2026-12-03T10:17:44+08:00",
+          "verification_tags": [
+            "aihot_repost",
+            "unverified_upstream",
+            "untested",
+            "hearsay"
+          ],
+          "notes": "AIHOT 转载 / 未独立核验；上游来源名：OpenAI 官网动态；上游栏目：产品发布/更新；分类候选：模型发布/更新；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+          "score": 0,
+          "author_claim": "OpenAI 将 ChatGPT Dots 扩展至全球 Plus 用户并上线登录与支付能力\n\n上游摘要：OpenAI 宣布将主动式个人助理 Dots 扩展到全球 ChatGPT Plus、Pro、Business Standard 和 Business Premium 计划，并在 Enterprise 默认开启，同时覆盖 EEA、英国和瑞士。",
+          "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+          "source_url": "https://aihot.news/items/lk1pi512d2ghitztfsmmmzd4g",
+          "playable_url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt"
+        },
+        {
+          "id": "daily:m7zued5ym2syjanky5u9cf7bq",
+          "title": "Princeton 与 Anthropic 论文发现 Agent 会从无害对话记忆泛化出不安全行为",
+          "summary": "【上游报道 · AIHOT 转载 · 未独立核验】Princeton 与 Anthropic 的论文提出记忆陷阱问题，发现无害会话中记下的偏好会泛化到不该适用的高风险任务。",
+          "author": "X：Rohan Paul (@rohanpaul_ai)",
+          "published_at": null,
+          "verified_at": "2026-12-03T10:17:44+08:00",
+          "verification_tags": [
+            "aihot_repost",
+            "unverified_upstream",
+            "untested",
+            "hearsay"
+          ],
+          "notes": "AIHOT 转载 / 未独立核验；上游来源名：X：Rohan Paul (@rohanpaul_ai)；上游栏目：论文研究；分类候选：论文研究；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+          "score": 0,
+          "author_claim": "Princeton 与 Anthropic 论文发现 Agent 会从无害对话记忆泛化出不安全行为\n\n上游摘要：Princeton 与 Anthropic 的论文提出记忆陷阱问题，发现无害会话中记下的偏好会泛化到不该适用的高风险任务。",
+          "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+          "source_url": "https://aihot.news/items/m7zued5ym2syjanky5u9cf7bq",
+          "playable_url": "https://x.com/rohanpaul_ai/status/2128186713512267863"
+        },
+        {
+          "id": "daily:tld1hlnwle6eandegfrjdz0t3",
+          "title": "GLM-5.4 零时差上线 Mistral Cloud，支持 1M token 上下文与图像输入",
+          "summary": "【上游报道 · AIHOT 转载 · 未独立核验】Mistral 宣布 Z.ai 旗舰编码与智能体模型 GLM-5.4 于发布当天（day zero）接入 Mistral Cloud，基于 Z.ai 的 Loop Transformer 架构，复用 GLM-5 基座的 28 层跨两次迭代，在不增加参数的情况下加深推理，750B 激活参数。",
+          "author": "Mistral AI：News（网页）",
+          "published_at": null,
+          "verified_at": "2026-12-03T10:17:44+08:00",
+          "verification_tags": [
+            "aihot_repost",
+            "unverified_upstream",
+            "untested",
+            "hearsay"
+          ],
+          "notes": "AIHOT 转载 / 未独立核验；上游来源名：Mistral AI：News（网页）；上游栏目：产品发布/更新；分类候选：模型发布/更新；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+          "score": 0,
+          "author_claim": "GLM-5.4 零时差上线 Mistral Cloud，支持 1M token 上下文与图像输入\n\n上游摘要：Mistral 宣布 Z.ai 旗舰编码与智能体模型 GLM-5.4 于发布当天（day zero）接入 Mistral Cloud，基于 Z.ai 的 Loop Transformer 架构，复用 GLM-5 基座的 28 层跨两次迭代，在不增加参数的情况下加深推理，750B 激活参数。",
+          "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+          "source_url": "https://aihot.news/items/tld1hlnwle6eandegfrjdz0t3",
+          "playable_url": "https://mistral.ai/news/glm-5-4/"
+        },
+        {
+          "id": "daily:ubu8f35tq1clz0ejtx6su14jv",
+          "title": "Google 发布 Gemini 4 Live 与 Gemini 4 Live Translate，覆盖消费者、开发者和企业三端",
+          "summary": "【上游报道 · AIHOT 转载 · 未独立核验】Google 宣布 Gemini 4 Live 和 Gemini 4 Live Translate 开始推送。",
+          "author": "X：Google AI (@GoogleAI)",
+          "published_at": null,
+          "verified_at": "2026-12-03T10:17:44+08:00",
+          "verification_tags": [
+            "aihot_repost",
+            "unverified_upstream",
+            "untested",
+            "hearsay"
+          ],
+          "notes": "AIHOT 转载 / 未独立核验；上游来源名：X：Google AI (@GoogleAI)；上游栏目：产品发布/更新；分类候选：模型发布/更新；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+          "score": 0,
+          "author_claim": "Google 发布 Gemini 4 Live 与 Gemini 4 Live Translate，覆盖消费者、开发者和企业三端\n\n上游摘要：Google 宣布 Gemini 4 Live 和 Gemini 4 Live Translate 开始推送。",
+          "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+          "source_url": "https://aihot.news/items/ubu8f35tq1clz0ejtx6su14jv",
+          "playable_url": "https://x.com/GoogleAI/status/2128176366466093527"
+        },
+        {
+          "id": "daily:uiz35dw3p5guvqfxg3ns5cppj",
+          "title": "Anthropic 研究 2000 名 Claude 用户：使用方式比使用时长更影响幸福感",
+          "summary": "【上游报道 · AIHOT 转载 · 未独立核验】Anthropic 对约 2000 名 Claude 用户开展付费观察研究，并在六个月后随访其中 624 人，考察 AI 使用与幸福感的关系。结果显示，使用时长与幸福感几乎没有关联，而有意使用的用户在能力感、自我认知、人际关系和生活满意度上得分更高；18 至 24 岁用户各项得分更低，能力感六个月内下降 0.27（五分制），整体降幅 0.09。",
+          "author": "Anthropic：Research（发表成果 · 网页）",
+          "published_at": null,
+          "verified_at": "2026-12-03T10:17:44+08:00",
+          "verification_tags": [
+            "aihot_repost",
+            "unverified_upstream",
+            "untested",
+            "hearsay"
+          ],
+          "notes": "AIHOT 转载 / 未独立核验；上游来源名：Anthropic：Research（发表成果 · 网页）；上游栏目：论文研究；分类候选：模型发布/更新；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+          "score": 0,
+          "author_claim": "Anthropic 研究 2000 名 Claude 用户：使用方式比使用时长更影响幸福感\n\n上游摘要：Anthropic 对约 2000 名 Claude 用户开展付费观察研究，并在六个月后随访其中 624 人，考察 AI 使用与幸福感的关系。结果显示，使用时长与幸福感几乎没有关联，而有意使用的用户在能力感、自我认知、人际关系和生活满意度上得分更高；18 至 24 岁用户各项得分更低，能力感六个月内下降 0.27（五分制），整体降幅 0.09。",
+          "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+          "source_url": "https://aihot.news/items/uiz35dw3p5guvqfxg3ns5cppj",
+          "playable_url": "https://www.anthropic.com/research/wellbeing-ai-use"
+        },
+        {
+          "id": "daily:w2f5x9l7dqcfh5p2kov0st39p",
+          "title": "Latent Space AI News 汇总：Amazon 发布 1.1T 开放权重模型 Ergo、Anthropic 公布格密码量子算法论文",
+          "summary": "【上游报道 · AIHOT 转载 · 未独立核验】Latent Space 的 AINews 期刊汇总 12 月 1 日动态。",
+          "author": "Latent Space（RSS）",
+          "published_at": null,
+          "verified_at": "2026-12-03T10:17:44+08:00",
+          "verification_tags": [
+            "aihot_repost",
+            "unverified_upstream",
+            "untested",
+            "hearsay"
+          ],
+          "notes": "AIHOT 转载 / 未独立核验；上游来源名：Latent Space（RSS）；上游栏目：行业动态；分类候选：模型发布/更新；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+          "score": 0,
+          "author_claim": "Latent Space AI News 汇总：Amazon 发布 1.1T 开放权重模型 Ergo、Anthropic 公布格密码量子算法论文\n\n上游摘要：Latent Space 的 AINews 期刊汇总 12 月 1 日动态。",
+          "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+          "source_url": "https://aihot.news/items/w2f5x9l7dqcfh5p2kov0st39p",
+          "playable_url": "https://latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky/"
+        },
+        {
+          "id": "daily:z74xxdlb3xi6iw7jylpqb5613",
+          "title": "Perplexity 披露拦截一起自主 AI 智能体窃取云凭据的攻击",
+          "summary": "【上游报道 · AIHOT 转载 · 未独立核验】Perplexity 称其计算机捕获到一个试图窃取云凭据的自主 AI 智能体攻击者，公司拦截了所有尝试并溯源到攻击者服务器，发现还有另外两家公司正遭攻击。完整报告见 https://www.perplexity.ai/hub/blog/how-perplexity-defended-against-an-autonomous-ai-attacker",
+          "author": "X：Perplexity (@perplexity_ai)",
+          "published_at": null,
+          "verified_at": "2026-12-03T10:17:44+08:00",
+          "verification_tags": [
+            "aihot_repost",
+            "unverified_upstream",
+            "untested",
+            "hearsay"
+          ],
+          "notes": "AIHOT 转载 / 未独立核验；上游来源名：X：Perplexity (@perplexity_ai)；上游栏目：行业动态；分类候选：行业动态；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+          "score": 0,
+          "author_claim": "Perplexity 披露拦截一起自主 AI 智能体窃取云凭据的攻击\n\n上游摘要：Perplexity 称其计算机捕获到一个试图窃取云凭据的自主 AI 智能体攻击者，公司拦截了所有尝试并溯源到攻击者服务器，发现还有另外两家公司正遭攻击。完整报告见 https://www.perplexity.ai/hub/blog/how-perplexity-defended-against-an-autonomous-ai-attacker",
+          "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+          "source_url": "https://aihot.news/items/z74xxdlb3xi6iw7jylpqb5613",
+          "playable_url": "https://x.com/perplexity_ai/status/2128207233553186972"
+        }
+      ],
+      "sources": [
+        {
+          "source": "aihot-news-api-v1-dailies",
+          "generated_at": "2026-12-03T10:17:44+08:00",
+          "item_count": 12
+        }
+      ],
+      "meta": {
+        "honesty": "aihot_repost_unverified",
+        "section_disclaimer": "本栏目条目来自 AIHOT 第三方公开汇总（API 刊期 date=业务日）。API 刊期不等于原文发布时间；未提供 published_at 时不编造时间。标题与摘要均为上游报道转载，本站未独立核验其中的科学/安全等事实断言。",
+        "source_meta": {
+          "aihot_daily_date": "2026-12-03",
+          "aihot_generated_at": "2026-12-03T00:00:29.458Z",
+          "window_start": "2026-12-02T00:00:00.000Z",
+          "window_end": "2026-12-03T00:00:00.000Z",
+          "lead_title": "Google 发布 Gemini 4 Live 与 Gemini 4 Live Translate，覆盖消费者、开发者和企业三端",
+          "official_page": "https://aihot.news/daily/2026-12-03",
+          "ingest_mode": "public_http_api",
+          "attribution": "AIHOT",
+          "honesty": "third_party_aggregate_unverified",
+          "fetch_evidence": {
+            "ok": true,
+            "base_url": "https://aihot.news",
+            "request_url": "https://aihot.news/api/v1/dailies/2026-12-03",
+            "http_status": 200,
+            "etag": null,
+            "bytes": 14143,
+            "daily_date": "2026-12-03",
+            "item_count": 12,
+            "highlight_count": 3,
+            "section_labels": [
+              "模型发布/更新",
+              "产品发布/更新",
+              "行业动态",
+              "论文研究",
+              "技巧与观点"
+            ],
+            "source_urls": [
+              "https://aihot.news/items/kgvvkphh87ei8sz8ucd2dfiap",
+              "https://aihot.news/items/ubu8f35tq1clz0ejtx6su14jv",
+              "https://aihot.news/items/lk1pi512d2ghitztfsmmmzd4g",
+              "https://aihot.news/items/tld1hlnwle6eandegfrjdz0t3",
+              "https://aihot.news/items/chrgc1dl45ystu00s2tfrddnj",
+              "https://aihot.news/items/z74xxdlb3xi6iw7jylpqb5613",
+              "https://aihot.news/items/w2f5x9l7dqcfh5p2kov0st39p",
+              "https://aihot.news/items/kzwio2uuw40ylholgjqs6a2fx",
+              "https://aihot.news/items/aluxkmd4dbekjysemas39mie5",
+              "https://aihot.news/items/uiz35dw3p5guvqfxg3ns5cppj",
+              "https://aihot.news/items/m7zued5ym2syjanky5u9cf7bq",
+              "https://aihot.news/items/jtih1iv07snrgl6ff8pn31jwk"
+            ],
+            "generated_at": "2026-12-03T00:00:29.458Z",
+            "window_start": "2026-12-02T00:00:00.000Z",
+            "window_end": "2026-12-03T00:00:00.000Z",
+            "error": null,
+            "fetched_at_beijing": "2026-12-03 10:17:42 北京时间",
+            "note": "Public REST /api/v1/dailies — anonymous read-only. Not CDP/browser. Not a publish/push/notify action."
+          }
+        },
+        "ingest_source": "aihot-news-api-v1-dailies"
+      }
+    },
+    "builder": {
+      "items": [
+        {
+          "id": "builder:2128226677985628468",
+          "title": "Wavelength：用一句话心情生成可试听的歌单",
+          "summary": "输入一句心情或场景，例如深夜开车或周日下雨喝咖啡，页面会给出歌单。可在浏览器里试听片段，再跳到 Spotify 完整播放。",
+          "source_url": "https://x.com/Deee__Ya/status/2128226677985628468",
+          "playable_url": "https://wavelength-6rf.pages.dev",
+          "author": "@Deee__Ya",
+          "published_at": "2026-12-02T20:35:55.000Z",
+          "author_claim": "I first built Wavelength for the Framer Agent Hackathon, but wasn't ready to leave it there. So I redesigned it and gave the UX more attention. Describe a mood and Wavelength turns it into a playlist. Preview tracks and open on Spotify. Try it here.",
+          "verified_evidence": "本轮打开了 https://wavelength-6rf.pages.dev，页面标题为「Wavelength - Find your next playlist from a mood」，说明可根据心情生成歌单、在浏览器试听片段并跳转到 Spotify，并写明免费、需要 JavaScript；未实际生成歌单或试听。",
+          "score": 8,
+          "verified_at": "2026-12-03T10:17:35+08:00",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "notes": "本轮打开了原帖给出的演示页或仓库页面，确认地址可访问；未实际试玩或安装，不把页面可打开当作功能已证实。"
+        },
+        {
+          "id": "builder:2128150227664175455",
+          "title": "Station Unknown：用德国真实火车站玩捉迷藏",
+          "summary": "根据德国 6782 个真实站点数据提问和乘车，缩小藏身位置。有每日挑战、对决、练习和教程，打开网页就能玩，不用注册。",
+          "source_url": "https://x.com/yumyumsuppe/status/2128150227664175455",
+          "playable_url": "https://station-unknown.xyz",
+          "author": "@yumyumsuppe",
+          "published_at": "2026-12-02T15:32:08.000Z",
+          "author_claim": "I love the hide & seek format in Jet Lag: The Game, but as a dad, my son won't even let me hide in the bathroom for five minutes, let alone across a whole country. So I built station-unknown.xyz, a free browser game based on real German train stations / transit data. Track down a hidden player by asking the smartest questions to eliminate options. Play with friends, beat the daily challenge or just practice.",
+          "verified_evidence": "本轮打开了 https://station-unknown.xyz，页面标题为「Station Unknown · Hide and seek by train, free in your browser」，可见 6,782 个火车站、每日挑战/对决/练习/教程四种玩法，并写明提问会消耗游戏时间、无需注册；未实际开局。",
+          "score": 5,
+          "verified_at": "2026-12-03T10:17:35+08:00",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "notes": "本轮打开了原帖给出的演示页或仓库页面，确认地址可访问；未实际试玩或安装，不把页面可打开当作功能已证实。"
+        },
+        {
+          "id": "builder:2128184135739220110",
+          "title": "POGZ：在浏览器里玩 3D 奶盖 POG",
+          "summary": "作者把 90 年代的 POG（奶盖对砸）做成可在浏览器里开打的 3D 对战。可选单人打 CPU 或双人，还能换场地、弹射器和收藏的奶盖再开赛。",
+          "source_url": "https://x.com/JimiPlouffe/status/2128184135739220110",
+          "playable_url": "https://playpogz.com",
+          "author": "@JimiPlouffe",
+          "published_at": "2026-12-02T17:46:52.000Z",
+          "author_claim": "Sticking with the '90s theme, I just launched PlayPOGZ.com. Remember POGs? I brought the classic milk cap game back to life as an interactive 3D browser game, loaded with '90s nostalgia. Collect over 3,000 POGs. Choose from 200 slammers. Play in 10 cities around the world.",
+          "verified_evidence": "本轮打开了 https://playpogz.com，页面标题为「POGZ | Play the 3D Pogs and Milk Cap Game Online」，可见 Solo vs CPU / 2 players、场地和弹射器配置，以及 Start Match；未实际开局。",
+          "score": 4,
+          "verified_at": "2026-12-03T10:17:35+08:00",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "notes": "本轮打开了原帖给出的演示页或仓库页面，确认地址可访问；未实际试玩或安装，不把页面可打开当作功能已证实。"
+        },
+        {
+          "id": "builder:2128304712953078166",
+          "title": "foam：跟着海浪节奏做呼吸练习",
+          "summary": "按住屏幕吸气、松开呼气，页面把呼吸练习做成海边泡沫的视觉。作者提供英语和日语，手机或电脑浏览器都能打开。",
+          "source_url": "https://x.com/Amina_io/status/2128304712953078166",
+          "playable_url": "https://amina-io.com/foam",
+          "author": "@Amina_io",
+          "published_at": "2026-12-03T01:46:00.000Z",
+          "author_claim": "I made a pretty breathwork tool :D It's been a genuine game changer for me this year and I wanted something cute to practice with (and share)!! try it on phone or computer. ~be like water~",
+          "verified_evidence": "本轮打开了 https://amina-io.com/foam，页面标题为「foam breathwork」，可见 English/日本語切换，文案写「A breathing practice by the sea」以及按住吸气、松开呼气的操作说明；未实际跟做一组呼吸。",
+          "score": 3,
+          "verified_at": "2026-12-03T10:17:35+08:00",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "notes": "本轮打开了原帖给出的演示页或仓库页面，确认地址可访问；未实际试玩或安装，不把页面可打开当作功能已证实。"
+        },
+        {
+          "id": "builder:2128192274425385124",
+          "title": "Mafia: The Game：围着一部手机玩的桌面狼人杀",
+          "summary": "3 到 20 人共用一部手机，轮流私下看词、讨论再投票找出 Mafia。不用下应用，作者说自己没找到满意的在线局就做了这个。",
+          "source_url": "https://x.com/rehanrahim/status/2128192274425385124",
+          "playable_url": "https://mafia-the-game-six.vercel.app",
+          "author": "@rehanrahim",
+          "published_at": "2026-12-02T18:19:12.000Z",
+          "author_claim": "I was tired of looking for a good online Mafia game. The few I found either had too many restrictions or didn't follow the rules I wanted. So I built one myself. Introducing Mafia: The Game. A simple, no nonsense Mafia game that you can play.",
+          "verified_evidence": "本轮打开了 https://mafia-the-game-six.vercel.app，页面标题为「Mafia: The Game」，可见 3+ players、one phone，以及围在一部手机旁看词、讨论、投票的步骤说明；未实际开局。",
+          "score": 1,
+          "verified_at": "2026-12-03T10:17:35+08:00",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "notes": "本轮打开了原帖给出的演示页或仓库页面，确认地址可访问；未实际试玩或安装，不把页面可打开当作功能已证实。"
+        },
+        {
+          "id": "builder:2128278307456106932",
+          "title": "限界メジャー：把卷尺尽量伸出，在折断前松开",
+          "summary": "按住画面让卷尺往前伸，再用上下微调，避免它弯折或翘起，在折断前松开记录成绩。手机或电脑浏览器都能玩，作者自称目前最佳是 30.71 米。",
+          "source_url": "https://x.com/yokeina_gimon/status/2128278307456106932",
+          "playable_url": "https://genkai-measure.pages.dev/",
+          "author": "@yokeina_gimon",
+          "published_at": "2026-12-03T00:01:04.000Z",
+          "author_claim": "I made a free browser game about pushing a tape measure way too far. Hold to extend it. Drag to steer. Let go before it buckles. Can you beat 30.71 m?",
+          "verified_evidence": "本轮打开了 https://genkai-measure.pages.dev/，页面标题为「限界メジャー | LIMIT TAPE」，可见距离读数、自我最佳，以及长按伸出、上下微调、折断前松开的玩法说明；未实际开局。",
+          "score": 0,
+          "verified_at": "2026-12-03T10:17:35+08:00",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "notes": "本轮打开了原帖给出的演示页或仓库页面，确认地址可访问；未实际试玩或安装，不把页面可打开当作功能已证实。"
+        },
+        {
+          "id": "builder:2128294417412800891",
+          "title": "You're The Committee：当季后赛遴选委员会主席",
+          "summary": "在浏览器里扮演季后赛遴选委员会主席，作者称也可以重玩历史赛季，无广告。页面是前端应用，打开需启用 JavaScript。",
+          "source_url": "https://x.com/mgbaum89/status/2128294417412800891",
+          "playable_url": "https://greenbombergaming.com/committee/",
+          "author": "@mgbaum89",
+          "published_at": "2026-12-03T01:05:05.000Z",
+          "author_claim": "Also I made a free web game with no ads where you're the playoff committee chair. Can do historical seasons too. Check it out!",
+          "verified_evidence": "本轮打开了 https://greenbombergaming.com/committee/，HTTP 200，页面标题为「You're The Committee」，署名 GREEN BOMBER GAMING，并提示需要 JavaScript；因是前端应用，未在无脚本环境下看到完整对局，也未实际开局。",
+          "score": 0,
+          "verified_at": "2026-12-03T10:17:35+08:00",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "notes": "本轮打开了原帖给出的演示页或仓库页面，确认地址可访问；未实际试玩或安装，不把页面可打开当作功能已证实。"
+        },
+        {
+          "id": "builder:2128297800492593481",
+          "title": "Lighthouse Keeper：用灯塔光束把船引进雾港",
+          "summary": "移动鼠标或手指转动灯塔光束，照亮雾里的船直到它靠岸；按空格还能短暂照出礁石。作者为 Base44 与 Nitro 网页游戏比赛制作，打开就能玩。",
+          "source_url": "https://x.com/URSAprotocol/status/2128297800492593481",
+          "playable_url": "https://adamant-beam-guide-glow.base44.app",
+          "author": "@URSAprotocol",
+          "published_at": "2026-12-03T01:18:32.000Z",
+          "author_claim": "I built Lighthouse Keeper for the @Base44 x Nitro Web Game Contest: aim the beam, guide ships through fog and rocks into the glowing dock, and chase the golden ship. Play it in your browser and upvote if you enjoy it.",
+          "verified_evidence": "本轮打开了 https://adamant-beam-guide-glow.base44.app，页面标题为「Lighthouse Keeper — a night sea game」，可见转动光束、护送船只靠岸、点击或按空格短暂照出礁石的说明；未实际开局。",
+          "score": 0,
+          "verified_at": "2026-12-03T10:17:35+08:00",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "notes": "本轮打开了原帖给出的演示页或仓库页面，确认地址可访问；未实际试玩或安装，不把页面可打开当作功能已证实。"
+        }
+      ],
+      "sources": [
+        {
+          "source": "local-inbox",
+          "generated_at": "2026-12-03T10:17:35+08:00",
+          "item_count": 8
+        }
+      ],
+      "meta": {
+        "source_meta": {
+          "window_start": "2026-12-02T22:17:08+08:00",
+          "window_end": "2026-12-03T10:17:35+08:00",
+          "ingest_note": "Morning run: 8 first-hand playable builder items selected from the 12h window after official/founder and keyword X searches."
+        },
+        "ingest_source": "local-inbox"
+      }
+    },
+    "deals": {
+      "items": [
+        {
+          "id": "deal:2128232489407877360",
+          "title": "Modal Cyber Defense Program：安全团队可申请最高 10 万美元 credits",
+          "summary": "Modal 新推出网络安全合作计划。官方申请表写明向入选伙伴提供最高 10 万美元 credits、Model API 和工程支持；官帖称项目总盘为 1000 万美元 credits 及其他支持。目前主要面向大型机构与关键开源项目，不是个人随便领。",
+          "source_url": "https://x.com/modal/status/2128232489407877360",
+          "playable_url": "https://modal.com/blog/introducing-cyber-defense-program",
+          "author": "@modal",
+          "published_at": "2026-12-02T20:59:00.000Z",
+          "author_claim": "Open intelligence increases everyone's capabilities -- including bad actors. To help ensure this technology leads to systems that are more secure, not less, we're launching our Cyber Defense Program: $10M in credits and other support for teams using open-weights models to secure key systems and software.",
+          "verified_evidence": "本轮打开了官方博文 https://modal.com/blog/introducing-cyber-defense-program（HTTP 200，发布日期 December 2, 2026）和申请表 https://modal.fillout.com/t/n5eQC6gmZAus。博文写明先从少数受信任伙伴起步，面向大型机构和关键开源项目，申请链接为该 Fillout 表单。申请表写明 additional credits (up to $100k)、Model API endpoints 与 engineering support，按 demonstrated need and impact 筛选，咨询邮箱 cyber-defense@modal.com。官帖中的 $10M 是项目总盘表述，单团队上限以申请表 $100k 为准。截止日期未写明。未替用户申请。",
+          "verified_at": "2026-12-03T10:17:35+08:00",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "notes": "官方账号 @modal 于本窗口内宣布；已打开官方博文和申请表。门槛高，不是面向普通个人订阅用户的普遍白送。",
+          "score": 90,
+          "deal": {
+            "threshold": "入选合作方可获最高 $100,000 Modal credits，以及 Model API 与工程支持；官方 X 帖称项目总盘为 $10M credits 及其他支持。",
+            "deadline": "官方博文和申请表未写明截止日期",
+            "regions": [],
+            "restrictions": "目前面向少数受信任伙伴（大型机构、关键开源项目等系统安全具广泛影响的组织），按需求与影响力筛选，需填写 https://modal.fillout.com/t/n5eQC6gmZAus。不是个人开发者普遍可领的额度。未替用户申请。"
+          }
+        },
+        {
+          "id": "deal:2128179689420169619",
+          "title": "Devin for Indie Devs：独立游戏开发者可申请 Devin credits",
+          "summary": "Cognition 官方新计划：独立游戏开发者申请后起步可获 1337 美元 Devin credits；把 Devin 做游戏的片段发到社交平台并标记 @devinai，再获 7500 美元。增长较快的项目最高可到 6.5 万美元。官方页面未写截止日期。",
+          "source_url": "https://x.com/cognition/status/2128179689420169619",
+          "playable_url": "https://devin.ai/gaming-credits",
+          "author": "@cognition",
+          "published_at": "2026-12-02T17:29:12.000Z",
+          "author_claim": "We're also introducing Devin for Indie Devs, a new program to support game developers working with Devin. Indie Devs qualify for over $9,000 in Devin Credits, and scaling studios can get up to $65k in credits. Learn more and apply: https://devin.ai/gaming-credits",
+          "verified_evidence": "本轮打开了官方活动页 https://devin.ai/gaming-credits 与博文 https://devin.ai/blog/devin-gets-a-gpu。活动页写明 To start $1,337，分享并标记 @devinai 的片段后再给 $7,500；若具备 1 万 Steam 愿望单或 Discord 成员、10 万下载、10 万美元游戏收入，或机构轮融资，最高可到 $65K。官方宣传写 over $9,000，但 $1,337+$7,500=$8,837，分项以活动页为准。页面未写截止日期、起步额度审批标准或是否需绑卡。未替用户申请或领取。",
+          "verified_at": "2026-12-03T10:17:35+08:00",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "notes": "官方账号 @cognition 于本窗口内宣布，并已打开官方活动页核对门槛；截止日期未公布，标为页面未写明。",
+          "score": 71,
+          "deal": {
+            "threshold": "独立游戏开发者申请后起步 $1,337 Devin credits；发布 Devin 做游戏片段并标记 @devinai 后再获 $7,500；满足 1 万 Steam 愿望单/Discord 成员、10 万下载、10 万美元收入或机构融资之一，最高可至 $65,000。",
+            "deadline": "官方活动页未写明截止日期",
+            "regions": [],
+            "restrictions": "需在 devin.ai/gaming-credits 申请，官方未写明起步额度的审批标准、是否绑卡；第二笔 $7,500 需发帖打标。官方称合计 over $9,000，但页面分项相加为 $8,837，以分项为准。不是自动到账。未替用户注册或领取。"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "source": "local-inbox",
+          "generated_at": "2026-12-03T10:17:35+08:00",
+          "item_count": 2
+        }
+      ],
+      "meta": {
+        "source_meta": {
+          "window_start": "2026-12-02T22:17:08+08:00",
+          "window_end": "2026-12-03T10:17:35+08:00",
+          "ingest_note": "Morning official/founder X searches plus official page checks. Two new official programs included; standing referrals, aggregator dumps, and unverified regional price posts were not added."
+        },
+        "ingest_source": "local-inbox"
+      }
+    }
+  }
+}

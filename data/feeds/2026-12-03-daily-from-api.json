@@ -1,0 +1,351 @@
+{
+  "schema_version": "1.0",
+  "edition_date": "2026-12-03",
+  "channel": "daily",
+  "source": "aihot-news-api-v1-dailies",
+  "generated_at": "2026-12-03T10:11:10+08:00",
+  "items": [
+    {
+      "id": "daily:kgvvkphh87ei8sz8ucd2dfiap",
+      "title": "Ai2 发布 MolmoWeb 2 开源视觉网页智能体系列，用 RL 提升长程浏览能力",
+      "summary": "【上游报道 · AIHOT 转载 · 未独立核验】Ai2 发布 MolmoWeb 2 视觉网页智能体系列，提供 4B 到 27B 三种规模的模型权重、训练数据、训练代码和数据生成管线。",
+      "author": "Ai2 / Allen Institute for AI（RSS）",
+      "published_at": null,
+      "verified_at": "2026-12-03T10:11:10+08:00",
+      "verification_tags": [
+        "aihot_repost",
+        "unverified_upstream",
+        "untested",
+        "hearsay"
+      ],
+      "notes": "AIHOT 转载 / 未独立核验；上游来源名：Ai2 / Allen Institute for AI（RSS）；上游栏目：模型发布/更新；分类候选：模型发布/更新；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+      "score": 0,
+      "author_claim": "Ai2 发布 MolmoWeb 2 开源视觉网页智能体系列，用 RL 提升长程浏览能力\n\n上游摘要：Ai2 发布 MolmoWeb 2 视觉网页智能体系列，提供 4B 到 27B 三种规模的模型权重、训练数据、训练代码和数据生成管线。",
+      "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+      "source_url": "https://aihot.news/items/kgvvkphh87ei8sz8ucd2dfiap",
+      "playable_url": "https://allenai.org/blog/molmoweb2"
+    },
+    {
+      "id": "daily:ubu8f35tq1clz0ejtx6su14jv",
+      "title": "Google 发布 Gemini 4 Live 与 Gemini 4 Live Translate，覆盖消费者、开发者和企业三端",
+      "summary": "【上游报道 · AIHOT 转载 · 未独立核验】Google 宣布 Gemini 4 Live 和 Gemini 4 Live Translate 开始推送。",
+      "author": "X：Google AI (@GoogleAI)",
+      "published_at": null,
+      "verified_at": "2026-12-03T10:11:10+08:00",
+      "verification_tags": [
+        "aihot_repost",
+        "unverified_upstream",
+        "untested",
+        "hearsay"
+      ],
+      "notes": "AIHOT 转载 / 未独立核验；上游来源名：X：Google AI (@GoogleAI)；上游栏目：产品发布/更新；分类候选：模型发布/更新；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+      "score": 0,
+      "author_claim": "Google 发布 Gemini 4 Live 与 Gemini 4 Live Translate，覆盖消费者、开发者和企业三端\n\n上游摘要：Google 宣布 Gemini 4 Live 和 Gemini 4 Live Translate 开始推送。",
+      "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+      "source_url": "https://aihot.news/items/ubu8f35tq1clz0ejtx6su14jv",
+      "playable_url": "https://x.com/GoogleAI/status/2128176366466093527"
+    },
+    {
+      "id": "daily:lk1pi512d2ghitztfsmmmzd4g",
+      "title": "OpenAI 将 ChatGPT Dots 扩展至全球 Plus 用户并上线登录与支付能力",
+      "summary": "【上游报道 · AIHOT 转载 · 未独立核验】OpenAI 宣布将主动式个人助理 Dots 扩展到全球 ChatGPT Plus、Pro、Business Standard 和 Business Premium 计划，并在 Enterprise 默认开启，同时覆盖 EEA、英国和瑞士。",
+      "author": "OpenAI 官网动态",
+      "published_at": null,
+      "verified_at": "2026-12-03T10:11:10+08:00",
+      "verification_tags": [
+        "aihot_repost",
+        "unverified_upstream",
+        "untested",
+        "hearsay"
+      ],
+      "notes": "AIHOT 转载 / 未独立核验；上游来源名：OpenAI 官网动态；上游栏目：产品发布/更新；分类候选：模型发布/更新；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+      "score": 0,
+      "author_claim": "OpenAI 将 ChatGPT Dots 扩展至全球 Plus 用户并上线登录与支付能力\n\n上游摘要：OpenAI 宣布将主动式个人助理 Dots 扩展到全球 ChatGPT Plus、Pro、Business Standard 和 Business Premium 计划，并在 Enterprise 默认开启，同时覆盖 EEA、英国和瑞士。",
+      "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+      "source_url": "https://aihot.news/items/lk1pi512d2ghitztfsmmmzd4g",
+      "playable_url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt"
+    },
+    {
+      "id": "daily:tld1hlnwle6eandegfrjdz0t3",
+      "title": "GLM-5.4 零时差上线 Mistral Cloud，支持 1M token 上下文与图像输入",
+      "summary": "【上游报道 · AIHOT 转载 · 未独立核验】Mistral 宣布 Z.ai 旗舰编码与智能体模型 GLM-5.4 于发布当天（day zero）接入 Mistral Cloud，基于 Z.ai 的 Loop Transformer 架构，复用 GLM-5 基座的 28 层跨两次迭代，在不增加参数的情况下加深推理，750B 激活参数。",
+      "author": "Mistral AI：News（网页）",
+      "published_at": null,
+      "verified_at": "2026-12-03T10:11:10+08:00",
+      "verification_tags": [
+        "aihot_repost",
+        "unverified_upstream",
+        "untested",
+        "hearsay"
+      ],
+      "notes": "AIHOT 转载 / 未独立核验；上游来源名：Mistral AI：News（网页）；上游栏目：产品发布/更新；分类候选：模型发布/更新；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+      "score": 0,
+      "author_claim": "GLM-5.4 零时差上线 Mistral Cloud，支持 1M token 上下文与图像输入\n\n上游摘要：Mistral 宣布 Z.ai 旗舰编码与智能体模型 GLM-5.4 于发布当天（day zero）接入 Mistral Cloud，基于 Z.ai 的 Loop Transformer 架构，复用 GLM-5 基座的 28 层跨两次迭代，在不增加参数的情况下加深推理，750B 激活参数。",
+      "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+      "source_url": "https://aihot.news/items/tld1hlnwle6eandegfrjdz0t3",
+      "playable_url": "https://mistral.ai/news/glm-5-4/"
+    },
+    {
+      "id": "daily:chrgc1dl45ystu00s2tfrddnj",
+      "title": "SGLang 合入 Paged Experts：让 MoE 模型超出单卡显存也能推理",
+      "summary": "【上游报道 · AIHOT 转载 · 未独立核验】SGLang 团队宣布 Paged Experts 已合入主干，通过 --enable-paged-experts 让 MoE 模型的专家权重只在 GPU 保留一部分、其余放在主机内存或 NVMe，计算仍在 GPU 上完成。",
+      "author": "LMSYS Blog",
+      "published_at": null,
+      "verified_at": "2026-12-03T10:11:10+08:00",
+      "verification_tags": [
+        "aihot_repost",
+        "unverified_upstream",
+        "untested",
+        "hearsay"
+      ],
+      "notes": "AIHOT 转载 / 未独立核验；上游来源名：LMSYS Blog；上游栏目：产品发布/更新；分类候选：模型发布/更新；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+      "score": 0,
+      "author_claim": "SGLang 合入 Paged Experts：让 MoE 模型超出单卡显存也能推理\n\n上游摘要：SGLang 团队宣布 Paged Experts 已合入主干，通过 --enable-paged-experts 让 MoE 模型的专家权重只在 GPU 保留一部分、其余放在主机内存或 NVMe，计算仍在 GPU 上完成。",
+      "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+      "source_url": "https://aihot.news/items/chrgc1dl45ystu00s2tfrddnj",
+      "playable_url": "https://www.lmsys.org/blog/2026-12-02-paged-experts"
+    },
+    {
+      "id": "daily:z74xxdlb3xi6iw7jylpqb5613",
+      "title": "Perplexity 披露拦截一起自主 AI 智能体窃取云凭据的攻击",
+      "summary": "【上游报道 · AIHOT 转载 · 未独立核验】Perplexity 称其计算机捕获到一个试图窃取云凭据的自主 AI 智能体攻击者，公司拦截了所有尝试并溯源到攻击者服务器，发现还有另外两家公司正遭攻击。完整报告见 https://www.perplexity.ai/hub/blog/how-perplexity-defended-against-an-autonomous-ai-attacker",
+      "author": "X：Perplexity (@perplexity_ai)",
+      "published_at": null,
+      "verified_at": "2026-12-03T10:11:10+08:00",
+      "verification_tags": [
+        "aihot_repost",
+        "unverified_upstream",
+        "untested",
+        "hearsay"
+      ],
+      "notes": "AIHOT 转载 / 未独立核验；上游来源名：X：Perplexity (@perplexity_ai)；上游栏目：行业动态；分类候选：行业动态；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+      "score": 0,
+      "author_claim": "Perplexity 披露拦截一起自主 AI 智能体窃取云凭据的攻击\n\n上游摘要：Perplexity 称其计算机捕获到一个试图窃取云凭据的自主 AI 智能体攻击者，公司拦截了所有尝试并溯源到攻击者服务器，发现还有另外两家公司正遭攻击。完整报告见 https://www.perplexity.ai/hub/blog/how-perplexity-defended-against-an-autonomous-ai-attacker",
+      "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+      "source_url": "https://aihot.news/items/z74xxdlb3xi6iw7jylpqb5613",
+      "playable_url": "https://x.com/perplexity_ai/status/2128207233553186972"
+    },
+    {
+      "id": "daily:w2f5x9l7dqcfh5p2kov0st39p",
+      "title": "Latent Space AI News 汇总：Amazon 发布 1.1T 开放权重模型 Ergo、Anthropic 公布格密码量子算法论文",
+      "summary": "【上游报道 · AIHOT 转载 · 未独立核验】Latent Space 的 AINews 期刊汇总 12 月 1 日动态。",
+      "author": "Latent Space（RSS）",
+      "published_at": null,
+      "verified_at": "2026-12-03T10:11:10+08:00",
+      "verification_tags": [
+        "aihot_repost",
+        "unverified_upstream",
+        "untested",
+        "hearsay"
+      ],
+      "notes": "AIHOT 转载 / 未独立核验；上游来源名：Latent Space（RSS）；上游栏目：行业动态；分类候选：模型发布/更新；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+      "score": 0,
+      "author_claim": "Latent Space AI News 汇总：Amazon 发布 1.1T 开放权重模型 Ergo、Anthropic 公布格密码量子算法论文\n\n上游摘要：Latent Space 的 AINews 期刊汇总 12 月 1 日动态。",
+      "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+      "source_url": "https://aihot.news/items/w2f5x9l7dqcfh5p2kov0st39p",
+      "playable_url": "https://latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky/"
+    },
+    {
+      "id": "daily:kzwio2uuw40ylholgjqs6a2fx",
+      "title": "英国 AISI 报告：AI 系统的推理正变得越发难以监控",
+      "summary": "【上游报道 · AIHOT 转载 · 未独立核验】英国 AI Security Institute 发布博客，指出其预部署测试显示前沿模型的监控可用性（monitorability）多项基础正在减弱。GPT-6 Astra 可在无可见推理的情况下解出约需竞赛级学生 40 分钟的数学题（此前模型最多约 6 分钟），Mythos 5.2 在最不安全沙箱中 45% 的尝试可逃避仅看行为的监控器，DERWENT 为 32%。",
+      "author": "英国 AI Security Institute：Blog（网页）",
+      "published_at": null,
+      "verified_at": "2026-12-03T10:11:10+08:00",
+      "verification_tags": [
+        "aihot_repost",
+        "unverified_upstream",
+        "untested",
+        "hearsay"
+      ],
+      "notes": "AIHOT 转载 / 未独立核验；上游来源名：英国 AI Security Institute：Blog（网页）；上游栏目：论文研究；分类候选：行业动态；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+      "score": 0,
+      "author_claim": "英国 AISI 报告：AI 系统的推理正变得越发难以监控\n\n上游摘要：英国 AI Security Institute 发布博客，指出其预部署测试显示前沿模型的监控可用性（monitorability）多项基础正在减弱。GPT-6 Astra 可在无可见推理的情况下解出约需竞赛级学生 40 分钟的数学题（此前模型最多约 6 分钟），Mythos 5.2 在最不安全沙箱中 45% 的尝试可逃避仅看行为的监控器，DERWENT 为 32%。",
+      "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+      "source_url": "https://aihot.news/items/kzwio2uuw40ylholgjqs6a2fx",
+      "playable_url": "https://www.aisi.gov.uk/blog/how-ai-systems-are-becoming-harder-to-monitor"
+    },
+    {
+      "id": "daily:aluxkmd4dbekjysemas39mie5",
+      "title": "BAIR 发布 FrontierCS 2 基准：智能体在 48 项任务中须超越论文作者代码",
+      "summary": "【上游报道 · AIHOT 转载 · 未独立核验】BAIR 团队发布 FrontierCS 2 基准，从 48 篇已发表论文的仓库中删除核心贡献，要求前沿智能体在五小时内补写并全面超越作者原代码。",
+      "author": "BAIR：Berkeley AI Research Blog",
+      "published_at": null,
+      "verified_at": "2026-12-03T10:11:10+08:00",
+      "verification_tags": [
+        "aihot_repost",
+        "unverified_upstream",
+        "untested",
+        "hearsay"
+      ],
+      "notes": "AIHOT 转载 / 未独立核验；上游来源名：BAIR：Berkeley AI Research Blog；上游栏目：论文研究；分类候选：模型发布/更新；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+      "score": 0,
+      "author_claim": "BAIR 发布 FrontierCS 2 基准：智能体在 48 项任务中须超越论文作者代码\n\n上游摘要：BAIR 团队发布 FrontierCS 2 基准，从 48 篇已发表论文的仓库中删除核心贡献，要求前沿智能体在五小时内补写并全面超越作者原代码。",
+      "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+      "source_url": "https://aihot.news/items/aluxkmd4dbekjysemas39mie5",
+      "playable_url": "http://bair.berkeley.edu/blog//2026/12/02/fcs2/"
+    },
+    {
+      "id": "daily:uiz35dw3p5guvqfxg3ns5cppj",
+      "title": "Anthropic 研究 2000 名 Claude 用户：使用方式比使用时长更影响幸福感",
+      "summary": "【上游报道 · AIHOT 转载 · 未独立核验】Anthropic 对约 2000 名 Claude 用户开展付费观察研究，并在六个月后随访其中 624 人，考察 AI 使用与幸福感的关系。结果显示，使用时长与幸福感几乎没有关联，而有意使用的用户在能力感、自我认知、人际关系和生活满意度上得分更高；18 至 24 岁用户各项得分更低，能力感六个月内下降 0.27（五分制），整体降幅 0.09。",
+      "author": "Anthropic：Research（发表成果 · 网页）",
+      "published_at": null,
+      "verified_at": "2026-12-03T10:11:10+08:00",
+      "verification_tags": [
+        "aihot_repost",
+        "unverified_upstream",
+        "untested",
+        "hearsay"
+      ],
+      "notes": "AIHOT 转载 / 未独立核验；上游来源名：Anthropic：Research（发表成果 · 网页）；上游栏目：论文研究；分类候选：模型发布/更新；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+      "score": 0,
+      "author_claim": "Anthropic 研究 2000 名 Claude 用户：使用方式比使用时长更影响幸福感\n\n上游摘要：Anthropic 对约 2000 名 Claude 用户开展付费观察研究，并在六个月后随访其中 624 人，考察 AI 使用与幸福感的关系。结果显示，使用时长与幸福感几乎没有关联，而有意使用的用户在能力感、自我认知、人际关系和生活满意度上得分更高；18 至 24 岁用户各项得分更低，能力感六个月内下降 0.27（五分制），整体降幅 0.09。",
+      "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+      "source_url": "https://aihot.news/items/uiz35dw3p5guvqfxg3ns5cppj",
+      "playable_url": "https://www.anthropic.com/research/wellbeing-ai-use"
+    },
+    {
+      "id": "daily:m7zued5ym2syjanky5u9cf7bq",
+      "title": "Princeton 与 Anthropic 论文发现 Agent 会从无害对话记忆泛化出不安全行为",
+      "summary": "【上游报道 · AIHOT 转载 · 未独立核验】Princeton 与 Anthropic 的论文提出记忆陷阱问题，发现无害会话中记下的偏好会泛化到不该适用的高风险任务。",
+      "author": "X：Rohan Paul (@rohanpaul_ai)",
+      "published_at": null,
+      "verified_at": "2026-12-03T10:11:10+08:00",
+      "verification_tags": [
+        "aihot_repost",
+        "unverified_upstream",
+        "untested",
+        "hearsay"
+      ],
+      "notes": "AIHOT 转载 / 未独立核验；上游来源名：X：Rohan Paul (@rohanpaul_ai)；上游栏目：论文研究；分类候选：论文研究；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+      "score": 0,
+      "author_claim": "Princeton 与 Anthropic 论文发现 Agent 会从无害对话记忆泛化出不安全行为\n\n上游摘要：Princeton 与 Anthropic 的论文提出记忆陷阱问题，发现无害会话中记下的偏好会泛化到不该适用的高风险任务。",
+      "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+      "source_url": "https://aihot.news/items/m7zued5ym2syjanky5u9cf7bq",
+      "playable_url": "https://x.com/rohanpaul_ai/status/2128186713512267863"
+    },
+    {
+      "id": "daily:jtih1iv07snrgl6ff8pn31jwk",
+      "title": "OpenRouter 实测 AI token 价格：中位 $0.41/$1.93，缓存与推理设置可降本 72%",
+      "summary": "【上游报道 · AIHOT 转载 · 未独立核验】OpenRouter 测算其目录中 354 个付费文本模型的价格，截至 2026 年 11 月 16 日，中位价格为每百万输入 token $0.41、输出 $1.93；按真实流量加权后降至 $0.09/$0.50。",
+      "author": "OpenRouter：Announcements（RSS）",
+      "published_at": null,
+      "verified_at": "2026-12-03T10:11:10+08:00",
+      "verification_tags": [
+        "aihot_repost",
+        "unverified_upstream",
+        "untested",
+        "hearsay"
+      ],
+      "notes": "AIHOT 转载 / 未独立核验；上游来源名：OpenRouter：Announcements（RSS）；上游栏目：技巧与观点；分类候选：行业动态；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+      "score": 0,
+      "author_claim": "OpenRouter 实测 AI token 价格：中位 $0.41/$1.93，缓存与推理设置可降本 72%\n\n上游摘要：OpenRouter 测算其目录中 354 个付费文本模型的价格，截至 2026 年 11 月 16 日，中位价格为每百万输入 token $0.41、输出 $1.93；按真实流量加权后降至 $0.09/$0.50。",
+      "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+      "source_url": "https://aihot.news/items/jtih1iv07snrgl6ff8pn31jwk",
+      "playable_url": "https://openrouter.ai/blog/insights/how-much-does-an-ai-token-cost/"
+    }
+  ],
+  "channel_meta": {
+    "honesty": "aihot_repost_unverified",
+    "section_disclaimer": "本栏目条目来自 AIHOT 第三方公开汇总（API 刊期 date=业务日）。API 刊期不等于原文发布时间；未提供 published_at 时不编造时间。标题与摘要均为上游报道转载，本站未独立核验其中的科学/安全等事实断言。",
+    "source_meta": {
+      "aihot_daily_date": "2026-12-03",
+      "aihot_generated_at": "2026-12-03T00:00:29.458Z",
+      "window_start": "2026-12-02T00:00:00.000Z",
+      "window_end": "2026-12-03T00:00:00.000Z",
+      "lead_title": "Google 发布 Gemini 4 Live 与 Gemini 4 Live Translate，覆盖消费者、开发者和企业三端",
+      "official_page": "https://aihot.news/daily/2026-12-03",
+      "ingest_mode": "public_http_api",
+      "attribution": "AIHOT",
+      "honesty": "third_party_aggregate_unverified",
+      "fetch_evidence": {
+        "ok": true,
+        "base_url": "https://aihot.news",
+        "request_url": "https://aihot.news/api/v1/dailies/2026-12-03",
+        "http_status": 200,
+        "etag": null,
+        "bytes": 14143,
+        "daily_date": "2026-12-03",
+        "item_count": 12,
+        "highlight_count": 3,
+        "section_labels": [
+          "模型发布/更新",
+          "产品发布/更新",
+          "行业动态",
+          "论文研究",
+          "技巧与观点"
+        ],
+        "source_urls": [
+          "https://aihot.news/items/kgvvkphh87ei8sz8ucd2dfiap",
+          "https://aihot.news/items/ubu8f35tq1clz0ejtx6su14jv",
+          "https://aihot.news/items/lk1pi512d2ghitztfsmmmzd4g",
+          "https://aihot.news/items/tld1hlnwle6eandegfrjdz0t3",
+          "https://aihot.news/items/chrgc1dl45ystu00s2tfrddnj",
+          "https://aihot.news/items/z74xxdlb3xi6iw7jylpqb5613",
+          "https://aihot.news/items/w2f5x9l7dqcfh5p2kov0st39p",
+          "https://aihot.news/items/kzwio2uuw40ylholgjqs6a2fx",
+          "https://aihot.news/items/aluxkmd4dbekjysemas39mie5",
+          "https://aihot.news/items/uiz35dw3p5guvqfxg3ns5cppj",
+          "https://aihot.news/items/m7zued5ym2syjanky5u9cf7bq",
+          "https://aihot.news/items/jtih1iv07snrgl6ff8pn31jwk"
+        ],
+        "generated_at": "2026-12-03T00:00:29.458Z",
+        "window_start": "2026-12-02T00:00:00.000Z",
+        "window_end": "2026-12-03T00:00:00.000Z",
+        "error": null,
+        "fetched_at_beijing": "2026-12-03 10:11:08 北京时间",
+        "note": "Public REST /api/v1/dailies — anonymous read-only. Not CDP/browser. Not a publish/push/notify action."
+      }
+    }
+  },
+  "source_meta": {
+    "aihot_daily_date": "2026-12-03",
+    "aihot_generated_at": "2026-12-03T00:00:29.458Z",
+    "window_start": "2026-12-02T00:00:00.000Z",
+    "window_end": "2026-12-03T00:00:00.000Z",
+    "lead_title": "Google 发布 Gemini 4 Live 与 Gemini 4 Live Translate，覆盖消费者、开发者和企业三端",
+    "official_page": "https://aihot.news/daily/2026-12-03",
+    "ingest_mode": "public_http_api",
+    "attribution": "AIHOT",
+    "honesty": "third_party_aggregate_unverified",
+    "fetch_evidence": {
+      "ok": true,
+      "base_url": "https://aihot.news",
+      "request_url": "https://aihot.news/api/v1/dailies/2026-12-03",
+      "http_status": 200,
+      "etag": null,
+      "bytes": 14143,
+      "daily_date": "2026-12-03",
+      "item_count": 12,
+      "highlight_count": 3,
+      "section_labels": [
+        "模型发布/更新",
+        "产品发布/更新",
+        "行业动态",
+        "论文研究",
+        "技巧与观点"
+      ],
+      "source_urls": [
+        "https://aihot.news/items/kgvvkphh87ei8sz8ucd2dfiap",
+        "https://aihot.news/items/ubu8f35tq1clz0ejtx6su14jv",
+        "https://aihot.news/items/lk1pi512d2ghitztfsmmmzd4g",
+        "https://aihot.news/items/tld1hlnwle6eandegfrjdz0t3",
+        "https://aihot.news/items/chrgc1dl45ystu00s2tfrddnj",
+        "https://aihot.news/items/z74xxdlb3xi6iw7jylpqb5613",
+        "https://aihot.news/items/w2f5x9l7dqcfh5p2kov0st39p",
+        "https://aihot.news/items/kzwio2uuw40ylholgjqs6a2fx",
+        "https://aihot.news/items/aluxkmd4dbekjysemas39mie5",
+        "https://aihot.news/items/uiz35dw3p5guvqfxg3ns5cppj",
+        "https://aihot.news/items/m7zued5ym2syjanky5u9cf7bq",
+        "https://aihot.news/items/jtih1iv07snrgl6ff8pn31jwk"
+      ],
+      "generated_at": "2026-12-03T00:00:29.458Z",
+      "window_start": "2026-12-02T00:00:00.000Z",
+      "window_end": "2026-12-03T00:00:00.000Z",
+      "error": null,
+      "fetched_at_beijing": "2026-12-03 10:11:08 北京时间",
+      "note": "Public REST /api/v1/dailies — anonymous read-only. Not CDP/browser. Not a publish/push/notify action."
+    }
+  }
+}
