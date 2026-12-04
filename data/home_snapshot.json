@@ -3,7 +3,7 @@
   "edition_url": "e/2026-12-04.html",
   "counts": {
     "daily": 12,
-    "builder": 4,
+    "builder": 12,
     "deals": 1
   },
   "builder_items": [
@@ -15,6 +15,97 @@
       "playable_url": null,
       "repo_url": "https://github.com/ada0211aaa/my-christmas-tree",
       "published_beijing": "2026-12-04 09:49 北京时间",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ]
+    },
+    {
+      "id": "builder:2128775622436733421",
+      "title": "Chameleon Heist Duo：两只手同时控制两只变色龙",
+      "author": "@ThePatientAnt",
+      "source_url": "https://x.com/ThePatientAnt/status/2128775622436733421",
+      "playable_url": "https://studio.sandbox.game/play/e80b5b60-439d-4ce3-b80a-c148ff9c6492",
+      "repo_url": null,
+      "published_beijing": "2026-12-04 16:57 北京时间",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ]
+    },
+    {
+      "id": "builder:2128734567188328722",
+      "title": "Diagrammar：让编程助手画图，你在同一文件里拖拽改布局",
+      "author": "@hari_trinay",
+      "source_url": "https://x.com/hari_trinay/status/2128734567188328722",
+      "playable_url": null,
+      "repo_url": "https://github.com/trinayhari/diagrammar",
+      "published_beijing": "2026-12-04 14:14 北京时间",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ]
+    },
+    {
+      "id": "builder:2128805258088370687",
+      "title": "ForgeObserver：用统计对比看提示词改动到底有没有变好",
+      "author": "@ChuksForge",
+      "source_url": "https://x.com/ChuksForge/status/2128805258088370687",
+      "playable_url": "https://forgeobserver-demo.vercel.app",
+      "repo_url": "https://github.com/ChuksForge/forge-observer",
+      "published_beijing": "2026-12-04 18:54 北京时间",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ]
+    },
+    {
+      "id": "builder:2128731885518070126",
+      "title": "The Scenic Line：选一条铁路线，在车上遇见人并带明信片回家",
+      "author": "@Vanderinaa",
+      "source_url": "https://x.com/Vanderinaa/status/2128731885518070126",
+      "playable_url": "https://meshy.land/g/the-scenic-line-ppon27thfm2s",
+      "repo_url": null,
+      "published_beijing": "2026-12-04 14:03 北京时间",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ]
+    },
+    {
+      "id": "builder:2128803422380159076",
+      "title": "Xan Sarayı Player：把席卡伊汗王宫做成可玩的网页播放器",
+      "author": "@rasulhasancom",
+      "source_url": "https://x.com/rasulhasancom/status/2128803422380159076",
+      "playable_url": "https://www.rasulhasan.com/experiments/project/index.html",
+      "repo_url": null,
+      "published_beijing": "2026-12-04 18:47 北京时间",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ]
+    },
+    {
+      "id": "builder:2128851483143581791",
+      "title": "Mars Roller：在无尽地形上滚成一个球",
+      "author": "@twobularbells",
+      "source_url": "https://x.com/twobularbells/status/2128851483143581791",
+      "playable_url": "https://tubularbel1s.itch.io/mars-roller",
+      "repo_url": null,
+      "published_beijing": "2026-12-04 21:58 北京时间",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ]
+    },
+    {
+      "id": "builder:2128801628228575618",
+      "title": "Lore：让不同编程助手共用一份项目记忆",
+      "author": "@0xluen",
+      "source_url": "https://x.com/0xluen/status/2128801628228575618",
+      "playable_url": null,
+      "repo_url": "https://github.com/luen-eth/project-lore",
+      "published_beijing": "2026-12-04 18:40 北京时间",
       "verification_tags": [
         "author_claim",
         "untested"
@@ -41,6 +132,19 @@
       "playable_url": "https://qr-beam-9u7.pages.dev/",
       "repo_url": null,
       "published_beijing": "2026-12-04 09:24 北京时间",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ]
+    },
+    {
+      "id": "builder:2128751843446768013",
+      "title": "Stand-by 歸途：抽盲盒机票，想办法飞回自己的机场",
+      "author": "@Orlioapps",
+      "source_url": "https://x.com/Orlioapps/status/2128751843446768013",
+      "playable_url": "https://standby-game.vercel.app/",
+      "repo_url": null,
+      "published_beijing": "2026-12-04 15:22 北京时间",
       "verification_tags": [
         "author_claim",
         "untested"

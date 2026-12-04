@@ -1,6 +1,6 @@
 {
   "edition_date": "2026-12-04",
-  "updated_at": "2026-12-04T02:10:30Z",
+  "updated_at": "2026-12-04T14:11:43Z",
   "channels": {
     "daily": {
       "items": [
@@ -327,6 +327,133 @@
           "notes": "本轮打开了仓库说明，确认仓库可访问；没有已部署的公开演示页，需自行本地启动。未实际试玩或安装。"
         },
         {
+          "id": "builder:2128775622436733421",
+          "title": "Chameleon Heist Duo：两只手同时控制两只变色龙",
+          "summary": "在浏览器里同时操纵两只变色龙，左手一只、右手一只。第一关还比较简单，第二关解锁黄色之后两边都要顾。结束时会出一份 Brain Scan。作者称电脑和手机都能玩，不用登录。",
+          "source_url": "https://x.com/ThePatientAnt/status/2128775622436733421",
+          "author": "@ThePatientAnt",
+          "published_at": "2026-12-04T08:57:13.000Z",
+          "verified_at": "2026-12-04T22:11:28+08:00",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "author_claim": "I built a 3D browser game with AI to break your brain in 30s. Control TWO chameleons at once — left hand vs right hand. Stage 1 feels easy. Stage 2 unlocks Yellow and your brain melts. End of run gives you a Brain Scan. PC & mobile, no login.",
+          "verified_evidence": "作者在原帖同一条讨论里随后给出试玩地址。本轮打开 https://studio.sandbox.game/play/e80b5b60-439d-4ce3-b80a-c148ff9c6492，HTTP 200，页面可加载；这是 Sandbox 工作室的网页游戏壳，未实际进入关卡试玩。",
+          "notes": "本轮打开了原帖给出的演示页或仓库页面，确认地址可访问；未实际试玩或安装，不把页面可打开当作功能已证实。",
+          "score": 20,
+          "playable_url": "https://studio.sandbox.game/play/e80b5b60-439d-4ce3-b80a-c148ff9c6492"
+        },
+        {
+          "id": "builder:2128734567188328722",
+          "title": "Diagrammar：让编程助手画图，你在同一文件里拖拽改布局",
+          "summary": "开源的 MCP 服务器加实时编辑器，让 Claude Code、Codex、Cursor 或 Claude Desktop 直接画图，人再在同一份文件里拖拽修改。作者提供一条 npx 安装命令，并带有云厂商和 K8s 图标。仓库在本窗口内仍有提交。",
+          "source_url": "https://x.com/hari_trinay/status/2128734567188328722",
+          "author": "@hari_trinay",
+          "published_at": "2026-12-04T06:14:05.000Z",
+          "verified_at": "2026-12-04T22:11:28+08:00",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "author_claim": "There's no standard for how agents draw diagrams. So I built one. Diagrammar: an open source MCP server + live editor. Agents draw, you drag, same file. Add it to Claude Code in one line: claude mcp add diagrammar -- npx -y diagrammar mcp --dir ./diagrams. Works with Codex, Cursor and Claude Desktop too.",
+          "verified_evidence": "本轮打开 https://github.com/trinayhari/diagrammar，HTTP 200，仓库页面可访问。commits/main.atom 显示本窗口内有提交（含 2026-12-04T04:35:31Z）。作者在同一条讨论里给出了 npx 安装命令。未实际安装或画图。",
+          "notes": "本轮打开了原帖给出的演示页或仓库页面，确认地址可访问；未实际试玩或安装，不把页面可打开当作功能已证实。",
+          "score": 19,
+          "repo_url": "https://github.com/trinayhari/diagrammar"
+        },
+        {
+          "id": "builder:2128805258088370687",
+          "title": "ForgeObserver：用统计对比看提示词改动到底有没有变好",
+          "summary": "开源的提示词可观测平台，把每次调用记到具体版本上，再用统计方法对比幻觉率、错误率、延迟和成本，避免只看一个总分。提供 Python SDK、Next.js 面板和可打开的在线演示，许可证为 MIT。",
+          "source_url": "https://x.com/ChuksForge/status/2128805258088370687",
+          "author": "@ChuksForge",
+          "published_at": "2026-12-04T10:54:59.000Z",
+          "verified_at": "2026-12-04T22:11:28+08:00",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "author_claim": "I built ForgeObserver, an open-source observability platform that tells you whether a prompt change made things better, worse, or introduced a trade-off. It says mixed when the evidence is mixed. MIT licensed. Repo + live demo in the first comment.",
+          "verified_evidence": "本轮打开仓库 https://github.com/ChuksForge/forge-observer（HTTP 200）以及在线演示 https://forgeobserver-demo.vercel.app（HTTP 200）。演示页可见 Overview，以及请求量、延迟、成本、错误率和幻觉率等指标面板。作者说明演示数据是合成的、统计实现是真的。未实际接入自己的提示词或跟踪数据。",
+          "notes": "本轮打开了原帖给出的演示页或仓库页面，确认地址可访问；未实际试玩或安装，不把页面可打开当作功能已证实。",
+          "score": 12,
+          "playable_url": "https://forgeobserver-demo.vercel.app",
+          "repo_url": "https://github.com/ChuksForge/forge-observer"
+        },
+        {
+          "id": "builder:2128731885518070126",
+          "title": "The Scenic Line：选一条铁路线，在车上遇见人并带明信片回家",
+          "summary": "在 Meshy 上打开就能玩的网页小游戏。选一条路线，在列车上遇见乘客，再把沿途明信片带回家。支持中英文，键盘鼠标操作。作者称这是自己做的第一款浏览器游戏。",
+          "source_url": "https://x.com/Vanderinaa/status/2128731885518070126",
+          "author": "@Vanderinaa",
+          "published_at": "2026-12-04T06:03:26.000Z",
+          "verified_at": "2026-12-04T22:11:28+08:00",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "author_claim": "I made my first browser game! I hope this little journey gives you a moment to slow down and unwind. Built with Claude Fable5.2 + MeshyAI Agent + Three.js. Play it here.",
+          "verified_evidence": "本轮打开 https://meshy.land/g/the-scenic-line-ppon27thfm2s，HTTP 200，页面标题为「The Scenic Line | Meshy」，可见 Play now、游戏简介（选路线、车上遇见人、带明信片回家）以及中英文说明；未实际开一局玩完。",
+          "notes": "本轮打开了原帖给出的演示页或仓库页面，确认地址可访问；未实际试玩或安装，不把页面可打开当作功能已证实。",
+          "score": 6,
+          "playable_url": "https://meshy.land/g/the-scenic-line-ppon27thfm2s"
+        },
+        {
+          "id": "builder:2128803422380159076",
+          "title": "Xan Sarayı Player：把席卡伊汗王宫做成可玩的网页播放器",
+          "summary": "把阿塞拜疆席卡伊汗王宫的立面做成网页音乐播放器：彩色嵌花玻璃会跟着音乐亮，穹顶变成霓虹舞厅。打开演示页就能看整座立面和播放器界面。",
+          "source_url": "https://x.com/rasulhasancom/status/2128803422380159076",
+          "author": "@rasulhasancom",
+          "published_at": "2026-12-04T10:47:41.000Z",
+          "verified_at": "2026-12-04T22:11:28+08:00",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "author_claim": "What if Usta Qanbar Karabakhi had designed a Winamp skin? Built a web music player from the Shaki Khan Palace: the shebeke glass lights up with the music, and the stone domes turn into neon disco halls. Live demo.",
+          "verified_evidence": "本轮打开 https://www.rasulhasan.com/experiments/project/index.html，HTTP 200，页面标题为「Xan Sarayı Player」，可见王宫立面与播放器相关说明；未实际点曲试听。",
+          "notes": "本轮打开了原帖给出的演示页或仓库页面，确认地址可访问；未实际试玩或安装，不把页面可打开当作功能已证实。",
+          "score": 6,
+          "playable_url": "https://www.rasulhasan.com/experiments/project/index.html"
+        },
+        {
+          "id": "builder:2128851483143581791",
+          "title": "Mars Roller：在无尽地形上滚成一个球",
+          "summary": "用 Godot 做的 HTML5 网页游戏，在 itch.io 上打开就能玩。作者说可以在无尽地形上滚成一个球，之后还会加更多隐藏内容，目前仍在开发中。",
+          "source_url": "https://x.com/twobularbells/status/2128851483143581791",
+          "author": "@twobularbells",
+          "published_at": "2026-12-04T13:58:40.000Z",
+          "verified_at": "2026-12-04T22:11:28+08:00",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "author_claim": "i made a game where you can roll around as a ball across infinite terrain yesterday. its on itch io and playable web, the link will be in replies. i will be adding more secrets and stuff",
+          "verified_evidence": "作者在原帖回复里给出 https://tubularbel1s.itch.io/mars-roller。本轮打开该 itch 页，可见标题「mars roller」，状态为 In development，平台为 HTML5，有 Run game 入口，页面显示 Published 为约 15 hours ago；未实际进入游戏滚动。",
+          "notes": "本轮打开了原帖给出的演示页或仓库页面，确认地址可访问；未实际试玩或安装，不把页面可打开当作功能已证实。",
+          "score": 4,
+          "playable_url": "https://tubularbel1s.itch.io/mars-roller"
+        },
+        {
+          "id": "builder:2128801628228575618",
+          "title": "Lore：让不同编程助手共用一份项目记忆",
+          "summary": "开源 MCP 服务器，用 Rust 写成，带混合搜索和记忆图，可以自己架起来。作者的出发点是：一个编程助手修过的 bug，换一个助手又从头查一遍。仓库在本窗口内有提交。",
+          "source_url": "https://x.com/0xluen/status/2128801628228575618",
+          "author": "@0xluen",
+          "published_at": "2026-12-04T10:40:34.000Z",
+          "verified_at": "2026-12-04T22:11:28+08:00",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "author_claim": "One coding agent fixed a bug. The next day, another started investigating it from scratch. I built Lore so Claude Code, Codex, and opencode can share project memory. It’s an open-source MCP server you can self-host.",
+          "verified_evidence": "本轮打开 https://github.com/luen-eth/project-lore，HTTP 200，仓库说明为「A shared second brain for coding agents: an MCP server in Rust with hybrid search and a memory graph」。commits/main.atom 显示本窗口内有提交（含 2026-12-04T08:18:29Z）。未实际安装或接入编程助手。",
+          "notes": "本轮打开了原帖给出的演示页或仓库页面，确认地址可访问；未实际试玩或安装，不把页面可打开当作功能已证实。",
+          "score": 2,
+          "repo_url": "https://github.com/luen-eth/project-lore"
+        },
+        {
           "id": "builder:2128596283187253354",
           "title": "Hala：在浏览器里免费学海湾阿拉伯语",
           "summary": "面向科威特、巴林、卡塔尔、阿联酋、阿曼和沙特的日常海湾口语，而不是现代标准阿拉伯语。打开网页就能从 28 个字母和短元音练起，点字母可看四种写法并听发音，不用注册。",
@@ -363,6 +490,24 @@
           "notes": "本轮打开了作者回复中的演示页，确认地址可访问；未实际完成一次跨设备传输，不把页面可打开当作功能已证实。"
         },
         {
+          "id": "builder:2128751843446768013",
+          "title": "Stand-by 歸途：抽盲盒机票，想办法飞回自己的机场",
+          "summary": "打开网页就能玩的 3D 盲盒航班生存。先选自己的家乡机场，每次抽三张登机牌，用旅费和体力应付途中事件，在耗尽之前飞回去。进度存在这台浏览器里，不用登录。",
+          "source_url": "https://x.com/Orlioapps/status/2128751843446768013",
+          "author": "@Orlioapps",
+          "published_at": "2026-12-04T07:22:44.000Z",
+          "verified_at": "2026-12-04T22:11:28+08:00",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "author_claim": "Just launched STAND BY HOME — a free 3D blind-box flight survival web game. Open a mystery boarding pass, navigate a live 3D night globe, and see if you survive the route.",
+          "verified_evidence": "本轮打开 https://standby-game.vercel.app/，HTTP 200，页面标题为「Stand-by 歸途 | Blind-Box Flight Survival」。可见家乡机场选择（香港、台北、东京等）、盲盒登机和旅费体力说明；未实际开一局玩完。",
+          "notes": "本轮打开了原帖给出的演示页或仓库页面，确认地址可访问；未实际试玩或安装，不把页面可打开当作功能已证实。",
+          "score": 1,
+          "playable_url": "https://standby-game.vercel.app/"
+        },
+        {
           "id": "builder:2128629404297523338",
           "title": "NEMESIS = YOU：每回合都要打败上一局里的自己",
           "summary": "免费浏览器射击小游戏：先摧毁核心，下一回合会回放你上一局的每一发子弹，由「过去的自己」来守关。页面写明无需登录，键鼠或手柄都能玩，作者为 Base44 网页游戏比赛制作。",
@@ -386,14 +531,21 @@
           "source": "bot-x-web",
           "generated_at": "2026-12-04T10:09:53+08:00",
           "item_count": 4
+        },
+        {
+          "source": "bot-x-web",
+          "generated_at": "2026-12-04T22:11:28+08:00",
+          "item_count": 12
         }
       ],
       "meta": {
         "source_meta": {
           "window_start": "2026-12-03T22:07:40+08:00",
-          "window_end": "2026-12-04T10:09:53+08:00",
-          "ingest_note": "Morning new edition: 4 first-hand builder items from the window after 2026-12-03 evening. Official AIHOT daily ingested separately.",
-          "research_note": "Window 2026-12-03T22:07:40+08:00 to 2026-12-04T10:09:53+08:00. Public X recency/relevancy searches plus official-account deal searches. Excluded Plug & Prosper (itch downloads dated 61 days ago), AnimalPuzzle (Bilibili toy updated 2026-12-02), InvoiceFlow (opened page asks to sign in), daily-ranked (reply without a clear window launch), media downloaders, NSFW minigames, makefunai/Pillowfort aggregations, and posts without a verifiable demo or repo link."
+          "window_end": "2026-12-04T22:11:28+08:00",
+          "ingest_note": "2026-12-04 morning 4 first-hand builder items retained; evening window 2026-12-04T10:09:53+08:00 to 2026-12-04T22:11:28+08:00 appended 8 more after X and page checks.",
+          "research_note": "Window 2026-12-03T22:07:40+08:00 to 2026-12-04T10:09:53+08:00. Public X recency/relevancy searches plus official-account deal searches. Excluded Plug & Prosper (itch downloads dated 61 days ago), AnimalPuzzle (Bilibili toy updated 2026-12-02), InvoiceFlow (opened page asks to sign in), daily-ranked (reply without a clear window launch), media downloaders, NSFW minigames, makefunai/Pillowfort aggregations, and posts without a verifiable demo or repo link.",
+          "evening_window_start": "2026-12-04T10:09:53+08:00",
+          "evening_added": 8
         },
         "ingest_source": "bot-x-web"
       }
@@ -430,14 +582,21 @@
           "source": "bot-x-web",
           "generated_at": "2026-12-04T10:09:53+08:00",
           "item_count": 1
+        },
+        {
+          "source": "bot-x-web",
+          "generated_at": "2026-12-04T22:11:28+08:00",
+          "item_count": 1
         }
       ],
       "meta": {
         "source_meta": {
           "window_start": "2026-12-03T22:07:40+08:00",
-          "window_end": "2026-12-04T10:09:53+08:00",
-          "ingest_note": "Morning: 1 official Factory OSS credits announcement verified against the official blog. No earlier same-day deals to retain.",
-          "research_note": "Official/founder X searches (Cognition/Devin/Factory, Cursor, Replit, Lovable/Bolt, v0/Vercel, Warp/Augment/Amp, Kilo/Cline/Zed, OpenRouter/Modal) plus keyword searches for credits, hackathons, 羊毛/额度和教育优惠；并检索了公开网页与论坛线索。AgentRun Cloud 100 万美元合作额度原帖发布于 2026-12-02T18:06:43Z，早于本窗口，只作为转述出现，未当作新条目。未收录代充、二手倒卖、推荐码和泛学生优惠合集。"
+          "window_end": "2026-12-04T22:11:28+08:00",
+          "ingest_note": "Morning one official Factory OSS credits item retained. Evening official/founder X searches, keyword searches, and public web checks found no new verifiable offers in this window.",
+          "research_note": "Evening window official/founder account searches (Cognition/Devin/Factory, Cursor, Replit, Lovable/Bolt, v0/Vercel, Warp/Augment/Amp, Kilo/Cline/Zed, OpenRouter/Modal) plus keyword searches for credits, hackathons, 羊毛/额度和教育优惠，and public web checks of HN, Reddit, V2EX, Linux.do, Devpost, MLH and Luma, found no new verifiable offers whose first official announcement fell in this window. Morning Factory OSS post-quantum credits item was kept and not re-added. Excluded because they were announced before this evening window: TRAE China MiniMax-M4 new-user free trial (official docs and forum posts on 2026-12-03; activity 2026-12-03 21:00 to 2026-12-06 23:59 Beijing time), and Context.dev no-key scraping/PDF-to-markdown API (official @getcontextdev post 2026-12-03T17:27:08Z, in the morning window). Also excluded standing student-benefit roundups, Google student-plan workarounds, unofficial 代充/resale, and referral codes.",
+          "evening_window_start": "2026-12-04T10:09:53+08:00",
+          "evening_added": 0
         },
         "ingest_source": "bot-x-web"
       }

@@ -3,7 +3,7 @@
   "edition_date": "2026-12-04",
   "channel": "deals",
   "source": "bot-x-web",
-  "generated_at": "2026-12-04T10:09:53+08:00",
+  "generated_at": "2026-12-04T22:11:28+08:00",
   "items": [
     {
       "id": "deal:2128618549803638971",
@@ -32,8 +32,10 @@
   ],
   "source_meta": {
     "window_start": "2026-12-03T22:07:40+08:00",
-    "window_end": "2026-12-04T10:09:53+08:00",
-    "ingest_note": "Morning: 1 official Factory OSS credits announcement verified against the official blog. No earlier same-day deals to retain.",
-    "research_note": "Official/founder X searches (Cognition/Devin/Factory, Cursor, Replit, Lovable/Bolt, v0/Vercel, Warp/Augment/Amp, Kilo/Cline/Zed, OpenRouter/Modal) plus keyword searches for credits, hackathons, 羊毛/额度和教育优惠；并检索了公开网页与论坛线索。AgentRun Cloud 100 万美元合作额度原帖发布于 2026-12-02T18:06:43Z，早于本窗口，只作为转述出现，未当作新条目。未收录代充、二手倒卖、推荐码和泛学生优惠合集。"
+    "window_end": "2026-12-04T22:11:28+08:00",
+    "ingest_note": "Morning one official Factory OSS credits item retained. Evening official/founder X searches, keyword searches, and public web checks found no new verifiable offers in this window.",
+    "research_note": "Evening window official/founder account searches (Cognition/Devin/Factory, Cursor, Replit, Lovable/Bolt, v0/Vercel, Warp/Augment/Amp, Kilo/Cline/Zed, OpenRouter/Modal) plus keyword searches for credits, hackathons, 羊毛/额度和教育优惠，and public web checks of HN, Reddit, V2EX, Linux.do, Devpost, MLH and Luma, found no new verifiable offers whose first official announcement fell in this window. Morning Factory OSS post-quantum credits item was kept and not re-added. Excluded because they were announced before this evening window: TRAE China MiniMax-M4 new-user free trial (official docs and forum posts on 2026-12-03; activity 2026-12-03 21:00 to 2026-12-06 23:59 Beijing time), and Context.dev no-key scraping/PDF-to-markdown API (official @getcontextdev post 2026-12-03T17:27:08Z, in the morning window). Also excluded standing student-benefit roundups, Google student-plan workarounds, unofficial 代充/resale, and referral codes.",
+    "evening_window_start": "2026-12-04T10:09:53+08:00",
+    "evening_added": 0
   }
 }
