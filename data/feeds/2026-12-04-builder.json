@@ -1,0 +1,87 @@
+{
+  "schema_version": "1.0",
+  "edition_date": "2026-12-04",
+  "channel": "builder",
+  "source": "bot-x-web",
+  "generated_at": "2026-12-04T10:09:53+08:00",
+  "items": [
+    {
+      "id": "builder:2128596283187253354",
+      "title": "Hala：在浏览器里免费学海湾阿拉伯语",
+      "summary": "面向科威特、巴林、卡塔尔、阿联酋、阿曼和沙特的日常海湾口语，而不是现代标准阿拉伯语。打开网页就能从 28 个字母和短元音练起，点字母可看四种写法并听发音，不用注册。",
+      "source_url": "https://x.com/b4scul3g10n/status/2128596283187253354",
+      "playable_url": "https://learnkhaleeji.com",
+      "author": "@b4scul3g10n",
+      "published_at": "2026-12-03T21:04:35.000Z",
+      "author_claim": "I wanted to learn the Arabic people actually speak in the Gulf, but every app I tried taught Modern Standard Arabic. So I built one for Gulf Arabic. Hala (هلا) is free and runs in your browser. Try it here.",
+      "verified_evidence": "本轮打开了 https://learnkhaleeji.com，页面标题为「Hala: learn Gulf Arabic (Khaleeji) for free」，可见 28 个字母图表、点字母查看四种写法与发音练习，以及短元音说明；未实际练完一课。",
+      "score": 1,
+      "verified_at": "2026-12-04T10:09:53+08:00",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "notes": "本轮打开了原帖给出的演示页，确认地址可访问；未实际试玩或安装，不把页面可打开当作功能已证实。"
+    },
+    {
+      "id": "builder:2128661667118743620",
+      "title": "QRBeam：扫二维码在设备间直接传文件和剪贴板",
+      "summary": "电脑打开页面会生成二维码和 6 位 PIN，手机摄像头扫码后走加密 WebRTC 直连，可传文件或同步剪贴板。作者称不经过云存储、不用注册，文件按 64KB 分块原样传输。",
+      "source_url": "https://x.com/chenlejgbt/status/2128661667118743620",
+      "playable_url": "https://qr-beam-9u7.pages.dev/",
+      "author": "@chenlejgbt",
+      "published_at": "2026-12-04T01:24:24.000Z",
+      "author_claim": "I built QRBeam: Scan a QR code with your phone camera. Direct end-to-end encrypted WebRTC tunnel. 100% original quality (64KB chunked streaming). Zero cloud storage, zero accounts, zero limits. Try it right in your browser.",
+      "verified_evidence": "本轮打开了 https://qr-beam-9u7.pages.dev/，页面标题为「QRBeam — Instant P2P File & Clipboard Transfer via QR Code」，可见扫码连接、剪贴板同步、文件直传说明，以及房间 PIN 与 WebRTC E2E 标识；未在两台设备间实际对传。",
+      "score": 1,
+      "verified_at": "2026-12-04T10:09:53+08:00",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "notes": "本轮打开了作者回复中的演示页，确认地址可访问；未实际完成一次跨设备传输，不把页面可打开当作功能已证实。"
+    },
+    {
+      "id": "builder:2128629404297523338",
+      "title": "NEMESIS = YOU：每回合都要打败上一局里的自己",
+      "summary": "免费浏览器射击小游戏：先摧毁核心，下一回合会回放你上一局的每一发子弹，由「过去的自己」来守关。页面写明无需登录，键鼠或手柄都能玩，作者为 Base44 网页游戏比赛制作。",
+      "source_url": "https://x.com/IdeaForgeDev/status/2128629404297523338",
+      "playable_url": "https://nemesis-loop-arena.base44.app",
+      "author": "@IdeaForgeDev",
+      "published_at": "2026-12-03T23:16:12.000Z",
+      "author_claim": "Built a free browser game with ZERO AI enemies. Each round adds a recorded ghost of your past self, replaying every bullet at the exact millisecond you fired. 100% client-side on Base44 for the Nitro/Overwolf Web Game Contest. Play free.",
+      "verified_evidence": "本轮打开了 https://nemesis-loop-arena.base44.app，页面标题为「NEMESIS = YOU」，可见「Destroy the Core. Next round, your past self guards it.」、多种主题、WASD 与鼠标操作说明，以及 100% Free • Zero Login；未实际开局。",
+      "score": 0,
+      "verified_at": "2026-12-04T10:09:53+08:00",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "notes": "本轮打开了原帖给出的演示页，确认地址可访问；未实际试玩，不把页面可打开当作功能已证实。"
+    },
+    {
+      "id": "builder:2128667938681143391",
+      "title": "互动圣诞树：把照片挂上粒子树，用手势让它散开再聚合",
+      "summary": "开源的浏览器互动装置：把照片挂到 3D 粒子圣诞树上，可用手势或按钮让粒子散开、再聚合成树，也支持放大照片和暖金、冰蓝两套主题。仓库可用本地静态服务器打开；作者称这是 GMADAO AI × Gaming 参赛作品，说明里写明沿用更早的 MIT 原作。",
+      "source_url": "https://x.com/ada0211dada/status/2128667938681143391",
+      "repo_url": "https://github.com/ada0211aaa/my-christmas-tree",
+      "author": "@ada0211dada",
+      "published_at": "2026-12-04T01:49:19.000Z",
+      "author_claim": "纯代码，我用 AI Coding 做了一棵属于我和朋友们的互动圣诞树小游戏。3D 粒子圣诞树，暖金与冰蓝双主题；支持上传自己的照片；手势控制粒子散开与重新聚合。我已经把整个项目开源。这也是我的 GMADAO AI × Gaming 第三期参赛作品。",
+      "verified_evidence": "本轮打开了仓库 https://github.com/ada0211aaa/my-christmas-tree 的 README，可见本地用 python3 -m http.server 启动、主页面 christmas_tree_touch&gesture.html，以及手势、照片和双主题说明。提交 Atom 显示 main 分支在 2026-12-03 14:47–15:32 UTC 有提交，落在本窗口内。GitHub Pages 返回 404，未找到作者提供的在线演示，也未本地跑起来试玩。README 写明沿用原作 MIT 许可证。",
+      "score": 20,
+      "verified_at": "2026-12-04T10:09:53+08:00",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "notes": "本轮打开了仓库说明，确认仓库可访问；没有已部署的公开演示页，需自行本地启动。未实际试玩或安装。"
+    }
+  ],
+  "source_meta": {
+    "window_start": "2026-12-03T22:07:40+08:00",
+    "window_end": "2026-12-04T10:09:53+08:00",
+    "ingest_note": "Morning new edition: 4 first-hand builder items from the window after 2026-12-03 evening. Official AIHOT daily ingested separately.",
+    "research_note": "Window 2026-12-03T22:07:40+08:00 to 2026-12-04T10:09:53+08:00. Public X recency/relevancy searches plus official-account deal searches. Excluded Plug & Prosper (itch downloads dated 61 days ago), AnimalPuzzle (Bilibili toy updated 2026-12-02), InvoiceFlow (opened page asks to sign in), daily-ranked (reply without a clear window launch), media downloaders, NSFW minigames, makefunai/Pillowfort aggregations, and posts without a verifiable demo or repo link."
+  }
+}
