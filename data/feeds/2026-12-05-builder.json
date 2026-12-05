@@ -3,7 +3,7 @@
   "edition_date": "2026-12-05",
   "channel": "builder",
   "source": "bot-x-web",
-  "generated_at": "2026-12-05T10:13:26+08:00",
+  "generated_at": "2026-12-05T22:12:38+08:00",
   "items": [
     {
       "id": "builder:2128925947126591515",
@@ -148,12 +148,156 @@
         "untested"
       ],
       "notes": "本轮打开了原帖给出的演示页，确认地址可访问；未实际完成一次纸笔盘点，不把页面可打开当作识别准确或流程已证实。"
+    },
+    {
+      "id": "builder:2129191565352661376",
+      "title": "Montclair Grand Prix：一页 HTML 就能开跑的 3D F1",
+      "summary": "作者用 MiniMax M4 一次生成的单页三维赛车：四辆人工智能对手、真实赛道、第一或第三人称视角、DRS、计圈和迷你地图。原帖先发了视频，随后在同一条讨论里给出可打开的演示地址。",
+      "source_url": "https://x.com/shub0414/status/2129191565352661376",
+      "playable_url": "https://darling-sorbet-2d4421.netlify.app/",
+      "author": "@shub0414",
+      "published_at": "2026-12-05T12:30:02.000Z",
+      "author_claim": "I built a fully playable 3D F1 racing game with the newly launched MiniMax M4. One single HTML file. No external 3D assets. Just open it in your browser and race. 4 competitive AI opponents, realistic racing circuit, first and third-person views, DRS, live leaderboard, lap tracking and an interactive minimap. All one-shotted in around 30 minutes. Zero follow-up prompts.",
+      "verified_evidence": "作者在原帖同一条讨论里随后给出试玩地址 https://darling-sorbet-2d4421.netlify.app/。本轮打开该页，HTTP 200，页面标题为「Montclair Grand Prix」。未实际开一局完成比赛。",
+      "score": 61,
+      "verified_at": "2026-12-05T22:12:38+08:00",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "notes": "本轮打开了原帖给出的演示页，确认地址可访问；未实际试玩或完整使用，不把页面可打开当作功能已证实。"
+    },
+    {
+      "id": "builder:2129188018556977413",
+      "title": "贪婪宝箱：把旧物交给墨菲斯托估价",
+      "summary": "打开网页就能玩的叙事小游戏：把你最在意的旧物交给深渊收藏家墨菲斯托，他不看标价，只看人情味。估完还可以开贪婪宝箱，抽别人的珍宝。免费，不用注册。",
+      "source_url": "https://x.com/zhenhe362/status/2129188018556977413",
+      "playable_url": "https://greedychest.com",
+      "author": "@zhenhe362",
+      "published_at": "2026-12-05T12:15:56.000Z",
+      "author_claim": "做了个网页小游戏：把你最珍贵的旧物交给恶魔收藏家墨菲斯托估价。他不看价格，只看人情味——外婆的曲奇铁盒，可能比金表还值钱。估完还能开贪婪宝箱，抽别人的珍宝。免费，不用注册。",
+      "verified_evidence": "本轮打开 https://greedychest.com（HTTP 200），页面标题为「贪婪宝箱 · 深渊收藏家·墨菲斯托的契约赌桌」，可见进入赌桌前的氛围文案。未实际提交一件旧物或开箱。",
+      "score": 0,
+      "verified_at": "2026-12-05T22:12:38+08:00",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "notes": "本轮打开了原帖给出的演示页，确认地址可访问；未实际试玩或完整使用，不把页面可打开当作功能已证实。"
+    },
+    {
+      "id": "builder:2129210194110669178",
+      "title": "学霸大乱斗：用单词对打的网页擂台",
+      "summary": "选一个动漫角色和一份词表，答对单词就出招，连对还能放大招。可以和朋友共用键盘同屏对打，也可以跟电脑打，或反复挑战领主；还能把自己在背的单词贴进去开打。作者说后续会开源。",
+      "source_url": "https://x.com/keylen1010/status/2129210194110669178",
+      "playable_url": "https://mvp.selflearn.club",
+      "author": "@keylen1010",
+      "published_at": "2026-12-05T13:44:03.000Z",
+      "author_claim": "我们做了个网页小游戏，《学霸大乱斗·单词版》。它适用于家庭与课堂互动学习。开局先选一个你熟悉的动漫角色，再挑一份词表。答对一个单词，角色就朝对手放一招；连续答对三题，还能放大招。想对打：可以和朋友共用一把键盘同屏 PK，也可以一个人跟电脑打。想练词：可以反复挑战领主。想练自己的词：把最近在背的单词和释义粘贴进来，就能用自己的词表开打。",
+      "verified_evidence": "本轮打开 https://mvp.selflearn.club（HTTP 200），页面标题为「单词擂台 - 英语单词挑战 · 游戏化学习与互动课堂对战平台 | Word Arena」。可见双人同屏键盘 PK、人机对决、领主副本、内置词表和自定义词表等说明。未实际开一局对打。",
+      "score": 0,
+      "verified_at": "2026-12-05T22:12:38+08:00",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "notes": "本轮打开了原帖给出的演示页，确认地址可访问；未实际试玩或完整使用，不把页面可打开当作功能已证实。"
+    },
+    {
+      "id": "builder:2129137118538805585",
+      "title": "VideoZ：在浏览器里检查 MP4、HLS 和 FLV",
+      "summary": "把视频文件拖进页面，或贴一条 HLS 地址，就能查看容器结构、编码、码率和帧率，以及 faststart、iPhone/Safari 黑屏、moov atom 等问题提示。作者称检查在浏览器本地完成，不用上传。",
+      "source_url": "https://x.com/StCui/status/2129137118538805585",
+      "playable_url": "https://videoz.app",
+      "author": "@StCui",
+      "published_at": "2026-12-05T08:53:41.000Z",
+      "author_claim": "I built VideoZ, a free in-browser tool for inspecting MP4, HLS, and FLV files. If you work with video files, you’ve probably run into problems like these: a file plays but the progress bar doesn’t work; video takes forever to start; it plays on desktop but shows a black screen on iPhone/Safari; unstable frame rate; “moov atom not found” errors. Most of these issues come from the container format, not just the video quality.",
+      "verified_evidence": "本轮打开 https://videoz.app（HTTP 200），页面标题为「VideoZ — Free Online MP4, HLS & FLV Analyzer (No Upload)」。可见把 MP4、MOV、FLV 拖入或粘贴 HLS 地址后查看 box 树、编码、码率、帧率和 GOP，以及 faststart、iPhone/Safari 相关诊断的说明。未实际上传或解析一段视频。",
+      "score": 3,
+      "verified_at": "2026-12-05T22:12:38+08:00",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "notes": "本轮打开了原帖给出的演示页，确认地址可访问；未实际试玩或完整使用，不把页面可打开当作功能已证实。"
+    },
+    {
+      "id": "builder:2129188499672736182",
+      "title": "Hands Up：扫码就能提问的会议问答",
+      "summary": "给讲座和见面会用的实时问答和投票页。听众扫二维码、随便起个名字就能提问，所有屏幕一起更新。作者称这是周末用 Laravel Go 做的小项目，不用注册，谁都可以用。",
+      "source_url": "https://x.com/harrisrafto/status/2129188499672736182",
+      "playable_url": "https://hands-up.laravel.cloud",
+      "author": "@harrisrafto",
+      "published_at": "2026-12-05T12:17:51.000Z",
+      "author_claim": "I wanted to give Laravel Go a spin, so this weekend I built Hands Up. It's live Q&A and polls for talks and meetups. Your audience scans a QR code, picks any name and asks. Every screen updates instantly. No sign-up, of course. It's a fun weekend project that any speaker or meetup can use, and it's open to everyone.",
+      "verified_evidence": "本轮打开 https://hands-up.laravel.cloud（HTTP 200），页面标题为「Hands Up」。未实际创建一场讲座或扫码提问。",
+      "score": 10,
+      "verified_at": "2026-12-05T22:12:38+08:00",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "notes": "本轮打开了原帖给出的演示页，确认地址可访问；未实际试玩或完整使用，不把页面可打开当作功能已证实。"
+    },
+    {
+      "id": "builder:2129189898183733321",
+      "title": "Gbedu：把十二月经历收进一个罐子",
+      "summary": "用来记录十二月演出、聚会和夜晚的小网页。每次活动结束后往罐子里丢一颗果冻脸：很棒是粉色，一般是灰色，堵车也有对应的表情。打开就能用。",
+      "source_url": "https://x.com/jenidesignns/status/2129189898183733321",
+      "playable_url": "https://gbedujar.vercel.app/",
+      "author": "@jenidesignns",
+      "published_at": "2026-12-05T12:23:24.000Z",
+      "author_claim": "Detty December is here! I built Gbedu, a fun little app to track your December experiences, from concerts and parties to unforgettable nights out. After every event, drop a jelly face into your jar. Amazing? Pink. Mid? Grey. Traffic won? You know the face. Your Detty December memories, all in one jar.",
+      "verified_evidence": "本轮打开 https://gbedujar.vercel.app/（HTTP 200），页面标题为「Gbedu — your December in a jar」。未实际往罐子里投放记录。",
+      "score": 11,
+      "verified_at": "2026-12-05T22:12:38+08:00",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "notes": "本轮打开了原帖给出的演示页，确认地址可访问；未实际试玩或完整使用，不把页面可打开当作功能已证实。"
+    },
+    {
+      "id": "builder:2129167114879791572",
+      "title": "keycaps.click：打字机上写下就擦不掉",
+      "summary": "打开网页就是一台打字机：已经打上去的字不能退格擦掉，只能叠打覆盖，或者从头再来。作者称用 Gemini 4 Neon High 和 Blender 做成，页面带声音。",
+      "source_url": "https://x.com/thismauii/status/2129167114879791572",
+      "playable_url": "https://keycaps.click",
+      "author": "@thismauii",
+      "published_at": "2026-12-05T10:52:52.000Z",
+      "author_claim": "On a typewriter, you can't erase characters you've already written. You can either stamp over them or start from scratch. Sounds on! Built with Gemini 4 Neon High (Orchestrator) + Blender.",
+      "verified_evidence": "本轮打开 https://keycaps.click（HTTP 200，最终地址 https://www.keycaps.click/），页面标题为「Typewriter」，可见打字机桌面正在准备的文案。未实际打完一段文字。",
+      "score": 0,
+      "verified_at": "2026-12-05T22:12:38+08:00",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "notes": "本轮打开了原帖给出的演示页，确认地址可访问；未实际试玩或完整使用，不把页面可打开当作功能已证实。"
+    },
+    {
+      "id": "builder:2129095686620958806",
+      "title": "PromptCraft Studio：单页整理视觉和视频提示词",
+      "summary": "单文件提示词工作台，用来拼视觉和视频提示词，并可导出给 Grok API 用的 JSON。页面提供场景、风格、镜头、灯光和画幅等选项，也可以直接打开演示。",
+      "source_url": "https://x.com/YukinoJP66/status/2129095686620958806",
+      "playable_url": "https://wqw119.github.io/promptcraft-studio/",
+      "author": "@YukinoJP66",
+      "published_at": "2026-12-05T06:09:03.000Z",
+      "author_claim": "Just shipped PromptCraft Studio — a single-file workbench for AI visual & video prompts with Grok API JSON output. Live demo.",
+      "verified_evidence": "本轮打开 https://wqw119.github.io/promptcraft-studio/（HTTP 200），页面标题为「PromptCraft Studio — AI Visual & Video Prompt Workbench」。可见提示词拼装、风格预设、镜头与灯光多选、画幅、输出模式和 API JSON 等界面。未实际导出或调用 Grok API。",
+      "score": 0,
+      "verified_at": "2026-12-05T22:12:38+08:00",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "notes": "本轮打开了原帖给出的演示页，确认地址可访问；未实际试玩或完整使用，不把页面可打开当作功能已证实。"
     }
   ],
   "source_meta": {
-    "window_start": "2026-12-04T22:11:28+08:00",
-    "window_end": "2026-12-05T10:13:26+08:00",
-    "ingest_note": "Morning new edition: 8 first-hand builder items from the window after 2026-12-04 evening. Official AIHOT daily ingested separately.",
-    "research_note": "Window 2026-12-04T22:11:28+08:00 to 2026-12-05T10:13:26+08:00. Public X recency/relevancy searches plus official-account deal searches. Excluded Open Floor Plan (already listed on third-party game portals; this window post was a Chromebook FPS fix, not a first launch), Asagao Browser (v0.0.1 on 2026-12-03 and v0.0.2 at 2026-12-04T07:02:50Z, before this window), horin (v0.1.2 before this window), Dice (author said it was made over the summer), meteorarcade ASTRA portal-style page, AgentCenter (no public download or repo link in the thread), grok.me stubs, CapCut templates, crypto payroll hackathon entries, Pillowfort/makefunai aggregations, and posts without a verifiable demo or repo link."
+    "window_start": "2026-12-05T10:13:26+08:00",
+    "window_end": "2026-12-05T22:12:38+08:00",
+    "ingest_note": "Evening append: added 8 first-hand builder items; morning official daily and earlier builder/deal items kept.",
+    "research_note": "Window 2026-12-05T10:13:26+08:00 to 2026-12-05T22:12:38+08:00. Public X recency/relevancy searches plus official-account and keyword deal searches, and public web/forum checks. F1 playable URL was posted by the author in the same thread after the original video post. No new in-window official deals added. Excluded: Grok for Builders (official announcement 2026-12-04T17:31:18Z, in the morning window); MLH Open Source Week X Premium (event started 2026-12-04, before this window); Devin SWE-2.1 self-serve free period and OpenRouter Tinsel Alpha (already recorded earlier); TRAE MiniMax-M4 new-user promo (announced 2026-12-03); Warp Factories waitlist credits (no confirmed new official announcement in this window); referral/invite credits, resale, student-discount roundups; F1 post without the later thread link would have lacked a playable URL; mcp-tada had no public repo or demo link in the thread; Vedosta, quantum visualization, pixel Codex/Claude site and Vibe Motion demo had only video and no playable page; Jigglyze itch.io page returned 403 from this network; Juice-1 was third-party commentary; Pillowfort/Google Labs, official MiniMax showcase, crypto payroll hackathon entries, grok.me stubs, CapCut templates, and posts without a verifiable demo or repo link."
   }
 }

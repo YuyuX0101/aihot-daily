@@ -3,7 +3,7 @@
   "edition_url": "e/2026-12-05.html",
   "counts": {
     "daily": 12,
-    "builder": 8,
+    "builder": 16,
     "deals": 1
   },
   "builder_items": [
@@ -15,6 +15,19 @@
       "playable_url": null,
       "repo_url": "https://github.com/BigSwingTempo/golf-p-positions",
       "published_beijing": "2026-12-05 05:25 北京时间",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ]
+    },
+    {
+      "id": "builder:2129191565352661376",
+      "title": "Montclair Grand Prix：一页 HTML 就能开跑的 3D F1",
+      "author": "@shub0414",
+      "source_url": "https://x.com/shub0414/status/2129191565352661376",
+      "playable_url": "https://darling-sorbet-2d4421.netlify.app/",
+      "repo_url": null,
+      "published_beijing": "2026-12-05 20:30 北京时间",
       "verification_tags": [
         "author_claim",
         "untested"
@@ -47,6 +60,19 @@
       ]
     },
     {
+      "id": "builder:2129189898183733321",
+      "title": "Gbedu：把十二月经历收进一个罐子",
+      "author": "@jenidesignns",
+      "source_url": "https://x.com/jenidesignns/status/2129189898183733321",
+      "playable_url": "https://gbedujar.vercel.app/",
+      "repo_url": null,
+      "published_beijing": "2026-12-05 20:23 北京时间",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ]
+    },
+    {
       "id": "builder:2128927316247998887",
       "title": "Monet Twilight Pond：两万多笔触的实时莫奈池塘",
       "author": "@ottershrine",
@@ -54,6 +80,32 @@
       "playable_url": "https://ottershrine.github.io/monet-pond/",
       "repo_url": null,
       "published_beijing": "2026-12-05 03:00 北京时间",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ]
+    },
+    {
+      "id": "builder:2129188499672736182",
+      "title": "Hands Up：扫码就能提问的会议问答",
+      "author": "@harrisrafto",
+      "source_url": "https://x.com/harrisrafto/status/2129188499672736182",
+      "playable_url": "https://hands-up.laravel.cloud",
+      "repo_url": null,
+      "published_beijing": "2026-12-05 20:17 北京时间",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ]
+    },
+    {
+      "id": "builder:2129137118538805585",
+      "title": "VideoZ：在浏览器里检查 MP4、HLS 和 FLV",
+      "author": "@StCui",
+      "source_url": "https://x.com/StCui/status/2129137118538805585",
+      "playable_url": "https://videoz.app",
+      "repo_url": null,
+      "published_beijing": "2026-12-05 16:53 北京时间",
       "verification_tags": [
         "author_claim",
         "untested"
@@ -106,6 +158,58 @@
       "playable_url": "https://minutely-gray.vercel.app/",
       "repo_url": null,
       "published_beijing": "2026-12-05 10:03 北京时间",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ]
+    },
+    {
+      "id": "builder:2129095686620958806",
+      "title": "PromptCraft Studio：单页整理视觉和视频提示词",
+      "author": "@YukinoJP66",
+      "source_url": "https://x.com/YukinoJP66/status/2129095686620958806",
+      "playable_url": "https://wqw119.github.io/promptcraft-studio/",
+      "repo_url": null,
+      "published_beijing": "2026-12-05 14:09 北京时间",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ]
+    },
+    {
+      "id": "builder:2129167114879791572",
+      "title": "keycaps.click：打字机上写下就擦不掉",
+      "author": "@thismauii",
+      "source_url": "https://x.com/thismauii/status/2129167114879791572",
+      "playable_url": "https://keycaps.click",
+      "repo_url": null,
+      "published_beijing": "2026-12-05 18:52 北京时间",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ]
+    },
+    {
+      "id": "builder:2129188018556977413",
+      "title": "贪婪宝箱：把旧物交给墨菲斯托估价",
+      "author": "@zhenhe362",
+      "source_url": "https://x.com/zhenhe362/status/2129188018556977413",
+      "playable_url": "https://greedychest.com",
+      "repo_url": null,
+      "published_beijing": "2026-12-05 20:15 北京时间",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ]
+    },
+    {
+      "id": "builder:2129210194110669178",
+      "title": "学霸大乱斗：用单词对打的网页擂台",
+      "author": "@keylen1010",
+      "source_url": "https://x.com/keylen1010/status/2129210194110669178",
+      "playable_url": "https://mvp.selflearn.club",
+      "repo_url": null,
+      "published_beijing": "2026-12-05 21:44 北京时间",
       "verification_tags": [
         "author_claim",
         "untested"
