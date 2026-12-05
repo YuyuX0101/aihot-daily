@@ -1,163 +1,111 @@
 {
-  "edition_date": "2026-12-04",
-  "edition_url": "e/2026-12-04.html",
+  "edition_date": "2026-12-05",
+  "edition_url": "e/2026-12-05.html",
   "counts": {
     "daily": 12,
-    "builder": 12,
+    "builder": 8,
     "deals": 1
   },
   "builder_items": [
     {
-      "id": "builder:2128667938681143391",
-      "title": "互动圣诞树：把照片挂上粒子树，用手势让它散开再聚合",
-      "author": "@ada0211dada",
-      "source_url": "https://x.com/ada0211dada/status/2128667938681143391",
+      "id": "builder:2128964037828386844",
+      "title": "高尔夫 P 位拆解：把挥杆视频拆成 10 张标准姿势照片",
+      "author": "@BigSwingTempo",
+      "source_url": "https://x.com/BigSwingTempo/status/2128964037828386844",
       "playable_url": null,
-      "repo_url": "https://github.com/ada0211aaa/my-christmas-tree",
-      "published_beijing": "2026-12-04 09:49 北京时间",
+      "repo_url": "https://github.com/BigSwingTempo/golf-p-positions",
+      "published_beijing": "2026-12-05 05:25 北京时间",
       "verification_tags": [
         "author_claim",
         "untested"
       ]
     },
     {
-      "id": "builder:2128775622436733421",
-      "title": "Chameleon Heist Duo：两只手同时控制两只变色龙",
-      "author": "@ThePatientAnt",
-      "source_url": "https://x.com/ThePatientAnt/status/2128775622436733421",
-      "playable_url": "https://studio.sandbox.game/play/e80b5b60-439d-4ce3-b80a-c148ff9c6492",
+      "id": "builder:2128947264181703020",
+      "title": "Street Courier：沿着街道跑、跳上遮阳棚并把包裹扔给路人",
+      "author": "@AmirMushich",
+      "source_url": "https://x.com/AmirMushich/status/2128947264181703020",
+      "playable_url": "https://street-courier.vercel.app/",
       "repo_url": null,
-      "published_beijing": "2026-12-04 16:57 北京时间",
+      "published_beijing": "2026-12-05 04:19 北京时间",
       "verification_tags": [
         "author_claim",
         "untested"
       ]
     },
     {
-      "id": "builder:2128734567188328722",
-      "title": "Diagrammar：让编程助手画图，你在同一文件里拖拽改布局",
-      "author": "@hari_trinay",
-      "source_url": "https://x.com/hari_trinay/status/2128734567188328722",
-      "playable_url": null,
-      "repo_url": "https://github.com/trinayhari/diagrammar",
-      "published_beijing": "2026-12-04 14:14 北京时间",
-      "verification_tags": [
-        "author_claim",
-        "untested"
-      ]
-    },
-    {
-      "id": "builder:2128805258088370687",
-      "title": "ForgeObserver：用统计对比看提示词改动到底有没有变好",
-      "author": "@ChuksForge",
-      "source_url": "https://x.com/ChuksForge/status/2128805258088370687",
-      "playable_url": "https://forgeobserver-demo.vercel.app",
-      "repo_url": "https://github.com/ChuksForge/forge-observer",
-      "published_beijing": "2026-12-04 18:54 北京时间",
-      "verification_tags": [
-        "author_claim",
-        "untested"
-      ]
-    },
-    {
-      "id": "builder:2128731885518070126",
-      "title": "The Scenic Line：选一条铁路线，在车上遇见人并带明信片回家",
-      "author": "@Vanderinaa",
-      "source_url": "https://x.com/Vanderinaa/status/2128731885518070126",
-      "playable_url": "https://meshy.land/g/the-scenic-line-ppon27thfm2s",
+      "id": "builder:2128925947126591515",
+      "title": "YC the Game：模拟申请 YC、撑过面试再撑过 12 周",
+      "author": "@Oluphizzy",
+      "source_url": "https://x.com/Oluphizzy/status/2128925947126591515",
+      "playable_url": "https://ycgameplay.com",
       "repo_url": null,
-      "published_beijing": "2026-12-04 14:03 北京时间",
+      "published_beijing": "2026-12-05 02:54 北京时间",
       "verification_tags": [
         "author_claim",
         "untested"
       ]
     },
     {
-      "id": "builder:2128803422380159076",
-      "title": "Xan Sarayı Player：把席卡伊汗王宫做成可玩的网页播放器",
-      "author": "@rasulhasancom",
-      "source_url": "https://x.com/rasulhasancom/status/2128803422380159076",
-      "playable_url": "https://www.rasulhasan.com/experiments/project/index.html",
+      "id": "builder:2128927316247998887",
+      "title": "Monet Twilight Pond：两万多笔触的实时莫奈池塘",
+      "author": "@ottershrine",
+      "source_url": "https://x.com/ottershrine/status/2128927316247998887",
+      "playable_url": "https://ottershrine.github.io/monet-pond/",
       "repo_url": null,
-      "published_beijing": "2026-12-04 18:47 北京时间",
+      "published_beijing": "2026-12-05 03:00 北京时间",
       "verification_tags": [
         "author_claim",
         "untested"
       ]
     },
     {
-      "id": "builder:2128851483143581791",
-      "title": "Mars Roller：在无尽地形上滚成一个球",
-      "author": "@twobularbells",
-      "source_url": "https://x.com/twobularbells/status/2128851483143581791",
-      "playable_url": "https://tubularbel1s.itch.io/mars-roller",
+      "id": "builder:2128971585176707366",
+      "title": "Paper API：用笔在纸上盘点，拍照后在浏览器里合并",
+      "author": "@NamaNexus",
+      "source_url": "https://x.com/NamaNexus/status/2128971585176707366",
+      "playable_url": "https://paperapi.vercel.app",
       "repo_url": null,
-      "published_beijing": "2026-12-04 21:58 北京时间",
+      "published_beijing": "2026-12-05 05:55 北京时间",
       "verification_tags": [
         "author_claim",
         "untested"
       ]
     },
     {
-      "id": "builder:2128801628228575618",
-      "title": "Lore：让不同编程助手共用一份项目记忆",
-      "author": "@0xluen",
-      "source_url": "https://x.com/0xluen/status/2128801628228575618",
-      "playable_url": null,
-      "repo_url": "https://github.com/luen-eth/project-lore",
-      "published_beijing": "2026-12-04 18:40 北京时间",
-      "verification_tags": [
-        "author_claim",
-        "untested"
-      ]
-    },
-    {
-      "id": "builder:2128596283187253354",
-      "title": "Hala：在浏览器里免费学海湾阿拉伯语",
-      "author": "@b4scul3g10n",
-      "source_url": "https://x.com/b4scul3g10n/status/2128596283187253354",
-      "playable_url": "https://learnkhaleeji.com",
+      "id": "builder:2129013158438133961",
+      "title": "Maplings：在真实城市地图上玩即时战略",
+      "author": "@theoalpcakir",
+      "source_url": "https://x.com/theoalpcakir/status/2129013158438133961",
+      "playable_url": "https://maplings.onuralp.co/",
       "repo_url": null,
-      "published_beijing": "2026-12-04 05:04 北京时间",
+      "published_beijing": "2026-12-05 08:41 北京时间",
       "verification_tags": [
         "author_claim",
         "untested"
       ]
     },
     {
-      "id": "builder:2128661667118743620",
-      "title": "QRBeam：扫二维码在设备间直接传文件和剪贴板",
-      "author": "@chenlejgbt",
-      "source_url": "https://x.com/chenlejgbt/status/2128661667118743620",
-      "playable_url": "https://qr-beam-9u7.pages.dev/",
+      "id": "builder:2129024559252984222",
+      "title": "2027 Bingo：让朋友填写对你 2027 年的预测",
+      "author": "@januschoi",
+      "source_url": "https://x.com/januschoi/status/2129024559252984222",
+      "playable_url": "https://2027bingo.app/",
       "repo_url": null,
-      "published_beijing": "2026-12-04 09:24 北京时间",
+      "published_beijing": "2026-12-05 09:26 北京时间",
       "verification_tags": [
         "author_claim",
         "untested"
       ]
     },
     {
-      "id": "builder:2128751843446768013",
-      "title": "Stand-by 歸途：抽盲盒机票，想办法飞回自己的机场",
-      "author": "@Orlioapps",
-      "source_url": "https://x.com/Orlioapps/status/2128751843446768013",
-      "playable_url": "https://standby-game.vercel.app/",
+      "id": "builder:2129033964010774717",
+      "title": "Minutely：在浏览器本地把会议记录变成摘要和待办",
+      "author": "@khokon99756",
+      "source_url": "https://x.com/khokon99756/status/2129033964010774717",
+      "playable_url": "https://minutely-gray.vercel.app/",
       "repo_url": null,
-      "published_beijing": "2026-12-04 15:22 北京时间",
-      "verification_tags": [
-        "author_claim",
-        "untested"
-      ]
-    },
-    {
-      "id": "builder:2128629404297523338",
-      "title": "NEMESIS = YOU：每回合都要打败上一局里的自己",
-      "author": "@IdeaForgeDev",
-      "source_url": "https://x.com/IdeaForgeDev/status/2128629404297523338",
-      "playable_url": "https://nemesis-loop-arena.base44.app",
-      "repo_url": null,
-      "published_beijing": "2026-12-04 07:16 北京时间",
+      "published_beijing": "2026-12-05 10:03 北京时间",
       "verification_tags": [
         "author_claim",
         "untested"
@@ -166,9 +114,9 @@
   ],
   "deals_empty_message": "本期暂无同时满足新鲜度与可核验要求的优惠。",
   "daily_empty_message": "当日暂无 AI 动态生成结果。",
-  "legacy_daily_url": "2026-12-04.html",
-  "daily_source_date": "2026-12-04",
+  "legacy_daily_url": "2026-12-05.html",
+  "daily_source_date": "2026-12-05",
   "daily_ingest_source": "aihot-news-api-v1-dailies",
-  "daily_official_page": "https://aihot.news/daily/2026-12-04",
-  "note": "网站预览：完整结果在期次页。日报栏目日期=2026-12-04（AIHOT 第三方汇总转载，未独立核验）；官方页=https://aihot.news/daily/2026-12-04。统一飞书摘要发送与生产切流尚未启用。"
+  "daily_official_page": "https://aihot.news/daily/2026-12-05",
+  "note": "网站预览：完整结果在期次页。日报栏目日期=2026-12-05（AIHOT 第三方汇总转载，未独立核验）；官方页=https://aihot.news/daily/2026-12-05。统一飞书摘要发送与生产切流尚未启用。"
 }

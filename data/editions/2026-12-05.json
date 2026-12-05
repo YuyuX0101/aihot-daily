@@ -1,0 +1,519 @@
+{
+  "edition_date": "2026-12-05",
+  "updated_at": "2026-12-05T02:13:42Z",
+  "channels": {
+    "daily": {
+      "items": [
+        {
+          "id": "daily:ba11d27bcgmgsm9xksm1x4zhm",
+          "title": "据 WSJ 报道 OpenAI 年化收入 500 亿美元，较内部预测低近 20%",
+          "summary": "【上游报道 · AIHOT 转载 · 未独立核验】据《华尔街日报》援引知情人士报道，OpenAI 截至 11 月底的年化收入为 500 亿美元，与两个月前基本持平，比内部季度预测低近 20%，主因 GPT-6.2 推出反响平淡，而 9 月发布的 GPT-6 反响良好。",
+          "author": "The Decoder：AI News（RSS）",
+          "published_at": null,
+          "verified_at": "2026-12-05T10:13:42+08:00",
+          "verification_tags": [
+            "aihot_repost",
+            "unverified_upstream",
+            "untested",
+            "hearsay"
+          ],
+          "notes": "AIHOT 转载 / 未独立核验；上游来源名：The Decoder：AI News（RSS）；上游栏目：行业动态；分类候选：行业动态；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+          "score": 0,
+          "author_claim": "据 WSJ 报道 OpenAI 年化收入 500 亿美元，较内部预测低近 20%\n\n上游摘要：据《华尔街日报》援引知情人士报道，OpenAI 截至 11 月底的年化收入为 500 亿美元，与两个月前基本持平，比内部季度预测低近 20%，主因 GPT-6.2 推出反响平淡，而 9 月发布的 GPT-6 反响良好。",
+          "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+          "source_url": "https://aihot.news/items/ba11d27bcgmgsm9xksm1x4zhm",
+          "playable_url": "https://the-decoder.com/openai-falls-nearly-20-percent-short-of-its-own-revenue-forecast-ahead-of-potential-ipo-report-says/"
+        },
+        {
+          "id": "daily:dc1hnvve5qwfme72tu6bjuwdh",
+          "title": "Nvidia CEO 黄仁勋在参议院听证会遭两党质询，信誉受挫",
+          "summary": "【上游报道 · AIHOT 转载 · 未独立核验】Nvidia CEO 黄仁勋在参议院银行委员会接受约三小时质询，议员指责其为利润牺牲国家安全，他承认芯片走私存在但否认知情出售，并首次确认与前 Megaspeed CEO Alice Huang 的关系，后者公司因涉嫌向中国转移 AI 芯片正受联邦调查。",
+          "author": "TechCrunch：AI（RSS）",
+          "published_at": null,
+          "verified_at": "2026-12-05T10:13:42+08:00",
+          "verification_tags": [
+            "aihot_repost",
+            "unverified_upstream",
+            "untested",
+            "hearsay"
+          ],
+          "notes": "AIHOT 转载 / 未独立核验；上游来源名：TechCrunch：AI（RSS）；上游栏目：行业动态；分类候选：行业动态；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+          "score": 0,
+          "author_claim": "Nvidia CEO 黄仁勋在参议院听证会遭两党质询，信誉受挫\n\n上游摘要：Nvidia CEO 黄仁勋在参议院银行委员会接受约三小时质询，议员指责其为利润牺牲国家安全，他承认芯片走私存在但否认知情出售，并首次确认与前 Megaspeed CEO Alice Huang 的关系，后者公司因涉嫌向中国转移 AI 芯片正受联邦调查。",
+          "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+          "source_url": "https://aihot.news/items/dc1hnvve5qwfme72tu6bjuwdh",
+          "playable_url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/"
+        },
+        {
+          "id": "daily:g7wvhko57mnad1e9ywaio0he8",
+          "title": "OpenRouter 实测 4 种 Agent 跨会话记忆设计：摘要笔记以不到 1% 的 token 追平全量历史",
+          "summary": "【上游报道 · AIHOT 转载 · 未独立核验】OpenRouter 用 12 个合成会话、8 个精确问答和 Claude Haiku 5.5、GPT-6 Luna、DeepSeek V4.1 Flash 三款模型，对比全量历史、摘要笔记、检索、笔记加检索四种记忆设计。",
+          "author": "OpenRouter：Announcements（RSS）",
+          "published_at": null,
+          "verified_at": "2026-12-05T10:13:42+08:00",
+          "verification_tags": [
+            "aihot_repost",
+            "unverified_upstream",
+            "untested",
+            "hearsay"
+          ],
+          "notes": "AIHOT 转载 / 未独立核验；上游来源名：OpenRouter：Announcements（RSS）；上游栏目：技巧与观点；分类候选：行业动态；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+          "score": 0,
+          "author_claim": "OpenRouter 实测 4 种 Agent 跨会话记忆设计：摘要笔记以不到 1% 的 token 追平全量历史\n\n上游摘要：OpenRouter 用 12 个合成会话、8 个精确问答和 Claude Haiku 5.5、GPT-6 Luna、DeepSeek V4.1 Flash 三款模型，对比全量历史、摘要笔记、检索、笔记加检索四种记忆设计。",
+          "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+          "source_url": "https://aihot.news/items/g7wvhko57mnad1e9ywaio0he8",
+          "playable_url": "https://openrouter.ai/blog/tutorials/agent-memory/"
+        },
+        {
+          "id": "daily:ih2qaor2jm39ytx1whcloy0cc",
+          "title": "OpenRouter 按真实用量和成本排名 AI 编码智能体：Claude Code 居首，换模型比换智能体更省",
+          "summary": "【上游报道 · AIHOT 转载 · 未独立核验】OpenRouter 依据 2026 年 10 月 4 日至 11 月 2 日的 token 用量排名其平台上的 CLI 编码智能体，Claude Code 以 44.69T token（占 22.3%，环比 +74%）居专用编码智能体首位，通用智能体 Hermes Agent 以 52.54T 总量最多。",
+          "author": "OpenRouter：Announcements（RSS）",
+          "published_at": null,
+          "verified_at": "2026-12-05T10:13:42+08:00",
+          "verification_tags": [
+            "aihot_repost",
+            "unverified_upstream",
+            "untested",
+            "hearsay"
+          ],
+          "notes": "AIHOT 转载 / 未独立核验；上游来源名：OpenRouter：Announcements（RSS）；上游栏目：论文研究；分类候选：模型发布/更新；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+          "score": 0,
+          "author_claim": "OpenRouter 按真实用量和成本排名 AI 编码智能体：Claude Code 居首，换模型比换智能体更省\n\n上游摘要：OpenRouter 依据 2026 年 10 月 4 日至 11 月 2 日的 token 用量排名其平台上的 CLI 编码智能体，Claude Code 以 44.69T token（占 22.3%，环比 +74%）居专用编码智能体首位，通用智能体 Hermes Agent 以 52.54T 总量最多。",
+          "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+          "source_url": "https://aihot.news/items/ih2qaor2jm39ytx1whcloy0cc",
+          "playable_url": "https://openrouter.ai/blog/insights/ai-coding-agents/"
+        },
+        {
+          "id": "daily:l4dyurt3s2ni3h3vszs01mw78",
+          "title": "Artificial Analysis 评测 MiniMax M4：Intelligence Index 得 47 分，追平 Kimi K3.1 Pro 且成本不到一半",
+          "summary": "【上游报道 · AIHOT 转载 · 未独立核验】Artificial Analysis 评测显示 MiniMax M4 在 Intelligence Index 得 47 分，较 M3 的 19 分提升 28 分，追平 Kimi K3.1 Pro (max)，为两家中国实验室模型中的最高分。",
+          "author": "X：Artificial Analysis (@ArtificialAnlys)",
+          "published_at": null,
+          "verified_at": "2026-12-05T10:13:42+08:00",
+          "verification_tags": [
+            "aihot_repost",
+            "unverified_upstream",
+            "untested",
+            "hearsay"
+          ],
+          "notes": "AIHOT 转载 / 未独立核验；上游来源名：X：Artificial Analysis (@ArtificialAnlys)；上游栏目：模型发布/更新；分类候选：模型发布/更新；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+          "score": 0,
+          "author_claim": "Artificial Analysis 评测 MiniMax M4：Intelligence Index 得 47 分，追平 Kimi K3.1 Pro 且成本不到一半\n\n上游摘要：Artificial Analysis 评测显示 MiniMax M4 在 Intelligence Index 得 47 分，较 M3 的 19 分提升 28 分，追平 Kimi K3.1 Pro (max)，为两家中国实验室模型中的最高分。",
+          "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+          "source_url": "https://aihot.news/items/l4dyurt3s2ni3h3vszs01mw78",
+          "playable_url": "https://x.com/ArtificialAnlys/status/2128949346867843393"
+        },
+        {
+          "id": "daily:m9d6jt4ft6bvmh6x21eopef12",
+          "title": "腾讯混元开放 Hy4 数学模型权重，发布 HYM140 开放问题评测并开源 HyProver",
+          "summary": "【上游报道 · AIHOT 转载 · 未独立核验】腾讯混元发布 Hy4，开放模型权重，并公开 140 道数学开放问题评测集 HYM140 中 52 道解出题目的全部原始思维链轨迹，同时开源多智能体证明系统 HyProver。评测中 GPT-6.1 Sol 以 59.3% 的单次通过率和每题 1.55 美元成本领先，Hy4 通过率 26.4%、幻觉率 9.5%，并解决了 Hammer 1961 年提出的两点源定向 X 射线凸体确定问题等开放难题。",
+          "author": "公众号：腾讯混元",
+          "published_at": null,
+          "verified_at": "2026-12-05T10:13:42+08:00",
+          "verification_tags": [
+            "aihot_repost",
+            "unverified_upstream",
+            "untested",
+            "hearsay"
+          ],
+          "notes": "AIHOT 转载 / 未独立核验；上游来源名：公众号：腾讯混元；上游栏目：论文研究；分类候选：模型发布/更新；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+          "score": 0,
+          "author_claim": "腾讯混元开放 Hy4 数学模型权重，发布 HYM140 开放问题评测并开源 HyProver\n\n上游摘要：腾讯混元发布 Hy4，开放模型权重，并公开 140 道数学开放问题评测集 HYM140 中 52 道解出题目的全部原始思维链轨迹，同时开源多智能体证明系统 HyProver。评测中 GPT-6.1 Sol 以 59.3% 的单次通过率和每题 1.55 美元成本领先，Hy4 通过率 26.4%、幻觉率 9.5%，并解决了 Hammer 1961 年提出的两点源定向 X 射线凸体确定问题等开放难题。",
+          "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+          "source_url": "https://aihot.news/items/m9d6jt4ft6bvmh6x21eopef12",
+          "playable_url": "https://mp.weixin.qq.com/s/mq5YPTNp-1oMskL-aufG8A"
+        },
+        {
+          "id": "daily:qstci8ya2akqdfr6xtc3nynqa",
+          "title": "千问 Qwen4-35B-A3B 登陆 Hugging Face：多模态 MoE 架构与 1M 上下文",
+          "summary": "【上游报道 · AIHOT 转载 · 未独立核验】阿里千问团队发布 Qwen4-35B-A3B，Hugging Face 提供 day-0 支持。模型为原生多模态 MoE，约 35B 主参数、每 token 约 3.8B 激活，另有约 20.5B PLE 参数，支持文本、图像、视频输入和 1M token 上下文窗口，采用 Apache-2.0 许可。",
+          "author": "Hugging Face 官方团队博客",
+          "published_at": null,
+          "verified_at": "2026-12-05T10:13:42+08:00",
+          "verification_tags": [
+            "aihot_repost",
+            "unverified_upstream",
+            "untested",
+            "hearsay"
+          ],
+          "notes": "AIHOT 转载 / 未独立核验；上游来源名：Hugging Face 官方团队博客；上游栏目：模型发布/更新；分类候选：模型发布/更新；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+          "score": 0,
+          "author_claim": "千问 Qwen4-35B-A3B 登陆 Hugging Face：多模态 MoE 架构与 1M 上下文\n\n上游摘要：阿里千问团队发布 Qwen4-35B-A3B，Hugging Face 提供 day-0 支持。模型为原生多模态 MoE，约 35B 主参数、每 token 约 3.8B 激活，另有约 20.5B PLE 参数，支持文本、图像、视频输入和 1M token 上下文窗口，采用 Apache-2.0 许可。",
+          "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+          "source_url": "https://aihot.news/items/qstci8ya2akqdfr6xtc3nynqa",
+          "playable_url": "https://huggingface.co/blog/qwen4"
+        },
+        {
+          "id": "daily:r5lkdmfkd21ij28hz1grhotyu",
+          "title": "Unsloth 发布 Qwen4-35B-A3B 动态 GGUF 量化，18GB 内存即可本地运行",
+          "summary": "【上游报道 · AIHOT 转载 · 未独立核验】Unsloth 宣布 Qwen4-35B-A3B 可通过 Unsloth Dynamic GGUF 在 18GB 内存上本地运行，并上传了 MLX 量化，支持经 Unsloth Desktop 自动 offload。引用的 Qwen 官方内容称该模型为 35B 总参数、3B 激活的原生多模态 MoE，1M token 原生上下文，Apache 2.0 开源。图中列出 UD-IQ1_S 9.3GB 到 UD-Q8_K_XL 38.8GB 的硬件需求档位，并给出 DeepSWE v1.3 得分 61.8、Terminal Bench 4.1 得分 21.2 的对比。GGUF 与指南链接见原文。",
+          "author": "X：Unsloth (@UnslothAI)",
+          "published_at": null,
+          "verified_at": "2026-12-05T10:13:42+08:00",
+          "verification_tags": [
+            "aihot_repost",
+            "unverified_upstream",
+            "untested",
+            "hearsay"
+          ],
+          "notes": "AIHOT 转载 / 未独立核验；上游来源名：X：Unsloth (@UnslothAI)；上游栏目：产品发布/更新；分类候选：模型发布/更新；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+          "score": 0,
+          "author_claim": "Unsloth 发布 Qwen4-35B-A3B 动态 GGUF 量化，18GB 内存即可本地运行\n\n上游摘要：Unsloth 宣布 Qwen4-35B-A3B 可通过 Unsloth Dynamic GGUF 在 18GB 内存上本地运行，并上传了 MLX 量化，支持经 Unsloth Desktop 自动 offload。引用的 Qwen 官方内容称该模型为 35B 总参数、3B 激活的原生多模态 MoE，1M token 原生上下文，Apache 2.0 开源。图中列出 UD-IQ1_S 9.3GB 到 UD-Q8_K_XL 38.8GB 的硬件需求档位，并给出 DeepSWE v1.3 得分 61.8、Terminal Bench 4.1 得分 21.2 的对比。GGUF 与指南链接见原文。",
+          "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+          "source_url": "https://aihot.news/items/r5lkdmfkd21ij28hz1grhotyu",
+          "playable_url": "https://x.com/UnslothAI/status/2128672937003917660"
+        },
+        {
+          "id": "daily:rdickp8zooc1r408faowh23p6",
+          "title": "SemiAnalysis 分析美中芯片与 AI 政策升级：从 GPU 贸易数据到 RASA 与 MATCH",
+          "summary": "【上游报道 · AIHOT 转载 · 未独立核验】SemiAnalysis 分析美国对华芯片政策升级，指出中美贸易统计存在巨大缺口，中国自马来西亚、印尼等地进口的服务器 ASP 高达 35-45 万美元，显示 AI 芯片经中间国家和地区流入规模可观。文章梳理 BIS 临时最终规则、RASA 与 MATCH 等政策走向及中方反制路径。",
+          "author": "SemiAnalysis",
+          "published_at": null,
+          "verified_at": "2026-12-05T10:13:42+08:00",
+          "verification_tags": [
+            "aihot_repost",
+            "unverified_upstream",
+            "untested",
+            "hearsay"
+          ],
+          "notes": "AIHOT 转载 / 未独立核验；上游来源名：SemiAnalysis；上游栏目：行业动态；分类候选：行业动态；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+          "score": 0,
+          "author_claim": "SemiAnalysis 分析美中芯片与 AI 政策升级：从 GPU 贸易数据到 RASA 与 MATCH\n\n上游摘要：SemiAnalysis 分析美国对华芯片政策升级，指出中美贸易统计存在巨大缺口，中国自马来西亚、印尼等地进口的服务器 ASP 高达 35-45 万美元，显示 AI 芯片经中间国家和地区流入规模可观。文章梳理 BIS 临时最终规则、RASA 与 MATCH 等政策走向及中方反制路径。",
+          "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+          "source_url": "https://aihot.news/items/rdickp8zooc1r408faowh23p6",
+          "playable_url": "https://newsletter.semianalysis.com/p/no-red-flags-jensen-is-back-but-things"
+        },
+        {
+          "id": "daily:uepa6z2ds4czrd90eom9kg1c1",
+          "title": "实测 MiniMax M4：2.74 万亿参数 MoE 模型在算力约束下的表现",
+          "summary": "【上游报道 · AIHOT 转载 · 未独立核验】作者实测 MiniMax 新发布的旗舰大模型 M4，总参数 2.74T、激活参数 66B、上下文 100 万 Token，并将开源。其技术报告《MiniMax M4: 算力约束下的智能前沿》披露用华为昇腾 950DT 跑 2.74T 模型实现单芯片每秒 1589 Token 吞吐，依赖 MSA2 稀疏注意力和 MFlashKV 把部分显存需求转化为 SSD 存储。",
+          "author": "公众号：数字生命卡兹克",
+          "published_at": null,
+          "verified_at": "2026-12-05T10:13:42+08:00",
+          "verification_tags": [
+            "aihot_repost",
+            "unverified_upstream",
+            "untested",
+            "hearsay"
+          ],
+          "notes": "AIHOT 转载 / 未独立核验；上游来源名：公众号：数字生命卡兹克；上游栏目：模型发布/更新；分类候选：模型发布/更新；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+          "score": 0,
+          "author_claim": "实测 MiniMax M4：2.74 万亿参数 MoE 模型在算力约束下的表现\n\n上游摘要：作者实测 MiniMax 新发布的旗舰大模型 M4，总参数 2.74T、激活参数 66B、上下文 100 万 Token，并将开源。其技术报告《MiniMax M4: 算力约束下的智能前沿》披露用华为昇腾 950DT 跑 2.74T 模型实现单芯片每秒 1589 Token 吞吐，依赖 MSA2 稀疏注意力和 MFlashKV 把部分显存需求转化为 SSD 存储。",
+          "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+          "source_url": "https://aihot.news/items/uepa6z2ds4czrd90eom9kg1c1",
+          "playable_url": "https://mp.weixin.qq.com/s/qhlHNcKoivcWHxsMpLOyzA"
+        },
+        {
+          "id": "daily:xt73x4j0koi73h7h0za1i4rah",
+          "title": "Comfy Agent 正式登陆 ComfyUI Desktop 本地版",
+          "summary": "【上游报道 · AIHOT 转载 · 未独立核验】Comfy 官方宣布 Comfy Agent 现已在本地 ComfyUI Desktop 上线，与 Comfy Cloud 使用同一智能体，可基于本地 GPU、模型和自定义节点构建并运行工作流。",
+          "author": "Comfy Blog",
+          "published_at": null,
+          "verified_at": "2026-12-05T10:13:42+08:00",
+          "verification_tags": [
+            "aihot_repost",
+            "unverified_upstream",
+            "untested",
+            "hearsay"
+          ],
+          "notes": "AIHOT 转载 / 未独立核验；上游来源名：Comfy Blog；上游栏目：产品发布/更新；分类候选：行业动态；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+          "score": 0,
+          "author_claim": "Comfy Agent 正式登陆 ComfyUI Desktop 本地版\n\n上游摘要：Comfy 官方宣布 Comfy Agent 现已在本地 ComfyUI Desktop 上线，与 Comfy Cloud 使用同一智能体，可基于本地 GPU、模型和自定义节点构建并运行工作流。",
+          "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+          "source_url": "https://aihot.news/items/xt73x4j0koi73h7h0za1i4rah",
+          "playable_url": "https://blog.comfy.org/p/comfy-agent-is-now-available-in-desktop"
+        },
+        {
+          "id": "daily:ykpqhx2alv7ss0vxgwg92i9ez",
+          "title": "OpenAI 总裁布罗克曼发内部备忘录：IPO 前以营收增长取代用户数为核心指标",
+          "summary": "【上游报道 · AIHOT 转载 · 未独立核验】彭博社 12 月 5 日报道，OpenAI 总裁格雷格·布罗克曼本周四向员工发送备忘录，称 IPO 前将不再以用户数量为最重要指标，转而以“时间折现收入”作为“北极星”考核指标，周活跃用户数被视为间接指标。",
+          "author": "IT之家·人工智能",
+          "published_at": null,
+          "verified_at": "2026-12-05T10:13:42+08:00",
+          "verification_tags": [
+            "aihot_repost",
+            "unverified_upstream",
+            "untested",
+            "hearsay"
+          ],
+          "notes": "AIHOT 转载 / 未独立核验；上游来源名：IT之家·人工智能；上游栏目：行业动态；分类候选：行业动态；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+          "score": 0,
+          "author_claim": "OpenAI 总裁布罗克曼发内部备忘录：IPO 前以营收增长取代用户数为核心指标\n\n上游摘要：彭博社 12 月 5 日报道，OpenAI 总裁格雷格·布罗克曼本周四向员工发送备忘录，称 IPO 前将不再以用户数量为最重要指标，转而以“时间折现收入”作为“北极星”考核指标，周活跃用户数被视为间接指标。",
+          "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+          "source_url": "https://aihot.news/items/ykpqhx2alv7ss0vxgwg92i9ez",
+          "playable_url": "https://www.ithome.com/1/037/328.htm"
+        }
+      ],
+      "sources": [
+        {
+          "source": "aihot-news-api-v1-dailies",
+          "generated_at": "2026-12-05T10:13:42+08:00",
+          "item_count": 12
+        }
+      ],
+      "meta": {
+        "honesty": "aihot_repost_unverified",
+        "section_disclaimer": "本栏目条目来自 AIHOT 第三方公开汇总（API 刊期 date=业务日）。API 刊期不等于原文发布时间；未提供 published_at 时不编造时间。标题与摘要均为上游报道转载，本站未独立核验其中的科学/安全等事实断言。",
+        "source_meta": {
+          "aihot_daily_date": "2026-12-05",
+          "aihot_generated_at": "2026-12-05T00:00:13.100Z",
+          "window_start": "2026-12-04T00:00:00.000Z",
+          "window_end": "2026-12-05T00:00:00.000Z",
+          "lead_title": "千问 Qwen4-35B-A3B 登陆 Hugging Face：多模态 MoE 架构与 1M 上下文",
+          "official_page": "https://aihot.news/daily/2026-12-05",
+          "ingest_mode": "public_http_api",
+          "attribution": "AIHOT",
+          "honesty": "third_party_aggregate_unverified",
+          "fetch_evidence": {
+            "ok": true,
+            "base_url": "https://aihot.news",
+            "request_url": "https://aihot.news/api/v1/dailies/2026-12-05",
+            "http_status": 200,
+            "etag": null,
+            "bytes": 17360,
+            "daily_date": "2026-12-05",
+            "item_count": 12,
+            "highlight_count": 3,
+            "section_labels": [
+              "模型发布/更新",
+              "产品发布/更新",
+              "行业动态",
+              "论文研究",
+              "技巧与观点"
+            ],
+            "source_urls": [
+              "https://aihot.news/items/qstci8ya2akqdfr6xtc3nynqa",
+              "https://aihot.news/items/uepa6z2ds4czrd90eom9kg1c1",
+              "https://aihot.news/items/l4dyurt3s2ni3h3vszs01mw78",
+              "https://aihot.news/items/r5lkdmfkd21ij28hz1grhotyu",
+              "https://aihot.news/items/xt73x4j0koi73h7h0za1i4rah",
+              "https://aihot.news/items/dc1hnvve5qwfme72tu6bjuwdh",
+              "https://aihot.news/items/ba11d27bcgmgsm9xksm1x4zhm",
+              "https://aihot.news/items/ykpqhx2alv7ss0vxgwg92i9ez",
+              "https://aihot.news/items/rdickp8zooc1r408faowh23p6",
+              "https://aihot.news/items/ih2qaor2jm39ytx1whcloy0cc",
+              "https://aihot.news/items/m9d6jt4ft6bvmh6x21eopef12",
+              "https://aihot.news/items/g7wvhko57mnad1e9ywaio0he8"
+            ],
+            "generated_at": "2026-12-05T00:00:13.100Z",
+            "window_start": "2026-12-04T00:00:00.000Z",
+            "window_end": "2026-12-05T00:00:00.000Z",
+            "error": null,
+            "fetched_at_beijing": "2026-12-05 10:13:40 北京时间",
+            "note": "Public REST /api/v1/dailies — anonymous read-only. Not CDP/browser. Not a publish/push/notify action."
+          }
+        },
+        "ingest_source": "aihot-news-api-v1-dailies"
+      }
+    },
+    "builder": {
+      "items": [
+        {
+          "id": "builder:2128964037828386844",
+          "title": "高尔夫 P 位拆解：把挥杆视频拆成 10 张标准姿势照片",
+          "summary": "开源的 Codex 技能：把一小段挥杆视频拆成 10 张对齐的 P 位照片，并做一张带标注的竖向拼图。作者提供 ChatGPT 手机版和电脑上 Codex 两条路径，说明用多模态模型找检查点，再用常规软件抽帧，不生成挥杆图像。",
+          "source_url": "https://x.com/BigSwingTempo/status/2128964037828386844",
+          "repo_url": "https://github.com/BigSwingTempo/golf-p-positions",
+          "author": "@BigSwingTempo",
+          "published_at": "2026-12-04T21:25:55.000Z",
+          "author_claim": "I built a free, open source AI tool that takes a video of your golf swing and automatically extracts all 10 P positions as high-resolution photos. It works with Codex or the regular ChatGPT mobile app. No programming experience needed.",
+          "verified_evidence": "本轮打开了仓库 https://github.com/BigSwingTempo/golf-p-positions（HTTP 200）和 README。说明可用 ChatGPT 手机版上传视频并粘贴提示词，或在电脑上以 Codex 技能运行；并写明用多模态模型识别检查点、用常规软件抽帧，不生成挥杆图像。commits/main.atom 显示本窗口内有提交（含 2026-12-04T20:41:37Z 至 21:16:44Z）。未实际上传挥杆视频或在 Codex 中跑通。",
+          "score": 539,
+          "verified_at": "2026-12-05T10:13:26+08:00",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "notes": "本轮打开了仓库说明，确认仓库可访问；没有独立的在线演示页，需按 README 在 ChatGPT 或 Codex 中使用。未实际处理视频。"
+        },
+        {
+          "id": "builder:2128947264181703020",
+          "title": "Street Courier：沿着街道跑、跳上遮阳棚并把包裹扔给路人",
+          "summary": "免费网页游戏：扮演快递员沿街奔跑，借遮阳棚弹跳，把包裹扔给在等的人。作者称角色、居民、狗和窗户的动画是用 LTX-2.5 视频做的，并用 Blender 加 2D 精灵完成。",
+          "source_url": "https://x.com/AmirMushich/status/2128947264181703020",
+          "playable_url": "https://street-courier.vercel.app/",
+          "author": "@AmirMushich",
+          "published_at": "2026-12-04T20:19:16.000Z",
+          "author_claim": "I made a browser game with Blender + 2D sprites, using Claude Opus 5.5 + LTX-2.5. Play: (link in post).",
+          "verified_evidence": "作者原帖中的试玩短链在本轮解析为 https://street-courier.vercel.app/。打开该页（HTTP 200），标题为「Street courier, a free browser game」，简介写明沿街奔跑、借遮阳棚弹跳、把包裹扔给等候的人，并称动画使用 LTX-2.5。未实际开局投递。",
+          "score": 36,
+          "verified_at": "2026-12-05T10:13:26+08:00",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "notes": "本轮打开了作者原帖给出的演示页，确认地址可访问；未实际试玩，不把页面可打开当作功能已证实。原帖发布时间取自检索到的帖文时间。"
+        },
+        {
+          "id": "builder:2128925947126591515",
+          "title": "YC the Game：模拟申请 YC、撑过面试再撑过 12 周",
+          "summary": "打开网页就能玩的粉丝向模拟：先申请、面试，拿到一笔游戏里的 50 万美元支票，再把公司撑过 12 周直到 Demo Day。页面写明这是同人作品，与 Y Combinator 没有官方关系。作者称 Winter 27 第一批现已开放。",
+          "source_url": "https://x.com/Oluphizzy/status/2128925947126591515",
+          "playable_url": "https://ycgameplay.com",
+          "author": "@Oluphizzy",
+          "published_at": "2026-12-04T18:54:33.000Z",
+          "author_claim": "I built a YC game: apply, survive the interview, bank the $500K, then run your startup through 12 weeks to Demo Day. Winter 27 · Batch 1 is open now. This is not affiliated with YC in any way.",
+          "verified_evidence": "本轮打开了 https://ycgameplay.com（HTTP 200），页面标题为「YC the Game」，可见进入游戏的入口，以及「YC the Game is a fan-made simulation and is not affiliated with Y Combinator. All valuations are game valuations.」未实际完整玩完一局。",
+          "score": 21,
+          "verified_at": "2026-12-05T10:13:26+08:00",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "notes": "本轮打开了作者原帖给出的演示页，确认地址可访问；未实际试玩或安装，不把页面可打开当作功能已证实。"
+        },
+        {
+          "id": "builder:2128927316247998887",
+          "title": "Monet Twilight Pond：两万多笔触的实时莫奈池塘",
+          "summary": "可在浏览器里打开的 WebGL2 小品：约 25,920 笔程序化油画笔触铺在桥、涟漪和睡莲上，光线从日落转到黄昏，并带有程序生成的音景。作者写明灵感来自 Maxime Heckel 的程序化油画着色器。",
+          "source_url": "https://x.com/ottershrine/status/2128927316247998887",
+          "playable_url": "https://ottershrine.github.io/monet-pond/",
+          "author": "@ottershrine",
+          "published_at": "2026-12-04T19:00:00.000Z",
+          "author_claim": "Inspired by @MaximeHeckel's procedural oil painting shader, I built a looping Monet-style twilight pond in WebGL2. All brushstrokes, the shifting sunset light, and even the audio are generated in code.",
+          "verified_evidence": "作者回复里的演示短链在本轮解析为 https://ottershrine.github.io/monet-pond/。打开该页（HTTP 200），标题为「Monet Twilight Pond — 25,920 Procedural Oil Brushstrokes · @ottershrine」，可见暂停、声音、日落到黄昏的光线，以及 Raw/Painted 分屏。未长时间互动或关闭声音试听完整音景。页面说明灵感来自 Maxime Heckel。",
+          "score": 10,
+          "verified_at": "2026-12-05T10:13:26+08:00",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "notes": "本轮打开了作者回复中的演示页，确认地址可访问；未实际细调参数或完整试听，不把页面可打开当作效果已证实。"
+        },
+        {
+          "id": "builder:2128971585176707366",
+          "title": "Paper API：用笔在纸上盘点，拍照后在浏览器里合并",
+          "summary": "先打印带版本号的盘点表，用笔勾选各箱状态，再用手机拍照。浏览器在本地识别笔迹，干净的改动直接合并；如果桌上记录在纸张离开后又改过，就交给人来决定。作者称照片不会上传，也不需要账号。",
+          "source_url": "https://x.com/NamaNexus/status/2128971585176707366",
+          "playable_url": "https://paperapi.vercel.app",
+          "author": "@NamaNexus",
+          "published_at": "2026-12-04T21:55:54.000Z",
+          "author_claim": "I built Paper API with Kiro: mark a printed stocktake sheet with a pen, photograph it, and the browser reads it. If the desk changed a bin while the paper was out, a person decides.",
+          "verified_evidence": "本轮打开了 https://paperapi.vercel.app（HTTP 200），页面标题为「Paper API · pen-and-paper stocktakes, merged safely」。可见打印、用笔勾选、拍照识别、冲突交由人处理这四步，以及「Runs entirely in this browser. No accounts, no server, no uploads.」未实际打印一张表并拍照合并。",
+          "score": 0,
+          "verified_at": "2026-12-05T10:13:26+08:00",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "notes": "本轮打开了原帖给出的演示页，确认地址可访问；未实际完成一次纸笔盘点，不把页面可打开当作识别准确或流程已证实。"
+        },
+        {
+          "id": "builder:2129013158438133961",
+          "title": "Maplings：在真实城市地图上玩即时战略",
+          "summary": "选一个真实地点，在真实街道和地标上定居、采集、建造，再和其他部落争地或守住奇观。可调地图大小和难度，也有在自己熟悉的地方展开的战役。免费，在浏览器里玩。",
+          "source_url": "https://x.com/theoalpcakir/status/2129013158438133961",
+          "playable_url": "https://maplings.onuralp.co/",
+          "author": "@theoalpcakir",
+          "published_at": "2026-12-05T00:41:06.000Z",
+          "author_claim": "I made an AOE-like RTS playable in real streets as well.",
+          "verified_evidence": "本轮打开了 https://maplings.onuralp.co/（HTTP 200），页面标题为「Maplings: a strategy game on the real map of your city」。可见选地点、1.5/3/5 公里地图、涂地或守奇观两种胜利条件，以及简易到困难的对手设置；未实际开一局玩完。",
+          "score": 0,
+          "verified_at": "2026-12-05T10:13:26+08:00",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "notes": "本轮打开了原帖给出的演示页，确认地址可访问；未实际试玩，不把页面可打开当作功能已证实。"
+        },
+        {
+          "id": "builder:2129024559252984222",
+          "title": "2027 Bingo：让朋友填写对你 2027 年的预测",
+          "summary": "做一张 5×5 宾果卡，把公开链接发给朋友，请他们写下觉得你会在 2027 年发生的事。双方都不用注册；预测要经你批准才会公开。从 2027 年 1 月 1 日起，再勾掉真正发生的格子。",
+          "source_url": "https://x.com/januschoi/status/2129024559252984222",
+          "playable_url": "https://2027bingo.app/",
+          "author": "@januschoi",
+          "published_at": "2026-12-05T01:26:24.000Z",
+          "author_claim": "I made a New Year social game called 2027 Bingo. You get a 5×5 card, send a public link to your friends, and they write what they think will happen to you in 2027. No account needed on either side. Predictions only go live after you approve them. From January 1, 2027, you check off what actually happens.",
+          "verified_evidence": "本轮打开了 https://2027bingo.app/（HTTP 200），页面标题为「2027 Bingo Card Maker – Let Your Friends Predict Your 2027」。可见创建卡片、分享链接、批准预测，以及从 2027 年起勾选的说明；FAQ 写明免费、不用注册、不用邮箱。未实际创建并与朋友完成一轮。",
+          "score": 0,
+          "verified_at": "2026-12-05T10:13:26+08:00",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "notes": "本轮打开了原帖给出的演示页，确认地址可访问；未实际试玩，不把页面可打开当作功能已证实。"
+        },
+        {
+          "id": "builder:2129033964010774717",
+          "title": "Minutely：在浏览器本地把会议记录变成摘要和待办",
+          "summary": "免费的会议笔记整理页：把记录贴进去，得到摘要、待办和出席人。作者称处理完全在浏览器里进行，不上传、不保存，页面加载后就算关掉 Wi-Fi 也能继续用。",
+          "source_url": "https://x.com/khokon99756/status/2129033964010774717",
+          "playable_url": "https://minutely-gray.vercel.app/",
+          "author": "@khokon99756",
+          "published_at": "2026-12-05T02:03:47.000Z",
+          "author_claim": "Our campus office was hesitant to paste notes into online tools. So I built Minutely, a free meeting notes summarizer that runs 100% in your browser. Nothing is sent or saved, and it works with Wi-Fi off. Summary, to-do list, attendees.",
+          "verified_evidence": "本轮打开了 https://minutely-gray.vercel.app/（HTTP 200），页面标题为「Minutely — Meeting notes, distilled」。可见把笔记贴入后生成摘要和待办的说明，以及「Your notes stay on your computer」「Nothing is saved」「Works without internet」等隐私条款；页面也提醒浏览器扩展可能读取输入。未实际粘贴一段会议记录跑完摘要。",
+          "score": 0,
+          "verified_at": "2026-12-05T10:13:26+08:00",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "notes": "本轮打开了原帖给出的演示页，确认地址可访问；未实际粘贴笔记或断网测试，不把页面可打开当作隐私承诺已证实。"
+        }
+      ],
+      "sources": [
+        {
+          "source": "bot-x-web",
+          "generated_at": "2026-12-05T10:13:26+08:00",
+          "item_count": 8
+        }
+      ],
+      "meta": {
+        "source_meta": {
+          "window_start": "2026-12-04T22:11:28+08:00",
+          "window_end": "2026-12-05T10:13:26+08:00",
+          "ingest_note": "Morning new edition: 8 first-hand builder items from the window after 2026-12-04 evening. Official AIHOT daily ingested separately.",
+          "research_note": "Window 2026-12-04T22:11:28+08:00 to 2026-12-05T10:13:26+08:00. Public X recency/relevancy searches plus official-account deal searches. Excluded Open Floor Plan (already listed on third-party game portals; this window post was a Chromebook FPS fix, not a first launch), Asagao Browser (v0.0.1 on 2026-12-03 and v0.0.2 at 2026-12-04T07:02:50Z, before this window), horin (v0.1.2 before this window), Dice (author said it was made over the summer), meteorarcade ASTRA portal-style page, AgentCenter (no public download or repo link in the thread), grok.me stubs, CapCut templates, crypto payroll hackathon entries, Pillowfort/makefunai aggregations, and posts without a verifiable demo or repo link."
+        },
+        "ingest_source": "bot-x-web"
+      }
+    },
+    "deals": {
+      "items": [
+        {
+          "id": "deal:2129023077044670466",
+          "title": "OpenRouter 上线免费隐身模型 Tinsel Alpha，面向高频编码和工具调用",
+          "summary": "OpenRouter 官方账号宣布 stealth/tinsel-alpha 可免费使用，面向高频编码、工具调用和从文档里抽取要点，上下文窗口为 100 万 token。官方模型页写明这是为收集反馈而免费提供的隐身模型，OpenRouter 只负责转发，不是开发方；提示词和回复可能被提供方保留，但说明不会用于训练。截止日期未写明。",
+          "source_url": "https://x.com/OpenRouter/status/2129023077044670466",
+          "playable_url": "https://openrouter.ai/stealth/tinsel-alpha",
+          "author": "@OpenRouter",
+          "published_at": "2026-12-05T01:20:31.000Z",
+          "author_claim": "New stealth model: stealth/tinsel-alpha. A small model for high-volume coding and tool-use tasks. Free to use. 1M token context. Built for focused code edits, tool calls, and pulling key details from documents. Try it on a task you run often and tell us how it went.",
+          "verified_evidence": "本轮打开了官方模型页 https://openrouter.ai/stealth/tinsel-alpha（HTTP 200）。页面写明 Price: Free、Context: 1.0M、Released: Dec 4, 2026，并说明「Tinsel Alpha is a stealth model offered free to use to gather feedback. OpenRouter routes requests to it and is not its developer, owner, or provider. Prompts and completions may be retained by the provider but are not used for training」。静态文本未写明免费截止日期。未替用户调用或领取。",
+          "verified_at": "2026-12-05T10:13:26+08:00",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "notes": "官方账号 @OpenRouter 于本窗口内宣布，并已打开官方模型页核对免费与隐身条款。截止日期待核验。提示词可能被提供方保留，需自行评估数据风险。未替用户调用。",
+          "score": 35,
+          "deal": {
+            "threshold": "OpenRouter 用户可调用 stealth/tinsel-alpha；官方写明免费，用于收集反馈。",
+            "deadline": "官方模型页未写明截止日期",
+            "regions": [],
+            "restrictions": "这是隐身模型，OpenRouter 只做转发，不是开发方。官方说明提示词和回复可能被提供方保留，但不会用于训练，并受 Stealth Model Terms 约束。免费周期结束时间待核验。未替用户开通或调用。"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "source": "bot-x-web",
+          "generated_at": "2026-12-05T10:13:26+08:00",
+          "item_count": 1
+        }
+      ],
+      "meta": {
+        "source_meta": {
+          "window_start": "2026-12-04T22:11:28+08:00",
+          "window_end": "2026-12-05T10:13:26+08:00",
+          "ingest_note": "Morning: 1 official OpenRouter free stealth-model announcement verified against the official model page.",
+          "research_note": "Official/founder X searches (Cognition/Devin/Factory, Cursor, Replit, Lovable/Bolt, v0/Vercel, Warp/Augment/Amp, Kilo/Cline/Zed, OpenRouter/Modal) plus keyword searches for credits, hackathons, 羊毛/额度和教育优惠；并检索了公开网页与论坛线索。未收录：FLUX 3.1 Image 五折（Black Forest Labs 官方发布说明写明 2026-12-03 起的上市折扣，早于本窗口）；Devin SWE-2.1 自助套餐免费到 12 月 8 日（官方文档在本窗口前已写明，Perq 于 2026-12-04 06:26 ET 已核过）；TRAE 中国版 MiniMax-M4 限免（12 月 3 日宣布）；Factory 后量子 credits（已在 12 月 4 日期次）；学生优惠合集、代充和倒卖、推荐码。"
+        },
+        "ingest_source": "bot-x-web"
+      }
+    }
+  }
+}

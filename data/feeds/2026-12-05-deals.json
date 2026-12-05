@@ -1,0 +1,39 @@
+{
+  "schema_version": "1.0",
+  "edition_date": "2026-12-05",
+  "channel": "deals",
+  "source": "bot-x-web",
+  "generated_at": "2026-12-05T10:13:26+08:00",
+  "items": [
+    {
+      "id": "deal:2129023077044670466",
+      "title": "OpenRouter 上线免费隐身模型 Tinsel Alpha，面向高频编码和工具调用",
+      "summary": "OpenRouter 官方账号宣布 stealth/tinsel-alpha 可免费使用，面向高频编码、工具调用和从文档里抽取要点，上下文窗口为 100 万 token。官方模型页写明这是为收集反馈而免费提供的隐身模型，OpenRouter 只负责转发，不是开发方；提示词和回复可能被提供方保留，但说明不会用于训练。截止日期未写明。",
+      "source_url": "https://x.com/OpenRouter/status/2129023077044670466",
+      "playable_url": "https://openrouter.ai/stealth/tinsel-alpha",
+      "author": "@OpenRouter",
+      "published_at": "2026-12-05T01:20:31.000Z",
+      "author_claim": "New stealth model: stealth/tinsel-alpha. A small model for high-volume coding and tool-use tasks. Free to use. 1M token context. Built for focused code edits, tool calls, and pulling key details from documents. Try it on a task you run often and tell us how it went.",
+      "verified_evidence": "本轮打开了官方模型页 https://openrouter.ai/stealth/tinsel-alpha（HTTP 200）。页面写明 Price: Free、Context: 1.0M、Released: Dec 4, 2026，并说明「Tinsel Alpha is a stealth model offered free to use to gather feedback. OpenRouter routes requests to it and is not its developer, owner, or provider. Prompts and completions may be retained by the provider but are not used for training」。静态文本未写明免费截止日期。未替用户调用或领取。",
+      "verified_at": "2026-12-05T10:13:26+08:00",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "notes": "官方账号 @OpenRouter 于本窗口内宣布，并已打开官方模型页核对免费与隐身条款。截止日期待核验。提示词可能被提供方保留，需自行评估数据风险。未替用户调用。",
+      "score": 35,
+      "deal": {
+        "threshold": "OpenRouter 用户可调用 stealth/tinsel-alpha；官方写明免费，用于收集反馈。",
+        "deadline": "官方模型页未写明截止日期",
+        "regions": [],
+        "restrictions": "这是隐身模型，OpenRouter 只做转发，不是开发方。官方说明提示词和回复可能被提供方保留，但不会用于训练，并受 Stealth Model Terms 约束。免费周期结束时间待核验。未替用户开通或调用。"
+      }
+    }
+  ],
+  "source_meta": {
+    "window_start": "2026-12-04T22:11:28+08:00",
+    "window_end": "2026-12-05T10:13:26+08:00",
+    "ingest_note": "Morning: 1 official OpenRouter free stealth-model announcement verified against the official model page.",
+    "research_note": "Official/founder X searches (Cognition/Devin/Factory, Cursor, Replit, Lovable/Bolt, v0/Vercel, Warp/Augment/Amp, Kilo/Cline/Zed, OpenRouter/Modal) plus keyword searches for credits, hackathons, 羊毛/额度和教育优惠；并检索了公开网页与论坛线索。未收录：FLUX 3.1 Image 五折（Black Forest Labs 官方发布说明写明 2026-12-03 起的上市折扣，早于本窗口）；Devin SWE-2.1 自助套餐免费到 12 月 8 日（官方文档在本窗口前已写明，Perq 于 2026-12-04 06:26 ET 已核过）；TRAE 中国版 MiniMax-M4 限免（12 月 3 日宣布）；Factory 后量子 credits（已在 12 月 4 日期次）；学生优惠合集、代充和倒卖、推荐码。"
+  }
+}

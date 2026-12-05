@@ -1,0 +1,351 @@
+{
+  "schema_version": "1.0",
+  "edition_date": "2026-12-05",
+  "channel": "daily",
+  "source": "aihot-news-api-v1-dailies",
+  "generated_at": "2026-12-05T10:06:31+08:00",
+  "items": [
+    {
+      "id": "daily:qstci8ya2akqdfr6xtc3nynqa",
+      "title": "千问 Qwen4-35B-A3B 登陆 Hugging Face：多模态 MoE 架构与 1M 上下文",
+      "summary": "【上游报道 · AIHOT 转载 · 未独立核验】阿里千问团队发布 Qwen4-35B-A3B，Hugging Face 提供 day-0 支持。模型为原生多模态 MoE，约 35B 主参数、每 token 约 3.8B 激活，另有约 20.5B PLE 参数，支持文本、图像、视频输入和 1M token 上下文窗口，采用 Apache-2.0 许可。",
+      "author": "Hugging Face 官方团队博客",
+      "published_at": null,
+      "verified_at": "2026-12-05T10:06:31+08:00",
+      "verification_tags": [
+        "aihot_repost",
+        "unverified_upstream",
+        "untested",
+        "hearsay"
+      ],
+      "notes": "AIHOT 转载 / 未独立核验；上游来源名：Hugging Face 官方团队博客；上游栏目：模型发布/更新；分类候选：模型发布/更新；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+      "score": 0,
+      "author_claim": "千问 Qwen4-35B-A3B 登陆 Hugging Face：多模态 MoE 架构与 1M 上下文\n\n上游摘要：阿里千问团队发布 Qwen4-35B-A3B，Hugging Face 提供 day-0 支持。模型为原生多模态 MoE，约 35B 主参数、每 token 约 3.8B 激活，另有约 20.5B PLE 参数，支持文本、图像、视频输入和 1M token 上下文窗口，采用 Apache-2.0 许可。",
+      "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+      "source_url": "https://aihot.news/items/qstci8ya2akqdfr6xtc3nynqa",
+      "playable_url": "https://huggingface.co/blog/qwen4"
+    },
+    {
+      "id": "daily:uepa6z2ds4czrd90eom9kg1c1",
+      "title": "实测 MiniMax M4：2.74 万亿参数 MoE 模型在算力约束下的表现",
+      "summary": "【上游报道 · AIHOT 转载 · 未独立核验】作者实测 MiniMax 新发布的旗舰大模型 M4，总参数 2.74T、激活参数 66B、上下文 100 万 Token，并将开源。其技术报告《MiniMax M4: 算力约束下的智能前沿》披露用华为昇腾 950DT 跑 2.74T 模型实现单芯片每秒 1589 Token 吞吐，依赖 MSA2 稀疏注意力和 MFlashKV 把部分显存需求转化为 SSD 存储。",
+      "author": "公众号：数字生命卡兹克",
+      "published_at": null,
+      "verified_at": "2026-12-05T10:06:31+08:00",
+      "verification_tags": [
+        "aihot_repost",
+        "unverified_upstream",
+        "untested",
+        "hearsay"
+      ],
+      "notes": "AIHOT 转载 / 未独立核验；上游来源名：公众号：数字生命卡兹克；上游栏目：模型发布/更新；分类候选：模型发布/更新；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+      "score": 0,
+      "author_claim": "实测 MiniMax M4：2.74 万亿参数 MoE 模型在算力约束下的表现\n\n上游摘要：作者实测 MiniMax 新发布的旗舰大模型 M4，总参数 2.74T、激活参数 66B、上下文 100 万 Token，并将开源。其技术报告《MiniMax M4: 算力约束下的智能前沿》披露用华为昇腾 950DT 跑 2.74T 模型实现单芯片每秒 1589 Token 吞吐，依赖 MSA2 稀疏注意力和 MFlashKV 把部分显存需求转化为 SSD 存储。",
+      "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+      "source_url": "https://aihot.news/items/uepa6z2ds4czrd90eom9kg1c1",
+      "playable_url": "https://mp.weixin.qq.com/s/qhlHNcKoivcWHxsMpLOyzA"
+    },
+    {
+      "id": "daily:l4dyurt3s2ni3h3vszs01mw78",
+      "title": "Artificial Analysis 评测 MiniMax M4：Intelligence Index 得 47 分，追平 Kimi K3.1 Pro 且成本不到一半",
+      "summary": "【上游报道 · AIHOT 转载 · 未独立核验】Artificial Analysis 评测显示 MiniMax M4 在 Intelligence Index 得 47 分，较 M3 的 19 分提升 28 分，追平 Kimi K3.1 Pro (max)，为两家中国实验室模型中的最高分。",
+      "author": "X：Artificial Analysis (@ArtificialAnlys)",
+      "published_at": null,
+      "verified_at": "2026-12-05T10:06:31+08:00",
+      "verification_tags": [
+        "aihot_repost",
+        "unverified_upstream",
+        "untested",
+        "hearsay"
+      ],
+      "notes": "AIHOT 转载 / 未独立核验；上游来源名：X：Artificial Analysis (@ArtificialAnlys)；上游栏目：模型发布/更新；分类候选：模型发布/更新；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+      "score": 0,
+      "author_claim": "Artificial Analysis 评测 MiniMax M4：Intelligence Index 得 47 分，追平 Kimi K3.1 Pro 且成本不到一半\n\n上游摘要：Artificial Analysis 评测显示 MiniMax M4 在 Intelligence Index 得 47 分，较 M3 的 19 分提升 28 分，追平 Kimi K3.1 Pro (max)，为两家中国实验室模型中的最高分。",
+      "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+      "source_url": "https://aihot.news/items/l4dyurt3s2ni3h3vszs01mw78",
+      "playable_url": "https://x.com/ArtificialAnlys/status/2128949346867843393"
+    },
+    {
+      "id": "daily:r5lkdmfkd21ij28hz1grhotyu",
+      "title": "Unsloth 发布 Qwen4-35B-A3B 动态 GGUF 量化，18GB 内存即可本地运行",
+      "summary": "【上游报道 · AIHOT 转载 · 未独立核验】Unsloth 宣布 Qwen4-35B-A3B 可通过 Unsloth Dynamic GGUF 在 18GB 内存上本地运行，并上传了 MLX 量化，支持经 Unsloth Desktop 自动 offload。引用的 Qwen 官方内容称该模型为 35B 总参数、3B 激活的原生多模态 MoE，1M token 原生上下文，Apache 2.0 开源。图中列出 UD-IQ1_S 9.3GB 到 UD-Q8_K_XL 38.8GB 的硬件需求档位，并给出 DeepSWE v1.3 得分 61.8、Terminal Bench 4.1 得分 21.2 的对比。GGUF 与指南链接见原文。",
+      "author": "X：Unsloth (@UnslothAI)",
+      "published_at": null,
+      "verified_at": "2026-12-05T10:06:31+08:00",
+      "verification_tags": [
+        "aihot_repost",
+        "unverified_upstream",
+        "untested",
+        "hearsay"
+      ],
+      "notes": "AIHOT 转载 / 未独立核验；上游来源名：X：Unsloth (@UnslothAI)；上游栏目：产品发布/更新；分类候选：模型发布/更新；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+      "score": 0,
+      "author_claim": "Unsloth 发布 Qwen4-35B-A3B 动态 GGUF 量化，18GB 内存即可本地运行\n\n上游摘要：Unsloth 宣布 Qwen4-35B-A3B 可通过 Unsloth Dynamic GGUF 在 18GB 内存上本地运行，并上传了 MLX 量化，支持经 Unsloth Desktop 自动 offload。引用的 Qwen 官方内容称该模型为 35B 总参数、3B 激活的原生多模态 MoE，1M token 原生上下文，Apache 2.0 开源。图中列出 UD-IQ1_S 9.3GB 到 UD-Q8_K_XL 38.8GB 的硬件需求档位，并给出 DeepSWE v1.3 得分 61.8、Terminal Bench 4.1 得分 21.2 的对比。GGUF 与指南链接见原文。",
+      "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+      "source_url": "https://aihot.news/items/r5lkdmfkd21ij28hz1grhotyu",
+      "playable_url": "https://x.com/UnslothAI/status/2128672937003917660"
+    },
+    {
+      "id": "daily:xt73x4j0koi73h7h0za1i4rah",
+      "title": "Comfy Agent 正式登陆 ComfyUI Desktop 本地版",
+      "summary": "【上游报道 · AIHOT 转载 · 未独立核验】Comfy 官方宣布 Comfy Agent 现已在本地 ComfyUI Desktop 上线，与 Comfy Cloud 使用同一智能体，可基于本地 GPU、模型和自定义节点构建并运行工作流。",
+      "author": "Comfy Blog",
+      "published_at": null,
+      "verified_at": "2026-12-05T10:06:31+08:00",
+      "verification_tags": [
+        "aihot_repost",
+        "unverified_upstream",
+        "untested",
+        "hearsay"
+      ],
+      "notes": "AIHOT 转载 / 未独立核验；上游来源名：Comfy Blog；上游栏目：产品发布/更新；分类候选：行业动态；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+      "score": 0,
+      "author_claim": "Comfy Agent 正式登陆 ComfyUI Desktop 本地版\n\n上游摘要：Comfy 官方宣布 Comfy Agent 现已在本地 ComfyUI Desktop 上线，与 Comfy Cloud 使用同一智能体，可基于本地 GPU、模型和自定义节点构建并运行工作流。",
+      "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+      "source_url": "https://aihot.news/items/xt73x4j0koi73h7h0za1i4rah",
+      "playable_url": "https://blog.comfy.org/p/comfy-agent-is-now-available-in-desktop"
+    },
+    {
+      "id": "daily:dc1hnvve5qwfme72tu6bjuwdh",
+      "title": "Nvidia CEO 黄仁勋在参议院听证会遭两党质询，信誉受挫",
+      "summary": "【上游报道 · AIHOT 转载 · 未独立核验】Nvidia CEO 黄仁勋在参议院银行委员会接受约三小时质询，议员指责其为利润牺牲国家安全，他承认芯片走私存在但否认知情出售，并首次确认与前 Megaspeed CEO Alice Huang 的关系，后者公司因涉嫌向中国转移 AI 芯片正受联邦调查。",
+      "author": "TechCrunch：AI（RSS）",
+      "published_at": null,
+      "verified_at": "2026-12-05T10:06:31+08:00",
+      "verification_tags": [
+        "aihot_repost",
+        "unverified_upstream",
+        "untested",
+        "hearsay"
+      ],
+      "notes": "AIHOT 转载 / 未独立核验；上游来源名：TechCrunch：AI（RSS）；上游栏目：行业动态；分类候选：行业动态；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+      "score": 0,
+      "author_claim": "Nvidia CEO 黄仁勋在参议院听证会遭两党质询，信誉受挫\n\n上游摘要：Nvidia CEO 黄仁勋在参议院银行委员会接受约三小时质询，议员指责其为利润牺牲国家安全，他承认芯片走私存在但否认知情出售，并首次确认与前 Megaspeed CEO Alice Huang 的关系，后者公司因涉嫌向中国转移 AI 芯片正受联邦调查。",
+      "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+      "source_url": "https://aihot.news/items/dc1hnvve5qwfme72tu6bjuwdh",
+      "playable_url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/"
+    },
+    {
+      "id": "daily:ba11d27bcgmgsm9xksm1x4zhm",
+      "title": "据 WSJ 报道 OpenAI 年化收入 500 亿美元，较内部预测低近 20%",
+      "summary": "【上游报道 · AIHOT 转载 · 未独立核验】据《华尔街日报》援引知情人士报道，OpenAI 截至 11 月底的年化收入为 500 亿美元，与两个月前基本持平，比内部季度预测低近 20%，主因 GPT-6.2 推出反响平淡，而 9 月发布的 GPT-6 反响良好。",
+      "author": "The Decoder：AI News（RSS）",
+      "published_at": null,
+      "verified_at": "2026-12-05T10:06:31+08:00",
+      "verification_tags": [
+        "aihot_repost",
+        "unverified_upstream",
+        "untested",
+        "hearsay"
+      ],
+      "notes": "AIHOT 转载 / 未独立核验；上游来源名：The Decoder：AI News（RSS）；上游栏目：行业动态；分类候选：行业动态；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+      "score": 0,
+      "author_claim": "据 WSJ 报道 OpenAI 年化收入 500 亿美元，较内部预测低近 20%\n\n上游摘要：据《华尔街日报》援引知情人士报道，OpenAI 截至 11 月底的年化收入为 500 亿美元，与两个月前基本持平，比内部季度预测低近 20%，主因 GPT-6.2 推出反响平淡，而 9 月发布的 GPT-6 反响良好。",
+      "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+      "source_url": "https://aihot.news/items/ba11d27bcgmgsm9xksm1x4zhm",
+      "playable_url": "https://the-decoder.com/openai-falls-nearly-20-percent-short-of-its-own-revenue-forecast-ahead-of-potential-ipo-report-says/"
+    },
+    {
+      "id": "daily:ykpqhx2alv7ss0vxgwg92i9ez",
+      "title": "OpenAI 总裁布罗克曼发内部备忘录：IPO 前以营收增长取代用户数为核心指标",
+      "summary": "【上游报道 · AIHOT 转载 · 未独立核验】彭博社 12 月 5 日报道，OpenAI 总裁格雷格·布罗克曼本周四向员工发送备忘录，称 IPO 前将不再以用户数量为最重要指标，转而以“时间折现收入”作为“北极星”考核指标，周活跃用户数被视为间接指标。",
+      "author": "IT之家·人工智能",
+      "published_at": null,
+      "verified_at": "2026-12-05T10:06:31+08:00",
+      "verification_tags": [
+        "aihot_repost",
+        "unverified_upstream",
+        "untested",
+        "hearsay"
+      ],
+      "notes": "AIHOT 转载 / 未独立核验；上游来源名：IT之家·人工智能；上游栏目：行业动态；分类候选：行业动态；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+      "score": 0,
+      "author_claim": "OpenAI 总裁布罗克曼发内部备忘录：IPO 前以营收增长取代用户数为核心指标\n\n上游摘要：彭博社 12 月 5 日报道，OpenAI 总裁格雷格·布罗克曼本周四向员工发送备忘录，称 IPO 前将不再以用户数量为最重要指标，转而以“时间折现收入”作为“北极星”考核指标，周活跃用户数被视为间接指标。",
+      "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+      "source_url": "https://aihot.news/items/ykpqhx2alv7ss0vxgwg92i9ez",
+      "playable_url": "https://www.ithome.com/1/037/328.htm"
+    },
+    {
+      "id": "daily:rdickp8zooc1r408faowh23p6",
+      "title": "SemiAnalysis 分析美中芯片与 AI 政策升级：从 GPU 贸易数据到 RASA 与 MATCH",
+      "summary": "【上游报道 · AIHOT 转载 · 未独立核验】SemiAnalysis 分析美国对华芯片政策升级，指出中美贸易统计存在巨大缺口，中国自马来西亚、印尼等地进口的服务器 ASP 高达 35-45 万美元，显示 AI 芯片经中间国家和地区流入规模可观。文章梳理 BIS 临时最终规则、RASA 与 MATCH 等政策走向及中方反制路径。",
+      "author": "SemiAnalysis",
+      "published_at": null,
+      "verified_at": "2026-12-05T10:06:31+08:00",
+      "verification_tags": [
+        "aihot_repost",
+        "unverified_upstream",
+        "untested",
+        "hearsay"
+      ],
+      "notes": "AIHOT 转载 / 未独立核验；上游来源名：SemiAnalysis；上游栏目：行业动态；分类候选：行业动态；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+      "score": 0,
+      "author_claim": "SemiAnalysis 分析美中芯片与 AI 政策升级：从 GPU 贸易数据到 RASA 与 MATCH\n\n上游摘要：SemiAnalysis 分析美国对华芯片政策升级，指出中美贸易统计存在巨大缺口，中国自马来西亚、印尼等地进口的服务器 ASP 高达 35-45 万美元，显示 AI 芯片经中间国家和地区流入规模可观。文章梳理 BIS 临时最终规则、RASA 与 MATCH 等政策走向及中方反制路径。",
+      "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+      "source_url": "https://aihot.news/items/rdickp8zooc1r408faowh23p6",
+      "playable_url": "https://newsletter.semianalysis.com/p/no-red-flags-jensen-is-back-but-things"
+    },
+    {
+      "id": "daily:ih2qaor2jm39ytx1whcloy0cc",
+      "title": "OpenRouter 按真实用量和成本排名 AI 编码智能体：Claude Code 居首，换模型比换智能体更省",
+      "summary": "【上游报道 · AIHOT 转载 · 未独立核验】OpenRouter 依据 2026 年 10 月 4 日至 11 月 2 日的 token 用量排名其平台上的 CLI 编码智能体，Claude Code 以 44.69T token（占 22.3%，环比 +74%）居专用编码智能体首位，通用智能体 Hermes Agent 以 52.54T 总量最多。",
+      "author": "OpenRouter：Announcements（RSS）",
+      "published_at": null,
+      "verified_at": "2026-12-05T10:06:31+08:00",
+      "verification_tags": [
+        "aihot_repost",
+        "unverified_upstream",
+        "untested",
+        "hearsay"
+      ],
+      "notes": "AIHOT 转载 / 未独立核验；上游来源名：OpenRouter：Announcements（RSS）；上游栏目：论文研究；分类候选：模型发布/更新；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+      "score": 0,
+      "author_claim": "OpenRouter 按真实用量和成本排名 AI 编码智能体：Claude Code 居首，换模型比换智能体更省\n\n上游摘要：OpenRouter 依据 2026 年 10 月 4 日至 11 月 2 日的 token 用量排名其平台上的 CLI 编码智能体，Claude Code 以 44.69T token（占 22.3%，环比 +74%）居专用编码智能体首位，通用智能体 Hermes Agent 以 52.54T 总量最多。",
+      "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+      "source_url": "https://aihot.news/items/ih2qaor2jm39ytx1whcloy0cc",
+      "playable_url": "https://openrouter.ai/blog/insights/ai-coding-agents/"
+    },
+    {
+      "id": "daily:m9d6jt4ft6bvmh6x21eopef12",
+      "title": "腾讯混元开放 Hy4 数学模型权重，发布 HYM140 开放问题评测并开源 HyProver",
+      "summary": "【上游报道 · AIHOT 转载 · 未独立核验】腾讯混元发布 Hy4，开放模型权重，并公开 140 道数学开放问题评测集 HYM140 中 52 道解出题目的全部原始思维链轨迹，同时开源多智能体证明系统 HyProver。评测中 GPT-6.1 Sol 以 59.3% 的单次通过率和每题 1.55 美元成本领先，Hy4 通过率 26.4%、幻觉率 9.5%，并解决了 Hammer 1961 年提出的两点源定向 X 射线凸体确定问题等开放难题。",
+      "author": "公众号：腾讯混元",
+      "published_at": null,
+      "verified_at": "2026-12-05T10:06:31+08:00",
+      "verification_tags": [
+        "aihot_repost",
+        "unverified_upstream",
+        "untested",
+        "hearsay"
+      ],
+      "notes": "AIHOT 转载 / 未独立核验；上游来源名：公众号：腾讯混元；上游栏目：论文研究；分类候选：模型发布/更新；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+      "score": 0,
+      "author_claim": "腾讯混元开放 Hy4 数学模型权重，发布 HYM140 开放问题评测并开源 HyProver\n\n上游摘要：腾讯混元发布 Hy4，开放模型权重，并公开 140 道数学开放问题评测集 HYM140 中 52 道解出题目的全部原始思维链轨迹，同时开源多智能体证明系统 HyProver。评测中 GPT-6.1 Sol 以 59.3% 的单次通过率和每题 1.55 美元成本领先，Hy4 通过率 26.4%、幻觉率 9.5%，并解决了 Hammer 1961 年提出的两点源定向 X 射线凸体确定问题等开放难题。",
+      "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+      "source_url": "https://aihot.news/items/m9d6jt4ft6bvmh6x21eopef12",
+      "playable_url": "https://mp.weixin.qq.com/s/mq5YPTNp-1oMskL-aufG8A"
+    },
+    {
+      "id": "daily:g7wvhko57mnad1e9ywaio0he8",
+      "title": "OpenRouter 实测 4 种 Agent 跨会话记忆设计：摘要笔记以不到 1% 的 token 追平全量历史",
+      "summary": "【上游报道 · AIHOT 转载 · 未独立核验】OpenRouter 用 12 个合成会话、8 个精确问答和 Claude Haiku 5.5、GPT-6 Luna、DeepSeek V4.1 Flash 三款模型，对比全量历史、摘要笔记、检索、笔记加检索四种记忆设计。",
+      "author": "OpenRouter：Announcements（RSS）",
+      "published_at": null,
+      "verified_at": "2026-12-05T10:06:31+08:00",
+      "verification_tags": [
+        "aihot_repost",
+        "unverified_upstream",
+        "untested",
+        "hearsay"
+      ],
+      "notes": "AIHOT 转载 / 未独立核验；上游来源名：OpenRouter：Announcements（RSS）；上游栏目：技巧与观点；分类候选：行业动态；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+      "score": 0,
+      "author_claim": "OpenRouter 实测 4 种 Agent 跨会话记忆设计：摘要笔记以不到 1% 的 token 追平全量历史\n\n上游摘要：OpenRouter 用 12 个合成会话、8 个精确问答和 Claude Haiku 5.5、GPT-6 Luna、DeepSeek V4.1 Flash 三款模型，对比全量历史、摘要笔记、检索、笔记加检索四种记忆设计。",
+      "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+      "source_url": "https://aihot.news/items/g7wvhko57mnad1e9ywaio0he8",
+      "playable_url": "https://openrouter.ai/blog/tutorials/agent-memory/"
+    }
+  ],
+  "channel_meta": {
+    "honesty": "aihot_repost_unverified",
+    "section_disclaimer": "本栏目条目来自 AIHOT 第三方公开汇总（API 刊期 date=业务日）。API 刊期不等于原文发布时间；未提供 published_at 时不编造时间。标题与摘要均为上游报道转载，本站未独立核验其中的科学/安全等事实断言。",
+    "source_meta": {
+      "aihot_daily_date": "2026-12-05",
+      "aihot_generated_at": "2026-12-05T00:00:13.100Z",
+      "window_start": "2026-12-04T00:00:00.000Z",
+      "window_end": "2026-12-05T00:00:00.000Z",
+      "lead_title": "千问 Qwen4-35B-A3B 登陆 Hugging Face：多模态 MoE 架构与 1M 上下文",
+      "official_page": "https://aihot.news/daily/2026-12-05",
+      "ingest_mode": "public_http_api",
+      "attribution": "AIHOT",
+      "honesty": "third_party_aggregate_unverified",
+      "fetch_evidence": {
+        "ok": true,
+        "base_url": "https://aihot.news",
+        "request_url": "https://aihot.news/api/v1/dailies/2026-12-05",
+        "http_status": 200,
+        "etag": null,
+        "bytes": 17360,
+        "daily_date": "2026-12-05",
+        "item_count": 12,
+        "highlight_count": 3,
+        "section_labels": [
+          "模型发布/更新",
+          "产品发布/更新",
+          "行业动态",
+          "论文研究",
+          "技巧与观点"
+        ],
+        "source_urls": [
+          "https://aihot.news/items/qstci8ya2akqdfr6xtc3nynqa",
+          "https://aihot.news/items/uepa6z2ds4czrd90eom9kg1c1",
+          "https://aihot.news/items/l4dyurt3s2ni3h3vszs01mw78",
+          "https://aihot.news/items/r5lkdmfkd21ij28hz1grhotyu",
+          "https://aihot.news/items/xt73x4j0koi73h7h0za1i4rah",
+          "https://aihot.news/items/dc1hnvve5qwfme72tu6bjuwdh",
+          "https://aihot.news/items/ba11d27bcgmgsm9xksm1x4zhm",
+          "https://aihot.news/items/ykpqhx2alv7ss0vxgwg92i9ez",
+          "https://aihot.news/items/rdickp8zooc1r408faowh23p6",
+          "https://aihot.news/items/ih2qaor2jm39ytx1whcloy0cc",
+          "https://aihot.news/items/m9d6jt4ft6bvmh6x21eopef12",
+          "https://aihot.news/items/g7wvhko57mnad1e9ywaio0he8"
+        ],
+        "generated_at": "2026-12-05T00:00:13.100Z",
+        "window_start": "2026-12-04T00:00:00.000Z",
+        "window_end": "2026-12-05T00:00:00.000Z",
+        "error": null,
+        "fetched_at_beijing": "2026-12-05 10:06:29 北京时间",
+        "note": "Public REST /api/v1/dailies — anonymous read-only. Not CDP/browser. Not a publish/push/notify action."
+      }
+    }
+  },
+  "source_meta": {
+    "aihot_daily_date": "2026-12-05",
+    "aihot_generated_at": "2026-12-05T00:00:13.100Z",
+    "window_start": "2026-12-04T00:00:00.000Z",
+    "window_end": "2026-12-05T00:00:00.000Z",
+    "lead_title": "千问 Qwen4-35B-A3B 登陆 Hugging Face：多模态 MoE 架构与 1M 上下文",
+    "official_page": "https://aihot.news/daily/2026-12-05",
+    "ingest_mode": "public_http_api",
+    "attribution": "AIHOT",
+    "honesty": "third_party_aggregate_unverified",
+    "fetch_evidence": {
+      "ok": true,
+      "base_url": "https://aihot.news",
+      "request_url": "https://aihot.news/api/v1/dailies/2026-12-05",
+      "http_status": 200,
+      "etag": null,
+      "bytes": 17360,
+      "daily_date": "2026-12-05",
+      "item_count": 12,
+      "highlight_count": 3,
+      "section_labels": [
+        "模型发布/更新",
+        "产品发布/更新",
+        "行业动态",
+        "论文研究",
+        "技巧与观点"
+      ],
+      "source_urls": [
+        "https://aihot.news/items/qstci8ya2akqdfr6xtc3nynqa",
+        "https://aihot.news/items/uepa6z2ds4czrd90eom9kg1c1",
+        "https://aihot.news/items/l4dyurt3s2ni3h3vszs01mw78",
+        "https://aihot.news/items/r5lkdmfkd21ij28hz1grhotyu",
+        "https://aihot.news/items/xt73x4j0koi73h7h0za1i4rah",
+        "https://aihot.news/items/dc1hnvve5qwfme72tu6bjuwdh",
+        "https://aihot.news/items/ba11d27bcgmgsm9xksm1x4zhm",
+        "https://aihot.news/items/ykpqhx2alv7ss0vxgwg92i9ez",
+        "https://aihot.news/items/rdickp8zooc1r408faowh23p6",
+        "https://aihot.news/items/ih2qaor2jm39ytx1whcloy0cc",
+        "https://aihot.news/items/m9d6jt4ft6bvmh6x21eopef12",
+        "https://aihot.news/items/g7wvhko57mnad1e9ywaio0he8"
+      ],
+      "generated_at": "2026-12-05T00:00:13.100Z",
+      "window_start": "2026-12-04T00:00:00.000Z",
+      "window_end": "2026-12-05T00:00:00.000Z",
+      "error": null,
+      "fetched_at_beijing": "2026-12-05 10:06:29 北京时间",
+      "note": "Public REST /api/v1/dailies — anonymous read-only. Not CDP/browser. Not a publish/push/notify action."
+    }
+  }
+}
