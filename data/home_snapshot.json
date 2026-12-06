@@ -1,215 +1,111 @@
 {
-  "edition_date": "2026-12-05",
-  "edition_url": "e/2026-12-05.html",
+  "edition_date": "2026-12-06",
+  "edition_url": "e/2026-12-06.html",
   "counts": {
-    "daily": 12,
-    "builder": 16,
+    "daily": 3,
+    "builder": 8,
     "deals": 1
   },
   "builder_items": [
     {
-      "id": "builder:2128964037828386844",
-      "title": "高尔夫 P 位拆解：把挥杆视频拆成 10 张标准姿势照片",
-      "author": "@BigSwingTempo",
-      "source_url": "https://x.com/BigSwingTempo/status/2128964037828386844",
-      "playable_url": null,
-      "repo_url": "https://github.com/BigSwingTempo/golf-p-positions",
-      "published_beijing": "2026-12-05 05:25 北京时间",
+      "id": "builder:2129305358699237672",
+      "title": "Four Ages：四个时代的网页即时战略",
+      "author": "@0xInsiderf5",
+      "source_url": "https://x.com/0xInsiderf5/status/2129304603166388675",
+      "playable_url": "https://0xinsiderhq.github.io/four-ages/",
+      "repo_url": null,
+      "published_beijing": "2026-12-06 04:02 北京时间",
       "verification_tags": [
         "author_claim",
         "untested"
       ]
     },
     {
-      "id": "builder:2129191565352661376",
-      "title": "Montclair Grand Prix：一页 HTML 就能开跑的 3D F1",
-      "author": "@shub0414",
-      "source_url": "https://x.com/shub0414/status/2129191565352661376",
-      "playable_url": "https://darling-sorbet-2d4421.netlify.app/",
+      "id": "builder:2129308769800921484",
+      "title": "git-wrapped：把你的 GitHub 一年剪成一部片",
+      "author": "@organicmanan",
+      "source_url": "https://x.com/organicmanan/status/2129308769800921484",
+      "playable_url": "https://mygitwrapped.vercel.app/",
       "repo_url": null,
-      "published_beijing": "2026-12-05 20:30 北京时间",
+      "published_beijing": "2026-12-06 04:15 北京时间",
       "verification_tags": [
         "author_claim",
         "untested"
       ]
     },
     {
-      "id": "builder:2128947264181703020",
-      "title": "Street Courier：沿着街道跑、跳上遮阳棚并把包裹扔给路人",
-      "author": "@AmirMushich",
-      "source_url": "https://x.com/AmirMushich/status/2128947264181703020",
-      "playable_url": "https://street-courier.vercel.app/",
+      "id": "builder:2129254496417239404",
+      "title": "Tidebreak：藏起舰队，再向对手叫点",
+      "author": "@Adx46589659",
+      "source_url": "https://x.com/Adx46589659/status/2129254496417239404",
+      "playable_url": "https://tidebreak.ambade.me/",
       "repo_url": null,
-      "published_beijing": "2026-12-05 04:19 北京时间",
+      "published_beijing": "2026-12-06 00:40 北京时间",
       "verification_tags": [
         "author_claim",
         "untested"
       ]
     },
     {
-      "id": "builder:2128925947126591515",
-      "title": "YC the Game：模拟申请 YC、撑过面试再撑过 12 周",
-      "author": "@Oluphizzy",
-      "source_url": "https://x.com/Oluphizzy/status/2128925947126591515",
-      "playable_url": "https://ycgameplay.com",
+      "id": "builder:2129367987375182227",
+      "title": "HookCheck：给短视频开头 3 秒打分并指出问题",
+      "author": "@TristanBauv9s5",
+      "source_url": "https://x.com/TristanBauv9s5/status/2129367987375182227",
+      "playable_url": "https://hookcheck-demo.netlify.app/",
       "repo_url": null,
-      "published_beijing": "2026-12-05 02:54 北京时间",
+      "published_beijing": "2026-12-06 08:11 北京时间",
       "verification_tags": [
         "author_claim",
         "untested"
       ]
     },
     {
-      "id": "builder:2129189898183733321",
-      "title": "Gbedu：把十二月经历收进一个罐子",
-      "author": "@jenidesignns",
-      "source_url": "https://x.com/jenidesignns/status/2129189898183733321",
-      "playable_url": "https://gbedujar.vercel.app/",
+      "id": "builder:2129380346366222684",
+      "title": "Sugar Snap：给家人玩的无广告三消糖块",
+      "author": "@builtwithjon",
+      "source_url": "https://x.com/builtwithjon/status/2129380346366222684",
+      "playable_url": "https://jonathanmalkin.github.io/sugar-snap/",
       "repo_url": null,
-      "published_beijing": "2026-12-05 20:23 北京时间",
+      "published_beijing": "2026-12-06 09:00 北京时间",
       "verification_tags": [
         "author_claim",
         "untested"
       ]
     },
     {
-      "id": "builder:2128927316247998887",
-      "title": "Monet Twilight Pond：两万多笔触的实时莫奈池塘",
-      "author": "@ottershrine",
-      "source_url": "https://x.com/ottershrine/status/2128927316247998887",
-      "playable_url": "https://ottershrine.github.io/monet-pond/",
+      "id": "builder:2129381865694154910",
+      "title": "달빛 연애사주：约会模拟风的韩式恋爱占卜",
+      "author": "@mini_ai_team",
+      "source_url": "https://x.com/mini_ai_team/status/2129381865694154910",
+      "playable_url": "https://godqhrrudals-bit.github.io/mini-ai-team/",
       "repo_url": null,
-      "published_beijing": "2026-12-05 03:00 北京时间",
+      "published_beijing": "2026-12-06 09:06 北京时间",
       "verification_tags": [
         "author_claim",
         "untested"
       ]
     },
     {
-      "id": "builder:2129188499672736182",
-      "title": "Hands Up：扫码就能提问的会议问答",
-      "author": "@harrisrafto",
-      "source_url": "https://x.com/harrisrafto/status/2129188499672736182",
-      "playable_url": "https://hands-up.laravel.cloud",
+      "id": "builder:2129387283786645631",
+      "title": "Afara：用自己的语言说，用对方的语言发出去",
+      "author": "@LilsamzyCM",
+      "source_url": "https://x.com/LilsamzyCM/status/2129387283786645631",
+      "playable_url": "https://afara-lilac.vercel.app/",
       "repo_url": null,
-      "published_beijing": "2026-12-05 20:17 北京时间",
+      "published_beijing": "2026-12-06 09:27 北京时间",
       "verification_tags": [
         "author_claim",
         "untested"
       ]
     },
     {
-      "id": "builder:2129137118538805585",
-      "title": "VideoZ：在浏览器里检查 MP4、HLS 和 FLV",
-      "author": "@StCui",
-      "source_url": "https://x.com/StCui/status/2129137118538805585",
-      "playable_url": "https://videoz.app",
-      "repo_url": null,
-      "published_beijing": "2026-12-05 16:53 北京时间",
-      "verification_tags": [
-        "author_claim",
-        "untested"
-      ]
-    },
-    {
-      "id": "builder:2128971585176707366",
-      "title": "Paper API：用笔在纸上盘点，拍照后在浏览器里合并",
-      "author": "@NamaNexus",
-      "source_url": "https://x.com/NamaNexus/status/2128971585176707366",
-      "playable_url": "https://paperapi.vercel.app",
-      "repo_url": null,
-      "published_beijing": "2026-12-05 05:55 北京时间",
-      "verification_tags": [
-        "author_claim",
-        "untested"
-      ]
-    },
-    {
-      "id": "builder:2129013158438133961",
-      "title": "Maplings：在真实城市地图上玩即时战略",
-      "author": "@theoalpcakir",
-      "source_url": "https://x.com/theoalpcakir/status/2129013158438133961",
-      "playable_url": "https://maplings.onuralp.co/",
-      "repo_url": null,
-      "published_beijing": "2026-12-05 08:41 北京时间",
-      "verification_tags": [
-        "author_claim",
-        "untested"
-      ]
-    },
-    {
-      "id": "builder:2129024559252984222",
-      "title": "2027 Bingo：让朋友填写对你 2027 年的预测",
-      "author": "@januschoi",
-      "source_url": "https://x.com/januschoi/status/2129024559252984222",
-      "playable_url": "https://2027bingo.app/",
-      "repo_url": null,
-      "published_beijing": "2026-12-05 09:26 北京时间",
-      "verification_tags": [
-        "author_claim",
-        "untested"
-      ]
-    },
-    {
-      "id": "builder:2129033964010774717",
-      "title": "Minutely：在浏览器本地把会议记录变成摘要和待办",
-      "author": "@khokon99756",
-      "source_url": "https://x.com/khokon99756/status/2129033964010774717",
-      "playable_url": "https://minutely-gray.vercel.app/",
-      "repo_url": null,
-      "published_beijing": "2026-12-05 10:03 北京时间",
-      "verification_tags": [
-        "author_claim",
-        "untested"
-      ]
-    },
-    {
-      "id": "builder:2129095686620958806",
-      "title": "PromptCraft Studio：单页整理视觉和视频提示词",
-      "author": "@YukinoJP66",
-      "source_url": "https://x.com/YukinoJP66/status/2129095686620958806",
-      "playable_url": "https://wqw119.github.io/promptcraft-studio/",
-      "repo_url": null,
-      "published_beijing": "2026-12-05 14:09 北京时间",
-      "verification_tags": [
-        "author_claim",
-        "untested"
-      ]
-    },
-    {
-      "id": "builder:2129167114879791572",
-      "title": "keycaps.click：打字机上写下就擦不掉",
-      "author": "@thismauii",
-      "source_url": "https://x.com/thismauii/status/2129167114879791572",
-      "playable_url": "https://keycaps.click",
-      "repo_url": null,
-      "published_beijing": "2026-12-05 18:52 北京时间",
-      "verification_tags": [
-        "author_claim",
-        "untested"
-      ]
-    },
-    {
-      "id": "builder:2129188018556977413",
-      "title": "贪婪宝箱：把旧物交给墨菲斯托估价",
-      "author": "@zhenhe362",
-      "source_url": "https://x.com/zhenhe362/status/2129188018556977413",
-      "playable_url": "https://greedychest.com",
-      "repo_url": null,
-      "published_beijing": "2026-12-05 20:15 北京时间",
-      "verification_tags": [
-        "author_claim",
-        "untested"
-      ]
-    },
-    {
-      "id": "builder:2129210194110669178",
-      "title": "学霸大乱斗：用单词对打的网页擂台",
-      "author": "@keylen1010",
-      "source_url": "https://x.com/keylen1010/status/2129210194110669178",
-      "playable_url": "https://mvp.selflearn.club",
-      "repo_url": null,
-      "published_beijing": "2026-12-05 21:44 北京时间",
+      "id": "builder:2129388614987751602",
+      "title": "X Signal Desk：把杂乱的 X 讨论收成带出处的摘要",
+      "author": "@mobile_yy",
+      "source_url": "https://x.com/mobile_yy/status/2129388614987751602",
+      "playable_url": "https://meihai-builds.github.io/x-signal-desk/",
+      "repo_url": "https://github.com/meihai-builds/x-signal-desk",
+      "published_beijing": "2026-12-06 09:33 北京时间",
       "verification_tags": [
         "author_claim",
         "untested"
@@ -218,9 +114,9 @@
   ],
   "deals_empty_message": "本期暂无同时满足新鲜度与可核验要求的优惠。",
   "daily_empty_message": "当日暂无 AI 动态生成结果。",
-  "legacy_daily_url": "2026-12-05.html",
-  "daily_source_date": "2026-12-05",
+  "legacy_daily_url": "2026-12-06.html",
+  "daily_source_date": "2026-12-06",
   "daily_ingest_source": "aihot-news-api-v1-dailies",
-  "daily_official_page": "https://aihot.news/daily/2026-12-05",
-  "note": "网站预览：完整结果在期次页。日报栏目日期=2026-12-05（AIHOT 第三方汇总转载，未独立核验）；官方页=https://aihot.news/daily/2026-12-05。统一飞书摘要发送与生产切流尚未启用。"
+  "daily_official_page": "https://aihot.news/daily/2026-12-06",
+  "note": "网站预览：完整结果在期次页。日报栏目日期=2026-12-06（AIHOT 第三方汇总转载，未独立核验）；官方页=https://aihot.news/daily/2026-12-06。统一飞书摘要发送与生产切流尚未启用。"
 }

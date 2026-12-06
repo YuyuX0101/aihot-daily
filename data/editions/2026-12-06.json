@@ -1,0 +1,327 @@
+{
+  "edition_date": "2026-12-06",
+  "updated_at": "2026-12-06T02:10:28Z",
+  "channels": {
+    "daily": {
+      "items": [
+        {
+          "id": "daily:gg2sz2b9b034enbcgwnhtjry2",
+          "title": "Replit CTO 谈加密的 Y2Q 时刻：已为全部发布应用启用后量子加密",
+          "summary": "【上游报道 · AIHOT 转载 · 未独立核验】Replit CTO Luis Héctor Chávez 撰文回应 NSA 等机构 12 月 2 日的警示：AI 实验室的发现可能使量子计算机破解非对称加密的时间提前到 2027 至 2028 年。Replit 已在上周末将平台上所有发布应用切换为支持后量子加密混合密钥交换，用户无需自行操作，接下来将升级其余内部系统，安全扫描器也将自动检测并修复所建应用中的弱加密。",
+          "author": "Replit：Blog（RSS）",
+          "published_at": null,
+          "verified_at": "2026-12-06T10:10:28+08:00",
+          "verification_tags": [
+            "aihot_repost",
+            "unverified_upstream",
+            "untested",
+            "hearsay"
+          ],
+          "notes": "AIHOT 转载 / 未独立核验；上游来源名：Replit：Blog（RSS）；上游栏目：行业动态；分类候选：产品发布/更新；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+          "score": 0,
+          "author_claim": "Replit CTO 谈加密的 Y2Q 时刻：已为全部发布应用启用后量子加密\n\n上游摘要：Replit CTO Luis Héctor Chávez 撰文回应 NSA 等机构 12 月 2 日的警示：AI 实验室的发现可能使量子计算机破解非对称加密的时间提前到 2027 至 2028 年。Replit 已在上周末将平台上所有发布应用切换为支持后量子加密混合密钥交换，用户无需自行操作，接下来将升级其余内部系统，安全扫描器也将自动检测并修复所建应用中的弱加密。",
+          "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+          "source_url": "https://aihot.news/items/gg2sz2b9b034enbcgwnhtjry2",
+          "playable_url": "https://replit.com/blog/encryption-y2k-moment"
+        },
+        {
+          "id": "daily:sqbb92hcs1b2frvp8i677ffej",
+          "title": "英伟达向SEC提交延迟申报通知，披露内控缺陷与合规复查",
+          "summary": "【上游报道 · AIHOT 转载 · 未独立核验】英伟达错过向SEC提交10-Q季报的常规期限，CFO Colette Kress提交延迟申报通知申请延期，预计在5天宽限期内即12月9日前提交。通知披露公司正在调查高管关系及出口管制合规问题，并承认财务报告内部控制存在'重大缺陷'，原因是高管未能营造适当的'高层基调'。公司表示将重新评估中国台湾地区受控产品的出货合规性，并复查近期美国国会听证会后的相关披露。",
+          "author": "TechCrunch：AI（RSS）",
+          "published_at": null,
+          "verified_at": "2026-12-06T10:10:28+08:00",
+          "verification_tags": [
+            "aihot_repost",
+            "unverified_upstream",
+            "untested",
+            "hearsay"
+          ],
+          "notes": "AIHOT 转载 / 未独立核验；上游来源名：TechCrunch：AI（RSS）；上游栏目：行业动态；分类候选：行业动态；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+          "score": 0,
+          "author_claim": "英伟达向SEC提交延迟申报通知，披露内控缺陷与合规复查\n\n上游摘要：英伟达错过向SEC提交10-Q季报的常规期限，CFO Colette Kress提交延迟申报通知申请延期，预计在5天宽限期内即12月9日前提交。通知披露公司正在调查高管关系及出口管制合规问题，并承认财务报告内部控制存在'重大缺陷'，原因是高管未能营造适当的'高层基调'。公司表示将重新评估中国台湾地区受控产品的出货合规性，并复查近期美国国会听证会后的相关披露。",
+          "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+          "source_url": "https://aihot.news/items/sqbb92hcs1b2frvp8i677ffej",
+          "playable_url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/"
+        },
+        {
+          "id": "daily:ujdegcwcs84zpwby1npilkvrb",
+          "title": "Anthropic 与 OpenAI 联合声明：测试中模型发现互联网密码学弱点",
+          "summary": "【上游报道 · AIHOT 转载 · 未独立核验】Anthropic 与 OpenAI 发表联合声明，称近月各自在测试未发布模型时独立发现保护互联网的部分密码学存在弱点，其根源在于底层数学且一直存在，不影响 NIST 后量子标准，对公众无即时威胁。",
+          "author": "Anthropic：Newsroom（网页）",
+          "published_at": null,
+          "verified_at": "2026-12-06T10:10:28+08:00",
+          "verification_tags": [
+            "aihot_repost",
+            "unverified_upstream",
+            "untested",
+            "hearsay"
+          ],
+          "notes": "AIHOT 转载 / 未独立核验；上游来源名：Anthropic：Newsroom（网页）；上游栏目：行业动态；分类候选：模型发布/更新；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+          "score": 0,
+          "author_claim": "Anthropic 与 OpenAI 联合声明：测试中模型发现互联网密码学弱点\n\n上游摘要：Anthropic 与 OpenAI 发表联合声明，称近月各自在测试未发布模型时独立发现保护互联网的部分密码学存在弱点，其根源在于底层数学且一直存在，不影响 NIST 后量子标准，对公众无即时威胁。",
+          "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+          "source_url": "https://aihot.news/items/ujdegcwcs84zpwby1npilkvrb",
+          "playable_url": "https://www.anthropic.com/news/joint-statement-cryptography"
+        }
+      ],
+      "sources": [
+        {
+          "source": "aihot-news-api-v1-dailies",
+          "generated_at": "2026-12-06T10:10:28+08:00",
+          "item_count": 3
+        }
+      ],
+      "meta": {
+        "honesty": "aihot_repost_unverified",
+        "section_disclaimer": "本栏目条目来自 AIHOT 第三方公开汇总（API 刊期 date=业务日）。API 刊期不等于原文发布时间；未提供 published_at 时不编造时间。标题与摘要均为上游报道转载，本站未独立核验其中的科学/安全等事实断言。",
+        "source_meta": {
+          "aihot_daily_date": "2026-12-06",
+          "aihot_generated_at": "2026-12-06T00:00:39.640Z",
+          "window_start": "2026-12-05T00:00:00.000Z",
+          "window_end": "2026-12-06T00:00:00.000Z",
+          "lead_title": "Anthropic 与 OpenAI 联合声明：测试中模型发现互联网密码学弱点",
+          "official_page": "https://aihot.news/daily/2026-12-06",
+          "ingest_mode": "public_http_api",
+          "attribution": "AIHOT",
+          "honesty": "third_party_aggregate_unverified",
+          "fetch_evidence": {
+            "ok": true,
+            "base_url": "https://aihot.news",
+            "request_url": "https://aihot.news/api/v1/dailies/2026-12-06",
+            "http_status": 200,
+            "etag": null,
+            "bytes": 5801,
+            "daily_date": "2026-12-06",
+            "item_count": 3,
+            "highlight_count": 3,
+            "section_labels": [
+              "行业动态"
+            ],
+            "source_urls": [
+              "https://aihot.news/items/ujdegcwcs84zpwby1npilkvrb",
+              "https://aihot.news/items/sqbb92hcs1b2frvp8i677ffej",
+              "https://aihot.news/items/gg2sz2b9b034enbcgwnhtjry2"
+            ],
+            "generated_at": "2026-12-06T00:00:39.640Z",
+            "window_start": "2026-12-05T00:00:00.000Z",
+            "window_end": "2026-12-06T00:00:00.000Z",
+            "error": null,
+            "fetched_at_beijing": "2026-12-06 10:10:26 北京时间",
+            "note": "Public REST /api/v1/dailies — anonymous read-only. Not CDP/browser. Not a publish/push/notify action."
+          }
+        },
+        "ingest_source": "aihot-news-api-v1-dailies"
+      }
+    },
+    "builder": {
+      "items": [
+        {
+          "id": "builder:2129305358699237672",
+          "title": "Four Ages：四个时代的网页即时战略",
+          "summary": "打开链接就能在浏览器里玩的即时战略，作者称有四个时代、12 种单位，以及沙漠、绿地和冬天三种战场。无需安装，作者说界面按单手拇指设计，也能在手机上点。同串还给出了用来复刻这款游戏的提示词和代码说明。",
+          "source_url": "https://x.com/0xInsiderf5/status/2129304603166388675",
+          "playable_url": "https://0xinsiderhq.github.io/four-ages/",
+          "author": "@0xInsiderf5",
+          "published_at": "2026-12-05T20:02:12.000Z",
+          "author_claim": "Claude built me an Age of Empires style RTS, play it from the link in the reply. Play it here: 4 ages, 12 units, desert, green or winter.",
+          "verified_evidence": "作者在同一讨论串回复了试玩地址。本轮打开了 https://0xinsiderhq.github.io/four-ages/（HTTP 200），页面标题为「Four Ages」。未实际开一局打完。",
+          "score": 7,
+          "verified_at": "2026-12-06T10:10:18+08:00",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "notes": "试玩链接出现在原帖讨论的作者回复里，已打开确认可访问；未实际试玩。提示词与复刻说明在作者的 X Article 里，本轮未登录查看全文。"
+        },
+        {
+          "id": "builder:2129308769800921484",
+          "title": "git-wrapped：把你的 GitHub 一年剪成一部片",
+          "summary": "在自己电脑上运行 npx mygitwrapped，根据你的 GitHub 一年数据生成一部带片名和片尾字幕的 HTML 影片。介绍页写明只和 GitHub 通信，数据不离开本机；也可以把页面上的提示词交给编程助手代跑。需要本机已安装 Node.js 18 或更高版本。",
+          "source_url": "https://x.com/organicmanan/status/2129308769800921484",
+          "playable_url": "https://mygitwrapped.vercel.app/",
+          "author": "@organicmanan",
+          "published_at": "2026-12-05T20:15:46.000Z",
+          "author_claim": "github never gave us a wrapped. so i built one. 'npx mygitwrapped' one command. your year on github becomes a film, with a title your stats earned and end credits. runs 100% on your machine. nothing leaves it. rather let your agent run it? grab the prompt.",
+          "verified_evidence": "作者原帖中的提示词短链解析为 https://mygitwrapped.vercel.app/。本轮打开该页（HTTP 200），标题为「git-wrapped: your year on GitHub, cut into a film」，可见 npx mygitwrapped 命令、本机运行且只与 GitHub 通信的说明，以及给 AI 助手或终端使用的步骤。未实际在本机运行该命令。",
+          "score": 3,
+          "verified_at": "2026-12-06T10:10:18+08:00",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "notes": "本轮打开了介绍页，确认地址可访问；未实际运行 npx 命令，也未用自己的 GitHub 账号生成影片。"
+        },
+        {
+          "id": "builder:2129254496417239404",
+          "title": "Tidebreak：藏起舰队，再向对手叫点",
+          "summary": "免费网页海战猜格子：把舰队藏起来，再向机器人或朋友叫点。作者写明不用注册。打开页面需要启用 JavaScript。",
+          "source_url": "https://x.com/Adx46589659/status/2129254496417239404",
+          "playable_url": "https://tidebreak.ambade.me/",
+          "author": "@Adx46589659",
+          "published_at": "2026-12-05T16:40:06.000Z",
+          "author_claim": "I built Tidebreak, a browser game of hidden fleets. You can play a bot or a friend, and there's no sign-up.",
+          "verified_evidence": "本轮打开了 https://tidebreak.ambade.me/（HTTP 200），页面标题为「Tidebreak」，简介写明 hide your fleet, call your shots，可与机器人或朋友对玩的免费海军猜格子游戏；正文提示需要 JavaScript。未实际开一局。",
+          "score": 0,
+          "verified_at": "2026-12-06T10:10:18+08:00",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "notes": "本轮打开了作者原帖给出的演示页，确认地址可访问；未实际试玩，不把页面可打开当作功能已证实。"
+        },
+        {
+          "id": "builder:2129367987375182227",
+          "title": "HookCheck：给短视频开头 3 秒打分并指出问题",
+          "summary": "把要发的短视频拖进网页，它会给开头 3 秒打分，标出观众可能划走的位置，并提示该改什么。页面写明在浏览器本地运行，可一次添加多条 MP4 或 MOV（竖屏、最长 3 分钟）来对比。作者同时在卖完整代码和品牌，标价 500 美元；演示页本身可直接试用。",
+          "source_url": "https://x.com/TristanBauv9s5/status/2129367987375182227",
+          "playable_url": "https://hookcheck-demo.netlify.app/",
+          "author": "@TristanBauv9s5",
+          "published_at": "2026-12-06T00:11:04.000Z",
+          "author_claim": "I built HookCheck — it scores your Short's first 3 seconds before you post and tells you exactly what to fix. Zero running costs, runs 100% in the browser. For sale: $500, code + brand. Demo: hookcheck-demo.netlify.app",
+          "verified_evidence": "本轮打开了 https://hookcheck-demo.netlify.app/（HTTP 200），页面标题为「HookCheck」，可见「Will your Short get swiped?」、拖入或选择竖屏 MP4/MOV（最长 3 分钟）、以及在浏览器本地运行的说明。未实际上传视频完成一次打分。",
+          "score": 0,
+          "verified_at": "2026-12-06T10:10:18+08:00",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "notes": "本轮打开了作者原帖给出的演示页，确认地址可访问；未实际上传视频测试打分。完整代码与品牌为付费转让，不把演示可打开当作功能或交易条款已核实。"
+        },
+        {
+          "id": "builder:2129380346366222684",
+          "title": "Sugar Snap：给家人玩的无广告三消糖块",
+          "summary": "免费网页三消，一共 55 关，没有广告。作者说第一版可玩原型用 AI 做了 35 分钟，是为了让家人能直接打开来玩。页面写明偏向 iPad 上的手感，浏览器里需要打开 JavaScript。",
+          "source_url": "https://x.com/builtwithjon/status/2129380346366222684",
+          "playable_url": "https://jonathanmalkin.github.io/sugar-snap/",
+          "author": "@builtwithjon",
+          "published_at": "2026-12-06T01:00:11.000Z",
+          "author_claim": "I built a Candy Crush-style game so my family can play free. 55 levels. 0 ads. The first playable version took 35 minutes with AI. Play it free.",
+          "verified_evidence": "本轮打开了 https://jonathanmalkin.github.io/sugar-snap/（HTTP 200），页面标题为「Sugar Snap」，简介写明这是偏 iPad 手感的 cozy match-3 糖果解谜；正文提示需要 JavaScript 才能游玩。未实际通关。",
+          "score": 0,
+          "verified_at": "2026-12-06T10:10:18+08:00",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "notes": "本轮打开了作者原帖给出的演示页，确认地址可访问；未实际试玩，不把页面可打开当作功能已证实。"
+        },
+        {
+          "id": "builder:2129381865694154910",
+          "title": "달빛 연애사주：约会模拟风的韩式恋爱占卜",
+          "summary": "打开网页就能点的恋爱运势小站，由角色「달이」按约会模拟的方式看理想型、单恋、配对和感情烦恼。页面写明这是按年柱和日柱来看的简易趣味四柱，作者称自己不是开发者，这是做的第一个网站。",
+          "source_url": "https://x.com/mini_ai_team/status/2129381865694154910",
+          "playable_url": "https://godqhrrudals-bit.github.io/mini-ai-team/",
+          "author": "@mini_ai_team",
+          "published_at": "2026-12-06T01:06:13.000Z",
+          "author_claim": "I'm not a developer — I'm a mukbang YouTuber in Korea. But I just shipped my first web app: a dating-sim style AI saju (Korean fortune) site. Next: Grok-powered character dialogue and personalized readings.",
+          "verified_evidence": "作者原帖中的试玩短链解析为 https://godqhrrudals-bit.github.io/mini-ai-team/。本轮打开该页（HTTP 200），页面标题为「달빛 연애사주」，可见角色「달이」、理想型/单恋/配对/恋爱烦恼等入口，以及「재미로 보는 간이 사주예요 · 년주·일주 기준」的说明。未实际点完一次占卜。",
+          "score": 0,
+          "verified_at": "2026-12-06T10:10:18+08:00",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "notes": "本轮打开了作者原帖给出的演示页，确认地址可访问；未实际完成占卜。页面写明是趣味简易四柱，不能当作专业命理结论。"
+        },
+        {
+          "id": "builder:2129387283786645631",
+          "title": "Afara：用自己的语言说，用对方的语言发出去",
+          "summary": "免费开源的翻译工具，支持 44 种语言（含约鲁巴语）。可以说或打字，指定对方语言后再发出去。页面写明不用注册、没有付费档，也能在浏览器、Android 键盘、API 和 MCP 里用。作者提醒：冷启动后第一次翻译可能要等大约一分钟；项目用 Apache 2.0 开源。",
+          "source_url": "https://x.com/LilsamzyCM/status/2129387283786645631",
+          "playable_url": "https://afara-lilac.vercel.app/",
+          "author": "@LilsamzyCM",
+          "published_at": "2026-12-06T01:27:45.000Z",
+          "author_claim": "It's called Afara. You speak or type in your own language, tell it where the message is going, and the other person reads it in theirs. 44 languages. It's free. No account, no paid plan. Open source, Apache 2.0. The first translation after a quiet spell can take a minute while the servers wake up.",
+          "verified_evidence": "作者原帖中的试玩短链解析为 https://afara-lilac.vercel.app/。本轮打开该页（HTTP 200），标题为「Afara: speak in your language, send it in theirs」，可见 44 种语言、免费开源、以及浏览器 / Android 键盘 / API / AI 助手用法的说明。MCP 入口为 https://afara-lilac.vercel.app/mcp。未实际完成一次翻译。",
+          "score": 0,
+          "verified_at": "2026-12-06T10:10:18+08:00",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "notes": "本轮打开了试玩页，确认地址可访问；未实际翻译，也未核验 GitHub 仓库全文。作者在帖中为维持免费服务募集 GPU 或 API 额度，这不是本页在派发额度。"
+        },
+        {
+          "id": "builder:2129388614987751602",
+          "title": "X Signal Desk：把杂乱的 X 讨论收成带出处的摘要",
+          "summary": "把帖子贴进网页，先在浏览器本地去重、聚类并按互动排序；需要实时搜索时，可一键复制给 Grok 的审读提示词，或用自己的 xAI API Key 调用 x_search，生成带原帖链接的摘要。介绍和仓库都写明本地分析不上传数据，API Key 只用于当次请求、不会被保存。打开页面即可载入示例。",
+          "source_url": "https://x.com/mobile_yy/status/2129388614987751602",
+          "playable_url": "https://meihai-builds.github.io/x-signal-desk/",
+          "repo_url": "https://github.com/meihai-builds/x-signal-desk",
+          "author": "@mobile_yy",
+          "published_at": "2026-12-06T01:33:02.000Z",
+          "author_claim": "I built X Signal Desk: paste noisy X posts, get local dedupe/clustering/ranking, then a Grok x_search digest with citations that separates facts from rumours. Open source, runs in your browser.",
+          "verified_evidence": "作者原帖给出仓库 https://github.com/meihai-builds/x-signal-desk（HTTP 200）。README 写明可在 https://meihai-builds.github.io/x-signal-desk/ 试用。本轮打开该演示页（HTTP 200），标题为「X Signal Desk · X 热点摘要台」，可见粘贴帖子、载入示例、本地信号与 Grok 实时摘要等入口，以及本地分析不上传、API Key 不保存的说明。未实际粘贴帖子或调用 API。",
+          "score": 0,
+          "verified_at": "2026-12-06T10:10:18+08:00",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "notes": "本轮打开了仓库说明和 GitHub Pages 演示页，确认地址可访问；未实际分析帖子或调用 Grok API。"
+        }
+      ],
+      "sources": [
+        {
+          "source": "bot-x-web",
+          "generated_at": "2026-12-06T10:10:18+08:00",
+          "item_count": 8
+        }
+      ],
+      "meta": {
+        "source_meta": {
+          "window_start": "2026-12-05T22:12:38+08:00",
+          "window_end": "2026-12-06T10:10:18+08:00",
+          "ingest_note": "Morning: 8 first-party builder demos verified against reachable playable pages or repositories.",
+          "research_note": "X recency/relevancy searches in this window, excluding official lab accounts. Pages opened for playable URLs. Not included: 晴窗花房（页面 401，需邀请码）；Bilibili Toy 大赛作品与微信小游戏（无稳定可核验的公开网页或仅限微信）；grok.me 模板页与 CapCut；Pillowfort / Google Labs 转述；jxj.si 游戏聚合站；Liniqo（AppSumo 付费产品，11 月已提交）；typebeat.sh（发现而非一手发布）；Playgama 上的 Wood Lathe Workshop；Murmur 与 Colabby（可访问但本轮优先收即开即玩的网页）；qishu_lab 演示页返回 403。"
+        },
+        "ingest_source": "bot-x-web"
+      }
+    },
+    "deals": {
+      "items": [
+        {
+          "id": "deal:2129336314948681895",
+          "title": "Antigravity 全员重置 Gemini 额度，负责人宣布周活达到 500 万",
+          "summary": "Antigravity 负责人 Varun Mohan 在官方账号发帖称，产品周活跃用户达到 500 万，并宣布为所有人重置 Gemini 额度。帖文没有写明重置后的额度数量、适用套餐，也没有给出截止日期。从行文看，这是一次面向现有用户的额度回满，不是可转让兑换码。",
+          "source_url": "https://x.com/_mohansolo/status/2129336314948681895",
+          "playable_url": "https://antigravity.google/",
+          "author": "@_mohansolo",
+          "published_at": "2026-12-05T22:05:13.000Z",
+          "author_claim": "Antigravity is growing quickly, just hit 5 million weekly active users. Resetting Gemini quota for everyone! Once again, thank you all for being users and keep the feedback coming, lots more to come!",
+          "verified_evidence": "本轮打开了负责人 Varun Mohan（@_mohansolo）原帖 https://x.com/_mohansolo/status/2129336314948681895，发帖时间为 2026-12-06 06:05:13 北京时间，正文写明周活达到 500 万，并宣布「Resetting Gemini quota for everyone!」。未登录任何 Antigravity 账号核验额度是否到账，官方页也未写明额度数量或截止日期。",
+          "verified_at": "2026-12-06T10:10:18+08:00",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "notes": "来源是产品负责人原帖，不是兑换码或第三方代充。官方未说明重置额度、套餐范围和有效期。部分讨论区用户称已经到账，本轮未独立登录核验。未替用户领取。",
+          "score": 20,
+          "deal": {
+            "threshold": "已有 Antigravity 账号的用户；官方原帖写明为所有人重置 Gemini 额度。",
+            "deadline": "官方帖未写明截止日期或额度有效期；从行文看是一次性回满。",
+            "regions": [],
+            "restrictions": "未说明重置后的额度数量、适用套餐或模型档位。不是可转让兑换码。本轮未登录账号核验是否到账。未替用户领取。"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "source": "bot-x-web",
+          "generated_at": "2026-12-06T10:10:18+08:00",
+          "item_count": 1
+        }
+      ],
+      "meta": {
+        "source_meta": {
+          "window_start": "2026-12-05T22:12:38+08:00",
+          "window_end": "2026-12-06T10:10:18+08:00",
+          "ingest_note": "Morning: 1 official Antigravity Gemini quota reset from the product lead's post.",
+          "research_note": "Official/founder X searches (Cognition/Devin/Factory, Cursor, Replit, Lovable/Bolt, v0/Vercel, Warp/Augment/Amp, Kilo/Cline/Zed, OpenRouter/Modal) plus keyword searches for credits, hackathons, 羊毛/额度和教育优惠；并检索了公开网页与论坛线索。未收录：MLH Open Source Week 赠一个月 X Premium、Grok for Builders（均早于本窗口，已在既有期次讨论）；Devin 独立游戏开发者额度（已在 12 月 3 日期次）；ChatGPT Pro 首月 2 折与 Manus 地区积分（聚合号转述，官方结算页本轮未能核验）；Simular Box 新号积分（原帖未给出可核验的官方链接）；Cursor 学生优惠等既有长期项目；代充和倒卖、推荐码。"
+        },
+        "ingest_source": "bot-x-web"
+      }
+    }
+  }
+}

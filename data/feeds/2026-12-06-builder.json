@@ -1,0 +1,160 @@
+{
+  "schema_version": "1.0",
+  "edition_date": "2026-12-06",
+  "channel": "builder",
+  "source": "bot-x-web",
+  "generated_at": "2026-12-06T10:10:18+08:00",
+  "items": [
+    {
+      "id": "builder:2129380346366222684",
+      "title": "Sugar Snap：给家人玩的无广告三消糖块",
+      "summary": "免费网页三消，一共 55 关，没有广告。作者说第一版可玩原型用 AI 做了 35 分钟，是为了让家人能直接打开来玩。页面写明偏向 iPad 上的手感，浏览器里需要打开 JavaScript。",
+      "source_url": "https://x.com/builtwithjon/status/2129380346366222684",
+      "playable_url": "https://jonathanmalkin.github.io/sugar-snap/",
+      "author": "@builtwithjon",
+      "published_at": "2026-12-06T01:00:11.000Z",
+      "author_claim": "I built a Candy Crush-style game so my family can play free. 55 levels. 0 ads. The first playable version took 35 minutes with AI. Play it free.",
+      "verified_evidence": "本轮打开了 https://jonathanmalkin.github.io/sugar-snap/（HTTP 200），页面标题为「Sugar Snap」，简介写明这是偏 iPad 手感的 cozy match-3 糖果解谜；正文提示需要 JavaScript 才能游玩。未实际通关。",
+      "score": 0,
+      "verified_at": "2026-12-06T10:10:18+08:00",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "notes": "本轮打开了作者原帖给出的演示页，确认地址可访问；未实际试玩，不把页面可打开当作功能已证实。"
+    },
+    {
+      "id": "builder:2129305358699237672",
+      "title": "Four Ages：四个时代的网页即时战略",
+      "summary": "打开链接就能在浏览器里玩的即时战略，作者称有四个时代、12 种单位，以及沙漠、绿地和冬天三种战场。无需安装，作者说界面按单手拇指设计，也能在手机上点。同串还给出了用来复刻这款游戏的提示词和代码说明。",
+      "source_url": "https://x.com/0xInsiderf5/status/2129304603166388675",
+      "playable_url": "https://0xinsiderhq.github.io/four-ages/",
+      "author": "@0xInsiderf5",
+      "published_at": "2026-12-05T20:02:12.000Z",
+      "author_claim": "Claude built me an Age of Empires style RTS, play it from the link in the reply. Play it here: 4 ages, 12 units, desert, green or winter.",
+      "verified_evidence": "作者在同一讨论串回复了试玩地址。本轮打开了 https://0xinsiderhq.github.io/four-ages/（HTTP 200），页面标题为「Four Ages」。未实际开一局打完。",
+      "score": 7,
+      "verified_at": "2026-12-06T10:10:18+08:00",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "notes": "试玩链接出现在原帖讨论的作者回复里，已打开确认可访问；未实际试玩。提示词与复刻说明在作者的 X Article 里，本轮未登录查看全文。"
+    },
+    {
+      "id": "builder:2129254496417239404",
+      "title": "Tidebreak：藏起舰队，再向对手叫点",
+      "summary": "免费网页海战猜格子：把舰队藏起来，再向机器人或朋友叫点。作者写明不用注册。打开页面需要启用 JavaScript。",
+      "source_url": "https://x.com/Adx46589659/status/2129254496417239404",
+      "playable_url": "https://tidebreak.ambade.me/",
+      "author": "@Adx46589659",
+      "published_at": "2026-12-05T16:40:06.000Z",
+      "author_claim": "I built Tidebreak, a browser game of hidden fleets. You can play a bot or a friend, and there's no sign-up.",
+      "verified_evidence": "本轮打开了 https://tidebreak.ambade.me/（HTTP 200），页面标题为「Tidebreak」，简介写明 hide your fleet, call your shots，可与机器人或朋友对玩的免费海军猜格子游戏；正文提示需要 JavaScript。未实际开一局。",
+      "score": 0,
+      "verified_at": "2026-12-06T10:10:18+08:00",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "notes": "本轮打开了作者原帖给出的演示页，确认地址可访问；未实际试玩，不把页面可打开当作功能已证实。"
+    },
+    {
+      "id": "builder:2129367987375182227",
+      "title": "HookCheck：给短视频开头 3 秒打分并指出问题",
+      "summary": "把要发的短视频拖进网页，它会给开头 3 秒打分，标出观众可能划走的位置，并提示该改什么。页面写明在浏览器本地运行，可一次添加多条 MP4 或 MOV（竖屏、最长 3 分钟）来对比。作者同时在卖完整代码和品牌，标价 500 美元；演示页本身可直接试用。",
+      "source_url": "https://x.com/TristanBauv9s5/status/2129367987375182227",
+      "playable_url": "https://hookcheck-demo.netlify.app/",
+      "author": "@TristanBauv9s5",
+      "published_at": "2026-12-06T00:11:04.000Z",
+      "author_claim": "I built HookCheck — it scores your Short's first 3 seconds before you post and tells you exactly what to fix. Zero running costs, runs 100% in the browser. For sale: $500, code + brand. Demo: hookcheck-demo.netlify.app",
+      "verified_evidence": "本轮打开了 https://hookcheck-demo.netlify.app/（HTTP 200），页面标题为「HookCheck」，可见「Will your Short get swiped?」、拖入或选择竖屏 MP4/MOV（最长 3 分钟）、以及在浏览器本地运行的说明。未实际上传视频完成一次打分。",
+      "score": 0,
+      "verified_at": "2026-12-06T10:10:18+08:00",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "notes": "本轮打开了作者原帖给出的演示页，确认地址可访问；未实际上传视频测试打分。完整代码与品牌为付费转让，不把演示可打开当作功能或交易条款已核实。"
+    },
+    {
+      "id": "builder:2129308769800921484",
+      "title": "git-wrapped：把你的 GitHub 一年剪成一部片",
+      "summary": "在自己电脑上运行 npx mygitwrapped，根据你的 GitHub 一年数据生成一部带片名和片尾字幕的 HTML 影片。介绍页写明只和 GitHub 通信，数据不离开本机；也可以把页面上的提示词交给编程助手代跑。需要本机已安装 Node.js 18 或更高版本。",
+      "source_url": "https://x.com/organicmanan/status/2129308769800921484",
+      "playable_url": "https://mygitwrapped.vercel.app/",
+      "author": "@organicmanan",
+      "published_at": "2026-12-05T20:15:46.000Z",
+      "author_claim": "github never gave us a wrapped. so i built one. 'npx mygitwrapped' one command. your year on github becomes a film, with a title your stats earned and end credits. runs 100% on your machine. nothing leaves it. rather let your agent run it? grab the prompt.",
+      "verified_evidence": "作者原帖中的提示词短链解析为 https://mygitwrapped.vercel.app/。本轮打开该页（HTTP 200），标题为「git-wrapped: your year on GitHub, cut into a film」，可见 npx mygitwrapped 命令、本机运行且只与 GitHub 通信的说明，以及给 AI 助手或终端使用的步骤。未实际在本机运行该命令。",
+      "score": 3,
+      "verified_at": "2026-12-06T10:10:18+08:00",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "notes": "本轮打开了介绍页，确认地址可访问；未实际运行 npx 命令，也未用自己的 GitHub 账号生成影片。"
+    },
+    {
+      "id": "builder:2129387283786645631",
+      "title": "Afara：用自己的语言说，用对方的语言发出去",
+      "summary": "免费开源的翻译工具，支持 44 种语言（含约鲁巴语）。可以说或打字，指定对方语言后再发出去。页面写明不用注册、没有付费档，也能在浏览器、Android 键盘、API 和 MCP 里用。作者提醒：冷启动后第一次翻译可能要等大约一分钟；项目用 Apache 2.0 开源。",
+      "source_url": "https://x.com/LilsamzyCM/status/2129387283786645631",
+      "playable_url": "https://afara-lilac.vercel.app/",
+      "author": "@LilsamzyCM",
+      "published_at": "2026-12-06T01:27:45.000Z",
+      "author_claim": "It's called Afara. You speak or type in your own language, tell it where the message is going, and the other person reads it in theirs. 44 languages. It's free. No account, no paid plan. Open source, Apache 2.0. The first translation after a quiet spell can take a minute while the servers wake up.",
+      "verified_evidence": "作者原帖中的试玩短链解析为 https://afara-lilac.vercel.app/。本轮打开该页（HTTP 200），标题为「Afara: speak in your language, send it in theirs」，可见 44 种语言、免费开源、以及浏览器 / Android 键盘 / API / AI 助手用法的说明。MCP 入口为 https://afara-lilac.vercel.app/mcp。未实际完成一次翻译。",
+      "score": 0,
+      "verified_at": "2026-12-06T10:10:18+08:00",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "notes": "本轮打开了试玩页，确认地址可访问；未实际翻译，也未核验 GitHub 仓库全文。作者在帖中为维持免费服务募集 GPU 或 API 额度，这不是本页在派发额度。"
+    },
+    {
+      "id": "builder:2129388614987751602",
+      "title": "X Signal Desk：把杂乱的 X 讨论收成带出处的摘要",
+      "summary": "把帖子贴进网页，先在浏览器本地去重、聚类并按互动排序；需要实时搜索时，可一键复制给 Grok 的审读提示词，或用自己的 xAI API Key 调用 x_search，生成带原帖链接的摘要。介绍和仓库都写明本地分析不上传数据，API Key 只用于当次请求、不会被保存。打开页面即可载入示例。",
+      "source_url": "https://x.com/mobile_yy/status/2129388614987751602",
+      "playable_url": "https://meihai-builds.github.io/x-signal-desk/",
+      "repo_url": "https://github.com/meihai-builds/x-signal-desk",
+      "author": "@mobile_yy",
+      "published_at": "2026-12-06T01:33:02.000Z",
+      "author_claim": "I built X Signal Desk: paste noisy X posts, get local dedupe/clustering/ranking, then a Grok x_search digest with citations that separates facts from rumours. Open source, runs in your browser.",
+      "verified_evidence": "作者原帖给出仓库 https://github.com/meihai-builds/x-signal-desk（HTTP 200）。README 写明可在 https://meihai-builds.github.io/x-signal-desk/ 试用。本轮打开该演示页（HTTP 200），标题为「X Signal Desk · X 热点摘要台」，可见粘贴帖子、载入示例、本地信号与 Grok 实时摘要等入口，以及本地分析不上传、API Key 不保存的说明。未实际粘贴帖子或调用 API。",
+      "score": 0,
+      "verified_at": "2026-12-06T10:10:18+08:00",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "notes": "本轮打开了仓库说明和 GitHub Pages 演示页，确认地址可访问；未实际分析帖子或调用 Grok API。"
+    },
+    {
+      "id": "builder:2129381865694154910",
+      "title": "달빛 연애사주：约会模拟风的韩式恋爱占卜",
+      "summary": "打开网页就能点的恋爱运势小站，由角色「달이」按约会模拟的方式看理想型、单恋、配对和感情烦恼。页面写明这是按年柱和日柱来看的简易趣味四柱，作者称自己不是开发者，这是做的第一个网站。",
+      "source_url": "https://x.com/mini_ai_team/status/2129381865694154910",
+      "playable_url": "https://godqhrrudals-bit.github.io/mini-ai-team/",
+      "author": "@mini_ai_team",
+      "published_at": "2026-12-06T01:06:13.000Z",
+      "author_claim": "I'm not a developer — I'm a mukbang YouTuber in Korea. But I just shipped my first web app: a dating-sim style AI saju (Korean fortune) site. Next: Grok-powered character dialogue and personalized readings.",
+      "verified_evidence": "作者原帖中的试玩短链解析为 https://godqhrrudals-bit.github.io/mini-ai-team/。本轮打开该页（HTTP 200），页面标题为「달빛 연애사주」，可见角色「달이」、理想型/单恋/配对/恋爱烦恼等入口，以及「재미로 보는 간이 사주예요 · 년주·일주 기준」的说明。未实际点完一次占卜。",
+      "score": 0,
+      "verified_at": "2026-12-06T10:10:18+08:00",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "notes": "本轮打开了作者原帖给出的演示页，确认地址可访问；未实际完成占卜。页面写明是趣味简易四柱，不能当作专业命理结论。"
+    }
+  ],
+  "source_meta": {
+    "window_start": "2026-12-05T22:12:38+08:00",
+    "window_end": "2026-12-06T10:10:18+08:00",
+    "ingest_note": "Morning: 8 first-party builder demos verified against reachable playable pages or repositories.",
+    "research_note": "X recency/relevancy searches in this window, excluding official lab accounts. Pages opened for playable URLs. Not included: 晴窗花房（页面 401，需邀请码）；Bilibili Toy 大赛作品与微信小游戏（无稳定可核验的公开网页或仅限微信）；grok.me 模板页与 CapCut；Pillowfort / Google Labs 转述；jxj.si 游戏聚合站；Liniqo（AppSumo 付费产品，11 月已提交）；typebeat.sh（发现而非一手发布）；Playgama 上的 Wood Lathe Workshop；Murmur 与 Colabby（可访问但本轮优先收即开即玩的网页）；qishu_lab 演示页返回 403。"
+  }
+}
