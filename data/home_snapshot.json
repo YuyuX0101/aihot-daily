@@ -3,7 +3,7 @@
   "edition_url": "e/2026-12-06.html",
   "counts": {
     "daily": 3,
-    "builder": 8,
+    "builder": 16,
     "deals": 1
   },
   "builder_items": [
@@ -28,6 +28,71 @@
       "playable_url": "https://mygitwrapped.vercel.app/",
       "repo_url": null,
       "published_beijing": "2026-12-06 04:15 北京时间",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ]
+    },
+    {
+      "id": "builder:2129519843233747262",
+      "title": "爪爪帮帮忙：毛绒塔防，猫狗互换搭档",
+      "author": "@tootwos",
+      "source_url": "https://x.com/tootwos/status/2129519843233747262",
+      "playable_url": "https://paws-united.pages.dev/",
+      "repo_url": null,
+      "published_beijing": "2026-12-06 18:14 北京时间",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ]
+    },
+    {
+      "id": "builder:2129520684678385904",
+      "title": "Tokenfield：在菜单栏看清 AI 编程助手还剩多少额度",
+      "author": "@Lysandra_zyq",
+      "source_url": "https://x.com/Lysandra_zyq/status/2129520684678385904",
+      "playable_url": "https://lysandrazyq.github.io/tokenfield/",
+      "repo_url": "https://github.com/Lysandrazyq/tokenfield",
+      "published_beijing": "2026-12-06 18:17 北京时间",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ]
+    },
+    {
+      "id": "builder:2129555086791811345",
+      "title": "林间斧声：砍树劈柴，再和全世界比谁挥得少",
+      "author": "@okzuowei",
+      "source_url": "https://x.com/okzuowei/status/2129555086791811345",
+      "playable_url": "https://timberzen.app/zh/",
+      "repo_url": null,
+      "published_beijing": "2026-12-06 20:34 北京时间",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ]
+    },
+    {
+      "id": "builder:2129556687963230643",
+      "title": "卡冈图雅：在浏览器里实时光追一个黑洞",
+      "author": "@mikusuki0831",
+      "source_url": "https://x.com/mikusuki0831/status/2129556687963230643",
+      "playable_url": "https://illyaaaaaa.github.io/gargantua/",
+      "repo_url": null,
+      "published_beijing": "2026-12-06 20:40 北京时间",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ]
+    },
+    {
+      "id": "builder:2129576603248148924",
+      "title": "晚风公路：没有终点的网页驾驶",
+      "author": "@RunawayEnterKey",
+      "source_url": "https://x.com/RunawayEnterKey/status/2129576603248148924",
+      "playable_url": "https://breezeroads.com/",
+      "repo_url": null,
+      "published_beijing": "2026-12-06 22:00 北京时间",
       "verification_tags": [
         "author_claim",
         "untested"
@@ -106,6 +171,45 @@
       "playable_url": "https://meihai-builds.github.io/x-signal-desk/",
       "repo_url": "https://github.com/meihai-builds/x-signal-desk",
       "published_beijing": "2026-12-06 09:33 北京时间",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ]
+    },
+    {
+      "id": "builder:2129508488187617427",
+      "title": "Pat a Little：摸摸 Mochi，再和她猜拳",
+      "author": "@kukakua2vua",
+      "source_url": "https://x.com/kukakua2vua/status/2129508488187617427",
+      "playable_url": "https://patalittle.site/",
+      "repo_url": null,
+      "published_beijing": "2026-12-06 17:29 北京时间",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ]
+    },
+    {
+      "id": "builder:2129548760258691380",
+      "title": "LatticeCipher：你来决定随机掉落要放在哪",
+      "author": "@latticecipher",
+      "source_url": "https://x.com/latticecipher/status/2129548760258691380",
+      "playable_url": "https://test4iran.itch.io/latticecipher",
+      "repo_url": null,
+      "published_beijing": "2026-12-06 20:09 北京时间",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ]
+    },
+    {
+      "id": "builder:2129560783462031706",
+      "title": "Advent Parcel：把朋友的留言藏进日历小门",
+      "author": "@ZoranaJH",
+      "source_url": "https://x.com/ZoranaJH/status/2129560783462031706",
+      "playable_url": "https://adventparcel.com/",
+      "repo_url": null,
+      "published_beijing": "2026-12-06 20:57 北京时间",
       "verification_tags": [
         "author_claim",
         "untested"

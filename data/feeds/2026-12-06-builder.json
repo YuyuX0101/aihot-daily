@@ -3,7 +3,7 @@
   "edition_date": "2026-12-06",
   "channel": "builder",
   "source": "bot-x-web",
-  "generated_at": "2026-12-06T10:10:18+08:00",
+  "generated_at": "2026-12-06T22:09:09+08:00",
   "items": [
     {
       "id": "builder:2129380346366222684",
@@ -149,12 +149,157 @@
         "untested"
       ],
       "notes": "本轮打开了作者原帖给出的演示页，确认地址可访问；未实际完成占卜。页面写明是趣味简易四柱，不能当作专业命理结论。"
+    },
+    {
+      "id": "builder:2129556687963230643",
+      "title": "卡冈图雅：在浏览器里实时光追一个黑洞",
+      "summary": "打开网页就能围着一个史瓦西黑洞转：每颗像素按引力弯曲光线，一颗恒星会漂进来、变成爱因斯坦环，再被撕碎，冲击波里又会生出新的星。可以拖动环绕、缩放，还能调吸积盘、星云和转速。需要支持 WebGL2 的较新浏览器。",
+      "source_url": "https://x.com/mikusuki0831/status/2129556687963230643",
+      "playable_url": "https://illyaaaaaa.github.io/gargantua/",
+      "author": "@mikusuki0831",
+      "published_at": "2026-12-06T12:40:54.000Z",
+      "author_claim": "I built a black hole that's ray-traced live in your browser. Every pixel bends light through Schwarzschild gravity. A star drifts in, becomes an Einstein ring, gets torn apart, and new stars are born from the shockwave. Try it. Made with Claude.",
+      "verified_evidence": "本轮打开 https://illyaaaaaa.github.io/gargantua/（HTTP 200），页面标题为「卡冈图雅」，可见「史瓦西黑洞 · 实时光线追踪」、拖动环绕、缩放，以及吸积盘、星云和转速等参数。页面写明需要 WebGL2。未实际调完参数或等一颗恒星走完全程。",
+      "score": 3,
+      "verified_at": "2026-12-06T22:09:09+08:00",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "notes": "本轮打开了原帖给出的演示页或介绍页，确认地址可访问；未实际试玩或完整使用，不把页面可打开当作功能已证实。"
+    },
+    {
+      "id": "builder:2129519843233747262",
+      "title": "爪爪帮帮忙：毛绒塔防，猫狗互换搭档",
+      "summary": "毛绒玩具被怪味糖果污染了，正沿着小路往家走。选猫猫阵营时，小狗骑士来冲刺撞击；选狗狗阵营时，猫小姐提着篮子来帮忙。守不住还可以让英雄和塔合体。电脑和手机横屏都能玩，点开就行，不用注册。",
+      "source_url": "https://x.com/tootwos/status/2129519843233747262",
+      "playable_url": "https://paws-united.pages.dev/",
+      "author": "@tootwos",
+      "published_at": "2026-12-06T10:14:29.000Z",
+      "author_claim": "做了个毛茸茸的塔防游戏《爪爪帮帮忙》。选猫猫，小狗骑士来搭档；选狗狗，猫小姐就提着篮子来帮忙。守不住的时候，试试让英雄和塔合体！电脑、手机横屏都能玩，点开就行。",
+      "verified_evidence": "本轮打开 https://paws-united.pages.dev/（HTTP 200），页面标题为「爪爪帮帮忙 · Paws help Paws!」，可见猫猫/狗狗阵营、选塔、横屏说明，以及英雄与塔合体等入口。未实际守完一波。",
+      "score": 3,
+      "verified_at": "2026-12-06T22:09:09+08:00",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "notes": "本轮打开了原帖给出的演示页或介绍页，确认地址可访问；未实际试玩或完整使用，不把页面可打开当作功能已证实。"
+    },
+    {
+      "id": "builder:2129555086791811345",
+      "title": "林间斧声：砍树劈柴，再和全世界比谁挥得少",
+      "summary": "点哪儿斧子就落哪儿，裂缝顺着木心裂开；连着劈会越劈越猛，音调也跟着往上爬。每天有一棵全世界同一棵的挑战树，比谁挥得最少，还有排行榜。免费、不用注册，电脑和手机打开就能玩，需要支持 WebGL 的浏览器。",
+      "source_url": "https://x.com/okzuowei/status/2129555086791811345",
+      "playable_url": "https://timberzen.app/zh/",
+      "author": "@okzuowei",
+      "published_at": "2026-12-06T12:34:32.000Z",
+      "author_claim": "做了个砍树劈柴的网页小游戏。点哪儿斧子就落哪儿，裂缝顺着木心裂开；连着劈越劈越猛，音调一路往上爬，劈到 10 连直接上头。每天一棵挑战树，全世界同一棵，比谁挥得最少，还有排行榜。免费、不用注册，手机打开就能玩。",
+      "verified_evidence": "本轮打开 https://timberzen.app/zh/（HTTP 200），页面标题为「林间斧声 · Timber Zen」，可见砍树、码柴、每日挑战和排行榜等说明，并写明免费、不用注册，电脑和手机都能玩。未实际砍倒一棵树或提交成绩。",
+      "score": 3,
+      "verified_at": "2026-12-06T22:09:09+08:00",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "notes": "本轮打开了原帖给出的演示页或介绍页，确认地址可访问；未实际试玩或完整使用，不把页面可打开当作功能已证实。"
+    },
+    {
+      "id": "builder:2129548760258691380",
+      "title": "LatticeCipher：你来决定随机掉落要放在哪",
+      "summary": "免费可在网页里玩的肉鸽自动战斗：每回合随机给你三个符文，你决定把它们绑在 5×5 的格子上，凑出几何图案就能召唤单位并撑过这一轮。不用下载，itch.io 页提供网页试玩。",
+      "source_url": "https://x.com/latticecipher/status/2129548760258691380",
+      "playable_url": "https://test4iran.itch.io/latticecipher",
+      "author": "@latticecipher",
+      "published_at": "2026-12-06T12:09:24.000Z",
+      "author_claim": "I built a roguelite auto-battler where YOU control the RNG. RNG decides what you get; YOU decide where it goes! Place sigils, trigger patterns and survive. Play the FREE Web Demo (No download).",
+      "verified_evidence": "本轮打开 https://test4iran.itch.io/latticecipher（HTTP 200），页面标题为「LatticeCipher by test4iran」，可见 Run game 入口，以及每回合三选一符文、绑到 5×5 格子并凑出几何图案的说明。未实际开一局。",
+      "score": 0,
+      "verified_at": "2026-12-06T22:09:09+08:00",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "notes": "本轮打开了原帖给出的演示页或介绍页，确认地址可访问；未实际试玩或完整使用，不把页面可打开当作功能已证实。"
+    },
+    {
+      "id": "builder:2129560783462031706",
+      "title": "Advent Parcel：把朋友的留言藏进日历小门",
+      "summary": "作者由巧克力圣诞日历想到：如果每天打开的小门里，装的是朋友写来的一句留言呢？用 Advent Parcel 可以做一个在线日历，选一天留下纸条，再把链接发给朋友按时打开。页面支持多种语言，日历名称和链接会存在当前浏览器里。",
+      "source_url": "https://x.com/ZoranaJH/status/2129560783462031706",
+      "playable_url": "https://adventparcel.com/",
+      "author": "@ZoranaJH",
+      "published_at": "2026-12-06T12:57:10.000Z",
+      "author_claim": "I got this chocolate Advent calendar on Tuesday and wondered: what if each door held a note from a friend? So I made Advent Parcel. Pick a day and leave a note for someone to open. Try it with your friends.",
+      "verified_evidence": "本轮打开 https://adventparcel.com/（HTTP 200），页面标题为「Create a Free Online Advent Calendar | Advent Parcel」，可见创建日历、为某天留下纸条，以及日历名称和链接保存在当前浏览器的说明。未实际创建一个完整日历并分享。",
+      "score": 0,
+      "verified_at": "2026-12-06T22:09:09+08:00",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "notes": "本轮打开了原帖给出的演示页或介绍页，确认地址可访问；未实际试玩或完整使用，不把页面可打开当作功能已证实。"
+    },
+    {
+      "id": "builder:2129520684678385904",
+      "title": "Tokenfield：在菜单栏看清 AI 编程助手还剩多少额度",
+      "summary": "开源的 Mac 菜单栏小工具，可同时看 Claude Code、Codex、Gemini CLI、Cursor 和 Antigravity 的实时进度，以及 5 小时和 7 天两道额度弧。也可以在本地生成明暗双色卡片推到 GitHub 主页，或导出高清分享图。作者称数据只在本地只读，不上传对话正文。需要 Apple 芯片和 macOS 14 或更高版本。",
+      "source_url": "https://x.com/Lysandra_zyq/status/2129520684678385904",
+      "playable_url": "https://lysandrazyq.github.io/tokenfield/",
+      "repo_url": "https://github.com/Lysandrazyq/tokenfield",
+      "author": "@Lysandra_zyq",
+      "published_at": "2026-12-06T10:17:50.000Z",
+      "author_claim": "开源 Mac 小工具 Tokenfield v1.0.0 正式发布！常驻菜单栏一眼看 Claude Code / Codex / Gemini CLI / Cursor / Antigravity 实时进度与 5h/7d 双弧额度；支持本地生成明暗双卡推至 GitHub 主页，或免配 Git 一键导出 @2x 高清分享图。纯本地只读、原生中英文。",
+      "verified_evidence": "作者原帖给出介绍页 https://lysandrazyq.github.io/tokenfield/。本轮打开该页（HTTP 200），标题为「Tokenfield 额度终端 · 开源 Mac 原生 AI 进度与双弧额度」，可见下载 macOS 版、5 小时/7 天双弧额度和本地只读等说明。仓库 https://github.com/Lysandrazyq/tokenfield 亦可打开（HTTP 200）。未实际在 Mac 上安装或核对额度读取。",
+      "score": 3,
+      "verified_at": "2026-12-06T22:09:09+08:00",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "notes": "本轮打开了原帖给出的演示页或介绍页，确认地址可访问；未实际试玩或完整使用，不把页面可打开当作功能已证实。"
+    },
+    {
+      "id": "builder:2129576603248148924",
+      "title": "晚风公路：没有终点的网页驾驶",
+      "summary": "打开就能开的免费网页驾驶游戏。没有地图文件，路是开到哪铺到哪；也没有比赛任务，只有风、光和慢慢展开的远方，并有十种即时画风。页面提供中英文，作者称体积约 6.3 MB，需要支持 WebGL2 的较新浏览器。",
+      "source_url": "https://x.com/RunawayEnterKey/status/2129576603248148924",
+      "playable_url": "https://breezeroads.com/",
+      "author": "@RunawayEnterKey",
+      "published_at": "2026-12-06T14:00:02.000Z",
+      "author_claim": "No map files. Breeze Roads builds the road in front of you as you drive. It's a 6.3 MB browser game with 10 live art styles, a volcano thunderstorm, and a race against MAX. Play free.",
+      "verified_evidence": "本轮打开 https://breezeroads.com/（HTTP 200），页面标题为「晚风公路 · Evening Breeze Road (BreezeRoads) — 免费治愈系网页驾驶与公路旅行游戏」，可见中英文切换，以及没有终点、路随行驶展开、需要 WebGL2 等说明。未实际开出去跑完一段路。",
+      "score": 3,
+      "verified_at": "2026-12-06T22:09:09+08:00",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "notes": "本轮打开了原帖给出的演示页或介绍页，确认地址可访问；未实际试玩或完整使用，不把页面可打开当作功能已证实。"
+    },
+    {
+      "id": "builder:2129508488187617427",
+      "title": "Pat a Little：摸摸 Mochi，再和她猜拳",
+      "summary": "打开就能玩的浏览器小站：用鼠标或键盘摸摸猫娘 Mochi 的头发、下巴或尾巴，还可以给她换装、摆姿势，再和她玩石头剪刀布。作者称不用下载，点开就能玩。",
+      "source_url": "https://x.com/kukakua2vua/status/2129508488187617427",
+      "playable_url": "https://patalittle.site/",
+      "author": "@kukakua2vua",
+      "published_at": "2026-12-06T09:29:22.000Z",
+      "author_claim": "If you're up for a small browser game between demos, I made Pat a Little. Give Mochi a headpat, then challenge her to rock-paper-scissors. It's playable right away.",
+      "verified_evidence": "本轮打开 https://patalittle.site/（HTTP 200），页面标题为「Pat a Little ♡ — Cozy Catgirl Headpat & Dress-Up Toy」，可见摸头、换装、姿势和石头剪刀布等入口。未实际摸完一轮或猜拳。",
+      "score": 0,
+      "verified_at": "2026-12-06T22:09:09+08:00",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "notes": "本轮打开了原帖给出的演示页或介绍页，确认地址可访问；未实际试玩或完整使用，不把页面可打开当作功能已证实。"
     }
   ],
   "source_meta": {
-    "window_start": "2026-12-05T22:12:38+08:00",
-    "window_end": "2026-12-06T10:10:18+08:00",
-    "ingest_note": "Morning: 8 first-party builder demos verified against reachable playable pages or repositories.",
-    "research_note": "X recency/relevancy searches in this window, excluding official lab accounts. Pages opened for playable URLs. Not included: 晴窗花房（页面 401，需邀请码）；Bilibili Toy 大赛作品与微信小游戏（无稳定可核验的公开网页或仅限微信）；grok.me 模板页与 CapCut；Pillowfort / Google Labs 转述；jxj.si 游戏聚合站；Liniqo（AppSumo 付费产品，11 月已提交）；typebeat.sh（发现而非一手发布）；Playgama 上的 Wood Lathe Workshop；Murmur 与 Colabby（可访问但本轮优先收即开即玩的网页）；qishu_lab 演示页返回 403。"
+    "window_start": "2026-12-06T10:10:18+08:00",
+    "window_end": "2026-12-06T22:09:09+08:00",
+    "ingest_note": "Evening append: added 8 first-hand builder items; morning official daily, 8 earlier builder items, and existing deals kept.",
+    "research_note": "Window 2026-12-06T10:10:18+08:00 to 2026-12-06T22:09:09+08:00。共用免费公开 X 读取（searchPostsAll / 短链解析），未使用 grok CLI（当次不可用），也未动用用户付费 X API。构建类按既定 recency/relevancy 分组检索；羊毛先按官方/创始人账号精确检索，再分组检索优惠关键词，并核了对公开网页与论坛线索。本轮官方账号窗口内无新帖。未新增羊毛。未收录：TRAE × 抖音小游戏创作活动（官方社区帖发布于 2026-11-24，早于本窗口）；Lovable 邀请码与推荐奖励；Antigravity 试用/家庭组权限收紧（不是新赠额度）；土区卡密与倒卖；学生优惠与创业计划等既有长期项目；Bilibili Toy 与微信小游戏；grok.me 一键生成页；聚合号转述的开源项目榜单；需要密码的 ClinicFlow 演示；教程向天气/轮播练习页；Elon 听证小游戏（发现帖而非一手发布）；PoisClub 与 Caps 等试玩/邀请帖；Shadow City 投票宣传。"
   }
 }
