@@ -1,0 +1,14 @@
+{
+  "schema_version": "1.0",
+  "edition_date": "2026-12-07",
+  "channel": "deals",
+  "source": "bot-x-web",
+  "generated_at": "2026-12-07T10:16:02+08:00",
+  "items": [],
+  "source_meta": {
+    "window_start": "2026-12-06T22:09:09+08:00",
+    "window_end": "2026-12-07T10:13:00+08:00",
+    "ingest_note": "Morning: no new in-window deals after official-account and keyword search plus public web checks.",
+    "research_note": "官方/创始人账号检索（Cognition/Devin/Factory、Cursor、Replit、Lovable/Bolt、v0/Vercel、Warp/Augment/Amp、Kilo/Cline/Zed、OpenRouter/Modal）；Windsurf 官方 handle 已退役或冻结，未编造 from: 组。关键词检索 credits/hackathon/羊毛/教育优惠。未收录既有长期项目与本窗口前已出现的活动。"
+  }
+}

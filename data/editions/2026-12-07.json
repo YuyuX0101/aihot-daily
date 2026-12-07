@@ -1,0 +1,389 @@
+{
+  "edition_date": "2026-12-07",
+  "updated_at": "2026-12-07T02:16:11Z",
+  "channels": {
+    "daily": {
+      "items": [
+        {
+          "id": "daily:esdmdcb323qh4itvayb0zzlpp",
+          "title": "Anthropic 员工实测 Claude Code /goal：Stop hook 驱动目标检查直到条件达成",
+          "summary": "【上游报道 · AIHOT 转载 · 未独立核验】Ado Kukic 演示 Claude Code 的 /goal 底层是会话级 Stop prompt hook，检查器读取目标和对话，每次拒绝继续都附带引导下一轮的理由。",
+          "author": "X：Ado Kukic（Anthropic 开发者关系，Claude Code） (@adocomplete)",
+          "published_at": null,
+          "verified_at": "2026-12-07T10:16:11+08:00",
+          "verification_tags": [
+            "aihot_repost",
+            "unverified_upstream",
+            "untested",
+            "hearsay"
+          ],
+          "notes": "AIHOT 转载 / 未独立核验；上游来源名：X：Ado Kukic（Anthropic 开发者关系，Claude Code） (@adocomplete)；上游栏目：技巧与观点；分类候选：模型发布/更新；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+          "score": 0,
+          "author_claim": "Anthropic 员工实测 Claude Code /goal：Stop hook 驱动目标检查直到条件达成\n\n上游摘要：Ado Kukic 演示 Claude Code 的 /goal 底层是会话级 Stop prompt hook，检查器读取目标和对话，每次拒绝继续都附带引导下一轮的理由。",
+          "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+          "source_url": "https://aihot.news/items/esdmdcb323qh4itvayb0zzlpp",
+          "playable_url": "https://x.com/adocomplete/status/2129653467438624817"
+        },
+        {
+          "id": "daily:grgwbls2gm409v4vnzh5el8g9",
+          "title": "消息称 NSA 拟大范围限制 AI 密码学研究，谷歌、OpenAI 及 Anthropic 已暂停相关研究",
+          "summary": "【上游报道 · AIHOT 转载 · 未独立核验】据路透社 12 月 6 日报道，美国国家安全局（NSA）拟对 AI 企业密码学研究推出大范围限制，包括要求从业者持安全许可、限制商用 AI 搜寻加密漏洞、重大发现先交 NSA 审阅。",
+          "author": "IT之家·人工智能",
+          "published_at": null,
+          "verified_at": "2026-12-07T10:16:11+08:00",
+          "verification_tags": [
+            "aihot_repost",
+            "unverified_upstream",
+            "untested",
+            "hearsay"
+          ],
+          "notes": "AIHOT 转载 / 未独立核验；上游来源名：IT之家·人工智能；上游栏目：行业动态；分类候选：论文研究；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+          "score": 0,
+          "author_claim": "消息称 NSA 拟大范围限制 AI 密码学研究，谷歌、OpenAI 及 Anthropic 已暂停相关研究\n\n上游摘要：据路透社 12 月 6 日报道，美国国家安全局（NSA）拟对 AI 企业密码学研究推出大范围限制，包括要求从业者持安全许可、限制商用 AI 搜寻加密漏洞、重大发现先交 NSA 审阅。",
+          "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+          "source_url": "https://aihot.news/items/grgwbls2gm409v4vnzh5el8g9",
+          "playable_url": "https://www.ithome.com/1/037/798.htm"
+        },
+        {
+          "id": "daily:is5kvohl0trevkcn7y0exjn48",
+          "title": "Clay 数学研究所认可 Anthropic 数学家黎曼猜想证明的历史意义，但暂不发放百万美元奖金",
+          "summary": "【上游报道 · AIHOT 转载 · 未独立核验】Clay 数学研究所称 Anthropic 数学家 Levent Alpöge 经形式化验证的黎曼猜想证明是具有巨大历史意义的时刻，但仅靠形式化验证不足以获得 100 万美元千禧年大奖，还须数学家真正理解证明并获得广泛接受。",
+          "author": "The Decoder：AI News（RSS）",
+          "published_at": null,
+          "verified_at": "2026-12-07T10:16:11+08:00",
+          "verification_tags": [
+            "aihot_repost",
+            "unverified_upstream",
+            "untested",
+            "hearsay"
+          ],
+          "notes": "AIHOT 转载 / 未独立核验；上游来源名：The Decoder：AI News（RSS）；上游栏目：行业动态；分类候选：论文研究；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+          "score": 0,
+          "author_claim": "Clay 数学研究所认可 Anthropic 数学家黎曼猜想证明的历史意义，但暂不发放百万美元奖金\n\n上游摘要：Clay 数学研究所称 Anthropic 数学家 Levent Alpöge 经形式化验证的黎曼猜想证明是具有巨大历史意义的时刻，但仅靠形式化验证不足以获得 100 万美元千禧年大奖，还须数学家真正理解证明并获得广泛接受。",
+          "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+          "source_url": "https://aihot.news/items/is5kvohl0trevkcn7y0exjn48",
+          "playable_url": "https://the-decoder.com/clay-mathematics-institute-calls-the-riemann-proof-a-moment-of-enormous-historic-significance-but-wont-pay-until-humans-understand-it/"
+        },
+        {
+          "id": "daily:ky4elc2n99ufxed6nny04x6q0",
+          "title": "François Chollet 称 ECC 已被削弱，256 bit 及以下应视为不安全",
+          "summary": "【上游报道 · AIHOT 转载 · 未独立核验】François Chollet 转引 Anthropic 与 OpenAI 关于密码学近期进展的联合声明，称 ECC 已被破解或削弱。他表示 256 bit 及以下强度应视为不安全，用相当有限的算力即可破解，攻击不仅理论可行而且具备现实操作性。",
+          "author": "X：Francois Chollet (@fchollet)",
+          "published_at": null,
+          "verified_at": "2026-12-07T10:16:11+08:00",
+          "verification_tags": [
+            "aihot_repost",
+            "unverified_upstream",
+            "untested",
+            "hearsay"
+          ],
+          "notes": "AIHOT 转载 / 未独立核验；上游来源名：X：Francois Chollet (@fchollet)；上游栏目：行业动态；分类候选：行业动态；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+          "score": 0,
+          "author_claim": "François Chollet 称 ECC 已被削弱，256 bit 及以下应视为不安全\n\n上游摘要：François Chollet 转引 Anthropic 与 OpenAI 关于密码学近期进展的联合声明，称 ECC 已被破解或削弱。他表示 256 bit 及以下强度应视为不安全，用相当有限的算力即可破解，攻击不仅理论可行而且具备现实操作性。",
+          "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+          "source_url": "https://aihot.news/items/ky4elc2n99ufxed6nny04x6q0",
+          "playable_url": "https://x.com/fchollet/status/2129285542634570186"
+        },
+        {
+          "id": "daily:ld81vvm5nmclj5b1cr9tebahi",
+          "title": "Anthropic 演示 Advent of Claude 第5天：让 Artifacts 直接调用 Claude",
+          "summary": "【上游报道 · AIHOT 转载 · 未独立核验】Anthropic 开发者关系员工 Ado Kukic 在 Advent of Claude 2026 第5天的视频中演示，一个 Artifact 可以直接调用 Claude 本身。用户只要要求一个游戏、导师或教练，生成的页面就能回应用户输入并动态调整，全程无需接触 API key，也不需要任何托管。",
+          "author": "X：Ado Kukic（Anthropic 开发者关系，Claude Code） (@adocomplete)",
+          "published_at": null,
+          "verified_at": "2026-12-07T10:16:11+08:00",
+          "verification_tags": [
+            "aihot_repost",
+            "unverified_upstream",
+            "untested",
+            "hearsay"
+          ],
+          "notes": "AIHOT 转载 / 未独立核验；上游来源名：X：Ado Kukic（Anthropic 开发者关系，Claude Code） (@adocomplete)；上游栏目：技巧与观点；分类候选：模型发布/更新；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+          "score": 0,
+          "author_claim": "Anthropic 演示 Advent of Claude 第5天：让 Artifacts 直接调用 Claude\n\n上游摘要：Anthropic 开发者关系员工 Ado Kukic 在 Advent of Claude 2026 第5天的视频中演示，一个 Artifact 可以直接调用 Claude 本身。用户只要要求一个游戏、导师或教练，生成的页面就能回应用户输入并动态调整，全程无需接触 API key，也不需要任何托管。",
+          "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+          "source_url": "https://aihot.news/items/ld81vvm5nmclj5b1cr9tebahi",
+          "playable_url": "https://x.com/adocomplete/status/2129365260142551501"
+        },
+        {
+          "id": "daily:t8i5y93eswhnsvizx4fpohrm6",
+          "title": "YouTube 宣布不再为纯 AI 生成曲目支付音乐订阅分成",
+          "summary": "【上游报道 · AIHOT 转载 · 未独立核验】Mustafa Suleyman 转引 YouTube CEO Neal Mohan 的公告，YouTube 将停止为 100% AI 生成的曲目支付音乐订阅分成，让收益流向真人创作者。同时推出帮助艺人查找并要求下架模仿其嗓音的 AI 歌曲、在推荐中优先真人音乐并减少低质 AI 曲目。",
+          "author": "X：Mustafa Suleyman（Microsoft AI CEO） (@mustafasuleyman)",
+          "published_at": null,
+          "verified_at": "2026-12-07T10:16:11+08:00",
+          "verification_tags": [
+            "aihot_repost",
+            "unverified_upstream",
+            "untested",
+            "hearsay"
+          ],
+          "notes": "AIHOT 转载 / 未独立核验；上游来源名：X：Mustafa Suleyman（Microsoft AI CEO） (@mustafasuleyman)；上游栏目：行业动态；分类候选：行业动态；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+          "score": 0,
+          "author_claim": "YouTube 宣布不再为纯 AI 生成曲目支付音乐订阅分成\n\n上游摘要：Mustafa Suleyman 转引 YouTube CEO Neal Mohan 的公告，YouTube 将停止为 100% AI 生成的曲目支付音乐订阅分成，让收益流向真人创作者。同时推出帮助艺人查找并要求下架模仿其嗓音的 AI 歌曲、在推荐中优先真人音乐并减少低质 AI 曲目。",
+          "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+          "source_url": "https://aihot.news/items/t8i5y93eswhnsvizx4fpohrm6",
+          "playable_url": "https://x.com/mustafasuleyman/status/2129628585657094295"
+        },
+        {
+          "id": "daily:xxoh229389ls5p4v77o8sx32a",
+          "title": "Hugging Face CEO Clément Delangue 分享 CBS Face the Nation 采访视频",
+          "summary": "【上游报道 · AIHOT 转载 · 未独立核验】Hugging Face CEO Clément Delangue 转发自己在 CBS Face the Nation 节目接受 Margaret Brennan 采访的视频。他表示采访时间太短，没能谈到开源 AI 等其他重要话题。引用内容提到 Hugging Face 是一家人工智能公司，正处于被 Nvidia 收购的过程中。",
+          "author": "X：Clément Delangue（Hugging Face CEO） (@ClementDelangue)",
+          "published_at": null,
+          "verified_at": "2026-12-07T10:16:11+08:00",
+          "verification_tags": [
+            "aihot_repost",
+            "unverified_upstream",
+            "untested",
+            "hearsay"
+          ],
+          "notes": "AIHOT 转载 / 未独立核验；上游来源名：X：Clément Delangue（Hugging Face CEO） (@ClementDelangue)；上游栏目：行业动态；分类候选：行业动态；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+          "score": 0,
+          "author_claim": "Hugging Face CEO Clément Delangue 分享 CBS Face the Nation 采访视频\n\n上游摘要：Hugging Face CEO Clément Delangue 转发自己在 CBS Face the Nation 节目接受 Margaret Brennan 采访的视频。他表示采访时间太短，没能谈到开源 AI 等其他重要话题。引用内容提到 Hugging Face 是一家人工智能公司，正处于被 Nvidia 收购的过程中。",
+          "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+          "source_url": "https://aihot.news/items/xxoh229389ls5p4v77o8sx32a",
+          "playable_url": "https://x.com/ClementDelangue/status/2129624519023469036"
+        }
+      ],
+      "sources": [
+        {
+          "source": "aihot-news-api-v1-dailies",
+          "generated_at": "2026-12-07T10:16:11+08:00",
+          "item_count": 7
+        }
+      ],
+      "meta": {
+        "honesty": "aihot_repost_unverified",
+        "section_disclaimer": "本栏目条目来自 AIHOT 第三方公开汇总（API 刊期 date=业务日）。API 刊期不等于原文发布时间；未提供 published_at 时不编造时间。标题与摘要均为上游报道转载，本站未独立核验其中的科学/安全等事实断言。",
+        "source_meta": {
+          "aihot_daily_date": "2026-12-07",
+          "aihot_generated_at": "2026-12-07T00:00:11.985Z",
+          "window_start": "2026-12-06T00:00:00.000Z",
+          "window_end": "2026-12-07T00:00:00.000Z",
+          "lead_title": "Clay 数学研究所认可 Anthropic 数学家黎曼猜想证明的历史意义，但暂不发放百万美元奖金",
+          "official_page": "https://aihot.news/daily/2026-12-07",
+          "ingest_mode": "public_http_api",
+          "attribution": "AIHOT",
+          "honesty": "third_party_aggregate_unverified",
+          "fetch_evidence": {
+            "ok": true,
+            "base_url": "https://aihot.news",
+            "request_url": "https://aihot.news/api/v1/dailies/2026-12-07",
+            "http_status": 200,
+            "etag": null,
+            "bytes": 8724,
+            "daily_date": "2026-12-07",
+            "item_count": 7,
+            "highlight_count": 3,
+            "section_labels": [
+              "行业动态",
+              "技巧与观点"
+            ],
+            "source_urls": [
+              "https://aihot.news/items/is5kvohl0trevkcn7y0exjn48",
+              "https://aihot.news/items/grgwbls2gm409v4vnzh5el8g9",
+              "https://aihot.news/items/xxoh229389ls5p4v77o8sx32a",
+              "https://aihot.news/items/ky4elc2n99ufxed6nny04x6q0",
+              "https://aihot.news/items/t8i5y93eswhnsvizx4fpohrm6",
+              "https://aihot.news/items/esdmdcb323qh4itvayb0zzlpp",
+              "https://aihot.news/items/ld81vvm5nmclj5b1cr9tebahi"
+            ],
+            "generated_at": "2026-12-07T00:00:11.985Z",
+            "window_start": "2026-12-06T00:00:00.000Z",
+            "window_end": "2026-12-07T00:00:00.000Z",
+            "error": null,
+            "fetched_at_beijing": "2026-12-07 10:16:09 北京时间",
+            "note": "Public REST /api/v1/dailies — anonymous read-only. Not CDP/browser. Not a publish/push/notify action."
+          }
+        },
+        "ingest_source": "aihot-news-api-v1-dailies"
+      }
+    },
+    "builder": {
+      "items": [
+        {
+          "id": "builder:2129674940215406603",
+          "title": "Embla 1.1：限时试用一台工作站上的丹麦模型",
+          "summary": "作者把 Sevren 的 Embla 1.1 移植到 TensorFold，跑在自己的 HP Z8（两张 RTX PRO 6000 96GB）上，并开放了网页对话。打开 embla.vndr.dk 即可试用。作者说大概只放到 12 月 11 日（周五）左右，属于限时演示，适合想亲手试试这个本地部署模型的人。本轮只确认页面可打开，未实际对话。",
+          "source_url": "https://x.com/Dennis_Rye/status/2129674940215406603",
+          "author": "@Dennis_Rye",
+          "published_at": "2026-12-06T20:30:47.000Z",
+          "author_claim": "I made a chatbot with danish Sevren's Embla 1.1, try it here. It's running on a local HP Z8 workstation with 2x RTX PRO 6000 96GB GPUs, and I have ported Embla 1.1 to TensorFold. I'll only keep it up for a limited time, maybe until Friday 11th.",
+          "verified_evidence": "本轮于北京时间 2026-12-07 10:12 打开 https://embla.vndr.dk/ ，HTTP 200，标题为 “Ask Embla 1.1 — Danish AI, 100% Local”，页面展示 GPU 状态与对话界面；未实际发送消息，也未验证模型或硬件配置。作者自称大约只保留到 12 月 11 日，是否下线以当时页面为准。",
+          "score": 66,
+          "verified_at": "2026-12-07T10:16:02+08:00",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "notes": "本轮打开了原帖给出的演示页或仓库页面，确认地址可访问；未实际试玩或安装，不把页面可打开当作功能已证实。 个别 curl 握手曾出现 TLS unexpected eof，随后用 HTTP/1.1 与 Python 再次请求得到 200。",
+          "playable_url": "https://embla.vndr.dk/"
+        },
+        {
+          "id": "builder:2129697340110037341",
+          "title": "booth：在网页里拍一条拍立得",
+          "summary": "这是一个网页拍照亭：按页面说明一次拍 4 个姿势，生成一条拍立得，不能重拍，还可以调灯光和滤镜。打开 elsacai.com/booth 即可用，不用下载 App。适合想快速做一条复古拍立得、或跟朋友远程玩拍照的人。",
+          "source_url": "https://x.com/elsaprofitable/status/2129697340110037341",
+          "author": "@elsaprofitable",
+          "published_at": "2026-12-06T21:59:48.000Z",
+          "author_claim": "I built a digital Photo Booth to participate in this viral instagram because I’m too lazy to go to a real one. You can adjust the lighting and filter. Try it now at elsacai.com/booth.",
+          "verified_evidence": "本轮于北京时间 2026-12-07 10:10 打开 https://elsacai.com/booth ，HTTP 200，标题 “booth by elsa”，简介为 “Step inside a little vintage photo booth. 4 poses, 1 strip, 0 retakes.”；未实际调用摄像头拍照。",
+          "score": 34,
+          "verified_at": "2026-12-07T10:16:02+08:00",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "notes": "本轮打开了原帖给出的演示页或仓库页面，确认地址可访问；未实际试玩或安装，不把页面可打开当作功能已证实。",
+          "playable_url": "https://elsacai.com/booth"
+        },
+        {
+          "id": "builder:2129728042687967391",
+          "title": "Marble Ground：在浏览器里实时光追玻璃弹珠",
+          "summary": "这是作者用 three.js 做的一组三维玻璃弹珠游戏，页面声称用神经渲染和实时光线追踪画出有体积感的玻璃珠，并带物理碰撞。打开 marbleground.com 即可在浏览器里玩，也可以按页面说明下载 Mac 应用。适合想看视觉效果、或直接在网页里玩弹珠的人。",
+          "source_url": "https://x.com/lukevanin/status/2129728042687967391",
+          "author": "@lukevanin",
+          "published_at": "2026-12-07T00:01:48.000Z",
+          "author_claim": "I made a game that uses neural rendering and ray tracing to render realistic volumetric glass marbles in real time. Try it in a web browser at marbleground.com. Made with three.js.",
+          "verified_evidence": "本轮于北京时间 2026-12-07 10:10 打开 https://marbleground.com ，HTTP 200，页面标题为 “Marble Ground — 3D Glass Marble Games”，简介写明可在浏览器免费游玩或下载 Mac 应用；未实际试玩，也未验证神经渲染或光追是否如作者所述。",
+          "score": 3,
+          "verified_at": "2026-12-07T10:16:02+08:00",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "notes": "本轮打开了原帖给出的演示页或仓库页面，确认地址可访问；未实际试玩或安装，不把页面可打开当作功能已证实。",
+          "playable_url": "https://marbleground.com"
+        },
+        {
+          "id": "builder:2129700180689899847",
+          "title": "Makima：离线的太空与火箭问答助手",
+          "summary": "作者说做了一个约 49MB、可在浏览器标签页里离线运行的太空与火箭副驾驶：回答来自 7501 篇维基百科，会给出出处，并在材料里没有时明确说不知道。演示在 Hugging Face Space。适合想问航天知识、又不希望模型信口开河的人；作者称也可完全离线使用，本轮只打开了在线 Space，未下载离线包。",
+          "source_url": "https://x.com/ixchio/status/2129700180689899847",
+          "author": "@ixchio",
+          "published_at": "2026-12-06T22:11:05.000Z",
+          "author_claim": "I built Makima: a witty space & rocket copilot in 49 MB that runs fully offline in your browser tab. She answers from 7,501 Wikipedia articles, cites the source and says \"not in my notes\" instead of making stuff up.",
+          "verified_evidence": "本轮于北京时间 2026-12-07 10:10 打开 https://huggingface.co/spaces/Redhanuman/makima ，HTTP 200，标题 “Makima - a Hugging Face Space by Redhanuman”，简介为 “Offline space copilot in 49 MB that cites its sources”；未实际提问，也未验证离线体积或 7501 篇来源。",
+          "score": 1,
+          "verified_at": "2026-12-07T10:16:02+08:00",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "notes": "本轮打开了原帖给出的演示页或仓库页面，确认地址可访问；未实际试玩或安装，不把页面可打开当作功能已证实。",
+          "playable_url": "https://huggingface.co/spaces/Redhanuman/makima"
+        },
+        {
+          "id": "builder:2129703206083272792",
+          "title": "Hill Climbers：在真实地形上看优化算法怎么爬山",
+          "summary": "作者把 SGD、Momentum、AdamW、Muon 四种优化器想象成盲走的登山者，放到新加坡等地的真实地形上，让你选起点、看它们各自怎么找最高点，并带引导场景。打开 rayarka.github.io/hillclimbing-optimiser 即可在浏览器里试。适合想直观理解模型训练里“顺着梯度走”是什么意思的人。可玩链接写在同一条讨论的下一条作者回复里。",
+          "source_url": "https://x.com/fewshotray/status/2129703206083272792",
+          "author": "@fewshotray",
+          "published_at": "2026-12-06T22:23:06.000Z",
+          "author_claim": "Inspired by Kaley Brauer's SF Hill Climbers, I built this demo with 4 optimisers climbing the actual Singaporean terrain. You can try it too. Choose a start point and see where each optim ends up. Guided scenarios and Benny Hill mode. Try it at rayarka.github.io/hillclimbing-optimiser/ (next tweet also mentions Paris and Barcelona maps).",
+          "verified_evidence": "本轮于北京时间 2026-12-07 10:12 打开 https://rayarka.github.io/hillclimbing-optimiser/ ，HTTP 200，标题为 Hill Climbers，页面为大型交互应用（约 1.6MB）；未实际操作四种优化器或核对地形数据来源。",
+          "score": 1,
+          "verified_at": "2026-12-07T10:16:02+08:00",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "notes": "本轮打开了原帖给出的演示页或仓库页面，确认地址可访问；未实际试玩或安装，不把页面可打开当作功能已证实。 可玩地址来自同一对话中作者下一条帖子 2129703208247529752。",
+          "playable_url": "https://rayarka.github.io/hillclimbing-optimiser/"
+        },
+        {
+          "id": "builder:2129734345229259192",
+          "title": "Prática：把舞蹈短视频拆开循环练",
+          "summary": "这是一个本地优先的浏览器播放器，用来对着自己保存的舞蹈片段或 Instagram 收藏练习：可以循环某一段、减速、镜像，并用摄像头对照，页面写明视频不会上传。打开 pratica.farzadhayat.dev 即可用，源码在 GitHub。适合想把收藏的舞蹈 Reel 真正练起来的人。",
+          "source_url": "https://x.com/FarzadHayat/status/2129734345229259192",
+          "author": "@FarzadHayat",
+          "published_at": "2026-12-07T00:26:51.000Z",
+          "author_claim": "Saved way too many dance reels I never actually practised, so I built Prática. Free browser player to loop sections, slow down, mirror, and compare with your camera. Nothing gets uploaded.",
+          "verified_evidence": "本轮于北京时间 2026-12-07 10:10 打开演示页 https://pratica.farzadhayat.dev （HTTP 200，标题 Prática，简介与作者所述一致）以及仓库 https://github.com/FarzadHayat/pratica （HTTP 200，README 写明 local-first video player）；未实际上传片段或试练。",
+          "score": 0,
+          "verified_at": "2026-12-07T10:16:02+08:00",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "notes": "本轮打开了原帖给出的演示页或仓库页面，确认地址可访问；未实际试玩或安装，不把页面可打开当作功能已证实。",
+          "playable_url": "https://pratica.farzadhayat.dev",
+          "repo_url": "https://github.com/FarzadHayat/pratica"
+        },
+        {
+          "id": "builder:2129736470621823288",
+          "title": "VibeTile：先轻松连消、再被第二关加码的网页叠牌",
+          "summary": "作者说用 vibe coding 做了一款可爱风网页叠牌消除：前段可以连出很长的连击，第二关则堆到大量层叠和盲堆。浏览器即可玩，支持多语言和全球/国家排行榜。可玩地址在原帖回复里，解析后为 vibetile-play.pages.dev。适合想马上玩一关小游戏的人。页面上有广告位，以及把战绩发到 X 再激活的引导，本轮未验证排行榜或该引导是否为强制条件。",
+          "source_url": "https://x.com/gaomao8595/status/2129736470621823288",
+          "author": "@gaomao8595",
+          "published_at": "2026-12-07T00:35:17.000Z",
+          "author_claim": "I vibe-coded a super cozy kawaii tile-matching web game and accidentally made Stage 2 pure psychological warfare. Zero downloads, 8 languages, live global and country leaderboard. Play link in the reply: vibetile-play.pages.dev.",
+          "verified_evidence": "本轮于北京时间 2026-12-07 10:12 用 curl 跟随 https://t.co/t8P4fnRslU 解析到 https://vibetile-play.pages.dev/playPut ，并打开站点根路径，二者均为 HTTP 200，标题 “VibeTile — Kawaii 0.1% Tile Stack”，简介写有 120 关及排行榜；未实际开局或通关。",
+          "score": 0,
+          "verified_at": "2026-12-07T10:16:02+08:00",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "notes": "本轮打开了原帖给出的演示页或仓库页面，确认地址可访问；未实际试玩或安装，不把页面可打开当作功能已证实。 可玩链接来自作者回复 2129737027482751363。记录 playable_url 为站点根路径，与 /playPut 返回同一页面。",
+          "playable_url": "https://vibetile-play.pages.dev/"
+        },
+        {
+          "id": "builder:2129741310122954786",
+          "title": "egomemo：写文档时把 PDF 和示意图留在旁边",
+          "summary": "这是一款本地优先的 Mac 笔记应用，针对写规格时在笔记、PDF、截图和 Mermaid 图之间来回切换的问题：同一标签页最多五个窗格并排，支持 Markdown、文件夹、全文搜索和导出 md。Apple Silicon 可从 GitHub Releases 下载 DMG，也可按 README 从源码构建。面向在 Mac 上写技术文档、又不想离开笔记去翻参考资料的人。发行包未做 Apple 公证，首次打开可能需在系统设置里允许。",
+          "source_url": "https://x.com/1003work/status/2129741310122954786",
+          "author": "@1003work",
+          "published_at": "2026-12-07T00:54:31.000Z",
+          "author_claim": "So I built egomemo for Mac. Keep writing with PDFs, screenshots, or Mermaid diagrams right next to your draft. 15-sec demo + download (Apple Silicon) on GitHub.",
+          "verified_evidence": "本轮于北京时间 2026-12-07 10:10 打开 https://github.com/seiyaosawa/egomemo ，HTTP 200；并阅读 README，确认其功能说明、Apple Silicon DMG 下载入口（指向 seiyaosawa/egomemo-oss/releases）以及未公证的提示。未实际下载、安装或使用。",
+          "score": 0,
+          "verified_at": "2026-12-07T10:16:02+08:00",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "notes": "本轮打开了原帖给出的演示页或仓库页面，确认地址可访问；未实际试玩或安装，不把页面可打开当作功能已证实。",
+          "repo_url": "https://github.com/seiyaosawa/egomemo"
+        }
+      ],
+      "sources": [
+        {
+          "source": "bot-x-web",
+          "generated_at": "2026-12-07T10:16:02+08:00",
+          "item_count": 8
+        }
+      ],
+      "meta": {
+        "source_meta": {
+          "window_start": "2026-12-06T22:09:09+08:00",
+          "window_end": "2026-12-07T10:13:00+08:00",
+          "ingest_note": "Morning: 8 independent builder demos/tools; official daily fetched separately (7 items); no new deals in-window.",
+          "research_note": "Window 2026-12-06T22:09:09+08:00 to 2026-12-07T10:13:00+08:00。共用免费公开 X 读取（searchPostsAll / getPostsByIds / 短链解析），未使用 grok CLI（当次不可用），也未动用用户付费 X API。构建类按既定 recency 分组检索；羊毛先按官方/创始人账号精确检索，再分组关键词检索，并核验公开网页线索。未收录：Lovable 邀请码、MLH / Grok for Builders / Kimi for Science / Verizon 等既有计划、Manus 墨西哥活动（早于窗口）、已发布的 Antigravity 重置，以及代充倒卖。"
+        },
+        "ingest_source": "bot-x-web"
+      }
+    },
+    "deals": {
+      "items": [],
+      "sources": [
+        {
+          "source": "bot-x-web",
+          "generated_at": "2026-12-07T10:16:02+08:00",
+          "item_count": 0
+        }
+      ],
+      "meta": {
+        "source_meta": {
+          "window_start": "2026-12-06T22:09:09+08:00",
+          "window_end": "2026-12-07T10:13:00+08:00",
+          "ingest_note": "Morning: no new in-window deals after official-account and keyword search plus public web checks.",
+          "research_note": "官方/创始人账号检索（Cognition/Devin/Factory、Cursor、Replit、Lovable/Bolt、v0/Vercel、Warp/Augment/Amp、Kilo/Cline/Zed、OpenRouter/Modal）；Windsurf 官方 handle 已退役或冻结，未编造 from: 组。关键词检索 credits/hackathon/羊毛/教育优惠。未收录既有长期项目与本窗口前已出现的活动。"
+        },
+        "ingest_source": "bot-x-web",
+        "empty_reason": "no_match_12h_verifiable",
+        "empty_message": "本次未找到同时满足最近12小时新鲜度与可核验要求的新优惠（不等于全网无优惠）。"
+      }
+    }
+  }
+}
