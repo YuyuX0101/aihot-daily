@@ -3,7 +3,7 @@
   "edition_url": "e/2026-12-07.html",
   "counts": {
     "daily": 7,
-    "builder": 8,
+    "builder": 16,
     "deals": 0
   },
   "builder_items": [
@@ -28,6 +28,32 @@
       "playable_url": "https://elsacai.com/booth",
       "repo_url": null,
       "published_beijing": "2026-12-07 05:59 北京时间",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ]
+    },
+    {
+      "id": "builder:2129908793073172548",
+      "title": "Kindle：扮演水灵，把小动物送回家",
+      "author": "@chirovisuals",
+      "source_url": "https://x.com/chirovisuals/status/2129908793073172548",
+      "playable_url": "https://kindle.chirostudio.xyz/",
+      "repo_url": null,
+      "published_beijing": "2026-12-07 20:00 北京时间",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ]
+    },
+    {
+      "id": "builder:2129765547990474865",
+      "title": "LangSpan：让多个编码助手并行改同一仓库时别互相踩",
+      "author": "@langej117",
+      "source_url": "https://x.com/langej117/status/2129765547990474865",
+      "playable_url": "https://langspan.dev/",
+      "repo_url": "https://github.com/Langspan/LangSpan.dev",
+      "published_beijing": "2026-12-07 10:30 北京时间",
       "verification_tags": [
         "author_claim",
         "untested"
@@ -73,6 +99,32 @@
       ]
     },
     {
+      "id": "builder:2129786548317286856",
+      "title": "Fact or Fiction：点出哪句是真的，再核对出处",
+      "author": "@TriviaLodge",
+      "source_url": "https://x.com/TriviaLodge/status/2129786548317286856",
+      "playable_url": "https://factorfiction.trivialodge.app",
+      "repo_url": null,
+      "published_beijing": "2026-12-07 11:54 北京时间",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ]
+    },
+    {
+      "id": "builder:2129887758110060626",
+      "title": "Shade, shade, hide：吸血鬼白天找荫回家",
+      "author": "@space_dacait",
+      "source_url": "https://x.com/space_dacait/status/2129887758110060626",
+      "playable_url": "https://3sided.co.in/shade-shade-hide/",
+      "repo_url": null,
+      "published_beijing": "2026-12-07 18:36 北京时间",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ]
+    },
+    {
       "id": "builder:2129734345229259192",
       "title": "Prática：把舞蹈短视频拆开循环练",
       "author": "@FarzadHayat",
@@ -106,6 +158,58 @@
       "playable_url": null,
       "repo_url": "https://github.com/seiyaosawa/egomemo",
       "published_beijing": "2026-12-07 08:54 北京时间",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ]
+    },
+    {
+      "id": "builder:2129786528389820886",
+      "title": "Astral Archive：零依赖的宇宙抽卡",
+      "author": "@llp1887018",
+      "source_url": "https://x.com/llp1887018/status/2129786528389820886",
+      "playable_url": "https://dadavinqi.github.io/astral-archive/",
+      "repo_url": null,
+      "published_beijing": "2026-12-07 11:54 北京时间",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ]
+    },
+    {
+      "id": "builder:2129881258402718045",
+      "title": "Blindsketch：一人描述、一人闭眼画",
+      "author": "@novalumenlabs",
+      "source_url": "https://x.com/novalumenlabs/status/2129881258402718045",
+      "playable_url": "https://blindsketch.lumenlabs.works/",
+      "repo_url": null,
+      "published_beijing": "2026-12-07 18:10 北京时间",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ]
+    },
+    {
+      "id": "builder:2129930775185244525",
+      "title": "Puka in Amsterdam：变成一只猫逛阿姆斯特丹运河区",
+      "author": "@nota_codeur",
+      "source_url": "https://x.com/nota_codeur/status/2129930775185244525",
+      "playable_url": "https://pukainamsterdam.com/",
+      "repo_url": null,
+      "published_beijing": "2026-12-07 21:27 北京时间",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ]
+    },
+    {
+      "id": "builder:2129939001041645831",
+      "title": "Minjoya：在浏览器里一起敲除夜之钟",
+      "author": "@dueyama",
+      "source_url": "https://x.com/dueyama/status/2129939001041645831",
+      "playable_url": "https://joya-bell-night.dueyama.chatgpt.site/",
+      "repo_url": null,
+      "published_beijing": "2026-12-07 22:00 北京时间",
       "verification_tags": [
         "author_claim",
         "untested"

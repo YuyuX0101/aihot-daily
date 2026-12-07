@@ -1,6 +1,6 @@
 {
   "edition_date": "2026-12-07",
-  "updated_at": "2026-12-07T02:16:11Z",
+  "updated_at": "2026-12-07T14:15:36Z",
   "channels": {
     "daily": {
       "items": [
@@ -238,6 +238,43 @@
           "playable_url": "https://elsacai.com/booth"
         },
         {
+          "id": "builder:2129908793073172548",
+          "title": "Kindle：扮演水灵，把小动物送回家",
+          "summary": "这是一款浏览器小品：你扮演一位水灵，用 WASD 或按住鼠标移动，把小动物装进篮子送回家，但不要跑得太快。打开 kindle.chirostudio.xyz 即可免费玩。作者称用 MiniMax M4 和 three.js 做成。适合想花一两分钟试试手感的人。",
+          "source_url": "https://x.com/chirovisuals/status/2129908793073172548",
+          "author": "@chirovisuals",
+          "published_at": "2026-12-07T12:00:02.000Z",
+          "author_claim": "I built this browser game with MiniMax M4 and my honest take is that it's one of the best models out there for creative coding right now. It handled the three.js scene, the game mechanics and the polish with barely any hand-holding. Free to play: https://kindle.chirostudio.xyz/",
+          "verified_evidence": "本轮于北京时间 2026-12-07 22:14 打开 https://kindle.chirostudio.xyz/ ，HTTP 200，标题为 Kindle，页面写明 “A water spirit’s journey”，并说明可用 WASD 或按住鼠标移动、把动物装进篮子送回家、不要跑太快。未实际试玩，也未验证是否确由 MiniMax M4 生成。",
+          "score": 25,
+          "verified_at": "2026-12-07T22:15:28+08:00",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "notes": "原帖短链解析到该演示地址。本轮打开了演示页，确认可访问；未实际试玩。",
+          "playable_url": "https://kindle.chirostudio.xyz/"
+        },
+        {
+          "id": "builder:2129765547990474865",
+          "title": "LangSpan：让多个编码助手并行改同一仓库时别互相踩",
+          "summary": "这是一个开源的本地协调层，给同时跑着的 Claude Code、Codex、Cursor CLI 或 Antigravity 用：一个助手改了接口会通知其他助手，冲突的写入会被拦住，合并前还会对合在一起的代码跑你自己的检查。用 Homebrew、npm 或安装脚本即可在 macOS/Linux 上装起来，适合一个人同时开多个编程代理的场景。",
+          "source_url": "https://x.com/langej117/status/2129765547990474865",
+          "author": "@langej117",
+          "published_at": "2026-12-07T02:30:50.000Z",
+          "author_claim": "If you’re copying messages between Claude and Codex, this is for you. I built LangSpan while running 10 coding agents on the same project. One agent changes a function’s interface — agents using it get an update. Two agents try to edit overlapping code — LangSpan holds the conflicting write. Before their changes land, LangSpan runs your checks on the combined code. Works with Claude Code, Codex, Cursor CLI and Antigravity. Open source. Runs locally. No account. Try it here: https://langspan.dev/",
+          "verified_evidence": "本轮于北京时间 2026-12-07 22:14 打开 https://langspan.dev/ ，HTTP 200，标题为 “LangSpan | The shipping layer for AI coding agents”，页面写明可用 Homebrew、npm 或安装脚本安装，协议为 Apache-2.0，并指向仓库 Langspan/LangSpan.dev；同时请求该 GitHub 仓库地址返回 HTTP 200。未实际安装，也未同时运行多个编码助手验证冲突拦截。",
+          "score": 6,
+          "verified_at": "2026-12-07T22:15:28+08:00",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "notes": "本轮打开了原帖给出的项目主页和仓库地址，确认地址可访问；未实际安装或在多代理场景下试用，不把页面可打开当作功能已证实。",
+          "playable_url": "https://langspan.dev/",
+          "repo_url": "https://github.com/Langspan/LangSpan.dev"
+        },
+        {
           "id": "builder:2129728042687967391",
           "title": "Marble Ground：在浏览器里实时光追玻璃弹珠",
           "summary": "这是作者用 three.js 做的一组三维玻璃弹珠游戏，页面声称用神经渲染和实时光线追踪画出有体积感的玻璃珠，并带物理碰撞。打开 marbleground.com 即可在浏览器里玩，也可以按页面说明下载 Mac 应用。适合想看视觉效果、或直接在网页里玩弹珠的人。",
@@ -290,6 +327,42 @@
           ],
           "notes": "本轮打开了原帖给出的演示页或仓库页面，确认地址可访问；未实际试玩或安装，不把页面可打开当作功能已证实。 可玩地址来自同一对话中作者下一条帖子 2129703208247529752。",
           "playable_url": "https://rayarka.github.io/hillclimbing-optimiser/"
+        },
+        {
+          "id": "builder:2129786548317286856",
+          "title": "Fact or Fiction：点出哪句是真的，再核对出处",
+          "summary": "每轮给出两句陈述，你要选出真的那一句，然后再打开出处核对。题目覆盖太空、动物、人体等十多个主题，在浏览器里免费玩，不用注册。作者写明真题预先写好并链到公开来源，但仍可能有错，适合想玩一两轮知识辨真假的人。",
+          "source_url": "https://x.com/TriviaLodge/status/2129786548317286856",
+          "author": "@TriviaLodge",
+          "published_at": "2026-12-07T03:54:17.000Z",
+          "author_claim": "Can you spot the fake? Fact or Fiction is a free web game I built with Grok. Tap the true statement, then check the source. Space, animals, the human body and 17 more topics.",
+          "verified_evidence": "本轮于北京时间 2026-12-07 22:14 打开 https://factorfiction.trivialodge.app ，HTTP 200，标题为 “Fact or Fiction”，页面说明这是两张卡片的对错游戏，真题预先写好并链到公开来源，同时提示来源仍可能有误；并写明无账号、无跟踪。未实际完成一轮作答或核对每条出处。",
+          "score": 1,
+          "verified_at": "2026-12-07T22:15:28+08:00",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "notes": "本轮打开了原帖给出的演示页，确认地址可访问；未实际试玩或核验题目正确性。",
+          "playable_url": "https://factorfiction.trivialodge.app"
+        },
+        {
+          "id": "builder:2129887758110060626",
+          "title": "Shade, shade, hide：吸血鬼白天找荫回家",
+          "summary": "在这款浏览器小游戏里，你操控一名吸血鬼，趁着白天赶在时限内回家，路上要躲太阳和其他敌人，专找阴影前进。打开 3sided.co.in/shade-shade-hide/ 就可以玩，作者还请人分享分数。适合想玩一局轻量闯关的人。",
+          "source_url": "https://x.com/space_dacait/status/2129887758110060626",
+          "author": "@space_dacait",
+          "published_at": "2026-12-07T10:36:27.000Z",
+          "author_claim": "a browser game i built: the player, a vampire, needs to find shade while going home in broad daylight. the sun and other enemies are waiting to kill on the way. Beat the clock, beat death - get home. play it and share your scores.",
+          "verified_evidence": "本轮于北京时间 2026-12-07 22:13 打开 https://3sided.co.in/shade-shade-hide/ ，HTTP 200，标题为 “Shade, shade, hide!!!”，页面存在可交互的街道/建筑编辑说明。未实际操作吸血鬼关卡或核对计分。",
+          "score": 1,
+          "verified_at": "2026-12-07T22:15:28+08:00",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "notes": "本轮打开了原帖给出的演示页，确认地址可访问；未实际试玩。该帖是回复，但是作者本人宣布自己做的游戏。",
+          "playable_url": "https://3sided.co.in/shade-shade-hide/"
         },
         {
           "id": "builder:2129734345229259192",
@@ -345,6 +418,78 @@
           ],
           "notes": "本轮打开了原帖给出的演示页或仓库页面，确认地址可访问；未实际试玩或安装，不把页面可打开当作功能已证实。",
           "repo_url": "https://github.com/seiyaosawa/egomemo"
+        },
+        {
+          "id": "builder:2129786528389820886",
+          "title": "Astral Archive：零依赖的宇宙抽卡",
+          "summary": "这是一款可以在网页里直接玩的宇宙主题抽卡游戏，作者说它没有外部依赖，有 15 张原创 SVG 卡牌和网页音效，并声称超稀有卡的概率约为一百亿分之一。打开 GitHub Pages 上的演示即可抽卡。适合想随手抽几下、看看卡面和音效的人。",
+          "source_url": "https://x.com/llp1887018/status/2129786528389820886",
+          "author": "@llp1887018",
+          "published_at": "2026-12-07T03:54:12.000Z",
+          "author_claim": "I built Astral Archive — a zero-dependency cosmic gacha web game with 1-in-10B ultra-rare odds, 15 original SVG cards & Web Audio. Shoutout to @devinai for helping me ship our global polish update, unit tests & live browser QA in one run!",
+          "verified_evidence": "本轮于北京时间 2026-12-07 22:13 打开 https://dadavinqi.github.io/astral-archive/ ，HTTP 200，标题为 “Astral Archive · Free Cosmic Card Collector”，页面口号为 “Collect the impossible.”。未实际抽卡，也未核验稀有概率或是否零依赖。",
+          "score": 0,
+          "verified_at": "2026-12-07T22:15:28+08:00",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "notes": "本轮打开了原帖给出的演示页，确认地址可访问；未实际试玩。未把 Devin 协助发布的说法当作已证实。",
+          "playable_url": "https://dadavinqi.github.io/astral-archive/"
+        },
+        {
+          "id": "builder:2129881258402718045",
+          "title": "Blindsketch：一人描述、一人闭眼画",
+          "summary": "这是一款免费的家庭画画游戏：一个人看着秘密图描述，另一个人闭着眼睛画，再揭晓对比。页面写明有 66 张图、6 个关卡，浏览器打开即可玩，不用登录，也没有广告。适合想跟孩子或朋友一起玩、又不怕画得离谱的人。",
+          "source_url": "https://x.com/novalumenlabs/status/2129881258402718045",
+          "author": "@novalumenlabs",
+          "published_at": "2026-12-07T10:10:37.000Z",
+          "author_claim": "I made a drawing game where the artist keeps their eyes shut. One player describes the picture, the other draws it blind, then you compare. 66 pictures, free in the browser, no sign-in, no ads. (Screenshot is a demo round.)",
+          "verified_evidence": "本轮于北京时间 2026-12-07 22:14 打开 https://blindsketch.lumenlabs.works/ ，使用常规浏览器标识后 HTTP 200，标题为 “Blindsketch: the blind drawing game for kids and parents”，简介与玩法说明（描述、闭眼画、揭晓）与作者所述一致，并写明免费、无需登录。未实际开一局试玩。",
+          "score": 0,
+          "verified_at": "2026-12-07T22:15:28+08:00",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "notes": "本轮打开了原帖给出的演示页，确认地址可访问；未实际试玩，不把页面可打开当作玩法已证实。无登录请求时该站可能返回防护页，用浏览器标识可打开正文。",
+          "playable_url": "https://blindsketch.lumenlabs.works/"
+        },
+        {
+          "id": "builder:2129930775185244525",
+          "title": "Puka in Amsterdam：变成一只猫逛阿姆斯特丹运河区",
+          "summary": "作者用 OpenStreetMap 数据和 three.js 做了一个低面数阿姆斯特丹市中心，你可以变成家里的猫 Puka，在运河区里自由逛。打开 pukainamsterdam.com 即可在浏览器里玩，不用注册。适合喜欢在三维地图里闲逛、或想看用开放地图数据做场景的人。",
+          "source_url": "https://x.com/nota_codeur/status/2129930775185244525",
+          "author": "@nota_codeur",
+          "published_at": "2026-12-07T13:27:23.000Z",
+          "author_claim": "just posted on reddit about the free web game i made. Reddit title: I built Amsterdam's city centre from OpenStreetMap data in three.js and you can explore it as a cat (PLAY FREE). Play it in the browser (no sign-up): https://pukainamsterdam.com/",
+          "verified_evidence": "本轮于北京时间 2026-12-07 22:14 打开作者在 Reddit 上给出的可玩地址 https://pukainamsterdam.com/ ，HTTP 200 并跳转到 /web/ ，页面标题为 “Amsterdam — low poly”；同时打开了原帖指向的 Reddit 介绍页，确认可玩链接来自作者自述。未实际以猫的视角在场景里游玩。",
+          "score": 0,
+          "verified_at": "2026-12-07T22:15:28+08:00",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "notes": "原帖本身只链到 Reddit 介绍，可玩地址写在该 Reddit 帖中，本轮已打开介绍页和演示页。未实际试玩。",
+          "playable_url": "https://pukainamsterdam.com/"
+        },
+        {
+          "id": "builder:2129939001041645831",
+          "title": "Minjoya：在浏览器里一起敲除夜之钟",
+          "summary": "日本寺庙会在除夕敲 108 下钟，作者做了这个网页，让人在地图上一起点钟、看涟漪传开。页面目前标明是测试版，作者邀请大家在 12 月 12 日世界时 12:50 进入、13:00 第一敲。现在打开即可先看界面；适合想体验跨时区一起敲钟的人。",
+          "source_url": "https://x.com/dueyama/status/2129939001041645831",
+          "author": "@dueyama",
+          "published_at": "2026-12-07T14:00:04.000Z",
+          "author_claim": "On New Year's Eve, temples across Japan ring their bells 108 times. I built Minjoya so you can join from anywhere. Tap the bell and watch ripples spread across the map. Try it Sat, Dec 12! Tap Join from 12:50 UTC, before the first strike at 13:00 UTC.",
+          "verified_evidence": "本轮于北京时间 2026-12-07 22:13 打开 https://joya-bell-night.dueyama.chatgpt.site/ ，HTTP 200，标题为 “みんなで除夜の鐘・みんじょや（テスト版）”，与作者所说的一起敲除夜之钟相符，并标明为测试版。未实际参与敲钟，也未等到作者所说的 12 月 12 日活动时刻。",
+          "score": 0,
+          "verified_at": "2026-12-07T22:15:28+08:00",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "notes": "页面可打开，但是测试版；作者公布的正式一起敲钟时间是 12 月 12 日 12:50 UTC（北京时间 20:50）起。未实际试敲。",
+          "playable_url": "https://joya-bell-night.dueyama.chatgpt.site/"
         }
       ],
       "sources": [
@@ -352,14 +497,22 @@
           "source": "bot-x-web",
           "generated_at": "2026-12-07T10:16:02+08:00",
           "item_count": 8
+        },
+        {
+          "source": "bot-x-web",
+          "generated_at": "2026-12-07T22:15:28+08:00",
+          "item_count": 16
         }
       ],
       "meta": {
         "source_meta": {
           "window_start": "2026-12-06T22:09:09+08:00",
-          "window_end": "2026-12-07T10:13:00+08:00",
-          "ingest_note": "Morning: 8 independent builder demos/tools; official daily fetched separately (7 items); no new deals in-window.",
-          "research_note": "Window 2026-12-06T22:09:09+08:00 to 2026-12-07T10:13:00+08:00。共用免费公开 X 读取（searchPostsAll / getPostsByIds / 短链解析），未使用 grok CLI（当次不可用），也未动用用户付费 X API。构建类按既定 recency 分组检索；羊毛先按官方/创始人账号精确检索，再分组关键词检索，并核验公开网页线索。未收录：Lovable 邀请码、MLH / Grok for Builders / Kimi for Science / Verizon 等既有计划、Manus 墨西哥活动（早于窗口）、已发布的 Antigravity 重置，以及代充倒卖。"
+          "window_end": "2026-12-07T22:20:00+08:00",
+          "ingest_note": "Evening append: added 8 builder items to morning 8; official daily left untouched; no new deals in-window.",
+          "research_note": "Evening window 2026-12-07T10:13:00+08:00 to 2026-12-07T22:20:00+08:00。共用免费公开 X 读取（searchPostsAll / getPostsByIds / 短链解析），未使用 grok CLI（当次不可用），也未动用用户付费 X API。构建类按既定 recency 分组并做时间切片；羊毛先按官方/创始人账号精确检索，再分组关键词检索，并核验公开网页线索。未覆盖上午已收录的日报与 builder。",
+          "morning_item_count": 8,
+          "evening_added": 8,
+          "evening_window_start": "2026-12-07T10:13:00+08:00"
         },
         "ingest_source": "bot-x-web"
       }
@@ -371,14 +524,20 @@
           "source": "bot-x-web",
           "generated_at": "2026-12-07T10:16:02+08:00",
           "item_count": 0
+        },
+        {
+          "source": "bot-x-web",
+          "generated_at": "2026-12-07T22:15:28+08:00",
+          "item_count": 0
         }
       ],
       "meta": {
         "source_meta": {
           "window_start": "2026-12-06T22:09:09+08:00",
-          "window_end": "2026-12-07T10:13:00+08:00",
-          "ingest_note": "Morning: no new in-window deals after official-account and keyword search plus public web checks.",
-          "research_note": "官方/创始人账号检索（Cognition/Devin/Factory、Cursor、Replit、Lovable/Bolt、v0/Vercel、Warp/Augment/Amp、Kilo/Cline/Zed、OpenRouter/Modal）；Windsurf 官方 handle 已退役或冻结，未编造 from: 组。关键词检索 credits/hackathon/羊毛/教育优惠。未收录既有长期项目与本窗口前已出现的活动。"
+          "window_end": "2026-12-07T22:20:00+08:00",
+          "ingest_note": "Evening: no new in-window deals after official-account and keyword search plus public web checks. Morning also had 0 deals.",
+          "research_note": "官方/创始人账号检索（Cognition/Devin/Factory、Cursor、Replit、Lovable/Bolt、v0/Vercel、Warp/Augment/Amp、Kilo/Cline/Zed、OpenRouter/Modal）；Windsurf 官方 handle 已退役或冻结，未编造 from: 组。关键词检索 credits/hackathon/羊毛。未收录既有长期项目、已过截止或往期已出站活动。",
+          "evening_window_start": "2026-12-07T10:13:00+08:00"
         },
         "ingest_source": "bot-x-web",
         "empty_reason": "no_match_12h_verifiable",
