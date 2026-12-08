@@ -1,226 +1,96 @@
 {
-  "edition_date": "2026-12-07",
-  "edition_url": "e/2026-12-07.html",
+  "edition_date": "2026-12-08",
+  "edition_url": "e/2026-12-08.html",
   "counts": {
-    "daily": 7,
-    "builder": 16,
-    "deals": 0
+    "daily": 12,
+    "builder": 6,
+    "deals": 1
   },
   "builder_items": [
     {
-      "id": "builder:2129674940215406603",
-      "title": "Embla 1.1：限时试用一台工作站上的丹麦模型",
-      "author": "@Dennis_Rye",
-      "source_url": "https://x.com/Dennis_Rye/status/2129674940215406603",
-      "playable_url": "https://embla.vndr.dk/",
+      "id": "builder:2130050363026018434",
+      "title": "全世界全天プラネタリウム：举起手机，看向哪个方向就显示哪里的星空",
+      "author": "@sasakireijiyagi",
+      "source_url": "https://x.com/sasakireijiyagi/status/2130050363026018434",
+      "playable_url": "https://planetarium.sasakireijiyagi.com/",
       "repo_url": null,
-      "published_beijing": "2026-12-07 04:30 北京时间",
+      "published_beijing": "2026-12-08 05:22 北京时间",
       "verification_tags": [
         "author_claim",
         "untested"
       ]
     },
     {
-      "id": "builder:2129697340110037341",
-      "title": "booth：在网页里拍一条拍立得",
-      "author": "@elsaprofitable",
-      "source_url": "https://x.com/elsaprofitable/status/2129697340110037341",
-      "playable_url": "https://elsacai.com/booth",
+      "id": "builder:2130018306652270807",
+      "title": "Three.js Cinematic Skill：给编码助手一张参考图，生成实时电影感 three.js 场景",
+      "author": "@michaelheina",
+      "source_url": "https://x.com/michaelheina/status/2130018306652270807",
+      "playable_url": "https://www.michaelheina.com/lab/last-autumn-on-earth/",
+      "repo_url": "https://github.com/michaelheina/threejs-cinematic-skill-for-agents",
+      "published_beijing": "2026-12-08 03:15 北京时间",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ]
+    },
+    {
+      "id": "builder:2130026386366615911",
+      "title": "Wildpage：魔导书像轮盘一样翻页，停住就施法的卡组构筑肉鸽",
+      "author": "@yasukke00",
+      "source_url": "https://x.com/yasukke00/status/2130026386366615911",
+      "playable_url": "https://wildpage-playtest.wildpage.workers.dev/",
       "repo_url": null,
-      "published_beijing": "2026-12-07 05:59 北京时间",
+      "published_beijing": "2026-12-08 03:47 北京时间",
       "verification_tags": [
         "author_claim",
         "untested"
       ]
     },
     {
-      "id": "builder:2129908793073172548",
-      "title": "Kindle：扮演水灵，把小动物送回家",
-      "author": "@chirovisuals",
-      "source_url": "https://x.com/chirovisuals/status/2129908793073172548",
-      "playable_url": "https://kindle.chirostudio.xyz/",
+      "id": "builder:2130026578856005709",
+      "title": "A-Combinator：从车库起步，十二周里经营一家创业公司",
+      "author": "@PostsWhenB0red",
+      "source_url": "https://x.com/PostsWhenB0red/status/2130026578856005709",
+      "playable_url": "https://bootstrap-arcade.netlify.app/a-combinator/",
       "repo_url": null,
-      "published_beijing": "2026-12-07 20:00 北京时间",
+      "published_beijing": "2026-12-08 03:48 北京时间",
       "verification_tags": [
         "author_claim",
         "untested"
       ]
     },
     {
-      "id": "builder:2129765547990474865",
-      "title": "LangSpan：让多个编码助手并行改同一仓库时别互相踩",
-      "author": "@langej117",
-      "source_url": "https://x.com/langej117/status/2129765547990474865",
-      "playable_url": "https://langspan.dev/",
-      "repo_url": "https://github.com/Langspan/LangSpan.dev",
-      "published_beijing": "2026-12-07 10:30 北京时间",
+      "id": "builder:2130033893629886876",
+      "title": "Duvar Motoru：83 个动态 ASCII 场景的 Mac 动态壁纸，可先在浏览器看",
+      "author": "@orbixai27",
+      "source_url": "https://x.com/orbixai27/status/2130033893629886876",
+      "playable_url": "https://orbixai27.github.io/duvar-motoru/",
+      "repo_url": "https://github.com/orbixai27/duvar-motoru",
+      "published_beijing": "2026-12-08 04:17 北京时间",
       "verification_tags": [
         "author_claim",
         "untested"
       ]
     },
     {
-      "id": "builder:2129728042687967391",
-      "title": "Marble Ground：在浏览器里实时光追玻璃弹珠",
-      "author": "@lukevanin",
-      "source_url": "https://x.com/lukevanin/status/2129728042687967391",
-      "playable_url": "https://marbleground.com",
+      "id": "builder:2130097858158473239",
+      "title": "Sparkwalk：一个按键，提着灯笼沿燃烧的引线前进",
+      "author": "@kisoStudio",
+      "source_url": "https://x.com/kisoStudio/status/2130097858158473239",
+      "playable_url": "https://kisostudio.itch.io/sparkwalk",
       "repo_url": null,
-      "published_beijing": "2026-12-07 08:01 北京时间",
-      "verification_tags": [
-        "author_claim",
-        "untested"
-      ]
-    },
-    {
-      "id": "builder:2129700180689899847",
-      "title": "Makima：离线的太空与火箭问答助手",
-      "author": "@ixchio",
-      "source_url": "https://x.com/ixchio/status/2129700180689899847",
-      "playable_url": "https://huggingface.co/spaces/Redhanuman/makima",
-      "repo_url": null,
-      "published_beijing": "2026-12-07 06:11 北京时间",
-      "verification_tags": [
-        "author_claim",
-        "untested"
-      ]
-    },
-    {
-      "id": "builder:2129703206083272792",
-      "title": "Hill Climbers：在真实地形上看优化算法怎么爬山",
-      "author": "@fewshotray",
-      "source_url": "https://x.com/fewshotray/status/2129703206083272792",
-      "playable_url": "https://rayarka.github.io/hillclimbing-optimiser/",
-      "repo_url": null,
-      "published_beijing": "2026-12-07 06:23 北京时间",
-      "verification_tags": [
-        "author_claim",
-        "untested"
-      ]
-    },
-    {
-      "id": "builder:2129786548317286856",
-      "title": "Fact or Fiction：点出哪句是真的，再核对出处",
-      "author": "@TriviaLodge",
-      "source_url": "https://x.com/TriviaLodge/status/2129786548317286856",
-      "playable_url": "https://factorfiction.trivialodge.app",
-      "repo_url": null,
-      "published_beijing": "2026-12-07 11:54 北京时间",
-      "verification_tags": [
-        "author_claim",
-        "untested"
-      ]
-    },
-    {
-      "id": "builder:2129887758110060626",
-      "title": "Shade, shade, hide：吸血鬼白天找荫回家",
-      "author": "@space_dacait",
-      "source_url": "https://x.com/space_dacait/status/2129887758110060626",
-      "playable_url": "https://3sided.co.in/shade-shade-hide/",
-      "repo_url": null,
-      "published_beijing": "2026-12-07 18:36 北京时间",
-      "verification_tags": [
-        "author_claim",
-        "untested"
-      ]
-    },
-    {
-      "id": "builder:2129734345229259192",
-      "title": "Prática：把舞蹈短视频拆开循环练",
-      "author": "@FarzadHayat",
-      "source_url": "https://x.com/FarzadHayat/status/2129734345229259192",
-      "playable_url": "https://pratica.farzadhayat.dev",
-      "repo_url": "https://github.com/FarzadHayat/pratica",
-      "published_beijing": "2026-12-07 08:26 北京时间",
-      "verification_tags": [
-        "author_claim",
-        "untested"
-      ]
-    },
-    {
-      "id": "builder:2129736470621823288",
-      "title": "VibeTile：先轻松连消、再被第二关加码的网页叠牌",
-      "author": "@gaomao8595",
-      "source_url": "https://x.com/gaomao8595/status/2129736470621823288",
-      "playable_url": "https://vibetile-play.pages.dev/",
-      "repo_url": null,
-      "published_beijing": "2026-12-07 08:35 北京时间",
-      "verification_tags": [
-        "author_claim",
-        "untested"
-      ]
-    },
-    {
-      "id": "builder:2129741310122954786",
-      "title": "egomemo：写文档时把 PDF 和示意图留在旁边",
-      "author": "@1003work",
-      "source_url": "https://x.com/1003work/status/2129741310122954786",
-      "playable_url": null,
-      "repo_url": "https://github.com/seiyaosawa/egomemo",
-      "published_beijing": "2026-12-07 08:54 北京时间",
-      "verification_tags": [
-        "author_claim",
-        "untested"
-      ]
-    },
-    {
-      "id": "builder:2129786528389820886",
-      "title": "Astral Archive：零依赖的宇宙抽卡",
-      "author": "@llp1887018",
-      "source_url": "https://x.com/llp1887018/status/2129786528389820886",
-      "playable_url": "https://dadavinqi.github.io/astral-archive/",
-      "repo_url": null,
-      "published_beijing": "2026-12-07 11:54 北京时间",
-      "verification_tags": [
-        "author_claim",
-        "untested"
-      ]
-    },
-    {
-      "id": "builder:2129881258402718045",
-      "title": "Blindsketch：一人描述、一人闭眼画",
-      "author": "@novalumenlabs",
-      "source_url": "https://x.com/novalumenlabs/status/2129881258402718045",
-      "playable_url": "https://blindsketch.lumenlabs.works/",
-      "repo_url": null,
-      "published_beijing": "2026-12-07 18:10 北京时间",
-      "verification_tags": [
-        "author_claim",
-        "untested"
-      ]
-    },
-    {
-      "id": "builder:2129930775185244525",
-      "title": "Puka in Amsterdam：变成一只猫逛阿姆斯特丹运河区",
-      "author": "@nota_codeur",
-      "source_url": "https://x.com/nota_codeur/status/2129930775185244525",
-      "playable_url": "https://pukainamsterdam.com/",
-      "repo_url": null,
-      "published_beijing": "2026-12-07 21:27 北京时间",
-      "verification_tags": [
-        "author_claim",
-        "untested"
-      ]
-    },
-    {
-      "id": "builder:2129939001041645831",
-      "title": "Minjoya：在浏览器里一起敲除夜之钟",
-      "author": "@dueyama",
-      "source_url": "https://x.com/dueyama/status/2129939001041645831",
-      "playable_url": "https://joya-bell-night.dueyama.chatgpt.site/",
-      "repo_url": null,
-      "published_beijing": "2026-12-07 22:00 北京时间",
+      "published_beijing": "2026-12-08 08:31 北京时间",
       "verification_tags": [
         "author_claim",
         "untested"
       ]
     }
   ],
-  "deals_empty_message": "本次未找到同时满足最近12小时新鲜度与可核验要求的新优惠（不等于全网无优惠）。",
+  "deals_empty_message": "本期暂无同时满足新鲜度与可核验要求的优惠。",
   "daily_empty_message": "当日暂无 AI 动态生成结果。",
-  "legacy_daily_url": "2026-12-07.html",
-  "daily_source_date": "2026-12-07",
+  "legacy_daily_url": "2026-12-08.html",
+  "daily_source_date": "2026-12-08",
   "daily_ingest_source": "aihot-news-api-v1-dailies",
-  "daily_official_page": "https://aihot.news/daily/2026-12-07",
-  "note": "网站预览：完整结果在期次页。日报栏目日期=2026-12-07（AIHOT 第三方汇总转载，未独立核验）；官方页=https://aihot.news/daily/2026-12-07。统一飞书摘要发送与生产切流尚未启用。"
+  "daily_official_page": "https://aihot.news/daily/2026-12-08",
+  "note": "网站预览：完整结果在期次页。日报栏目日期=2026-12-08（AIHOT 第三方汇总转载，未独立核验）；官方页=https://aihot.news/daily/2026-12-08。统一飞书摘要发送与生产切流尚未启用。"
 }

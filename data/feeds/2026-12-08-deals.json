@@ -1,0 +1,39 @@
+{
+  "schema_version": "1.0",
+  "edition_date": "2026-12-08",
+  "channel": "deals",
+  "source": "bot-x-web",
+  "generated_at": "2026-12-08T10:32:06+08:00",
+  "items": [
+    {
+      "id": "deal:2129981637647642774",
+      "title": "Devin Red Teaming 上线：每个组织可免费做一次完整红队安全评估",
+      "summary": "Cognition 12 月 7 日发布 Devin Red Teaming，用智能体群模拟攻击者测试企业线上应用，给出可复现的漏洞证明并提交修复 PR。官方博客写明到 2027 年 1 月每个组织可免费做一次完整攻击面红队测试，适合想给线上系统做安全体检的团队。",
+      "source_url": "https://x.com/cognition/status/2129981637647642774",
+      "author": "@cognition",
+      "published_at": "2026-12-07T16:49:30.000Z",
+      "author_claim": "Devin Red Teaming is available today for Devin customers. Through January, we’re offering $100M+ in credits so that every organization can run a full red-team assessment of its attack surface before adversaries do.",
+      "verified_evidence": "本轮于北京时间 2026-12-08 打开官方博客 https://devin.ai/blog/red-teaming ，HTTP 200，标题“Introducing Devin Red Teaming: Attack Yourself First”，标注 Cognition | December 7, 2026，正文写明“Through January 2027, every organization gets one free comprehensive red team test of its attack surface, as part of the $100M+ in free scans”，并说明已是 Devin 客户可直接发起扫描，新用户需注册或联系团队；流程第一步是登记自有系统并由 Devin 团队核实所有权。https://devin.ai/security 返回 HTTP 200，页面有“Security promo: One free Devin Red Teaming scan with SWE-2.1 Cyber”。未替用户申请或领取。",
+      "score": 31,
+      "verified_at": "2026-12-08T10:32:06+08:00",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "notes": "官方账号串帖（首帖 860 赞）与官方博客同日发布，均在本窗口内；发布去重表中没有该活动。赠送的是一次红队安全评估/扫描，不是通用的 Devin 编码额度。",
+      "deal": {
+        "threshold": "面向组织：每个组织一次免费的完整红队测试。需登记自己拥有的系统并由 Devin 团队核实所有权后才能扫描；已是 Devin 客户可直接发起，新用户需注册或联系 Cognition 团队。",
+        "deadline": "Through January 2027，官方未给出具体日期",
+        "regions": [],
+        "restrictions": "免费的是一次红队安全评估，不是可自由使用的编码 credits；需通过目标所有权核实，且扫描只针对已登记的自有系统。官方没有说明免费扫描的具体价值或后续收费方式。未替用户申请。"
+      },
+      "playable_url": "https://devin.ai/blog/red-teaming"
+    }
+  ],
+  "source_meta": {
+    "window_start": "2026-12-07T22:20:00+08:00",
+    "window_end": "2026-12-08T10:25:46+08:00",
+    "ingest_note": "Morning: 1 new in-window deal after official-account and keyword search plus official blog check.",
+    "research_note": "官方/创始人账号检索（Cognition/Devin/Factory、Cursor、Replit、Lovable/Bolt、v0/Vercel、Warp/Augment/Amp、Kilo/Cline/Zed、OpenRouter/Modal）。Windsurf 官方 handle 已退役或冻结，未编造 from: 组。未收录既有长期项目与往期已出站活动。"
+  }
+}

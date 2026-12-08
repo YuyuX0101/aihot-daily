@@ -1,0 +1,125 @@
+{
+  "schema_version": "1.0",
+  "edition_date": "2026-12-08",
+  "channel": "builder",
+  "source": "bot-x-web",
+  "generated_at": "2026-12-08T10:32:06+08:00",
+  "items": [
+    {
+      "id": "builder:2130050363026018434",
+      "title": "全世界全天プラネタリウム：举起手机，看向哪个方向就显示哪里的星空",
+      "summary": "网页版全天星象仪，可选地球上任意地点和日期时间看当时的星空。手机开启方向感应后，朝向哪里屏幕就显示哪里的天空；白天也能看到星星，朝地面看能看到地球另一侧的星座。",
+      "source_url": "https://x.com/sasakireijiyagi/status/2130050363026018434",
+      "author": "@sasakireijiyagi",
+      "published_at": "2026-12-07T21:22:35.000Z",
+      "author_claim": "I made an \"All-Sky Planetarium for the Whole World.\" Point your phone anywhere to see the stars there, even in daytime. Point it at the ground to see the stars on the other side of the Earth.",
+      "verified_evidence": "本轮于北京时间 2026-12-08 10:25 打开 https://planetarium.sasakireijiyagi.com/ ，HTTP 200，标题为“全世界全天プラネタリウム — ヤギ製作所”，页面说明可从地球任意地点、任意日期时间查看星空，手机朝向哪里就显示哪里的天空，白天也能显示星星，地面以下的星也能看到，并写明计划扩展到 VR 眼镜。原帖短链 https://t.co/JfRsIRJTEo 跳转到同一地址。未实际试玩。",
+      "score": 25,
+      "verified_at": "2026-12-08T10:32:06+08:00",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "notes": "本轮打开了原帖给出的演示页或仓库页面，确认地址可访问；未实际试玩或安装，不把页面可打开当作功能已证实。",
+      "playable_url": "https://planetarium.sasakireijiyagi.com/"
+    },
+    {
+      "id": "builder:2130018306652270807",
+      "title": "Three.js Cinematic Skill：给编码助手一张参考图，生成实时电影感 three.js 场景",
+      "summary": "开源技能包（MIT），装进 Claude Code、Codex 或 Cursor 后，附一张参考图让助手复刻，就能得到浏览器里实时渲染的电影感 three.js 场景。仓库附 64 秒演示片完整源码和逐项修改前后对比，方便照着学和改。",
+      "source_url": "https://x.com/michaelheina/status/2130018306652270807",
+      "author": "@michaelheina",
+      "published_at": "2026-12-07T19:15:12.000Z",
+      "author_claim": "I'm sharing the Cinematic Skill I built for Claude, Codex and Cursor. One reference image in → a cinematic scene out, running live in the browser. Free and open source. ... In the repo: the skill, the full source of this trailer and a before/after for every fix. MIT.",
+      "verified_evidence": "本轮于北京时间 2026-12-08 10:25 打开 GitHub 仓库 michaelheina/threejs-cinematic-skill-for-agents，HTTP 200，README 写明这是给 Claude、Codex、Cursor 等编码助手用的开源技能，含 skills/threejs-cinematic-scenes 技能目录、演示片完整源码，以及 Claude Code、claude.ai、Codex/Cursor 的安装步骤；GitHub API 显示仓库创建于 2026-12-04T14:33Z，许可 MIT，7 星。演示页 https://www.michaelheina.com/lab/last-autumn-on-earth/ 返回 HTTP 200，页面写有实时 three.js、WASD 飞行等操作说明。未实际安装技能或生成场景。",
+      "score": 3,
+      "verified_at": "2026-12-08T10:32:06+08:00",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "notes": "本轮打开了仓库 README 和演示页，确认地址可访问、README 有安装与使用说明；未实际安装技能或让助手生成场景，不把页面可打开当作效果已证实。仓库本身创建于 12 月 4 日，作者在本窗口内（北京时间 12 月 8 日 03:15）发帖分享。",
+      "playable_url": "https://www.michaelheina.com/lab/last-autumn-on-earth/",
+      "repo_url": "https://github.com/michaelheina/threejs-cinematic-skill-for-agents"
+    },
+    {
+      "id": "builder:2130026578856005709",
+      "title": "A-Combinator：从车库起步，十二周里经营一家创业公司",
+      "summary": "免费的浏览器创业模拟游戏。选一个点子向 A-Combinator 合伙人路演，之后在办公桌上点电脑、电话、文件夹等物件来开发产品、投广告、招人或融资，办公室会从车库长成高楼，还有竞争对手抢用户。",
+      "source_url": "https://x.com/PostsWhenB0red/status/2130026578856005709",
+      "author": "@PostsWhenB0red",
+      "published_at": "2026-12-07T19:48:05.000Z",
+      "author_claim": "I didn't get into Y Combinator this round. So I built a game to larp as if I did. ... One garage. Twelve weeks. A $63M exit. Can you build a startup worth buying? 🚀 Play A-Combinator free",
+      "verified_evidence": "本轮于北京时间 2026-12-08 10:25 打开 https://bootstrap-arcade.netlify.app/a-combinator/ ，HTTP 200，标题为“A-Combinator”，页面 How to play 写明选点子向合伙人路演、被录取或自力更生，办公桌上的电脑、喇叭、电话、文件夹、公文包等分别对应开发、广告、陌路推销、招人、融资，办公室会从车库扩展成高楼，并有竞争对手。原帖短链 https://t.co/tfsV6tEhY9 跳转到 Bootstrap Arcade 首页 https://bootstrap-arcade.netlify.app/ （HTTP 200），首页主推 A-Combinator。未实际试玩。",
+      "score": 1,
+      "verified_at": "2026-12-08T10:32:06+08:00",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "notes": "本轮打开了游戏页和站点首页，确认地址可访问；未实际试玩，不把页面可打开当作玩法已证实。",
+      "playable_url": "https://bootstrap-arcade.netlify.app/a-combinator/"
+    },
+    {
+      "id": "builder:2130097858158473239",
+      "title": "Sparkwalk：一个按键，提着灯笼沿燃烧的引线前进",
+      "summary": "itch.io 上的免费单键小游戏，手机和电脑浏览器都能玩。提着灯笼沿燃烧的引线前进，按住屏幕任意位置就走，松手停下，身后的火星会追上来，按太久火星还会加速扑来；后面还有遮光的乌云和反转按键的风。",
+      "source_url": "https://x.com/kisoStudio/status/2130097858158473239",
+      "author": "@kisoStudio",
+      "published_at": "2026-12-08T00:31:19.000Z",
+      "author_claim": "I made Sparkwalk, a small one-button game. You carry a lantern along a burning fuse. Hold anywhere to walk; let go, and the spark behind you catches up. Hold too long and it lunges. Free to play in your browser, on phone or desktop",
+      "verified_evidence": "本轮于北京时间 2026-12-08 打开 https://kisostudio.itch.io/sparkwalk ，HTTP 200，标题为“Sparkwalk by KisoStudio”，页面有 Run game，说明与原帖一致（按住走、松手停、火星追赶、乌云、风向反转按键），itch 页面显示 Published 3 hours ago、状态 Released、平台 HTML5、作者 KisoStudio。未实际试玩。",
+      "score": 0,
+      "verified_at": "2026-12-08T10:32:06+08:00",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "notes": "本轮打开了原帖给出的演示页或仓库页面，确认地址可访问；未实际试玩或安装，不把页面可打开当作功能已证实。",
+      "playable_url": "https://kisostudio.itch.io/sparkwalk"
+    },
+    {
+      "id": "builder:2130026386366615911",
+      "title": "Wildpage：魔导书像轮盘一样翻页，停住就施法的卡组构筑肉鸽",
+      "summary": "独立开发者首帖作品，浏览器里的 2D 卡组构筑肉鸽 RPG，试玩版可直接打开。战斗靠一本像轮盘一样翻页的魔导书，看准时机停住翻页来施法，偏反应类战斗，作者说节奏快、容错低。图片、音乐、代码分别借助 ChatGPT、Suno、Claude 完成。",
+      "source_url": "https://x.com/yasukke00/status/2130026386366615911",
+      "author": "@yasukke00",
+      "published_at": "2026-12-07T19:47:19.000Z",
+      "author_claim": "I made a game 2D Deckbuilding roguelite rpg with a unique twist, the battle system is a grimoire that flips pages like a roulette, you stop the spin and cast your spell, reaction based combat ... Try it here in the browser, made with Chatgpt for images, Suno for music and Claude for coding.",
+      "verified_evidence": "本轮于北京时间 2026-12-08 打开 https://wildpage-playtest.wildpage.workers.dev/ ，HTTP 200，标题为“Wildpage — the spinning grimoire”，页面为 canvas 游戏容器，加载的脚本包中多次出现 Grimoire 字样。原帖短链 https://t.co/GSSrNIgWDM 跳转到同一地址。未实际试玩。",
+      "score": 1,
+      "verified_at": "2026-12-08T10:32:06+08:00",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "notes": "本轮打开了试玩页，确认地址可访问且是游戏页面；未实际试玩，不把页面可打开当作玩法已证实。试玩版（playtest），后续可能变动。",
+      "playable_url": "https://wildpage-playtest.wildpage.workers.dev/"
+    },
+    {
+      "id": "builder:2130033893629886876",
+      "title": "Duvar Motoru：83 个动态 ASCII 场景的 Mac 动态壁纸，可先在浏览器看",
+      "summary": "免费开源的 macOS 动态壁纸应用，在桌面图标后面播放 ASCII 字符动画，内置 83 个场景、8 个分类，也能把自己的图片转成 ASCII 壁纸。网页画廊可先点开场景全屏预览；dmg 未经 Apple 签名，首次打开要右键选“打开”。",
+      "source_url": "https://x.com/orbixai27/status/2130033893629886876",
+      "author": "@orbixai27",
+      "published_at": "2026-12-07T20:17:09.000Z",
+      "author_claim": "I built my own live wallpaper app for Mac. 83 animated ASCII scenes, free and open source. Tarayıcıda dene / try it",
+      "verified_evidence": "本轮于北京时间 2026-12-08 打开 https://orbixai27.github.io/duvar-motoru/ ，HTTP 200，标题为“Duvar Motoru — canlı ASCII duvar kağıtları”，页面写明是在桌面后面运行的动态 ASCII 壁纸、点卡片可全屏观看，并提供 Mac 下载和开源仓库链接。GitHub 仓库 orbixai27/duvar-motoru 返回 HTTP 200，README（土耳其语和英语）写明 83 个场景、8 个分类、dmg 安装、未经 Apple 签名需右键打开、可用 macOS 自带工具从源码构建。未实际安装。",
+      "score": 1,
+      "verified_at": "2026-12-08T10:32:06+08:00",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "notes": "本轮打开了浏览器画廊和仓库 README，确认地址可访问；未实际安装 Mac 应用，不把页面可打开当作功能已证实。",
+      "playable_url": "https://orbixai27.github.io/duvar-motoru/",
+      "repo_url": "https://github.com/orbixai27/duvar-motoru"
+    }
+  ],
+  "source_meta": {
+    "window_start": "2026-12-07T22:20:00+08:00",
+    "window_end": "2026-12-08T10:25:46+08:00",
+    "ingest_note": "Morning: 6 independent builder demos/tools; official daily fetched separately; deals 1.",
+    "research_note": "Window 2026-12-07T22:20:00+08:00 to 2026-12-08T10:25:46+08:00。共用免费公开 X 读取，未使用 grok CLI（当次不可用），也未动用用户付费 X API。构建类按既定 recency 分组检索；羊毛先按官方/创始人账号精确检索，再分组关键词检索，并核验公开网页。"
+  }
+}

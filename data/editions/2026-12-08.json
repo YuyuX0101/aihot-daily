@@ -1,0 +1,485 @@
+{
+  "edition_date": "2026-12-08",
+  "updated_at": "2026-12-08T02:32:19Z",
+  "channels": {
+    "daily": {
+      "items": [
+        {
+          "id": "daily:akb92r29d71pr0h6pi4b90j6w",
+          "title": "Goodfire 为 Kimi K3.1 Pro 发布基于激活探针的前沿级安全监控系统",
+          "summary": "【上游报道 · AIHOT 转载 · 未独立核验】Goodfire Research 发布一套针对 Kimi K3.1 Pro 的安全监控器，基于读取模型内部激活的 activation probes，覆盖 misuse、越权操作、reward hacking、prompt injection 等四类行为，性能对标闭源前沿模型的安全防护。",
+          "author": "Goodfire Research（网页）",
+          "published_at": null,
+          "verified_at": "2026-12-08T10:32:19+08:00",
+          "verification_tags": [
+            "aihot_repost",
+            "unverified_upstream",
+            "untested",
+            "hearsay"
+          ],
+          "notes": "AIHOT 转载 / 未独立核验；上游来源名：Goodfire Research（网页）；上游栏目：产品发布/更新；分类候选：模型发布/更新；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+          "score": 0,
+          "author_claim": "Goodfire 为 Kimi K3.1 Pro 发布基于激活探针的前沿级安全监控系统\n\n上游摘要：Goodfire Research 发布一套针对 Kimi K3.1 Pro 的安全监控器，基于读取模型内部激活的 activation probes，覆盖 misuse、越权操作、reward hacking、prompt injection 等四类行为，性能对标闭源前沿模型的安全防护。",
+          "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+          "source_url": "https://aihot.news/items/akb92r29d71pr0h6pi4b90j6w",
+          "playable_url": "https://www.goodfire.com/research/kimi-k3-1-monitors"
+        },
+        {
+          "id": "daily:f24tjrazygquprqcrny55k7ih",
+          "title": "英国 AISI 总结 AI 系统影响人类能力的研究发现",
+          "summary": "【上游报道 · AIHOT 转载 · 未独立核验】英国 AI Security Institute 的 Human Influence 团队总结两年来的数十项实证研究（超 8 万名参与者），系统梳理 AI 在关系建立、信息推断、心智理论、主动说服和身份隐藏五个方面的能力。",
+          "author": "英国 AI Security Institute：Blog（网页）",
+          "published_at": null,
+          "verified_at": "2026-12-08T10:32:19+08:00",
+          "verification_tags": [
+            "aihot_repost",
+            "unverified_upstream",
+            "untested",
+            "hearsay"
+          ],
+          "notes": "AIHOT 转载 / 未独立核验；上游来源名：英国 AI Security Institute：Blog（网页）；上游栏目：论文研究；分类候选：论文研究；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+          "score": 0,
+          "author_claim": "英国 AISI 总结 AI 系统影响人类能力的研究发现\n\n上游摘要：英国 AI Security Institute 的 Human Influence 团队总结两年来的数十项实证研究（超 8 万名参与者），系统梳理 AI 在关系建立、信息推断、心智理论、主动说服和身份隐藏五个方面的能力。",
+          "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+          "source_url": "https://aihot.news/items/f24tjrazygquprqcrny55k7ih",
+          "playable_url": "https://www.aisi.gov.uk/blog/what-have-we-learnt-about-how-ai-systems-can-influence-people"
+        },
+        {
+          "id": "daily:hn1zhutmbcpt8d4me3s1155nh",
+          "title": "GitHub Copilot Fusion 正式发布，编码智能体榜单登顶且成本约为 Claude Code 三分之一",
+          "summary": "【上游报道 · AIHOT 转载 · 未独立核验】GitHub 宣布 Copilot Fusion 正式可用，面向所有 Copilot 计划开放，提供 Standard、High、Max 三档努力等级。",
+          "author": "GitHub Blog",
+          "published_at": null,
+          "verified_at": "2026-12-08T10:32:19+08:00",
+          "verification_tags": [
+            "aihot_repost",
+            "unverified_upstream",
+            "untested",
+            "hearsay"
+          ],
+          "notes": "AIHOT 转载 / 未独立核验；上游来源名：GitHub Blog；上游栏目：产品发布/更新；分类候选：模型发布/更新；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+          "score": 0,
+          "author_claim": "GitHub Copilot Fusion 正式发布，编码智能体榜单登顶且成本约为 Claude Code 三分之一\n\n上游摘要：GitHub 宣布 Copilot Fusion 正式可用，面向所有 Copilot 计划开放，提供 Standard、High、Max 三档努力等级。",
+          "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+          "source_url": "https://aihot.news/items/hn1zhutmbcpt8d4me3s1155nh",
+          "playable_url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/"
+        },
+        {
+          "id": "daily:hnd22inik5hmn1ydr5uu1bzm5",
+          "title": "Suno 发布 AI 音乐与人类创作变现原则，将推出 Liner Notes 和 human-authored 徽章",
+          "summary": "【上游报道 · AIHOT 转载 · 未独立核验】Suno 公布一套以人类创作为中心的 AI 音乐变现原则，表示认同 YouTube 等流媒体平台将纯 AI 生成曲目排除出变现的计划。具体措施包括推出可选的 Liner Notes 私密只读链接展示歌曲的人类创作投入，对达到最低可验证人类创作量的歌曲提供 human-authored 徽章选项，并继续与 DSP 等平台扩大合作。",
+          "author": "Suno：Blog（网页）",
+          "published_at": null,
+          "verified_at": "2026-12-08T10:32:19+08:00",
+          "verification_tags": [
+            "aihot_repost",
+            "unverified_upstream",
+            "untested",
+            "hearsay"
+          ],
+          "notes": "AIHOT 转载 / 未独立核验；上游来源名：Suno：Blog（网页）；上游栏目：行业动态；分类候选：产品发布/更新；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+          "score": 0,
+          "author_claim": "Suno 发布 AI 音乐与人类创作变现原则，将推出 Liner Notes 和 human-authored 徽章\n\n上游摘要：Suno 公布一套以人类创作为中心的 AI 音乐变现原则，表示认同 YouTube 等流媒体平台将纯 AI 生成曲目排除出变现的计划。具体措施包括推出可选的 Liner Notes 私密只读链接展示歌曲的人类创作投入，对达到最低可验证人类创作量的歌曲提供 human-authored 徽章选项，并继续与 DSP 等平台扩大合作。",
+          "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+          "source_url": "https://aihot.news/items/hnd22inik5hmn1ydr5uu1bzm5",
+          "playable_url": "https://suno.com/blog/promoting-human-artistry-and-a-healthy-music-ecosystem"
+        },
+        {
+          "id": "daily:n9ivcfclfbz7ucgt379yy4qzi",
+          "title": "Anthropic 随机对照试验：Claude Code 能否加速社会科学研究",
+          "summary": "【上游报道 · AIHOT 转载 · 未独立核验】Anthropic 发布随机对照试验结果，向 400 名未用过编码智能体的定量社会科学家随机提供两个月 Claude Code，随访六个月。",
+          "author": "Anthropic：Research（发表成果 · 网页）",
+          "published_at": null,
+          "verified_at": "2026-12-08T10:32:19+08:00",
+          "verification_tags": [
+            "aihot_repost",
+            "unverified_upstream",
+            "untested",
+            "hearsay"
+          ],
+          "notes": "AIHOT 转载 / 未独立核验；上游来源名：Anthropic：Research（发表成果 · 网页）；上游栏目：论文研究；分类候选：模型发布/更新；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+          "score": 0,
+          "author_claim": "Anthropic 随机对照试验：Claude Code 能否加速社会科学研究\n\n上游摘要：Anthropic 发布随机对照试验结果，向 400 名未用过编码智能体的定量社会科学家随机提供两个月 Claude Code，随访六个月。",
+          "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+          "source_url": "https://aihot.news/items/n9ivcfclfbz7ucgt379yy4qzi",
+          "playable_url": "https://www.anthropic.com/research/social-science-rct"
+        },
+        {
+          "id": "daily:q9azxqxg4bpkm5w589ez7ow13",
+          "title": "OpenAI 申请驳回 Tumbler Ridge 校园枪击案相关诉讼，法官拒绝封存 ChatGPT 对话记录",
+          "summary": "【上游报道 · AIHOT 转载 · 未独立核验】OpenAI 于周一向联邦法院申请驳回 Tumbler Ridge 校园枪击案引发的诉讼，辩称其没有法律义务向执法部门报告枪手 Van Rootselaar 与 ChatGPT 的互动或其犯罪行为。",
+          "author": "TechCrunch：AI（RSS）",
+          "published_at": null,
+          "verified_at": "2026-12-08T10:32:19+08:00",
+          "verification_tags": [
+            "aihot_repost",
+            "unverified_upstream",
+            "untested",
+            "hearsay"
+          ],
+          "notes": "AIHOT 转载 / 未独立核验；上游来源名：TechCrunch：AI（RSS）；上游栏目：行业动态；分类候选：模型发布/更新；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+          "score": 0,
+          "author_claim": "OpenAI 申请驳回 Tumbler Ridge 校园枪击案相关诉讼，法官拒绝封存 ChatGPT 对话记录\n\n上游摘要：OpenAI 于周一向联邦法院申请驳回 Tumbler Ridge 校园枪击案引发的诉讼，辩称其没有法律义务向执法部门报告枪手 Van Rootselaar 与 ChatGPT 的互动或其犯罪行为。",
+          "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+          "source_url": "https://aihot.news/items/q9azxqxg4bpkm5w589ez7ow13",
+          "playable_url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/"
+        },
+        {
+          "id": "daily:t5l043l0vfow119a7gmgd4dcs",
+          "title": "Nvidia 与中国监管机构的非公开协议被指帮助中国 AI 实验室追赶",
+          "summary": "【上游报道 · AIHOT 转载 · 未独立核验】TechCrunch 报道，Nvidia CEO 黄仁勋在国会质询时承认与中国政府存在一份非公开协议，该协议因可能涉及出口管制违规而受到新审视。2019 年 Nvidia 以 69 亿美元收购 Mellanox 时，中国反垄断监管方要求其承诺不将关键技术转移到美国。",
+          "author": "TechCrunch：AI（RSS）",
+          "published_at": null,
+          "verified_at": "2026-12-08T10:32:19+08:00",
+          "verification_tags": [
+            "aihot_repost",
+            "unverified_upstream",
+            "untested",
+            "hearsay"
+          ],
+          "notes": "AIHOT 转载 / 未独立核验；上游来源名：TechCrunch：AI（RSS）；上游栏目：行业动态；分类候选：行业动态；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+          "score": 0,
+          "author_claim": "Nvidia 与中国监管机构的非公开协议被指帮助中国 AI 实验室追赶\n\n上游摘要：TechCrunch 报道，Nvidia CEO 黄仁勋在国会质询时承认与中国政府存在一份非公开协议，该协议因可能涉及出口管制违规而受到新审视。2019 年 Nvidia 以 69 亿美元收购 Mellanox 时，中国反垄断监管方要求其承诺不将关键技术转移到美国。",
+          "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+          "source_url": "https://aihot.news/items/t5l043l0vfow119a7gmgd4dcs",
+          "playable_url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/"
+        },
+        {
+          "id": "daily:txllhzwnsay4lsbmta5mk1f3t",
+          "title": "Anthropic 前向部署团队详解企业智能体从想法到生产的五阶段 13 步方法",
+          "summary": "【上游报道 · AIHOT 转载 · 未独立核验】Anthropic 的前向部署工程师团队分享企业级智能体从想法到生产的完整方法论，分为五个阶段共 13 步，覆盖用例优先级、发现与设计、构建与评估、上线和持续维护。",
+          "author": "Claude：Blog（网页）",
+          "published_at": null,
+          "verified_at": "2026-12-08T10:32:19+08:00",
+          "verification_tags": [
+            "aihot_repost",
+            "unverified_upstream",
+            "untested",
+            "hearsay"
+          ],
+          "notes": "AIHOT 转载 / 未独立核验；上游来源名：Claude：Blog（网页）；上游栏目：技巧与观点；分类候选：行业动态；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+          "score": 0,
+          "author_claim": "Anthropic 前向部署团队详解企业智能体从想法到生产的五阶段 13 步方法\n\n上游摘要：Anthropic 的前向部署工程师团队分享企业级智能体从想法到生产的完整方法论，分为五个阶段共 13 步，覆盖用例优先级、发现与设计、构建与评估、上线和持续维护。",
+          "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+          "source_url": "https://aihot.news/items/txllhzwnsay4lsbmta5mk1f3t",
+          "playable_url": "https://claude.com/blog/how-anthropics-engineers-turn-ideas-into-ai-agents"
+        },
+        {
+          "id": "daily:vvv37dul17gqokz1zmxrrymkl",
+          "title": "Grok Bot 工程负责人批驳 software factory 一词，给出用 Agent 改进代码库的七大类技术清单",
+          "summary": "【上游报道 · AIHOT 转载 · 未独立核验】Lauren Tan 表示 software factory 一词语义已被稀释成空洞行话，呼吁工程师更具体地讨论能真正改善 Agent 效果的技术。",
+          "author": "X：Lauren Tan（SpaceXSI，Grok Bot 工程负责人） (@poteto)",
+          "published_at": null,
+          "verified_at": "2026-12-08T10:32:19+08:00",
+          "verification_tags": [
+            "aihot_repost",
+            "unverified_upstream",
+            "untested",
+            "hearsay"
+          ],
+          "notes": "AIHOT 转载 / 未独立核验；上游来源名：X：Lauren Tan（SpaceXSI，Grok Bot 工程负责人） (@poteto)；上游栏目：技巧与观点；分类候选：模型发布/更新；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+          "score": 0,
+          "author_claim": "Grok Bot 工程负责人批驳 software factory 一词，给出用 Agent 改进代码库的七大类技术清单\n\n上游摘要：Lauren Tan 表示 software factory 一词语义已被稀释成空洞行话，呼吁工程师更具体地讨论能真正改善 Agent 效果的技术。",
+          "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+          "source_url": "https://aihot.news/items/vvv37dul17gqokz1zmxrrymkl",
+          "playable_url": "https://x.com/poteto/status/2130046873268334977"
+        },
+        {
+          "id": "daily:wovuxsvxusao5jzlb1zsfb4r5",
+          "title": "AI与密码学危机始末梳理：OpenAI与Anthropic发布联合声明，比特币跌破42000美元",
+          "summary": "【上游报道 · AIHOT 转载 · 未独立核验】作者梳理了近期AI与密码学危机的完整时间线。",
+          "author": "公众号：数字生命卡兹克",
+          "published_at": null,
+          "verified_at": "2026-12-08T10:32:19+08:00",
+          "verification_tags": [
+            "aihot_repost",
+            "unverified_upstream",
+            "untested",
+            "hearsay"
+          ],
+          "notes": "AIHOT 转载 / 未独立核验；上游来源名：公众号：数字生命卡兹克；上游栏目：行业动态；分类候选：模型发布/更新；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+          "score": 0,
+          "author_claim": "AI与密码学危机始末梳理：OpenAI与Anthropic发布联合声明，比特币跌破42000美元\n\n上游摘要：作者梳理了近期AI与密码学危机的完整时间线。",
+          "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+          "source_url": "https://aihot.news/items/wovuxsvxusao5jzlb1zsfb4r5",
+          "playable_url": "https://mp.weixin.qq.com/s/u0Ov3dewRsz2dicW7Ts7Dw"
+        },
+        {
+          "id": "daily:xia13y0ms9jadbm3mq2zyy0rp",
+          "title": "OpenRouter 实测对比 DeepSeek V4.1 Flash 与 Claude 5.5 的编码成本与质量",
+          "summary": "【上游报道 · AIHOT 转载 · 未独立核验】OpenRouter 基于 Claude Code 真实会话和一项账本编码任务对比 DeepSeek 与 Claude。10 到 49 轮会话的中位成本为 DeepSeek V4.1 Flash 1017 $0.027、Claude Haiku 5.5 $0.043、Sonnet 5.5 $0.53、Opus 5.5 $1.33；五个模型均通过全部 10 个隐藏测试。",
+          "author": "OpenRouter：Announcements（RSS）",
+          "published_at": null,
+          "verified_at": "2026-12-08T10:32:19+08:00",
+          "verification_tags": [
+            "aihot_repost",
+            "unverified_upstream",
+            "untested",
+            "hearsay"
+          ],
+          "notes": "AIHOT 转载 / 未独立核验；上游来源名：OpenRouter：Announcements（RSS）；上游栏目：技巧与观点；分类候选：模型发布/更新；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+          "score": 0,
+          "author_claim": "OpenRouter 实测对比 DeepSeek V4.1 Flash 与 Claude 5.5 的编码成本与质量\n\n上游摘要：OpenRouter 基于 Claude Code 真实会话和一项账本编码任务对比 DeepSeek 与 Claude。10 到 49 轮会话的中位成本为 DeepSeek V4.1 Flash 1017 $0.027、Claude Haiku 5.5 $0.043、Sonnet 5.5 $0.53、Opus 5.5 $1.33；五个模型均通过全部 10 个隐藏测试。",
+          "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+          "source_url": "https://aihot.news/items/xia13y0ms9jadbm3mq2zyy0rp",
+          "playable_url": "https://openrouter.ai/blog/insights/deepseek-vs-claude/"
+        },
+        {
+          "id": "daily:z2t73byvtylpl830uom6uk14p",
+          "title": "蚂蚁开源百灵 Ling-3.2-flash 多模态 MoE 模型",
+          "summary": "【上游报道 · AIHOT 转载 · 未独立核验】蚂蚁百灵开源 Ling-3.2-flash，原生多模态 MoE 模型，总参数 560B，每 token 激活 25B，支持 1M token 上下文窗口。该模型在 Artificial Analysis Intelligence Index v5.0.2 得分 33，较 Ling-3.1-flash-1019 的 30 分提升 3 分。",
+          "author": "X：蚂蚁百灵 (@AntLingAGI)",
+          "published_at": null,
+          "verified_at": "2026-12-08T10:32:19+08:00",
+          "verification_tags": [
+            "aihot_repost",
+            "unverified_upstream",
+            "untested",
+            "hearsay"
+          ],
+          "notes": "AIHOT 转载 / 未独立核验；上游来源名：X：蚂蚁百灵 (@AntLingAGI)；上游栏目：模型发布/更新；分类候选：模型发布/更新；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+          "score": 0,
+          "author_claim": "蚂蚁开源百灵 Ling-3.2-flash 多模态 MoE 模型\n\n上游摘要：蚂蚁百灵开源 Ling-3.2-flash，原生多模态 MoE 模型，总参数 560B，每 token 激活 25B，支持 1M token 上下文窗口。该模型在 Artificial Analysis Intelligence Index v5.0.2 得分 33，较 Ling-3.1-flash-1019 的 30 分提升 3 分。",
+          "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+          "source_url": "https://aihot.news/items/z2t73byvtylpl830uom6uk14p",
+          "playable_url": "https://x.com/AntLingAGI/status/2129983905034100982"
+        }
+      ],
+      "sources": [
+        {
+          "source": "aihot-news-api-v1-dailies",
+          "generated_at": "2026-12-08T10:32:19+08:00",
+          "item_count": 12
+        }
+      ],
+      "meta": {
+        "honesty": "aihot_repost_unverified",
+        "section_disclaimer": "本栏目条目来自 AIHOT 第三方公开汇总（API 刊期 date=业务日）。API 刊期不等于原文发布时间；未提供 published_at 时不编造时间。标题与摘要均为上游报道转载，本站未独立核验其中的科学/安全等事实断言。",
+        "source_meta": {
+          "aihot_daily_date": "2026-12-08",
+          "aihot_generated_at": "2026-12-08T00:00:32.384Z",
+          "window_start": "2026-12-07T00:00:00.000Z",
+          "window_end": "2026-12-08T00:00:00.000Z",
+          "lead_title": "英国 AISI 总结 AI 系统影响人类能力的研究发现",
+          "official_page": "https://aihot.news/daily/2026-12-08",
+          "ingest_mode": "public_http_api",
+          "attribution": "AIHOT",
+          "honesty": "third_party_aggregate_unverified",
+          "fetch_evidence": {
+            "ok": true,
+            "base_url": "https://aihot.news",
+            "request_url": "https://aihot.news/api/v1/dailies/2026-12-08",
+            "http_status": 200,
+            "etag": null,
+            "bytes": 12599,
+            "daily_date": "2026-12-08",
+            "item_count": 12,
+            "highlight_count": 3,
+            "section_labels": [
+              "模型发布/更新",
+              "产品发布/更新",
+              "行业动态",
+              "论文研究",
+              "技巧与观点"
+            ],
+            "source_urls": [
+              "https://aihot.news/items/z2t73byvtylpl830uom6uk14p",
+              "https://aihot.news/items/hn1zhutmbcpt8d4me3s1155nh",
+              "https://aihot.news/items/akb92r29d71pr0h6pi4b90j6w",
+              "https://aihot.news/items/wovuxsvxusao5jzlb1zsfb4r5",
+              "https://aihot.news/items/t5l043l0vfow119a7gmgd4dcs",
+              "https://aihot.news/items/q9azxqxg4bpkm5w589ez7ow13",
+              "https://aihot.news/items/hnd22inik5hmn1ydr5uu1bzm5",
+              "https://aihot.news/items/f24tjrazygquprqcrny55k7ih",
+              "https://aihot.news/items/n9ivcfclfbz7ucgt379yy4qzi",
+              "https://aihot.news/items/xia13y0ms9jadbm3mq2zyy0rp",
+              "https://aihot.news/items/txllhzwnsay4lsbmta5mk1f3t",
+              "https://aihot.news/items/vvv37dul17gqokz1zmxrrymkl"
+            ],
+            "generated_at": "2026-12-08T00:00:32.384Z",
+            "window_start": "2026-12-07T00:00:00.000Z",
+            "window_end": "2026-12-08T00:00:00.000Z",
+            "error": null,
+            "fetched_at_beijing": "2026-12-08 10:32:17 北京时间",
+            "note": "Public REST /api/v1/dailies — anonymous read-only. Not CDP/browser. Not a publish/push/notify action."
+          }
+        },
+        "ingest_source": "aihot-news-api-v1-dailies"
+      }
+    },
+    "builder": {
+      "items": [
+        {
+          "id": "builder:2130050363026018434",
+          "title": "全世界全天プラネタリウム：举起手机，看向哪个方向就显示哪里的星空",
+          "summary": "网页版全天星象仪，可选地球上任意地点和日期时间看当时的星空。手机开启方向感应后，朝向哪里屏幕就显示哪里的天空；白天也能看到星星，朝地面看能看到地球另一侧的星座。",
+          "source_url": "https://x.com/sasakireijiyagi/status/2130050363026018434",
+          "author": "@sasakireijiyagi",
+          "published_at": "2026-12-07T21:22:35.000Z",
+          "author_claim": "I made an \"All-Sky Planetarium for the Whole World.\" Point your phone anywhere to see the stars there, even in daytime. Point it at the ground to see the stars on the other side of the Earth.",
+          "verified_evidence": "本轮于北京时间 2026-12-08 10:25 打开 https://planetarium.sasakireijiyagi.com/ ，HTTP 200，标题为“全世界全天プラネタリウム — ヤギ製作所”，页面说明可从地球任意地点、任意日期时间查看星空，手机朝向哪里就显示哪里的天空，白天也能显示星星，地面以下的星也能看到，并写明计划扩展到 VR 眼镜。原帖短链 https://t.co/JfRsIRJTEo 跳转到同一地址。未实际试玩。",
+          "score": 25,
+          "verified_at": "2026-12-08T10:32:06+08:00",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "notes": "本轮打开了原帖给出的演示页或仓库页面，确认地址可访问；未实际试玩或安装，不把页面可打开当作功能已证实。",
+          "playable_url": "https://planetarium.sasakireijiyagi.com/"
+        },
+        {
+          "id": "builder:2130018306652270807",
+          "title": "Three.js Cinematic Skill：给编码助手一张参考图，生成实时电影感 three.js 场景",
+          "summary": "开源技能包（MIT），装进 Claude Code、Codex 或 Cursor 后，附一张参考图让助手复刻，就能得到浏览器里实时渲染的电影感 three.js 场景。仓库附 64 秒演示片完整源码和逐项修改前后对比，方便照着学和改。",
+          "source_url": "https://x.com/michaelheina/status/2130018306652270807",
+          "author": "@michaelheina",
+          "published_at": "2026-12-07T19:15:12.000Z",
+          "author_claim": "I'm sharing the Cinematic Skill I built for Claude, Codex and Cursor. One reference image in → a cinematic scene out, running live in the browser. Free and open source. ... In the repo: the skill, the full source of this trailer and a before/after for every fix. MIT.",
+          "verified_evidence": "本轮于北京时间 2026-12-08 10:25 打开 GitHub 仓库 michaelheina/threejs-cinematic-skill-for-agents，HTTP 200，README 写明这是给 Claude、Codex、Cursor 等编码助手用的开源技能，含 skills/threejs-cinematic-scenes 技能目录、演示片完整源码，以及 Claude Code、claude.ai、Codex/Cursor 的安装步骤；GitHub API 显示仓库创建于 2026-12-04T14:33Z，许可 MIT，7 星。演示页 https://www.michaelheina.com/lab/last-autumn-on-earth/ 返回 HTTP 200，页面写有实时 three.js、WASD 飞行等操作说明。未实际安装技能或生成场景。",
+          "score": 3,
+          "verified_at": "2026-12-08T10:32:06+08:00",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "notes": "本轮打开了仓库 README 和演示页，确认地址可访问、README 有安装与使用说明；未实际安装技能或让助手生成场景，不把页面可打开当作效果已证实。仓库本身创建于 12 月 4 日，作者在本窗口内（北京时间 12 月 8 日 03:15）发帖分享。",
+          "playable_url": "https://www.michaelheina.com/lab/last-autumn-on-earth/",
+          "repo_url": "https://github.com/michaelheina/threejs-cinematic-skill-for-agents"
+        },
+        {
+          "id": "builder:2130026386366615911",
+          "title": "Wildpage：魔导书像轮盘一样翻页，停住就施法的卡组构筑肉鸽",
+          "summary": "独立开发者首帖作品，浏览器里的 2D 卡组构筑肉鸽 RPG，试玩版可直接打开。战斗靠一本像轮盘一样翻页的魔导书，看准时机停住翻页来施法，偏反应类战斗，作者说节奏快、容错低。图片、音乐、代码分别借助 ChatGPT、Suno、Claude 完成。",
+          "source_url": "https://x.com/yasukke00/status/2130026386366615911",
+          "author": "@yasukke00",
+          "published_at": "2026-12-07T19:47:19.000Z",
+          "author_claim": "I made a game 2D Deckbuilding roguelite rpg with a unique twist, the battle system is a grimoire that flips pages like a roulette, you stop the spin and cast your spell, reaction based combat ... Try it here in the browser, made with Chatgpt for images, Suno for music and Claude for coding.",
+          "verified_evidence": "本轮于北京时间 2026-12-08 打开 https://wildpage-playtest.wildpage.workers.dev/ ，HTTP 200，标题为“Wildpage — the spinning grimoire”，页面为 canvas 游戏容器，加载的脚本包中多次出现 Grimoire 字样。原帖短链 https://t.co/GSSrNIgWDM 跳转到同一地址。未实际试玩。",
+          "score": 1,
+          "verified_at": "2026-12-08T10:32:06+08:00",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "notes": "本轮打开了试玩页，确认地址可访问且是游戏页面；未实际试玩，不把页面可打开当作玩法已证实。试玩版（playtest），后续可能变动。",
+          "playable_url": "https://wildpage-playtest.wildpage.workers.dev/"
+        },
+        {
+          "id": "builder:2130026578856005709",
+          "title": "A-Combinator：从车库起步，十二周里经营一家创业公司",
+          "summary": "免费的浏览器创业模拟游戏。选一个点子向 A-Combinator 合伙人路演，之后在办公桌上点电脑、电话、文件夹等物件来开发产品、投广告、招人或融资，办公室会从车库长成高楼，还有竞争对手抢用户。",
+          "source_url": "https://x.com/PostsWhenB0red/status/2130026578856005709",
+          "author": "@PostsWhenB0red",
+          "published_at": "2026-12-07T19:48:05.000Z",
+          "author_claim": "I didn't get into Y Combinator this round. So I built a game to larp as if I did. ... One garage. Twelve weeks. A $63M exit. Can you build a startup worth buying? 🚀 Play A-Combinator free",
+          "verified_evidence": "本轮于北京时间 2026-12-08 10:25 打开 https://bootstrap-arcade.netlify.app/a-combinator/ ，HTTP 200，标题为“A-Combinator”，页面 How to play 写明选点子向合伙人路演、被录取或自力更生，办公桌上的电脑、喇叭、电话、文件夹、公文包等分别对应开发、广告、陌路推销、招人、融资，办公室会从车库扩展成高楼，并有竞争对手。原帖短链 https://t.co/tfsV6tEhY9 跳转到 Bootstrap Arcade 首页 https://bootstrap-arcade.netlify.app/ （HTTP 200），首页主推 A-Combinator。未实际试玩。",
+          "score": 1,
+          "verified_at": "2026-12-08T10:32:06+08:00",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "notes": "本轮打开了游戏页和站点首页，确认地址可访问；未实际试玩，不把页面可打开当作玩法已证实。",
+          "playable_url": "https://bootstrap-arcade.netlify.app/a-combinator/"
+        },
+        {
+          "id": "builder:2130033893629886876",
+          "title": "Duvar Motoru：83 个动态 ASCII 场景的 Mac 动态壁纸，可先在浏览器看",
+          "summary": "免费开源的 macOS 动态壁纸应用，在桌面图标后面播放 ASCII 字符动画，内置 83 个场景、8 个分类，也能把自己的图片转成 ASCII 壁纸。网页画廊可先点开场景全屏预览；dmg 未经 Apple 签名，首次打开要右键选“打开”。",
+          "source_url": "https://x.com/orbixai27/status/2130033893629886876",
+          "author": "@orbixai27",
+          "published_at": "2026-12-07T20:17:09.000Z",
+          "author_claim": "I built my own live wallpaper app for Mac. 83 animated ASCII scenes, free and open source. Tarayıcıda dene / try it",
+          "verified_evidence": "本轮于北京时间 2026-12-08 打开 https://orbixai27.github.io/duvar-motoru/ ，HTTP 200，标题为“Duvar Motoru — canlı ASCII duvar kağıtları”，页面写明是在桌面后面运行的动态 ASCII 壁纸、点卡片可全屏观看，并提供 Mac 下载和开源仓库链接。GitHub 仓库 orbixai27/duvar-motoru 返回 HTTP 200，README（土耳其语和英语）写明 83 个场景、8 个分类、dmg 安装、未经 Apple 签名需右键打开、可用 macOS 自带工具从源码构建。未实际安装。",
+          "score": 1,
+          "verified_at": "2026-12-08T10:32:06+08:00",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "notes": "本轮打开了浏览器画廊和仓库 README，确认地址可访问；未实际安装 Mac 应用，不把页面可打开当作功能已证实。",
+          "playable_url": "https://orbixai27.github.io/duvar-motoru/",
+          "repo_url": "https://github.com/orbixai27/duvar-motoru"
+        },
+        {
+          "id": "builder:2130097858158473239",
+          "title": "Sparkwalk：一个按键，提着灯笼沿燃烧的引线前进",
+          "summary": "itch.io 上的免费单键小游戏，手机和电脑浏览器都能玩。提着灯笼沿燃烧的引线前进，按住屏幕任意位置就走，松手停下，身后的火星会追上来，按太久火星还会加速扑来；后面还有遮光的乌云和反转按键的风。",
+          "source_url": "https://x.com/kisoStudio/status/2130097858158473239",
+          "author": "@kisoStudio",
+          "published_at": "2026-12-08T00:31:19.000Z",
+          "author_claim": "I made Sparkwalk, a small one-button game. You carry a lantern along a burning fuse. Hold anywhere to walk; let go, and the spark behind you catches up. Hold too long and it lunges. Free to play in your browser, on phone or desktop",
+          "verified_evidence": "本轮于北京时间 2026-12-08 打开 https://kisostudio.itch.io/sparkwalk ，HTTP 200，标题为“Sparkwalk by KisoStudio”，页面有 Run game，说明与原帖一致（按住走、松手停、火星追赶、乌云、风向反转按键），itch 页面显示 Published 3 hours ago、状态 Released、平台 HTML5、作者 KisoStudio。未实际试玩。",
+          "score": 0,
+          "verified_at": "2026-12-08T10:32:06+08:00",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "notes": "本轮打开了原帖给出的演示页或仓库页面，确认地址可访问；未实际试玩或安装，不把页面可打开当作功能已证实。",
+          "playable_url": "https://kisostudio.itch.io/sparkwalk"
+        }
+      ],
+      "sources": [
+        {
+          "source": "bot-x-web",
+          "generated_at": "2026-12-08T10:32:06+08:00",
+          "item_count": 6
+        }
+      ],
+      "meta": {
+        "source_meta": {
+          "window_start": "2026-12-07T22:20:00+08:00",
+          "window_end": "2026-12-08T10:25:46+08:00",
+          "ingest_note": "Morning: 6 independent builder demos/tools; official daily fetched separately; deals 1.",
+          "research_note": "Window 2026-12-07T22:20:00+08:00 to 2026-12-08T10:25:46+08:00。共用免费公开 X 读取，未使用 grok CLI（当次不可用），也未动用用户付费 X API。构建类按既定 recency 分组检索；羊毛先按官方/创始人账号精确检索，再分组关键词检索，并核验公开网页。"
+        },
+        "ingest_source": "bot-x-web"
+      }
+    },
+    "deals": {
+      "items": [
+        {
+          "id": "deal:2129981637647642774",
+          "title": "Devin Red Teaming 上线：每个组织可免费做一次完整红队安全评估",
+          "summary": "Cognition 12 月 7 日发布 Devin Red Teaming，用智能体群模拟攻击者测试企业线上应用，给出可复现的漏洞证明并提交修复 PR。官方博客写明到 2027 年 1 月每个组织可免费做一次完整攻击面红队测试，适合想给线上系统做安全体检的团队。",
+          "source_url": "https://x.com/cognition/status/2129981637647642774",
+          "author": "@cognition",
+          "published_at": "2026-12-07T16:49:30.000Z",
+          "author_claim": "Devin Red Teaming is available today for Devin customers. Through January, we’re offering $100M+ in credits so that every organization can run a full red-team assessment of its attack surface before adversaries do.",
+          "verified_evidence": "本轮于北京时间 2026-12-08 打开官方博客 https://devin.ai/blog/red-teaming ，HTTP 200，标题“Introducing Devin Red Teaming: Attack Yourself First”，标注 Cognition | December 7, 2026，正文写明“Through January 2027, every organization gets one free comprehensive red team test of its attack surface, as part of the $100M+ in free scans”，并说明已是 Devin 客户可直接发起扫描，新用户需注册或联系团队；流程第一步是登记自有系统并由 Devin 团队核实所有权。https://devin.ai/security 返回 HTTP 200，页面有“Security promo: One free Devin Red Teaming scan with SWE-2.1 Cyber”。未替用户申请或领取。",
+          "score": 31,
+          "verified_at": "2026-12-08T10:32:06+08:00",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "notes": "官方账号串帖（首帖 860 赞）与官方博客同日发布，均在本窗口内；发布去重表中没有该活动。赠送的是一次红队安全评估/扫描，不是通用的 Devin 编码额度。",
+          "deal": {
+            "threshold": "面向组织：每个组织一次免费的完整红队测试。需登记自己拥有的系统并由 Devin 团队核实所有权后才能扫描；已是 Devin 客户可直接发起，新用户需注册或联系 Cognition 团队。",
+            "deadline": "Through January 2027，官方未给出具体日期",
+            "regions": [],
+            "restrictions": "免费的是一次红队安全评估，不是可自由使用的编码 credits；需通过目标所有权核实，且扫描只针对已登记的自有系统。官方没有说明免费扫描的具体价值或后续收费方式。未替用户申请。"
+          },
+          "playable_url": "https://devin.ai/blog/red-teaming"
+        }
+      ],
+      "sources": [
+        {
+          "source": "bot-x-web",
+          "generated_at": "2026-12-08T10:32:06+08:00",
+          "item_count": 1
+        }
+      ],
+      "meta": {
+        "source_meta": {
+          "window_start": "2026-12-07T22:20:00+08:00",
+          "window_end": "2026-12-08T10:25:46+08:00",
+          "ingest_note": "Morning: 1 new in-window deal after official-account and keyword search plus official blog check.",
+          "research_note": "官方/创始人账号检索（Cognition/Devin/Factory、Cursor、Replit、Lovable/Bolt、v0/Vercel、Warp/Augment/Amp、Kilo/Cline/Zed、OpenRouter/Modal）。Windsurf 官方 handle 已退役或冻结，未编造 from: 组。未收录既有长期项目与往期已出站活动。"
+        },
+        "ingest_source": "bot-x-web"
+      }
+    }
+  }
+}
