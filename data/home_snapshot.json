@@ -3,10 +3,23 @@
   "edition_url": "e/2026-12-08.html",
   "counts": {
     "daily": 12,
-    "builder": 6,
+    "builder": 10,
     "deals": 1
   },
   "builder_items": [
+    {
+      "id": "builder:2130158232320799173",
+      "title": "Solitary Angler on Snowy River：雪夜河上垂钓的熊猫，实时 three.js 场景",
+      "author": "@gofelixpy",
+      "source_url": "https://x.com/gofelixpy/status/2130158232320799173",
+      "playable_url": "https://felixpy.com/vitrine/scenes/three-snowy-river",
+      "repo_url": "https://github.com/felixpy/vitrine",
+      "published_beijing": "2026-12-08 12:31 北京时间",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ]
+    },
     {
       "id": "builder:2130050363026018434",
       "title": "全世界全天プラネタリウム：举起手机，看向哪个方向就显示哪里的星空",
@@ -21,6 +34,19 @@
       ]
     },
     {
+      "id": "builder:2130208469630275788",
+      "title": "Who Wrapped This?：朋友匿名写祝福，一起拆开猜作者",
+      "author": "@osodotsol",
+      "source_url": "https://x.com/osodotsol/status/2130208469630275788",
+      "playable_url": "https://who-wrapped-this-n1.netlify.app/",
+      "repo_url": "https://github.com/osodotsol/who-wrapped-this",
+      "published_beijing": "2026-12-08 15:50 北京时间",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ]
+    },
+    {
       "id": "builder:2130018306652270807",
       "title": "Three.js Cinematic Skill：给编码助手一张参考图，生成实时电影感 three.js 场景",
       "author": "@michaelheina",
@@ -28,6 +54,19 @@
       "playable_url": "https://www.michaelheina.com/lab/last-autumn-on-earth/",
       "repo_url": "https://github.com/michaelheina/threejs-cinematic-skill-for-agents",
       "published_beijing": "2026-12-08 03:15 北京时间",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ]
+    },
+    {
+      "id": "builder:2130285918292709602",
+      "title": "EvoPet：按照顾方式长成不同形态的像素宠物",
+      "author": "@paldedania",
+      "source_url": "https://x.com/paldedania/status/2130285918292709602",
+      "playable_url": "https://evopet-iota.vercel.app/",
+      "repo_url": null,
+      "published_beijing": "2026-12-08 20:58 北京时间",
       "verification_tags": [
         "author_claim",
         "untested"
@@ -80,6 +119,19 @@
       "playable_url": "https://kisostudio.itch.io/sparkwalk",
       "repo_url": null,
       "published_beijing": "2026-12-08 08:31 北京时间",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ]
+    },
+    {
+      "id": "builder:2130226427073274174",
+      "title": "萤火之夜 Firefly Night：跟着萤火虫找回记忆的剧情探索小游戏",
+      "author": "@stevenlk6",
+      "source_url": "https://x.com/stevenlk6/status/2130226427073274174",
+      "playable_url": "https://game.pvpchronicle.com/firefly-night/",
+      "repo_url": null,
+      "published_beijing": "2026-12-08 17:02 北京时间",
       "verification_tags": [
         "author_claim",
         "untested"

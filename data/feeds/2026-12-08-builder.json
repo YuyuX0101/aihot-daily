@@ -3,7 +3,7 @@
   "edition_date": "2026-12-08",
   "channel": "builder",
   "source": "bot-x-web",
-  "generated_at": "2026-12-08T10:32:06+08:00",
+  "generated_at": "2026-12-08T22:22:36+08:00",
   "items": [
     {
       "id": "builder:2130050363026018434",
@@ -114,12 +114,89 @@
       "notes": "本轮打开了浏览器画廊和仓库 README，确认地址可访问；未实际安装 Mac 应用，不把页面可打开当作功能已证实。",
       "playable_url": "https://orbixai27.github.io/duvar-motoru/",
       "repo_url": "https://github.com/orbixai27/duvar-motoru"
+    },
+    {
+      "id": "builder:2130158232320799173",
+      "title": "Solitary Angler on Snowy River：雪夜河上垂钓的熊猫，实时 three.js 场景",
+      "summary": "Three.js WebGPU + TSL 实时渲染的冬季河湾剖面场景：雪中垂钓的熊猫、6.5 万片 GPU 雪花、可折射的剖面河水。作者在串帖里放出在线演示、源码和完整提示词，并开源 8 个 3D 智能体技能，适合想复现电影感 3D 场景的人照着做。",
+      "source_url": "https://x.com/gofelixpy/status/2130158232320799173",
+      "author": "@gofelixpy",
+      "published_at": "2026-12-08T04:31:13.000Z",
+      "author_claim": "A lone panda fishing in falling snow, rendered live in @threejs. Built with Gemini Neon and @antigravity on WebGPU + TSL, with 65k GPU snowflakes and refractive cutaway water. … Live demo, source + prompt, and the 8 open-source 3D skills below.（串帖 1/ 给出在线演示，2/ 给出源码和完整提示词，3/ 给出 npx skills add felixpy/vitrine）",
+      "verified_evidence": "本轮于北京时间 2026-12-08 22:17 打开演示页 https://felixpy.com/vitrine/scenes/three-snowy-river ，HTTP 200，标题“Vitrine — Interactive WebGPU Works”，页面加载 WebGPU 场景脚本；仓库 https://github.com/felixpy/vitrine HTTP 200，README 的 Featured works 列出“Solitary Angler on Snowy River — A panda angler adrift on crystal winter water beside a lantern-lit cottage”，并列出 8 个 Agent Skills 和 `npx skills add felixpy/vitrine` 安装命令，MIT 许可。串帖链接：演示短链 https://t.co/BCguF4ATD3 → 演示页；源码短链 https://t.co/mwOnwGpQPw → 仓库。未实际试玩。",
+      "score": 107,
+      "verified_at": "2026-12-08T22:22:36+08:00",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "notes": "本轮打开了原帖给出的演示页或仓库页面，确认地址可访问；未实际试玩或安装，不把页面可打开当作功能已证实。 帖子时间 2026-12-08T04:31:13Z = 北京时间 12:31，在本窗口内；107 赞、85 收藏。仓库创建于 2026-12-07T14:04Z，作者在本窗口内发帖分享该场景。演示需要支持 WebGPU 的浏览器，作者称 WebGL2 会自动回退。",
+      "playable_url": "https://felixpy.com/vitrine/scenes/three-snowy-river",
+      "repo_url": "https://github.com/felixpy/vitrine"
+    },
+    {
+      "id": "builder:2130226427073274174",
+      "title": "萤火之夜 Firefly Night：跟着萤火虫找回记忆的剧情探索小游戏",
+      "summary": "免费的浏览器剧情探索游戏，共五章：吵架后的夜晚，主角提着快熄的灯笼走进后山森林，跟随带着记忆片段的萤火虫。另有越来越暗的自由模式；默认简体中文，可切换英语，鼠标、触屏或 WASD 都能操作。",
+      "source_url": "https://x.com/stevenlk6/status/2130226427073274174",
+      "author": "@stevenlk6",
+      "published_at": "2026-12-08T09:02:12.000Z",
+      "author_claim": "After an argument, you head into the woods with a fading lantern. Follow the fireflies and discover the memories they carry. Firefly Night is a free browser game. English is available in the Language menu.",
+      "verified_evidence": "本轮于北京时间 2026-12-08 22:17 打开网页版 https://game.pvpchronicle.com/firefly-night/ ，HTTP 200，标题“萤火之夜”，页面文字介绍五章故事（小小的光、另一盏灯、说不出口的话、分光、换一盏灯走）和自由模式（Roguelike），并写明操作方式；itch 页 https://pvpchronicle.itch.io/firefly-night HTTP 200，显示 Published 5 hours ago、HTML5、AI Disclosure: AI Assisted, Code。原帖短链 https://t.co/xbaLHQr6td → 网页版，https://t.co/9hhVI9JhQR → itch 页。未实际试玩。",
+      "score": 0,
+      "verified_at": "2026-12-08T22:22:36+08:00",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "notes": "本轮打开了原帖给出的演示页或仓库页面，确认地址可访问；未实际试玩或安装，不把页面可打开当作功能已证实。 帖子时间 2026-12-08T09:02:12Z = 北京时间 17:02；itch 页显示约 5 小时前发布，与本窗口一致。",
+      "playable_url": "https://game.pvpchronicle.com/firefly-night/"
+    },
+    {
+      "id": "builder:2130285918292709602",
+      "title": "EvoPet：按照顾方式长成不同形态的像素宠物",
+      "summary": "浏览器里的像素桌面宠物：选一只小猫、小狗或小兔，喂食、陪玩、让它睡觉，它会从幼崽长成十种形态之一。也可以上传自家宠物照片，生成毛色相近的像素宠物，页面称照片不会离开本机。",
+      "source_url": "https://x.com/paldedania/status/2130285918292709602",
+      "author": "@paldedania",
+      "published_at": "2026-12-08T12:58:36.000Z",
+      "author_claim": "built a tiny pet that walks around your screen and grows up based on how you treat it. 10 forms, 12 mini-games, and it gets sick if you ignore it. playable in the browser",
+      "verified_evidence": "本轮于北京时间 2026-12-08 22:17 打开 https://evopet-iota.vercel.app/ ，HTTP 200，标题“EvoPet — a desktop pet that grows up with you”，页面写明像素猫/狗/兔会在屏幕上走动，喂食、陪玩、睡觉后长成十种形态之一，可上传照片生成相似的像素宠物，并写“Your photo never leaves your computer”。原帖短链 https://t.co/WhpelYQRiG → 同一地址。未实际试玩；帖子说的 12 个小游戏未在页面文字中逐一核对。",
+      "score": 2,
+      "verified_at": "2026-12-08T22:22:36+08:00",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "notes": "本轮打开了原帖给出的演示页或仓库页面，确认地址可访问；未实际试玩或安装，不把页面可打开当作功能已证实。 帖子时间 2026-12-08T12:58:36Z = 北京时间 20:58，在本窗口内。",
+      "playable_url": "https://evopet-iota.vercel.app/"
+    },
+    {
+      "id": "builder:2130208469630275788",
+      "title": "Who Wrapped This?：朋友匿名写祝福，一起拆开猜作者",
+      "summary": "Netlify 黑客松作品：一人创建礼物并发邀请链接，朋友们匿名写祝福；聚会开始后逐条拆开，大家猜作者，服务器同时向所有人揭晓。最后可下载离线纪念册，无需注册，适合生日、节日等多人场合。",
+      "source_url": "https://x.com/osodotsol/status/2130208469630275788",
+      "author": "@osodotsol",
+      "published_at": "2026-12-08T07:50:51.000Z",
+      "author_claim": "That's why I built Who Wrapped This? for @Netlify Unwrapped 2026 hackathon. … Create a gift and invite friends. Everyone writes and wraps secret messages. Read each message together, guess its author and experience the reveal. Download a personalized keepsake that works offline.",
+      "verified_evidence": "本轮于北京时间 2026-12-08 22:17 打开 https://who-wrapped-this-n1.netlify.app/ ，HTTP 200，标题“Who Wrapped This? · Secret notes, unwrapped together”，描述为收集朋友的秘密留言、一起拆开、猜作者并保存，免费、无需账号（页面为前端渲染）；仓库 https://github.com/osodotsol/who-wrapped-this HTTP 200，README 说明玩法、Netlify Server/Blobs 架构，并给出 90 秒演示链接 https://who-wrapped-this-n1.netlify.app/#/demo ，MIT 许可；仓库创建于 2026-12-08T04:59:33Z（北京时间 12:59），在本窗口内。原帖短链已解析到上述两个地址。未实际试玩。",
+      "score": 4,
+      "verified_at": "2026-12-08T22:22:36+08:00",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "notes": "本轮打开了原帖给出的演示页或仓库页面，确认地址可访问；未实际试玩或安装，不把页面可打开当作功能已证实。 帖子时间 2026-12-08T07:50:51Z = 北京时间 15:50。多人玩法需要至少 3 人和 3 条留言才能开始揭晓（README 所述）。",
+      "playable_url": "https://who-wrapped-this-n1.netlify.app/",
+      "repo_url": "https://github.com/osodotsol/who-wrapped-this"
     }
   ],
   "source_meta": {
     "window_start": "2026-12-07T22:20:00+08:00",
-    "window_end": "2026-12-08T10:25:46+08:00",
-    "ingest_note": "Morning: 6 independent builder demos/tools; official daily fetched separately; deals 1.",
-    "research_note": "Window 2026-12-07T22:20:00+08:00 to 2026-12-08T10:25:46+08:00。共用免费公开 X 读取，未使用 grok CLI（当次不可用），也未动用用户付费 X API。构建类按既定 recency 分组检索；羊毛先按官方/创始人账号精确检索，再分组关键词检索，并核验公开网页。"
+    "window_end": "2026-12-08T22:18:00+08:00",
+    "ingest_note": "Evening append: added 4 builder items to morning 6; official daily left untouched; no new deals in-window.",
+    "research_note": "Evening window 2026-12-08T10:25:46+08:00 to 2026-12-08T22:18:00+08:00。共用免费公开 X 读取（searchPostsAll / getPostsByIds / 短链解析），未使用 grok CLI（当次不可用），也未动用用户付费 X API。构建类按既定 recency 分组并做时间切片；羊毛先按官方/创始人账号精确检索，再分组关键词检索，并核验公开网页线索。未覆盖上午已收录的日报与 builder。",
+    "morning_item_count": 6,
+    "evening_added": 4,
+    "evening_window_start": "2026-12-08T10:25:46+08:00"
   }
 }
