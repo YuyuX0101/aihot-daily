@@ -3,10 +3,49 @@
   "edition_url": "e/2026-12-09.html",
   "counts": {
     "daily": 12,
-    "builder": 5,
+    "builder": 12,
     "deals": 0
   },
   "builder_items": [
+    {
+      "id": "builder:2130513566826660059",
+      "title": "Impossible Portal Station：一扇转动的铜门，连着东京午夜和京都秋日",
+      "author": "@gofelixpy",
+      "source_url": "https://x.com/gofelixpy/status/2130513566826660059",
+      "playable_url": "https://felixpy.com/vitrine/scenes/three-impossible-portals",
+      "repo_url": "https://github.com/felixpy/vitrine",
+      "published_beijing": "2026-12-09 12:03 北京时间",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ]
+    },
+    {
+      "id": "builder:2130542441472180652",
+      "title": "DUDU · Live2D 互动展：用 Nano Banana 3 拆层做出可玩的 Live2D 与 3D 琉璃解剖",
+      "author": "@QloveDudu",
+      "source_url": "https://x.com/QloveDudu/status/2130542441472180652",
+      "playable_url": "https://vitasid57.github.io/nanobanana3-live2d-playground/",
+      "repo_url": "https://github.com/VITASID57/nanobanana3-live2d-playground",
+      "published_beijing": "2026-12-09 13:57 北京时间",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ]
+    },
+    {
+      "id": "builder:2130493737965133908",
+      "title": "Play as your pfp：上传头像，变成横版跑跳游戏里的主角",
+      "author": "@exitcode0dev",
+      "source_url": "https://x.com/exitcode0dev/status/2130493737965133908",
+      "playable_url": "https://jump.usephoenix.dev",
+      "repo_url": null,
+      "published_beijing": "2026-12-09 10:44 北京时间",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ]
+    },
     {
       "id": "builder:2130473830753894634",
       "title": "Fragbreak：点开链接就能和朋友进同一局的浏览器多人射击",
@@ -15,6 +54,32 @@
       "playable_url": "https://fragbreak.com",
       "repo_url": null,
       "published_beijing": "2026-12-09 09:25 北京时间",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ]
+    },
+    {
+      "id": "builder:2130570899120361783",
+      "title": "牧场羊羊乐 · Cozy Sheep Shearing：360° 给绵羊剪毛、换发型、做羊毛手工",
+      "author": "@fangyang9056",
+      "source_url": "https://x.com/fangyang9056/status/2130570899120361783",
+      "playable_url": "https://0xmoonape.itch.io/pasture-sheep-game",
+      "repo_url": null,
+      "published_beijing": "2026-12-09 15:51 北京时间",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ]
+    },
+    {
+      "id": "builder:2130599539325518326",
+      "title": "UNCOOKED 2035：AI 抢走工作后，靠 23 个小游戏打工攒钱创业",
+      "author": "@cd_sanfran",
+      "source_url": "https://x.com/cd_sanfran/status/2130599539325518326",
+      "playable_url": "https://uncooked2035.xyz/",
+      "repo_url": null,
+      "published_beijing": "2026-12-09 17:44 北京时间",
       "verification_tags": [
         "author_claim",
         "untested"
@@ -54,6 +119,32 @@
       "playable_url": "https://learn-ai.wassim.dev",
       "repo_url": null,
       "published_beijing": "2026-12-09 07:34 北京时间",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ]
+    },
+    {
+      "id": "builder:2130664734508626237",
+      "title": "Smoke Signal：挥动灯笼，把烟照成信号卡上的样子",
+      "author": "@vidar_0208",
+      "source_url": "https://x.com/vidar_0208/status/2130664734508626237",
+      "playable_url": "https://vidar.games/play/smoke-signal/",
+      "repo_url": null,
+      "published_beijing": "2026-12-09 22:03 北京时间",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ]
+    },
+    {
+      "id": "builder:2130666525694820438",
+      "title": "Bauble Fling：把圣诞彩球扔上树，再把装饰好的树发给朋友",
+      "author": "@BaubleFling",
+      "source_url": "https://x.com/BaubleFling/status/2130666525694820438",
+      "playable_url": "https://baublefling.vercel.app/",
+      "repo_url": null,
+      "published_beijing": "2026-12-09 22:11 北京时间",
       "verification_tags": [
         "author_claim",
         "untested"

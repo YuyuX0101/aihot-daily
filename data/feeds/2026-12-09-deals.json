@@ -3,12 +3,13 @@
   "edition_date": "2026-12-09",
   "channel": "deals",
   "source": "bot-x-web",
-  "generated_at": "2026-12-09T10:26:57+08:00",
+  "generated_at": "2026-12-09T22:24:55+08:00",
   "items": [],
   "source_meta": {
     "window_start": "2026-12-08T22:18:00+08:00",
-    "window_end": "2026-12-09T10:26:38+08:00",
-    "ingest_note": "Morning edition for 2026-12-09: no new in-window deals after official-account and keyword search plus public web checks.",
-    "research_note": "官方/创始人账号检索（Cognition/Devin/Factory、Cursor、Replit、Lovable/Bolt、v0/Vercel、Warp/Augment/Amp/Sourcegraph、Kilo/Cline/Zed、OpenRouter/Modal）；Windsurf 官方 handle 仍显示 retired，cursor_ai、devindesktop 查不到，未编造 from: 组。关键词检索 credits/hackathon/羊毛/教育优惠。线索多为既有活动、旧羊毛揭晓（Tinsel Alpha = Muse Ember 1.1）、大厂促销或灰色手段，未收录。"
+    "window_end": "2026-12-09T22:22:17+08:00",
+    "ingest_note": "Evening: no new in-window deals after official-account and keyword search plus public web checks. Morning deal kept.",
+    "research_note": "官方/创始人账号检索（Cognition/Devin/Factory、Cursor、Replit、Lovable/Bolt、v0/Vercel、Warp/Augment/Amp、Kilo/Cline/Zed、OpenRouter/Modal）；Windsurf 官方 handle 已退役或冻结，未编造 from: 组。关键词检索 credits/hackathon/羊毛。未收录既有长期项目、已过截止或往期已出站活动。",
+    "evening_window_start": "2026-12-09T10:26:38+08:00"
   }
 }

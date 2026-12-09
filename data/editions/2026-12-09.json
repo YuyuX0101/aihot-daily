@@ -1,6 +1,6 @@
 {
   "edition_date": "2026-12-09",
-  "updated_at": "2026-12-09T02:27:04Z",
+  "updated_at": "2026-12-09T14:24:58Z",
   "channels": {
     "daily": {
       "items": [
@@ -309,6 +309,62 @@
     "builder": {
       "items": [
         {
+          "id": "builder:2130513566826660059",
+          "title": "Impossible Portal Station：一扇转动的铜门，连着东京午夜和京都秋日",
+          "summary": "@gofelixpy 的 Vitrine 新场景，用 three.js 在 WebGPU 上实时渲染一座雨夜的日式站台：中间一扇旋转的铜门，一侧通向午夜东京，另一侧通向阳光下的秋日京都。在浏览器里拖动 360° 绕平台查看两侧；推荐 Chrome/Edge，WebGL2 会自动回退。",
+          "source_url": "https://x.com/gofelixpy/status/2130513566826660059",
+          "author": "@gofelixpy",
+          "published_at": "2026-12-09T04:03:12.000Z",
+          "author_claim": "One turning doorway, two worlds inside, running live in @threejs. Built with Gemini Neon and @antigravity on WebGPU + TSL. A rainy Japanese train station with a rotating brass door that opens into midnight Tokyo on one side and sunlit autumn Kyoto on the other.",
+          "verified_evidence": "本轮于北京时间 2026-12-09 22:20 左右打开 https://felixpy.com/vitrine/scenes/three-impossible-portals ，HTTP 200，页面标题“Vitrine — Interactive WebGPU Works”；GitHub felixpy/vitrine 的 README 把该场景列为“Impossible Portal Station: A turning brass doorway bridging midnight Tokyo and sunlit autumn Kyoto”，仓库提交 2026-12-09T03:31:51Z（北京时间 11:31）为 feat(portals)。试玩链接来自作者线程 1/（帖 2130513568902877369）。未实际交互。",
+          "score": 27,
+          "verified_at": "2026-12-09T22:24:55+08:00",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "notes": "帖子 04:03Z = 北京时间 12:03，在窗口内。同一合集里的“Solitary Angler on Snowy River”已于 12-08 发布过，本条是新场景，链接不同。",
+          "playable_url": "https://felixpy.com/vitrine/scenes/three-impossible-portals",
+          "repo_url": "https://github.com/felixpy/vitrine"
+        },
+        {
+          "id": "builder:2130542441472180652",
+          "title": "DUDU · Live2D 互动展：用 Nano Banana 3 拆层做出可玩的 Live2D 与 3D 琉璃解剖",
+          "summary": "零依赖 WebGL 互动页：第一幕是 Live2D 风格角色，可切换表情和动作、用猫爪拍出爪印、让小蝎子爬过身体、导入 MP3 让角色跟着音浪点头；第二幕切到 3D 琉璃解剖，可旋转、切片展开和 X 光透视。作者称用 Nano Banana 3 原生 RGBA 分层，不用 Cubism 或 Spine，代码以 MIT 开源。",
+          "source_url": "https://x.com/QloveDudu/status/2130542441472180652",
+          "author": "@QloveDudu",
+          "published_at": "2026-12-09T05:57:56.000Z",
+          "author_claim": "Built a zero-dependency WebGL interactive Live2D + 9-layer 3D Crystal Anatomy playground using Nano Banana 3's native RGBA layer decomposition — no Cubism, no Spine, no external frameworks.",
+          "verified_evidence": "本轮于北京时间 2026-12-09 22:20 左右打开 https://vitasid57.github.io/nanobanana3-live2d-playground/ ，HTTP 200，标题“DUDU · Live2D”，页面有表情预设、动作、猫爪拍拍、小蝎子、3D 琉璃解剖切片/X 光等控件；GitHub 公开 API 显示仓库创建于 2026-12-09T05:07:57Z（北京时间 13:07），许可证 MIT。未实际交互。",
+          "score": 13,
+          "verified_at": "2026-12-09T22:24:55+08:00",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "notes": "帖子 05:57Z = 北京时间 13:57，仓库创建时间也在窗口内。页面里的“小蝎子”互动写着“怕痒痒发笑”，属角色互动彩蛋，不是之前排除的 tickle game。",
+          "playable_url": "https://vitasid57.github.io/nanobanana3-live2d-playground/",
+          "repo_url": "https://github.com/VITASID57/nanobanana3-live2d-playground"
+        },
+        {
+          "id": "builder:2130493737965133908",
+          "title": "Play as your pfp：上传头像，变成横版跑跳游戏里的主角",
+          "summary": "迷你横版跑跳小游戏：上传一张头像，页面把它变成可操控的角色，按空格或点击屏幕跳跃、躲开障碍。作者说所有精灵图都由 Nano Banana 3 从一张头像生成。适合想把自己头像变成游戏角色的人，浏览器直接玩。",
+          "source_url": "https://x.com/exitcode0dev/status/2130493737965133908",
+          "author": "@exitcode0dev",
+          "published_at": "2026-12-09T02:44:24.000Z",
+          "author_claim": "I made my profile pic into a video game character with Nano Banana 3. Now I can run, jump and play as myself.",
+          "verified_evidence": "本轮于北京时间 2026-12-09 22:20 左右打开 https://jump.usephoenix.dev ，HTTP 200，标题“Play as your pfp”，页面文案“A tiny run-and-jump game where a profile picture is the character. Nano Banana 3 drew every sprite from one pfp.”，有 Play 按钮和“Drop your pfp. Play as you.”。未实际试玩或上传头像。",
+          "score": 6,
+          "verified_at": "2026-12-09T22:24:55+08:00",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "notes": "帖子 02:44Z = 北京时间 10:44，刚过窗口起点 10:26:38。上传头像到第三方页面有隐私顾虑，未验证其是否保存图片。",
+          "playable_url": "https://jump.usephoenix.dev"
+        },
+        {
           "id": "builder:2130473830753894634",
           "title": "Fragbreak：点开链接就能和朋友进同一局的浏览器多人射击",
           "summary": "浏览器多人射击游戏：一个链接、一次登录，收到链接的人就能进同一个房间对战，支持语音聊天，场景里的东西大多可以打碎，无需安装。作者说用 10 天做成，每晚自己玩半小时记下问题，再交给编码助手接着改；在 WorkOS Demo Night 的现场对局里演示了低重力模式。",
@@ -325,6 +381,42 @@
           ],
           "notes": "帖子时间 2026-12-09T01:25:18Z = 北京时间 09:25，在本窗口内。页面有 Account 入口，作者描述为“one sign-in”，可能需要登录。",
           "playable_url": "https://fragbreak.com"
+        },
+        {
+          "id": "builder:2130570899120361783",
+          "title": "牧场羊羊乐 · Cozy Sheep Shearing：360° 给绵羊剪毛、换发型、做羊毛手工",
+          "summary": "治愈系浏览器牧场游戏：按住拖动剪毛，用滑块把绵羊转 360°，避开脸和尾巴、注意剪刀过热才能拿三星。有 5 个绵羊品种、发型订单、边牧帮手和羊毛手工工坊，中英文，点开即玩。作者自称零编程基础，用 AI 做出第一款游戏。",
+          "source_url": "https://x.com/fangyang9056/status/2130570899120361783",
+          "author": "@fangyang9056",
+          "published_at": "2026-12-09T07:51:01.000Z",
+          "author_claim": "I'm a homemaker with no degree and zero coding skills. Between chores, I used AI to build my first cozy browser game—shear 360° fluffy sheep, style wild haircuts & weave wool crafts. Free to play (EN/中文).",
+          "verified_evidence": "本轮于北京时间 2026-12-09 22:20 左右打开 https://0xmoonape.itch.io/pasture-sheep-game ，HTTP 200，标题“牧场羊羊乐 · Cozy Sheep Shearing by 0xmoonape”，有 Run game；itch 信息栏 Published 对应 09 December 2026 @ 06:57 UTC（北京时间 14:57），Updated 对应 07:43 UTC（北京时间 15:43），状态 Released，HTML5。未实际试玩。",
+          "score": 4,
+          "verified_at": "2026-12-09T22:24:55+08:00",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "notes": "itch 发布时间北京时间 14:57、帖子北京时间 15:51，都在窗口内。作者 itch 账号是 0xmoonape，X 发帖账号是 @fangyang9056。与上午排除的 Sheepift 不是同一作品。",
+          "playable_url": "https://0xmoonape.itch.io/pasture-sheep-game"
+        },
+        {
+          "id": "builder:2130599539325518326",
+          "title": "UNCOOKED 2035：AI 抢走工作后，靠 23 个小游戏打工攒钱创业",
+          "summary": "免费浏览器生存游戏，设定是 AI 取代了你的工作。接班次玩烘焙、修机器人、咖啡店等迷你游戏赚虚拟货币，慢慢攒出自己的生意；共 23 个迷你游戏，手机和电脑都能玩。作者说是让空闲的智能体顺手做的。",
+          "source_url": "https://x.com/cd_sanfran/status/2130599539325518326",
+          "author": "@cd_sanfran",
+          "published_at": "2026-12-09T09:44:49.000Z",
+          "author_claim": "While my agents worked on my other projects, I gave the spare one a side quest. I made UNCOOKED 2035, a free browser game about surviving after AI takes over.",
+          "verified_evidence": "本轮于北京时间 2026-12-09 22:20 左右打开 https://uncooked2035.xyz/ ，HTTP 200，标题“UNCOOKED 2035 — Free Post-AI Survival Game”，页面描述“AI took your job. Play 23 mini-games, earn virtual money, and build a business…free browser survival game for mobile and desktop”，有 Start playing，并标注所有钱都是虚构游戏货币。未实际试玩。",
+          "score": 4,
+          "verified_at": "2026-12-09T22:24:55+08:00",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "notes": "帖子 09:44Z = 北京时间 17:44，在窗口内。页面没有发布日期，按帖子时间计入窗口。",
+          "playable_url": "https://uncooked2035.xyz/"
         },
         {
           "id": "builder:2130360317368824173",
@@ -381,6 +473,42 @@
           "playable_url": "https://learn-ai.wassim.dev"
         },
         {
+          "id": "builder:2130664734508626237",
+          "title": "Smoke Signal：挥动灯笼，把烟照成信号卡上的样子",
+          "summary": "浏览器小游戏：夜色庭院里烟囱冒烟，拖动鼠标挥动灯笼，让烟的受光和顶部信号卡一致并保持片刻即可得分。每四张卡要求从背后打光，错过三次信号就结束。每个烟团烘焙了六个方向的光照贴图，适合对实时光照感兴趣的人。",
+          "source_url": "https://x.com/vidar_0208/status/2130664734508626237",
+          "author": "@vidar_0208",
+          "published_at": "2026-12-09T14:03:53.000Z",
+          "author_claim": "Every puff of smoke here is a flat card. It still glows at the edges when the lantern goes behind it, because each card carries six lightmaps, one per light direction. … The game: A chimney puffs smoke into a night courtyard.",
+          "verified_evidence": "本轮于北京时间 2026-12-09 22:20 左右打开 https://vidar.games/play/smoke-signal/ ，HTTP 200，标题“Smoke Signal | vidar.games”，页面说明玩法（拖动移动灯笼、匹配信号卡、错过三次结束）和技术（six-way smoke lighting，每个烟团六张灰度光照图）。作者自回复 2130664735834055122 给出该试玩链接。未实际试玩。",
+          "score": 1,
+          "verified_at": "2026-12-09T22:24:55+08:00",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "notes": "帖子 2026-12-09T14:03:53Z = 北京时间 22:03，在窗口内。作者一手。试玩链接在作者自己的回复里。与已发布的“雪迹 Cold Smoke”无关，去重文件无此链接。",
+          "playable_url": "https://vidar.games/play/smoke-signal/"
+        },
+        {
+          "id": "builder:2130666525694820438",
+          "title": "Bauble Fling：把圣诞彩球扔上树，再把装饰好的树发给朋友",
+          "summary": "一分钟内完成的圣诞小游戏：点击想放彩球的位置，把彩球甩到圣诞树上，命中金色圆环算完美。装饰完后可以生成自己这棵树的链接发给朋友，对方看到的就是你的布置。免费，浏览器直接玩。",
+          "source_url": "https://x.com/BaubleFling/status/2130666525694820438",
+          "author": "@BaubleFling",
+          "published_at": "2026-12-09T14:11:00.000Z",
+          "author_claim": "Decorate a Christmas tree by throwing the baubles at it. Free, in your browser, under a minute. Then send your finished tree to a friend and they see exactly what you made.",
+          "verified_evidence": "本轮于北京时间 2026-12-09 22:20 左右打开 https://baublefling.vercel.app/ ，HTTP 200，标题“Bauble Fling”，页面文案“Tap where you want a bauble. Hit the gold ring for a perfect.”，有 Share / Decorate your own / Your tree link。未实际试玩。",
+          "score": 1,
+          "verified_at": "2026-12-09T22:24:55+08:00",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "notes": "帖子 14:11Z = 北京时间 22:11，在窗口内。账号名与作品同名，视为作者一手。体量偏小，属于节日互动小游戏。",
+          "playable_url": "https://baublefling.vercel.app/"
+        },
+        {
           "id": "builder:2130337792584757732",
           "title": "Peligoda：鹈鹕驾驶飞艇，在 LLM 生成的浮空宝塔群里开炮",
           "summary": "免费的桌面浏览器 3D 游戏：你扮演一只踩踏板的鹈鹕，驾驶侧面开炮的飞艇，穿行在由各家大模型生成的浮空日式宝塔群之间，击落占据宝塔的敌人并躲避激光和手里剑；也可以打开和平模式自由探索。游戏内按 G 可以粘贴自己的宝塔 JSON，让它出现在空中。",
@@ -405,14 +533,22 @@
           "source": "bot-x-web",
           "generated_at": "2026-12-09T10:26:57+08:00",
           "item_count": 5
+        },
+        {
+          "source": "bot-x-web",
+          "generated_at": "2026-12-09T22:24:55+08:00",
+          "item_count": 12
         }
       ],
       "meta": {
         "source_meta": {
           "window_start": "2026-12-08T22:18:00+08:00",
-          "window_end": "2026-12-09T10:26:38+08:00",
-          "ingest_note": "Morning edition for 2026-12-09: new builder feed with 5 in-window indie builder items.",
-          "research_note": "窗口 2026-12-08T22:18:00+08:00 至检索结束。使用免费公开 X 读取（MCP 命名空间 x 的 search_posts_all / get_posts_by_ids），未使用 grok CLI（不可用），未登录 x.com，未动用付费 X API。按 brief 分组检索并用 end_time 时间切片翻页；去重对照 raw/published-dedup.json 与 12-08、12-07 已发布 builder。"
+          "window_end": "2026-12-09T22:22:17+08:00",
+          "ingest_note": "Evening append: added 7 builder items to morning 5; official daily left untouched; no new deals in-window.",
+          "research_note": "Evening window 2026-12-09T10:26:38+08:00 to 2026-12-09T22:22:17+08:00。共用免费公开 X 读取（searchPostsAll / getPostsByIds / 短链解析），未使用 grok CLI（当次不可用），也未动用用户付费 X API。构建类按既定 recency 分组并做时间切片；羊毛先按官方/创始人账号精确检索，再分组关键词检索，并核验公开网页线索。未覆盖上午已收录的日报与 builder。",
+          "morning_item_count": 5,
+          "evening_added": 7,
+          "evening_window_start": "2026-12-09T10:26:38+08:00"
         },
         "ingest_source": "bot-x-web"
       }
@@ -424,14 +560,20 @@
           "source": "bot-x-web",
           "generated_at": "2026-12-09T10:26:57+08:00",
           "item_count": 0
+        },
+        {
+          "source": "bot-x-web",
+          "generated_at": "2026-12-09T22:24:55+08:00",
+          "item_count": 0
         }
       ],
       "meta": {
         "source_meta": {
           "window_start": "2026-12-08T22:18:00+08:00",
-          "window_end": "2026-12-09T10:26:38+08:00",
-          "ingest_note": "Morning edition for 2026-12-09: no new in-window deals after official-account and keyword search plus public web checks.",
-          "research_note": "官方/创始人账号检索（Cognition/Devin/Factory、Cursor、Replit、Lovable/Bolt、v0/Vercel、Warp/Augment/Amp/Sourcegraph、Kilo/Cline/Zed、OpenRouter/Modal）；Windsurf 官方 handle 仍显示 retired，cursor_ai、devindesktop 查不到，未编造 from: 组。关键词检索 credits/hackathon/羊毛/教育优惠。线索多为既有活动、旧羊毛揭晓（Tinsel Alpha = Muse Ember 1.1）、大厂促销或灰色手段，未收录。"
+          "window_end": "2026-12-09T22:22:17+08:00",
+          "ingest_note": "Evening: no new in-window deals after official-account and keyword search plus public web checks. Morning deal kept.",
+          "research_note": "官方/创始人账号检索（Cognition/Devin/Factory、Cursor、Replit、Lovable/Bolt、v0/Vercel、Warp/Augment/Amp、Kilo/Cline/Zed、OpenRouter/Modal）；Windsurf 官方 handle 已退役或冻结，未编造 from: 组。关键词检索 credits/hackathon/羊毛。未收录既有长期项目、已过截止或往期已出站活动。",
+          "evening_window_start": "2026-12-09T10:26:38+08:00"
         },
         "ingest_source": "bot-x-web",
         "empty_reason": "no_match_12h_verifiable",
