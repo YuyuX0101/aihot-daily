@@ -1,0 +1,106 @@
+{
+  "schema_version": "1.0",
+  "edition_date": "2026-12-09",
+  "channel": "builder",
+  "source": "bot-x-web",
+  "generated_at": "2026-12-09T10:26:57+08:00",
+  "items": [
+    {
+      "id": "builder:2130360317368824173",
+      "title": "Proofworks：一边经营软件交付工厂，一边学属性测试、模型检查和 Lean 证明",
+      "summary": "免费的浏览器工厂游戏：你来布置软件交付流水线、交付功能并防止 bug 进入生产环境。每解锁一项升级，就进入一节可动手的小课，依次接触示例测试、属性测试、模型检查、TLA+ 规范和 Lean 4 证明，适合想了解形式化验证思路的开发者，无需注册。",
+      "source_url": "https://x.com/rowlandekemezie/status/2130360317368824173",
+      "author": "@rowlandekemezie",
+      "published_at": "2026-12-08T17:54:14.000Z",
+      "author_claim": "I made a fun browser game for building software.. You lay out a delivery pipeline, keep bugs out of production, and unlock better checks. Each unlock is a hands-on lesson in property tests, model checking, TLA+ or Lean proofs. Free, no sign-up.",
+      "verified_evidence": "本轮于北京时间 2026-12-09 上午打开 https://play.swfactory.org ，HTTP 200，标题“Proofworks — a factory game about proving software works”，页面结构化数据说明玩法是布置交付流水线、交付功能、防止缺陷进入生产，每个升级对应一节关于示例测试、属性测试、模型检查、TLA+、Lean 4 的互动课程，免费、浏览器运行。未实际试玩。",
+      "score": 1,
+      "verified_at": "2026-12-09T10:26:57+08:00",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "notes": "帖子时间 2026-12-08T17:54:14Z = 北京时间 12-09 01:54，在本窗口内。页面和站点没有给出发布日期，按帖子时间计入窗口。",
+      "playable_url": "https://play.swfactory.org"
+    },
+    {
+      "id": "builder:2130426621639139674",
+      "title": "The Confocal Slice：可切换激光、针孔和焦深的交互式共聚焦显微镜",
+      "summary": "浏览器里的共聚焦与双光子显微镜实验台：切换激光谱线或改用双光子模式，拖动针孔大小、把焦点移过三层染料，观察焦外光如何被挡掉、图像如何变化。页面用真实光学模型（标量 Debye 焦点、NA 1.40）和实测光谱计算，适合学生和科研人员直观理解光学切片。",
+      "source_url": "https://x.com/gh17244/status/2130426621639139674",
+      "author": "@gh17244",
+      "published_at": "2026-12-08T22:17:42.000Z",
+      "author_claim": "built an interactive confocal microscope using opus 5.5 - you can switch laser lines (or go multiphoton), pinhole, & sample depth and see what happens to the image acquisition try it here!!",
+      "verified_evidence": "本轮于北京时间 2026-12-09 上午打开 https://confocalslice.margaret-55f.workers.dev ，HTTP 200，标题“The Confocal Slice”，页面写明这是交互式共聚焦与双光子显微镜实验台，可拖动针孔、移动焦点穿过三层染料、观察焦外光被排除，并说明使用标量 Debye 焦点（NA 1.40）、实测光谱；控件包括 Confocal / Multiphoton 模式、激光谱线 405/488/561/640 nm、针孔 0.2–3 AU、荧光染料选择和 Start scan。未实际操作。",
+      "score": 1,
+      "verified_at": "2026-12-09T10:26:57+08:00",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "notes": "帖子时间 2026-12-08T22:17:42Z = 北京时间 12-09 06:17，在本窗口内。页面注明是受 Leica 启发的教学示意，不是仪器内部结构。",
+      "playable_url": "https://confocalslice.margaret-55f.workers.dev"
+    },
+    {
+      "id": "builder:2130337792584757732",
+      "title": "Peligoda：鹈鹕驾驶飞艇，在 LLM 生成的浮空宝塔群里开炮",
+      "summary": "免费的桌面浏览器 3D 游戏：你扮演一只踩踏板的鹈鹕，驾驶侧面开炮的飞艇，穿行在由各家大模型生成的浮空日式宝塔群之间，击落占据宝塔的敌人并躲避激光和手里剑；也可以打开和平模式自由探索。游戏内按 G 可以粘贴自己的宝塔 JSON，让它出现在空中。",
+      "source_url": "https://x.com/Coldservelabs/status/2130337792584757732",
+      "author": "@Coldservelabs",
+      "published_at": "2026-12-08T16:24:44.000Z",
+      "author_claim": "Got tired of staring at static \"build a 3D voxel pagoda\" LLM tests, so we turned them into a playable browser game: Peligoda. … Play free in your browser (desktop).",
+      "verified_evidence": "本轮于北京时间 2026-12-09 上午打开 https://coldservelabs.com/peligoda/ ，HTTP 200，标题“Peligoda — Floating Sky-Island Pagoda Archipelago”，页面给出操作说明（W/S 飞行、A/D 转向、Q/E 高度、SPACE 侧面开炮、SHIFT 加速）、Peaceful 模式开关和“Load Custom Pagoda JSON”（按 G）；社区投稿仓库 https://github.com/Cold-Serve-Labs/peligoda-pagodas HTTP 200，创建于 2026-12-08T16:12:07Z（北京时间 12-09 00:12），README 说明投稿流程，并写明游戏源码本身不开源。未实际试玩。",
+      "score": 0,
+      "verified_at": "2026-12-09T10:26:57+08:00",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "notes": "帖子时间 2026-12-08T16:24:44Z = 北京时间 12-09 00:24，在本窗口内；投稿仓库同在窗口内创建。作者标注仅桌面浏览器。",
+      "playable_url": "https://coldservelabs.com/peligoda/",
+      "repo_url": "https://github.com/Cold-Serve-Labs/peligoda-pagodas"
+    },
+    {
+      "id": "builder:2130445911239409792",
+      "title": "Learn AI with Wassim：在浏览器里逐步看懂大模型怎样写出文字",
+      "summary": "交互式讲解页，用一个真正在浏览器里运行的微型模型，按步骤展示 GPT、Claude、Gemini 这类大语言模型如何生成文字：把文本切成小块、换成数字、回看前文、逐层计算。作者说是为了弄清“提交一个提示词后到底发生了什么”，适合想入门理解 LLM 原理的人边点边学。",
+      "source_url": "https://x.com/manekinekko/status/2130445911239409792",
+      "author": "@manekinekko",
+      "published_at": "2026-12-08T23:34:21.000Z",
+      "author_claim": "I wanted to learn one thing before 2026 ends: what actually happens when I submit a prompt to an LLM? So I built an interactive playground to help me learn everything about LLMs.",
+      "verified_evidence": "本轮于北京时间 2026-12-09 上午打开 https://learn-ai.wassim.dev ，HTTP 200，页面描述为“a playground that shows, step by step, how a large language model (LLM) like GPT, Claude or Gemini writes text, using a real tiny model running in your browser”；前端脚本中可见章节：把文本切成小块（tokens）、小块变成数字（embedding）、回看前文（attention）、逐层重复等，支持多语言。帖子下有用户回复称在 Chrome 试了三档概率的训练演示，训练前后数值变化并可重置。未实际操作。",
+      "score": 1,
+      "verified_at": "2026-12-09T10:26:57+08:00",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "notes": "帖子时间 2026-12-08T23:34:21Z = 北京时间 12-09 07:34，在本窗口内。作者发了两条内容相同的帖子（另一条 23:32:49Z），只收一条。",
+      "playable_url": "https://learn-ai.wassim.dev"
+    },
+    {
+      "id": "builder:2130473830753894634",
+      "title": "Fragbreak：点开链接就能和朋友进同一局的浏览器多人射击",
+      "summary": "浏览器多人射击游戏：一个链接、一次登录，收到链接的人就能进同一个房间对战，支持语音聊天，场景里的东西大多可以打碎，无需安装。作者说用 10 天做成，每晚自己玩半小时记下问题，再交给编码助手接着改；在 WorkOS Demo Night 的现场对局里演示了低重力模式。",
+      "source_url": "https://x.com/zackproser/status/2130473830753894634",
+      "author": "@zackproser",
+      "published_at": "2026-12-09T01:25:18.000Z",
+      "author_claim": "I built Fragbreak in 10 days. I spent about 30 minutes a night playing it and writing down what felt wrong. Coding agents took the next shift. Last night at @WorkOS Demo Night I flipped on low gravity in a live match.",
+      "verified_evidence": "本轮于北京时间 2026-12-09 上午打开 https://fragbreak.com ，HTTP 200，标题“Fragbreak · Plays & modes”，页面描述为“One link, one sign-in, and everyone you sent it to is in the same room shooting it to pieces. Voice chat, breakable everything, nothing to install.”，页面有 Play deathmatch、Campaign、Private room、Game lobby 等入口；/lobby/ 返回 HTTP 200。未实际对战。",
+      "score": 4,
+      "verified_at": "2026-12-09T10:26:57+08:00",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "notes": "帖子时间 2026-12-09T01:25:18Z = 北京时间 09:25，在本窗口内。页面有 Account 入口，作者描述为“one sign-in”，可能需要登录。",
+      "playable_url": "https://fragbreak.com"
+    }
+  ],
+  "source_meta": {
+    "window_start": "2026-12-08T22:18:00+08:00",
+    "window_end": "2026-12-09T10:26:38+08:00",
+    "ingest_note": "Morning edition for 2026-12-09: new builder feed with 5 in-window indie builder items.",
+    "research_note": "窗口 2026-12-08T22:18:00+08:00 至检索结束。使用免费公开 X 读取（MCP 命名空间 x 的 search_posts_all / get_posts_by_ids），未使用 grok CLI（不可用），未登录 x.com，未动用付费 X API。按 brief 分组检索并用 end_time 时间切片翻页；去重对照 raw/published-dedup.json 与 12-08、12-07 已发布 builder。"
+  }
+}
