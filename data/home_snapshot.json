@@ -1,163 +1,98 @@
 {
-  "edition_date": "2026-12-09",
-  "edition_url": "e/2026-12-09.html",
+  "edition_date": "2026-12-10",
+  "edition_url": "e/2026-12-10.html",
   "counts": {
     "daily": 12,
-    "builder": 12,
+    "builder": 7,
     "deals": 0
   },
   "builder_items": [
     {
-      "id": "builder:2130513566826660059",
-      "title": "Impossible Portal Station：一扇转动的铜门，连着东京午夜和京都秋日",
-      "author": "@gofelixpy",
-      "source_url": "https://x.com/gofelixpy/status/2130513566826660059",
-      "playable_url": "https://felixpy.com/vitrine/scenes/three-impossible-portals",
-      "repo_url": "https://github.com/felixpy/vitrine",
-      "published_beijing": "2026-12-09 12:03 北京时间",
-      "verification_tags": [
-        "author_claim",
-        "untested"
-      ]
-    },
-    {
-      "id": "builder:2130542441472180652",
-      "title": "DUDU · Live2D 互动展：用 Nano Banana 3 拆层做出可玩的 Live2D 与 3D 琉璃解剖",
-      "author": "@QloveDudu",
-      "source_url": "https://x.com/QloveDudu/status/2130542441472180652",
-      "playable_url": "https://vitasid57.github.io/nanobanana3-live2d-playground/",
-      "repo_url": "https://github.com/VITASID57/nanobanana3-live2d-playground",
-      "published_beijing": "2026-12-09 13:57 北京时间",
-      "verification_tags": [
-        "author_claim",
-        "untested"
-      ]
-    },
-    {
-      "id": "builder:2130493737965133908",
-      "title": "Play as your pfp：上传头像，变成横版跑跳游戏里的主角",
-      "author": "@exitcode0dev",
-      "source_url": "https://x.com/exitcode0dev/status/2130493737965133908",
-      "playable_url": "https://jump.usephoenix.dev",
+      "id": "builder:2130723519868588422",
+      "title": "Forms：组合柏拉图式理念，发现新的 Form",
+      "author": "@PatrickDFarley",
+      "source_url": "https://x.com/PatrickDFarley/status/2130723519868588422",
+      "playable_url": "https://formsgame.com/",
       "repo_url": null,
-      "published_beijing": "2026-12-09 10:44 北京时间",
+      "published_beijing": "2026-12-10 01:57 北京时间",
       "verification_tags": [
         "author_claim",
         "untested"
       ]
     },
     {
-      "id": "builder:2130473830753894634",
-      "title": "Fragbreak：点开链接就能和朋友进同一局的浏览器多人射击",
-      "author": "@zackproser",
-      "source_url": "https://x.com/zackproser/status/2130473830753894634",
-      "playable_url": "https://fragbreak.com",
+      "id": "builder:2130699403815973190",
+      "title": "NÁCAR：浏览器里跨端联机的 3D 合作 RPG",
+      "author": "@jfasilva1",
+      "source_url": "https://x.com/jfasilva1/status/2130699403815973190",
+      "playable_url": "https://playnacar.com.br/",
       "repo_url": null,
-      "published_beijing": "2026-12-09 09:25 北京时间",
+      "published_beijing": "2026-12-10 00:21 北京时间",
       "verification_tags": [
         "author_claim",
         "untested"
       ]
     },
     {
-      "id": "builder:2130570899120361783",
-      "title": "牧场羊羊乐 · Cozy Sheep Shearing：360° 给绵羊剪毛、换发型、做羊毛手工",
-      "author": "@fangyang9056",
-      "source_url": "https://x.com/fangyang9056/status/2130570899120361783",
-      "playable_url": "https://0xmoonape.itch.io/pasture-sheep-game",
+      "id": "builder:2130724110263316731",
+      "title": "Puli: The Way Home：扮老虎在钦奈街头潜行回家",
+      "author": "@Logesh236",
+      "source_url": "https://x.com/Logesh236/status/2130724110263316731",
+      "playable_url": "https://puli-psi.vercel.app/",
       "repo_url": null,
-      "published_beijing": "2026-12-09 15:51 北京时间",
+      "published_beijing": "2026-12-10 01:59 北京时间",
       "verification_tags": [
         "author_claim",
         "untested"
       ]
     },
     {
-      "id": "builder:2130599539325518326",
-      "title": "UNCOOKED 2035：AI 抢走工作后，靠 23 个小游戏打工攒钱创业",
-      "author": "@cd_sanfran",
-      "source_url": "https://x.com/cd_sanfran/status/2130599539325518326",
-      "playable_url": "https://uncooked2035.xyz/",
+      "id": "builder:2130740602283114846",
+      "title": "Thaw the King：猎龙取心、解冻营地之王再登顶",
+      "author": "@wb1936",
+      "source_url": "https://x.com/wb1936/status/2130740602283114846",
+      "playable_url": "https://thaw-the-king-d820addc.base44.app/mountain.html",
       "repo_url": null,
-      "published_beijing": "2026-12-09 17:44 北京时间",
+      "published_beijing": "2026-12-10 03:05 北京时间",
       "verification_tags": [
         "author_claim",
         "untested"
       ]
     },
     {
-      "id": "builder:2130360317368824173",
-      "title": "Proofworks：一边经营软件交付工厂，一边学属性测试、模型检查和 Lean 证明",
-      "author": "@rowlandekemezie",
-      "source_url": "https://x.com/rowlandekemezie/status/2130360317368824173",
-      "playable_url": "https://play.swfactory.org",
+      "id": "builder:2130753835102880061",
+      "title": "Cyber Queen Bee：一张 PNG 拆成可动 Live2D 风 2.5D",
+      "author": "@Pulsark_3141592",
+      "source_url": "https://x.com/Pulsark_3141592/status/2130753835102880061",
+      "playable_url": "https://npulsar-droid.github.io/cyber-queen-bee/",
+      "repo_url": "https://github.com/npulsar-droid/cyber-queen-bee",
+      "published_beijing": "2026-12-10 03:57 北京时间",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ]
+    },
+    {
+      "id": "builder:2130818947230433362",
+      "title": "Who's That Stat?：只看六项基础属性猜宝可梦",
+      "author": "@WhosThatStat",
+      "source_url": "https://x.com/WhosThatStat/status/2130818947230433362",
+      "playable_url": "https://sparkly-yeot-b36c71.netlify.app/",
       "repo_url": null,
-      "published_beijing": "2026-12-09 01:54 北京时间",
+      "published_beijing": "2026-12-10 08:16 北京时间",
       "verification_tags": [
         "author_claim",
         "untested"
       ]
     },
     {
-      "id": "builder:2130426621639139674",
-      "title": "The Confocal Slice：可切换激光、针孔和焦深的交互式共聚焦显微镜",
-      "author": "@gh17244",
-      "source_url": "https://x.com/gh17244/status/2130426621639139674",
-      "playable_url": "https://confocalslice.margaret-55f.workers.dev",
+      "id": "builder:2130820346571825524",
+      "title": "Beyond the Wall：芬兰神话黑暗奇幻 Action RPG 免费下载",
+      "author": "@Jaquatech",
+      "source_url": "https://x.com/Jaquatech/status/2130820346571825524",
+      "playable_url": "https://beyondthewall.jaquatech.com",
       "repo_url": null,
-      "published_beijing": "2026-12-09 06:17 北京时间",
-      "verification_tags": [
-        "author_claim",
-        "untested"
-      ]
-    },
-    {
-      "id": "builder:2130445911239409792",
-      "title": "Learn AI with Wassim：在浏览器里逐步看懂大模型怎样写出文字",
-      "author": "@manekinekko",
-      "source_url": "https://x.com/manekinekko/status/2130445911239409792",
-      "playable_url": "https://learn-ai.wassim.dev",
-      "repo_url": null,
-      "published_beijing": "2026-12-09 07:34 北京时间",
-      "verification_tags": [
-        "author_claim",
-        "untested"
-      ]
-    },
-    {
-      "id": "builder:2130664734508626237",
-      "title": "Smoke Signal：挥动灯笼，把烟照成信号卡上的样子",
-      "author": "@vidar_0208",
-      "source_url": "https://x.com/vidar_0208/status/2130664734508626237",
-      "playable_url": "https://vidar.games/play/smoke-signal/",
-      "repo_url": null,
-      "published_beijing": "2026-12-09 22:03 北京时间",
-      "verification_tags": [
-        "author_claim",
-        "untested"
-      ]
-    },
-    {
-      "id": "builder:2130666525694820438",
-      "title": "Bauble Fling：把圣诞彩球扔上树，再把装饰好的树发给朋友",
-      "author": "@BaubleFling",
-      "source_url": "https://x.com/BaubleFling/status/2130666525694820438",
-      "playable_url": "https://baublefling.vercel.app/",
-      "repo_url": null,
-      "published_beijing": "2026-12-09 22:11 北京时间",
-      "verification_tags": [
-        "author_claim",
-        "untested"
-      ]
-    },
-    {
-      "id": "builder:2130337792584757732",
-      "title": "Peligoda：鹈鹕驾驶飞艇，在 LLM 生成的浮空宝塔群里开炮",
-      "author": "@Coldservelabs",
-      "source_url": "https://x.com/Coldservelabs/status/2130337792584757732",
-      "playable_url": "https://coldservelabs.com/peligoda/",
-      "repo_url": "https://github.com/Cold-Serve-Labs/peligoda-pagodas",
-      "published_beijing": "2026-12-09 00:24 北京时间",
+      "published_beijing": "2026-12-10 08:22 北京时间",
       "verification_tags": [
         "author_claim",
         "untested"
@@ -166,9 +101,9 @@
   ],
   "deals_empty_message": "本次未找到同时满足最近12小时新鲜度与可核验要求的新优惠（不等于全网无优惠）。",
   "daily_empty_message": "当日暂无 AI 动态生成结果。",
-  "legacy_daily_url": "2026-12-09.html",
-  "daily_source_date": "2026-12-09",
+  "legacy_daily_url": "2026-12-10.html",
+  "daily_source_date": "2026-12-10",
   "daily_ingest_source": "aihot-news-api-v1-dailies",
-  "daily_official_page": "https://aihot.news/daily/2026-12-09",
-  "note": "网站预览：完整结果在期次页。日报栏目日期=2026-12-09（AIHOT 第三方汇总转载，未独立核验）；官方页=https://aihot.news/daily/2026-12-09。统一飞书摘要发送与生产切流尚未启用。"
+  "daily_official_page": "https://aihot.news/daily/2026-12-10",
+  "note": "网站预览：完整结果在期次页。日报栏目日期=2026-12-10（AIHOT 第三方汇总转载，未独立核验）；官方页=https://aihot.news/daily/2026-12-10。统一飞书摘要发送与生产切流尚未启用。"
 }

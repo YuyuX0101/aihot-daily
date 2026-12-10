@@ -1,0 +1,142 @@
+{
+  "schema_version": "1.0",
+  "edition_date": "2026-12-10",
+  "channel": "builder",
+  "source": "bot-x-web",
+  "generated_at": "2026-12-10T10:40:46+08:00",
+  "items": [
+    {
+      "id": "builder:2130820346571825524",
+      "title": "Beyond the Wall：芬兰神话黑暗奇幻 Action RPG 免费下载",
+      "summary": "作者用 Godot 4.7 .NET 和 AI/原生着色器管线做的暗黑奇幻 ARPG，背景是神话芬兰拉普兰。站点提供 Windows x64 与 macOS Universal 免费安装包，可探索雪原村落、六座据点和终局 Boss。适合想看 AI 辅助做完整可下载游戏的人。",
+      "source_url": "https://x.com/Jaquatech/status/2130820346571825524",
+      "author": "@Jaquatech",
+      "published_at": "2026-12-10T00:22:14.000Z",
+      "author_claim": "I just shipped a full 3D dark-fantasy Action RPG for Windows & macOS — built from scratch with Godot 4.7 .NET and an end-to-end AI + native shader pipeline. Meet Beyond the Wall — set in mythic Finnish Lapland… Play the free Windows x64 & macOS Universal builds here.",
+      "verified_evidence": "本轮于北京时间 2026-12-10 10:20 左右打开 https://beyondthewall.jaquatech.com ，HTTP 200，标题“Beyond the Wall — Mythic Finnish Lapland Dark-Fantasy Action RPG”，页面提供 Windows Setup v1.0 与 macOS Universal v1.0 下载；下载链接 /download/BeyondTheWall_Setup_v1.0.exe 返回 HTTP 200、约 1.32GB。未实际安装试玩。",
+      "score": 1,
+      "verified_at": "2026-12-10T10:40:46+08:00",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "notes": "帖子 UTC 2026-12-10T00:22:14Z = 北京时间 08:22，在窗口内。可下载桌面构建，非网页即时玩。",
+      "playable_url": "https://beyondthewall.jaquatech.com"
+    },
+    {
+      "id": "builder:2130818947230433362",
+      "title": "Who's That Stat?：只看六项基础属性猜宝可梦",
+      "summary": "浏览器小游戏：只给六项基础属性，猜是哪只宝可梦，可填图鉴、追闪光并保留存档。作者从“光凭数值能认出几只”出发做成可玩挑战，适合宝可梦粉丝和想试浏览器小游戏的人。",
+      "source_url": "https://x.com/WhosThatStat/status/2130818947230433362",
+      "author": "@WhosThatStat",
+      "published_at": "2026-12-10T00:16:40.000Z",
+      "author_claim": "I made a Pokémon browser game called Who’s That Stat? It started with a question: how many Pokémon would I recognise from their six base stats alone? Now you can give it a go, fill your Pokédex and maybe find a shiny along the way.",
+      "verified_evidence": "本轮于北京时间 2026-12-10 10:20 左右打开 https://sparkly-yeot-b36c71.netlify.app/ ，HTTP 200，标题“Who's That Stat?”，页面可见 THE BASE STAT CHALLENGE · v0.2.7 RC 1、图鉴/存档/音量设置等控件。未实际开局试玩。",
+      "score": 2,
+      "verified_at": "2026-12-10T10:40:46+08:00",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "notes": "回复帖，但作者自称为一手作品并给出可玩链接。UTC 00:16 = 北京 08:16。",
+      "playable_url": "https://sparkly-yeot-b36c71.netlify.app/"
+    },
+    {
+      "id": "builder:2130740602283114846",
+      "title": "Thaw the King：猎龙取心、解冻营地之王再登顶",
+      "summary": "Base44 × Overwolf 网页游戏黑客松作品：在浏览器里猎龙、收集龙心点燃柴堆，解冻并击败营地之王后夺取王冠、继续登山。适合想直接点开玩的像素/浏览器游戏玩家。",
+      "source_url": "https://x.com/wb1936/status/2130740602283114846",
+      "author": "@wb1936",
+      "published_at": "2026-12-09T19:05:21.000Z",
+      "author_claim": "Introducing Thaw the King, built for the @Base44 x @TheOverwolf Web Game Hackathon. Hunt dragons, collect their hearts and use them to fuel a fire, thawing the King of the current camp and slay it to claim its crown and climb the mountain. Play here: …",
+      "verified_evidence": "本轮于北京时间 2026-12-10 10:20 左右打开 https://thaw-the-king-d820addc.base44.app/mountain.html ，HTTP 200，标题“Thaw the King”，页面文案含 Hunt dragons / feed their hearts to the pyre / beat the King。未实际试玩。",
+      "score": 2,
+      "verified_at": "2026-12-10T10:40:46+08:00",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "notes": "UTC 19:05 = 北京 03:05（12-10），仍在本窗口（起点 12-09 22:22）。",
+      "playable_url": "https://thaw-the-king-d820addc.base44.app/mountain.html"
+    },
+    {
+      "id": "builder:2130724110263316731",
+      "title": "Puli: The Way Home：扮老虎在钦奈街头潜行回家",
+      "summary": "Three.js 浏览器小游戏：扮演溜出 Vandalur 动物园的老虎，在清晨钦奈街头猎兔、在公交站吼叫、躲避警车与无人机，尽量活着回到森林。作者在同线程给出免下载试玩链接，手机和电脑都能开。",
+      "source_url": "https://x.com/Logesh236/status/2130724110263316731",
+      "author": "@Logesh236",
+      "published_at": "2026-12-09T17:59:49.000Z",
+      "author_claim": "I built a browser game where you play a tiger loose in Chennai. Hunt hares, roar at the bus stand, and hide from police jeeps and drones. How long can you survive? (Fiction. Nobody gets hurt.) 同线程：Play free in your browser, no download: … Built with Three.js, using the real street map of the Vandalur area.",
+      "verified_evidence": "本轮于北京时间 2026-12-10 10:20 左右打开 https://puli-psi.vercel.app/ ，HTTP 200，标题“Puli: The Way Home — get the tiger home, don't get seen”，页面有 LOADING 与玩法说明。可玩链接来自作者同线程回复 2130724324541890710。未实际试玩。",
+      "score": 2,
+      "verified_at": "2026-12-10T10:40:46+08:00",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "notes": "主帖只有视频；可玩 URL 在作者自回复。UTC 17:59 = 北京 01:59（12-10）。",
+      "playable_url": "https://puli-psi.vercel.app/"
+    },
+    {
+      "id": "builder:2130753835102880061",
+      "title": "Cyber Queen Bee：一张 PNG 拆成可动 Live2D 风 2.5D",
+      "summary": "用 Nano Banana 3 把一张 PNG 拆成 10 层 RGBA，做成可在浏览器里跟光标、对口型、按节拍跳舞和爆炸拆解查看的 Live2D 风格演示。附 GitHub 仓库，适合想学分层动画/可视化拆解的人。",
+      "source_url": "https://x.com/Pulsark_3141592/status/2130753835102880061",
+      "author": "@Pulsark_3141592",
+      "published_at": "2026-12-09T19:57:56.000Z",
+      "author_claim": "Built a 2.5D Live2D-style \"Cyber Queen Bee\" from 1 PNG using Nano Banana 3 + /swarm! 10 native RGBA layers, 60fps cursor tracking, Web Audio lip-sync, 124BPM dance & 10-layer explode view. Live demo / GitHub.",
+      "verified_evidence": "本轮于北京时间 2026-12-10 10:20 左右打开演示页 HTTP 200，标题“Cyber Queen Bee — Live2D 2.5D Avatar Lab | Nano Banana 3”，可见 10 层/60fps/Talk/Dance/Exploded 控件；GitHub 公开 API：created 2026-12-09T19:34:28Z，pushed 19:46:39Z。未实际互动试玩。",
+      "score": 2,
+      "verified_at": "2026-12-10T10:40:46+08:00",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "notes": "回复帖，但是作者一手作品并给出演示与仓库。与 12-09 晚间 DUDU Live2D 不同作品/作者。",
+      "playable_url": "https://npulsar-droid.github.io/cyber-queen-bee/",
+      "repo_url": "https://github.com/npulsar-droid/cyber-queen-bee"
+    },
+    {
+      "id": "builder:2130699403815973190",
+      "title": "NÁCAR：浏览器里跨端联机的 3D 合作 RPG",
+      "summary": "免费浏览器 3D 合作 RPG：手机和电脑可进同一局，选角色、分享远征码一起探索浮空岛屿并打 Boss。葡萄牙语界面为主，适合想试跨端联机网页 RPG 的人。",
+      "source_url": "https://x.com/jfasilva1/status/2130699403815973190",
+      "author": "@jfasilva1",
+      "published_at": "2026-12-09T16:21:39.000Z",
+      "author_claim": "Your friend’s on a phone. You’re on a PC. Same boss fight. I built NÁCAR, a 3D co-op RPG you can play in your browser. Pick a hero, share an expedition code and explore the islands together. Play free → …",
+      "verified_evidence": "本轮于北京时间 2026-12-10 10:22 左右打开 https://playnacar.com.br/ ，HTTP 200，标题“NÁCAR — RPG cooperativo 3D no navegador | Maré do Alto”，页面有 Jogar agora、多职业/技能介绍与“Grátis no navegador”。未实际开局联机。",
+      "score": 2,
+      "verified_at": "2026-12-10T10:40:46+08:00",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "notes": "UTC 16:21 = 北京 00:21（12-10）。去重表无此链接。",
+      "playable_url": "https://playnacar.com.br/"
+    },
+    {
+      "id": "builder:2130723519868588422",
+      "title": "Forms：组合柏拉图式理念，发现新的 Form",
+      "summary": "网页益智：从简单概念出发，组合出新的柏拉图式 Form，作者称尽量忠实呈现柏拉图学说，并自带“Illusion + Negation = Truth”一类组合。免费可玩，进度保存在本机浏览器，适合哲学爱好者或想找安静解谜的人。",
+      "source_url": "https://x.com/PatrickDFarley/status/2130723519868588422",
+      "author": "@PatrickDFarley",
+      "published_at": "2026-12-09T17:57:28.000Z",
+      "author_claim": "I made a web game where you discover the Platonic forms, starting from very simple concepts and combining them to make new ones. I've tried hard to faithfully represent Plato's teachings (and we do in fact have an \"Illustion + Negation = Truth\" combination later in the game). Forms is free to play at …",
+      "verified_evidence": "本轮于北京时间 2026-12-10 10:25 左右用浏览器 UA 打开 https://formsgame.com/ ，HTTP 200，标题“Forms”，可见 Select a Form、Known Forms、Import/export、作者署名 @patrickdfarley。此前无 Accept 头时曾返回 406。未实际深度游玩。",
+      "score": 3,
+      "verified_at": "2026-12-10T10:40:46+08:00",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "notes": "UTC 17:57 = 北京 01:57（12-10）。回复帖但为作者一手作品。",
+      "playable_url": "https://formsgame.com/"
+    }
+  ],
+  "source_meta": {
+    "window_start": "2026-12-09T22:22:17+08:00",
+    "window_end": "2026-12-10T10:29:26+08:00",
+    "ingest_note": "Morning 2026-12-10: new builder items for today's edition; official daily fetched separately.",
+    "research_note": "窗口 2026-12-09T22:22:17+08:00 至 2026-12-10T10:29:26+08:00。共用免费公开 X 读取（search_posts_all / get_posts_by_ids / 短链解析），未使用 grok CLI（当次不可用），也未动用用户付费 X API。"
+  }
+}

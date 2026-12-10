@@ -1,0 +1,18 @@
+{
+  "schema_version": "1.0",
+  "edition_date": "2026-12-10",
+  "channel": "deals",
+  "source": "bot-x-web",
+  "generated_at": "2026-12-10T10:40:46+08:00",
+  "items": [],
+  "channel_meta": {
+    "empty_reason": "no_match_12h_verifiable",
+    "empty_message": "本次未找到同时满足最近12小时新鲜度与可核验要求的新优惠（不等于全网无优惠）。"
+  },
+  "source_meta": {
+    "window_start": "2026-12-09T22:22:17+08:00",
+    "window_end": "2026-12-10T10:29:26+08:00",
+    "ingest_note": "Morning 2026-12-10: no new in-window deals after official-account and keyword search plus public web checks.",
+    "research_note": "官方/创始人账号检索（Cognition/Devin/Factory、Cursor、Replit、Lovable/Bolt、v0/Vercel、Warp/Augment/Amp、Kilo/Cline/Zed、OpenRouter/Modal）；Windsurf 官方 handle 已退役。关键词检索 credits/hackathon/羊毛。未收录既有长期项目、已过截止或往期已出站活动。"
+  }
+}
