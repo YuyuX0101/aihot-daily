@@ -3,7 +3,7 @@
   "edition_date": "2026-12-10",
   "channel": "builder",
   "source": "bot-x-web",
-  "generated_at": "2026-12-10T10:40:46+08:00",
+  "generated_at": "2026-12-10T22:16:38+08:00",
   "items": [
     {
       "id": "builder:2130820346571825524",
@@ -131,12 +131,124 @@
       ],
       "notes": "UTC 17:57 = 北京 01:57（12-10）。回复帖但为作者一手作品。",
       "playable_url": "https://formsgame.com/"
+    },
+    {
+      "id": "builder:2130975769614750037",
+      "title": "Shoal：9,600 条鱼组成的座头鲸活体雕塑",
+      "summary": "浏览器里的 three.js 互动海洋雕塑：9,600 条小鱼组成一头座头鲸，可切换成蝠鲼或海刺水母。拖动环绕、滚动下潜，点击水面鱼群会散开再聚拢。适合喜欢治愈系 3D 互动的人。",
+      "source_url": "https://x.com/jiteshkprasad/status/2130975769614750037",
+      "author": "@jiteshkprasad",
+      "published_at": "2026-12-10T10:39:49.000Z",
+      "author_claim": "I made a humpback whale out of 9,600 fish. Tap its nose and watch the tail. It takes about a 1.5s for the fish back there to get the message. Shoal is a little three.js detour from my work at udgamlabs.",
+      "verified_evidence": "本轮于北京时间 2026-12-10 22:14 左右用浏览器 UA 打开 https://shoal.jitesh.app ，HTTP 200，标题“Shoal — a living ocean sculpture”，描述“A school of 9,600 fish forms a humpback whale, a manta ray or a sea nettle. Dive in and tap the water to scatter the school.”，页面有 Whale / Manta / Sea nettle 切换、Dive in、Send a pulse 控件和 5 个 canvas。未实际试玩。",
+      "score": 5,
+      "verified_at": "2026-12-10T22:16:38+08:00",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "notes": "帖子 10:39Z = 北京时间 18:39，在窗口内。作者一手作品。同作者同内容重复帖 2130975660684570901 不另收。",
+      "playable_url": "https://shoal.jitesh.app"
+    },
+    {
+      "id": "builder:2130887627817746472",
+      "title": "沙刃书道·永：用钢刀推刮黑沙，写出「永」字",
+      "summary": "ASMR 风浏览器小游戏：用钢制工艺刀在纸面黑沙上推、刮、压，把黑沙雕成楷书「永」字。有描红辅助，结束后按字形、刀锋、厚薄打分并可截图分享，适合书法爱好者和解压玩家。",
+      "source_url": "https://x.com/kianblakedev/status/2130887627817746472",
+      "author": "@kianblakedev",
+      "published_at": "2026-12-10T04:49:35.000Z",
+      "author_claim": "Looks effortless until you try it yourself lol — I made a quick browser game for this, see what score you get on「永」",
+      "verified_evidence": "本轮于北京时间 2026-12-10 22:14 左右打开 https://kiangamecorner.com/games/sand-calligraphy/ ，HTTP 200，标题“Sand Blade Calligraphy (沙刃书道：永) | ASMR Black Sand Carving Game — Kian Game Corner”，页面有当前字帖「永」、纸面沙量、宽刃推刮/刀尖精修/压扁摊开/撒沙补料/扫除废沙工具、落印评分与总评。未实际试玩。",
+      "score": 4,
+      "verified_at": "2026-12-10T22:16:38+08:00",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "notes": "帖子 04:49Z = 北京时间 12:49，在窗口内。引用帖，作者自述做了这个游戏。同作者回复版 2130886635516752337 不另收。",
+      "playable_url": "https://kiangamecorner.com/games/sand-calligraphy/"
+    },
+    {
+      "id": "builder:2130964645242638515",
+      "title": "Office Breakout 工位突围：单手操作的职场自动射击肉鸽",
+      "summary": "itch.io 免费竖屏浏览器肉鸽：扮演加班打工人，单手拖动摇杆走位，最多 6 把职场武器自动索敌、两两合并升级，顶住 15 波 KPI 怪潮和加班魔王。中英双语，适合上班族解压。",
+      "source_url": "https://x.com/TedLeePluto/status/2130964645242638515",
+      "author": "@TedLeePluto",
+      "published_at": "2026-12-10T09:55:37.000Z",
+      "author_claim": "Just shipped my indie browser game: Office Breakout (工位突围)! One-hand auto-shooter roguelike — merge 6 office weapons (keyboards, iced coffee, PPT blades) to crush 15 waves of KPI monsters! Play free (EN/中文)",
+      "verified_evidence": "本轮于北京时间 2026-12-10 22:14 左右打开 https://tedlee.itch.io/office-breakout ，HTTP 200，标题“Office Breakout · 工位突围 by TedLee”，页面有 Run game，介绍单手操作、6 把环绕武器合并升级、7 种武器羁绊、6 名员工、15 波与无尽模式；itch 标注 Published 4 hours ago（约北京时间 18:15），HTML 构建地址返回 200。未实际试玩。",
+      "score": 4,
+      "verified_at": "2026-12-10T22:16:38+08:00",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "notes": "帖子 09:55Z = 北京时间 17:55，在窗口内。作者一手，itch 发布时间也在窗口内。",
+      "playable_url": "https://tedlee.itch.io/office-breakout"
+    },
+    {
+      "id": "builder:2130981125506126229",
+      "title": "One Little Cloth：用一块抹布收拾凌乱早餐桌",
+      "summary": "治愈系浏览器清洁小游戏：先把早餐桌上的杂物拖进篮子，再用一块抹布擦干净桌面；抹布有四面，脏了要翻面或清洗。分三档难度、计时并有免注册排行榜，适合想放松几分钟的人。",
+      "source_url": "https://x.com/NaruPlayroom/status/2130981125506126229",
+      "author": "@NaruPlayroom",
+      "published_at": "2026-12-10T11:01:06.000Z",
+      "author_claim": "My first little browser game is here! One Little Cloth — a cozy cleaning game. Tidy up a messy breakfast table with just one cloth! Free to play. No downloads.",
+      "verified_evidence": "本轮于北京时间 2026-12-10 22:14 左右打开 https://cloth.narukukuplay.com/ ，HTTP 200，标题“One Little Cloth | A Cozy Cleaning Game”，描述“Tidy a breakfast table and wipe it clean with one little cloth.”，页面有 Morning Mess、Easy/Normal/Hard、Cloth side 1/4、Wash、Ranking，并提示 No sign-up needed。未实际试玩。",
+      "score": 4,
+      "verified_at": "2026-12-10T22:16:38+08:00",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "notes": "帖子 11:01Z = 北京时间 19:01，在窗口内。作者一手，自称首个浏览器游戏。原帖链接带 utm 参数，收录时去掉。",
+      "playable_url": "https://cloth.narukukuplay.com/"
+    },
+    {
+      "id": "builder:2130980862871347342",
+      "title": "Launch Lap：绕发射台跑一圈的浏览器计时赛",
+      "summary": "浏览器 3D 单圈计时赛车：在黄昏的发射台赛道上漂移过弯，刹车蓄能、出弯爆发加速，还能翻滚冲坡做特技，跑完可把圈速作为幽灵发给朋友挑战。作者注明为非官方同人概念。",
+      "source_url": "https://x.com/darrxgh/status/2130980862871347342",
+      "author": "@darrxgh",
+      "published_at": "2026-12-10T11:00:04.000Z",
+      "author_claim": "I built a Tesla Roadster racing game you can play in your browser. Play now … (Fan concept, not affiliated with Tesla.)",
+      "verified_evidence": "本轮于北京时间 2026-12-10 22:14 左右打开 https://darraghgriffin.com/launch-lap ，HTTP 200，跳转到 https://portfolio-pieces-one.vercel.app/pieces/008-launch-lap/ ，标题“Launch Lap”，页面说明“A one-lap time trial round the launch pad at dusk. Brake late to charge, burst out of corners, and send your lap to a friend as a ghost.”，有 BURST/BRAKE/FLIP 控件、Tracks 和“Unsolicited concept, not affiliated with Tesla”。未实际试玩。",
+      "score": 4,
+      "verified_at": "2026-12-10T22:16:38+08:00",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "notes": "帖子 11:00Z = 北京时间 19:00，在窗口内。作者一手。页面标题为 Launch Lap，非 Tesla 官方。",
+      "playable_url": "https://darraghgriffin.com/launch-lap"
+    },
+    {
+      "id": "builder:2130873092037898642",
+      "title": "心脏拼图 3D：在跳动的 3D 心脏上拼出血液循环",
+      "summary": "浏览器 3D 科普解谜：把卡片拖到实时跳动的 3D 心脏上，拼出肺循环、体循环和四个瓣膜。可剖开腔室看血流，在 60 与 110 BPM 间切换，中英双语，适合学生和科普爱好者。",
+      "source_url": "https://x.com/ThinkLongerAI/status/2130873092037898642",
+      "author": "@ThinkLongerAI",
+      "published_at": "2026-12-10T03:51:49.000Z",
+      "author_claim": "I turned a real-time beating 3D heart into a browser puzzle game. Master pulmonary circulation, systemic circulation, and all 4 heart valves in 3 interactive levels: Drag & snap cards directly onto the 3D heart … Slice open the chambers … Toggle between 60 & 110 BPM …",
+      "verified_evidence": "本轮于北京时间 2026-12-10 22:15 左右打开 https://heart-puzzle-3d.qu76897007.workers.dev/ ，HTTP 200，标题“心脏拼图 · 3D”，页面有 ★ 0/9、“把血送到肺”、拼装/血流/挑战 模式、透视壳、中/EN 切换、60/110 心率切换和“去挑战”。试玩链接来自作者自回复 2130873281087738081。未实际试玩。",
+      "score": 3,
+      "verified_at": "2026-12-10T22:16:38+08:00",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "notes": "帖子 03:51Z = 北京时间 11:51，在窗口内。作者一手。",
+      "playable_url": "https://heart-puzzle-3d.qu76897007.workers.dev/"
     }
   ],
   "source_meta": {
     "window_start": "2026-12-09T22:22:17+08:00",
-    "window_end": "2026-12-10T10:29:26+08:00",
+    "window_end": "2026-12-10T22:15:25+08:00",
     "ingest_note": "Morning 2026-12-10: new builder items for today's edition; official daily fetched separately.",
-    "research_note": "窗口 2026-12-09T22:22:17+08:00 至 2026-12-10T10:29:26+08:00。共用免费公开 X 读取（search_posts_all / get_posts_by_ids / 短链解析），未使用 grok CLI（当次不可用），也未动用用户付费 X API。"
+    "research_note": "窗口 2026-12-09T22:22:17+08:00 至 2026-12-10T10:29:26+08:00。共用免费公开 X 读取（search_posts_all / get_posts_by_ids / 短链解析），未使用 grok CLI（当次不可用），也未动用用户付费 X API。",
+    "evening_window_start": "2026-12-10T10:29:26+08:00",
+    "morning_item_count": 7,
+    "evening_added": 6,
+    "evening_ingest_note": "Evening append 2026-12-10: added 6 builder items after morning 7; official daily left untouched; no new deals in evening window."
   }
 }

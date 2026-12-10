@@ -11,8 +11,10 @@
   },
   "source_meta": {
     "window_start": "2026-12-09T22:22:17+08:00",
-    "window_end": "2026-12-10T10:29:26+08:00",
+    "window_end": "2026-12-10T22:15:25+08:00",
     "ingest_note": "Morning 2026-12-10: no new in-window deals after official-account and keyword search plus public web checks.",
-    "research_note": "官方/创始人账号检索（Cognition/Devin/Factory、Cursor、Replit、Lovable/Bolt、v0/Vercel、Warp/Augment/Amp、Kilo/Cline/Zed、OpenRouter/Modal）；Windsurf 官方 handle 已退役。关键词检索 credits/hackathon/羊毛。未收录既有长期项目、已过截止或往期已出站活动。"
+    "research_note": "官方/创始人账号检索（Cognition/Devin/Factory、Cursor、Replit、Lovable/Bolt、v0/Vercel、Warp/Augment/Amp、Kilo/Cline/Zed、OpenRouter/Modal）；Windsurf 官方 handle 已退役。关键词检索 credits/hackathon/羊毛。未收录既有长期项目、已过截止或往期已出站活动。",
+    "evening_window_start": "2026-12-10T10:29:26+08:00",
+    "evening_ingest_note": "Evening: no new in-window deals after official-account and keyword search plus public web checks."
   }
 }

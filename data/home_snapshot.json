@@ -3,10 +3,75 @@
   "edition_url": "e/2026-12-10.html",
   "counts": {
     "daily": 12,
-    "builder": 7,
+    "builder": 13,
     "deals": 0
   },
   "builder_items": [
+    {
+      "id": "builder:2130975769614750037",
+      "title": "Shoal：9,600 条鱼组成的座头鲸活体雕塑",
+      "author": "@jiteshkprasad",
+      "source_url": "https://x.com/jiteshkprasad/status/2130975769614750037",
+      "playable_url": "https://shoal.jitesh.app",
+      "repo_url": null,
+      "published_beijing": "2026-12-10 18:39 北京时间",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ]
+    },
+    {
+      "id": "builder:2130887627817746472",
+      "title": "沙刃书道·永：用钢刀推刮黑沙，写出「永」字",
+      "author": "@kianblakedev",
+      "source_url": "https://x.com/kianblakedev/status/2130887627817746472",
+      "playable_url": "https://kiangamecorner.com/games/sand-calligraphy/",
+      "repo_url": null,
+      "published_beijing": "2026-12-10 12:49 北京时间",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ]
+    },
+    {
+      "id": "builder:2130964645242638515",
+      "title": "Office Breakout 工位突围：单手操作的职场自动射击肉鸽",
+      "author": "@TedLeePluto",
+      "source_url": "https://x.com/TedLeePluto/status/2130964645242638515",
+      "playable_url": "https://tedlee.itch.io/office-breakout",
+      "repo_url": null,
+      "published_beijing": "2026-12-10 17:55 北京时间",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ]
+    },
+    {
+      "id": "builder:2130980862871347342",
+      "title": "Launch Lap：绕发射台跑一圈的浏览器计时赛",
+      "author": "@darrxgh",
+      "source_url": "https://x.com/darrxgh/status/2130980862871347342",
+      "playable_url": "https://darraghgriffin.com/launch-lap",
+      "repo_url": null,
+      "published_beijing": "2026-12-10 19:00 北京时间",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ]
+    },
+    {
+      "id": "builder:2130981125506126229",
+      "title": "One Little Cloth：用一块抹布收拾凌乱早餐桌",
+      "author": "@NaruPlayroom",
+      "source_url": "https://x.com/NaruPlayroom/status/2130981125506126229",
+      "playable_url": "https://cloth.narukukuplay.com/",
+      "repo_url": null,
+      "published_beijing": "2026-12-10 19:01 北京时间",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ]
+    },
     {
       "id": "builder:2130723519868588422",
       "title": "Forms：组合柏拉图式理念，发现新的 Form",
@@ -15,6 +80,19 @@
       "playable_url": "https://formsgame.com/",
       "repo_url": null,
       "published_beijing": "2026-12-10 01:57 北京时间",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ]
+    },
+    {
+      "id": "builder:2130873092037898642",
+      "title": "心脏拼图 3D：在跳动的 3D 心脏上拼出血液循环",
+      "author": "@ThinkLongerAI",
+      "source_url": "https://x.com/ThinkLongerAI/status/2130873092037898642",
+      "playable_url": "https://heart-puzzle-3d.qu76897007.workers.dev/",
+      "repo_url": null,
+      "published_beijing": "2026-12-10 11:51 北京时间",
       "verification_tags": [
         "author_claim",
         "untested"
