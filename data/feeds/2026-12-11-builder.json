@@ -3,7 +3,7 @@
   "edition_date": "2026-12-11",
   "channel": "builder",
   "source": "bot-x-web",
-  "generated_at": "2026-12-11T10:14:59+08:00",
+  "generated_at": "2026-12-11T22:16:06+08:00",
   "items": [
     {
       "id": "builder:2131187456410308785",
@@ -149,12 +149,144 @@
         "untested"
       ],
       "verified_at": "2026-12-11T10:14:59+08:00"
+    },
+    {
+      "id": "builder:2131228091817341325",
+      "title": "Six-Shot Sheriff：Virtua Cop 式的狂野西部轨道射击，浏览器里直接开玩",
+      "summary": "作者用 Unreal Engine 5.9 和 Gemini 4 Neon 做出的西部街机光枪射击游戏，支持快速瞄准、击落对方手枪、打飞帽子和引爆 TNT，一路闯过 6 站西部对决。浏览器免费可玩，需要键盘和较大屏幕，适合喜欢街机射击的玩家，作者还公开了制作过程和 UE 5.9 agent skill。",
+      "source_url": "https://x.com/chongdashu/status/2131228091817341325",
+      "author": "@chongdashu",
+      "published_at": "2026-12-11T03:22:28.000Z",
+      "playable_url": "https://opengame.io/g/ng6mx6pxhb",
+      "repo_url": "https://github.com/chongdashu/unreal-5.9-skill",
+      "author_claim": "What if Virtua Cop meets the Wild West? I made Six Shot Sheriff - an arcade shooter built with Unreal Engine 5.9 and Gemini 4 Neon. Playable in your browser.",
+      "verified_evidence": "本轮于北京时间 2026-12-11 晚间打开 https://opengame.io/g/ng6mx6pxhb ，HTTP 200，标题“Six-Shot Sheriff · OpenGame”，描述为“Snap-aim Wild West rail shooter with trick-shot disarms, flying hats, TNT blasts, and a 6-stop frontier showdown.”，页面标注作者 Chong-U @chongdashu、需要键盘和较大屏幕；sixshotsheriff.com/devlog 与 GitHub 仓库 chongdashu/unreal-5.9-skill 均 HTTP 200。未实际试玩。",
+      "score": 3,
+      "notes": "帖子 UTC 2026-12-11T03:22:28Z = 北京时间 11:22，在晚间窗口内。作者注明与 OpenGame 合作，并担任其游戏 jam 评委；作品本身为作者一手发布。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "verified_at": "2026-12-11T22:16:06+08:00"
+    },
+    {
+      "id": "builder:2131325609036898734",
+      "title": "67P - Footsteps on a Comet：在真实彗星地形上完成九个低重力任务",
+      "summary": "一款以 ESA 罗塞塔号测绘的 67P 彗星真实地形为舞台的浏览器第一人称游戏：共 9 个任务，在低重力下跳跃、冲刺，用激光步枪对付无人机，回收分布在 Hapi、Abydos、Imhotep 区域的探测档案。免费可玩，适合喜欢太空探索和科幻射击的玩家。",
+      "source_url": "https://x.com/oland/status/2131325609036898734",
+      "author": "@oland",
+      "published_at": "2026-12-11T09:49:57.000Z",
+      "playable_url": "https://schouenborg.dk/games/footsteps-on-a-comet/",
+      "author_claim": "I made a browser game set on a real comet. 67P - Footsteps on a Comet is nine missions of low-gravity jumps and dodging drones. Built with threejs using terrain mapped by ESA's Rosetta mission. Play free.",
+      "verified_evidence": "本轮于北京时间 2026-12-11 晚间打开 https://schouenborg.dk/games/footsteps-on-a-comet/ ，HTTP 200，标题“67P — Footsteps on a Comet | Schouenborg Arcade”，页面写有“A nine-mission first-person campaign on the real terrain of comet 67P.”及“Recover the survey archive across Hapi, Abydos, and Imhotep.”未实际试玩。",
+      "score": 3,
+      "notes": "帖子 UTC 09:49 = 北京时间 17:49，在晚间窗口内。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "verified_at": "2026-12-11T22:16:06+08:00"
+    },
+    {
+      "id": "builder:2131372223449674087",
+      "title": "CS 1.6 vs tiny vision model：在浏览器里和作者自训的小视觉模型打 1v1",
+      "summary": "作者在自己的 Mac mini 上训练了一个很小的视觉模型，让它只看屏幕画面来玩反恐精英 1.6，并把原版游戏和模型都放进浏览器运行。打开网页即可与 AI 进行 15 回合 1v1，模型带 160 毫秒反应延迟以保持公平，适合好奇 AI 玩游戏能力的玩家。",
+      "source_url": "https://x.com/dhaiwat/status/2131372223449674087",
+      "author": "@dhaiwat",
+      "published_at": "2026-12-11T12:55:11.000Z",
+      "playable_url": "https://cs.dhaiwat.com/",
+      "author_claim": "something fun i built earlier but never shared: i trained a super tiny vision model for counter strike 1.6 on my mac mini and made it run inside a browser on webgpu :) go play against my model - the original cs 1.6 game + the model - both run completely inside your browser!",
+      "verified_evidence": "本轮于北京时间 2026-12-11 晚间打开 https://cs.dhaiwat.com/ ，HTTP 200，标题“Can you beat an AI model 1v1 at Counter Strike?”，描述为“Play 15 rounds of Counter-Strike 1.6 in your browser, 1v1 against an AI model that plays from the screen with a 160 ms reaction delay. Free, nothing to install.”未实际试玩。",
+      "score": 3,
+      "notes": "帖子 UTC 12:55 = 北京时间 20:55，在晚间窗口内。作者称作品早先做好但此前未公开。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "verified_at": "2026-12-11T22:16:06+08:00"
+    },
+    {
+      "id": "builder:2131387952072970404",
+      "title": "Runaway Cheese 3D：扮演滚下山的奶酪，甩掉飞扑过来的村民",
+      "summary": "以英国 Cooper's Hill 滚奶酪比赛为原型的 3D 浏览器小游戏，但这次玩家扮演的是滚下山的奶酪轮。刹车一次就会引来村民飞身扑抢，换成弹性更好的瑞士 Emmental 还能弹跳越过他们；有 4 种奶酪、每日山坡和排行榜，免费免登录，适合碎片时间玩。",
+      "source_url": "https://x.com/dannyhaodev/status/2131387952072970404",
+      "author": "@dannyhaodev",
+      "published_at": "2026-12-11T13:57:41.000Z",
+      "playable_url": "https://snibbly.com/runaway-cheese",
+      "author_claim": "Built a 3D Cooper's Hill cheese-rolling browser game — except YOU play as the runaway cheese wheel. Brake once and a mob of villagers immediately Superman-dive on you at 49m. Switch to bouncy Swiss Emmental and you can launch over them past 220m.",
+      "verified_evidence": "本轮于北京时间 2026-12-11 晚间打开作者自回复给出的 https://snibbly.com/runaway-cheese ，HTTP 200，标题“Runaway Cheese 3D — Free Cheese Rolling Game | Snibbly”，描述为“Roll down Cooper's Hill as a runaway cheese wheel in 3D! Dodge rocks, hit ramps, outrun diving villagers across 4 unique cheeses, Daily Hill & Global Top 5.”未实际试玩。",
+      "score": 2,
+      "notes": "帖子 UTC 13:57 = 北京时间 21:57，在晚间窗口内。试玩链接来自作者自回复 2131388039087968729。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "verified_at": "2026-12-11T22:16:06+08:00"
+    },
+    {
+      "id": "builder:2131389576380059996",
+      "title": "Isograv：在等距视角的微缩世界里驾驶反重力飞行器竞速",
+      "summary": "作者花了几周打磨的悬浮飞行器竞速游戏试玩版：操控微缩反重力飞行器穿梭在色彩鲜明的等距视角世界中，可单人、分屏或在线对战。浏览器直接打开即可玩，支持横屏，适合喜欢竞速和多人同屏游戏的玩家。",
+      "source_url": "https://x.com/sergionoodle/status/2131389576380059996",
+      "author": "@sergionoodle",
+      "published_at": "2026-12-11T14:04:08.000Z",
+      "playable_url": "https://isograv.codingnoodles.com/",
+      "author_claim": "Been building a little hovercraft racer for weeks… finally ready for a playable demo. Say hi to \"Isograv\". Built with Opus+Neon on PixiJS 3D engine. Play it in a browser.",
+      "verified_evidence": "本轮于北京时间 2026-12-11 晚间打开作者自回复给出的 https://isograv.codingnoodles.com/ ，HTTP 200，标题“Isograv”，描述为“Sling miniature anti-gravity craft through vibrant isometric worlds. Solo, split-screen, or online.”未实际试玩。",
+      "score": 2,
+      "notes": "帖子 UTC 14:04 = 北京时间 22:04，在晚间窗口内。试玩链接来自作者自回复 2131389672114847971。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "verified_at": "2026-12-11T22:16:06+08:00"
+    },
+    {
+      "id": "builder:2131388765037813804",
+      "title": "One Bit at a Time：像电影一样播放、可以随时停下拆解的计算机史互动作品",
+      "summary": "作者用 Claude 做出的计算机发展史互动影片，从用石子计数讲到会说话的机器。它像电影一样播放，但可随时暂停、拖动场景环顾或拆开看看，还有小测验；浏览器直接运行，适合想轻松了解计算机历史的读者。",
+      "source_url": "https://x.com/alpaureis/status/2131388765037813804",
+      "author": "@alpaureis",
+      "published_at": "2026-12-11T14:00:55.000Z",
+      "playable_url": "https://one-bit-at-a-time.alpaureis.workers.dev/",
+      "author_claim": "I made this with Claude overnight and today. It's the history of computing as an interactive film, from counting pebbles to machines that talk. It's mostly JavaScript and runs directly in the browser, so no installation required at all",
+      "verified_evidence": "本轮于北京时间 2026-12-11 晚间打开作者自回复给出的 https://one-bit-at-a-time.alpaureis.workers.dev/ ，HTTP 200，标题“One Bit at a Time: from pebbles to thinking machines”，页面写有“It plays like a film. Reach in and touch it, stop it, turn it around, or take it apart.”及“The short version About 21 minutes.”未实际体验。",
+      "score": 2,
+      "notes": "帖子 UTC 14:00 = 北京时间 22:00，在晚间窗口内。作品名与链接来自作者自回复 2131388766132543955。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "verified_at": "2026-12-11T22:16:06+08:00"
+    },
+    {
+      "id": "builder:2131275463679221951",
+      "title": "Safety Match：要先划燃一根火柴才能按下的 React 按钮",
+      "summary": "一个开源的 React 交互按钮：必须先把火柴在擦火条上划燃，趁火苗还在时按下，按钮才会生效，按下后擦火条会燃起火焰。用 React 和 Tailwind CSS 制作，可通过 shadcn CLI 安装，适合想给界面加点趣味交互的前端开发者和设计师参考。",
+      "source_url": "https://x.com/Dhruxvsharma/status/2131275463679221951",
+      "author": "@Dhruxvsharma",
+      "published_at": "2026-12-11T06:30:42.000Z",
+      "playable_url": "https://safety-match.vercel.app/",
+      "repo_url": "https://github.com/dhruxvsharma/safety-match",
+      "author_claim": "spent way too long making a button you have to light with a match.",
+      "verified_evidence": "本轮于北京时间 2026-12-11 晚间打开 https://safety-match.vercel.app/ ，HTTP 200，标题“Safety Match · a React button you strike before it works · by Dhruv Sharma”，页面说明拖动火柴划过擦火条点燃后在燃烧时按下即可触发，并注明用 React 和 Tailwind CSS 制作、可用 shadcn CLI 安装；GitHub 仓库 HTTP 200。未实际操作。",
+      "score": 2,
+      "notes": "帖子 UTC 06:30 = 北京时间 14:30，在晚间窗口内。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "verified_at": "2026-12-11T22:16:06+08:00"
     }
   ],
   "source_meta": {
     "window_start": "2026-12-10T22:15:25+08:00",
-    "window_end": "2026-12-11T10:14:59+08:00",
+    "window_end": "2026-12-11T22:16:06+08:00",
     "ingest_note": "Morning 2026-12-11: new builder items for today's edition; official daily fetched separately.",
-    "research_note": "窗口 2026-12-10T22:15:25+08:00 至 2026-12-11T10:14:59+08:00。本地 grok CLI 不可用；使用共享免费公开 X 读取（MCP x.search_posts_all，参数 query），未使用用户 X 插件，未动用付费 X API。t.co 用 curl -I 解析。"
+    "research_note": "窗口 2026-12-10T22:15:25+08:00 至 2026-12-11T10:14:59+08:00。本地 grok CLI 不可用；使用共享免费公开 X 读取（MCP x.search_posts_all，参数 query），未使用用户 X 插件，未动用付费 X API。t.co 用 curl -I 解析。",
+    "evening_window_start": "2026-12-11T10:14:59+08:00",
+    "morning_item_count": 8,
+    "evening_added": 7,
+    "evening_ingest_note": "Evening append 2026-12-11: added 7 builder items after morning 8; official daily left untouched."
   }
 }

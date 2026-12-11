@@ -3,7 +3,7 @@
   "edition_date": "2026-12-11",
   "channel": "deals",
   "source": "bot-x-web",
-  "generated_at": "2026-12-11T10:14:59+08:00",
+  "generated_at": "2026-12-11T22:16:06+08:00",
   "items": [
     {
       "id": "deal:claude-duet-weekly-500-promo-credit",
@@ -28,12 +28,39 @@
         "restrictions": "仅限 Duet 支持地区（EEA、英国、瑞士等不支持）；额度只用于 Duet；可能有每 24 小时 75 美元上限；每人一份；官方可提前停止新增。Enterprise、Team 试用、政府团队不含。未替用户领取。"
       },
       "playable_url": "https://support.claude.com/en/articles/18709048-claude-duet-promotional-credit-december-offer"
+    },
+    {
+      "id": "deal:zcode-weekend-100m-glm54-tokens",
+      "title": "ZCode 周末福利：每次可领 1 亿 GLM-5.4 tokens，分两轮限量发放",
+      "summary": "ZCode 官方账号宣布本周末开展限量活动：每次领取可获得 1 亿 GLM-5.4 tokens，分两轮发放，先到先得。更新 ZCode 后在应用内弹窗领取，再切换到 Start Plan 提供方使用，每个账号限领一次；免费用户也可领取。适合想在周末免费用 GLM-5.4 跑 AI 编程任务的开发者。",
+      "source_url": "https://x.com/zcode_ai/status/2131340573563081076",
+      "author": "@zcode_ai",
+      "published_at": "2026-12-11T10:49:25.000Z",
+      "author_claim": "This weekend in ZCode: 100M GLM-5.4 tokens per claim, two drops. Claim: Dec 11, 13:00 UTC & Dec 12, 16:00 UTC, while supplies last. Use: Dec 11, 15:00 – Dec 14, 01:00 UTC. Update ZCode, claim from the in-app pop-up, then switch to the Start Plan provider. One per account.",
+      "verified_evidence": "本轮于北京时间 2026-12-11 晚间通过公共 X 读取读取 ZCode 官方账号 @zcode_ai 的帖子 2131340573563081076（UTC 2026-12-11T10:49:25Z = 北京时间 18:49，为早先版本 2131339172023873564 的编辑版），原文写明每次 1 亿 GLM-5.4 tokens、两轮领取、领完即止、每账号一次。ZCode 官网 https://zcode.z.ai/ HTTP 200，但首页未见该活动说明。多条社区帖转述领取方法并称第一轮已有人领到，另有用户称部分账号领取时需要验证。未替用户领取，未核实到账。",
+      "score": 15,
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "notes": "属于活动白送 AI 编程额度。领取时间：第一轮北京时间 12-11 21:00，第二轮北京时间 12-13 00:00，均限量、领完即止；可用时间北京时间 12-11 23:00 至 12-14 09:00，未用完到期失效。第三方镜像显示 12-04 周末也有过同类活动。只在 ZCode 客户端内领取，勿信私信代领。",
+      "deal": {
+        "threshold": "安装并更新 ZCode、登录账号，在应用内弹窗领取后切换到 Start Plan 提供方；每账号限领一次，限量先到先得。",
+        "deadline": "12-14 09:00 截止使用（北京时间）",
+        "regions": [],
+        "restrictions": "限量发放、领完即止；额度只能在 ZCode 内使用，到期未用完即失效；社区反馈部分账号领取需验证。未替用户领取。"
+      },
+      "playable_url": "https://zcode.z.ai/",
+      "verified_at": "2026-12-11T22:16:06+08:00"
     }
   ],
   "source_meta": {
     "window_start": "2026-12-10T22:15:25+08:00",
-    "window_end": "2026-12-11T10:14:59+08:00",
+    "window_end": "2026-12-11T22:16:06+08:00",
     "ingest_note": "Morning 2026-12-11: 1 new in-window deal (Claude Duet weekly promotional credit) after official-account and keyword search plus official help-center check.",
-    "research_note": "官方/创始人账号检索（Cognition/Devin/Factory、Cursor、Replit、Lovable/Bolt、v0/Vercel、Warp/Augment/Amp/Sourcegraph、Kilo/Cline/Zed、OpenRouter/Modal）未见新优惠；Windsurf 旧 handle 已退役。关键词组 credits/hackathon/羊毛/教育优惠/giveaway/免费额度。"
+    "research_note": "官方/创始人账号检索（Cognition/Devin/Factory、Cursor、Replit、Lovable/Bolt、v0/Vercel、Warp/Augment/Amp/Sourcegraph、Kilo/Cline/Zed、OpenRouter/Modal）未见新优惠；Windsurf 旧 handle 已退役。关键词组 credits/hackathon/羊毛/教育优惠/giveaway/免费额度。",
+    "evening_window_start": "2026-12-11T10:14:59+08:00",
+    "evening_added": 1,
+    "evening_ingest_note": "Evening append 2026-12-11: added 1 deal (ZCode weekend 100M GLM-5.4 tokens, official @zcode_ai post) after morning 1; morning deal kept."
   }
 }

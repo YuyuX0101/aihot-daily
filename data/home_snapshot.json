@@ -3,8 +3,8 @@
   "edition_url": "e/2026-12-11.html",
   "counts": {
     "daily": 12,
-    "builder": 8,
-    "deals": 1
+    "builder": 15,
+    "deals": 2
   },
   "builder_items": [
     {
@@ -15,6 +15,45 @@
       "playable_url": "https://hibari.nesirmuradov.com/",
       "repo_url": null,
       "published_beijing": "2026-12-11 08:40 北京时间",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ]
+    },
+    {
+      "id": "builder:2131228091817341325",
+      "title": "Six-Shot Sheriff：Virtua Cop 式的狂野西部轨道射击，浏览器里直接开玩",
+      "author": "@chongdashu",
+      "source_url": "https://x.com/chongdashu/status/2131228091817341325",
+      "playable_url": "https://opengame.io/g/ng6mx6pxhb",
+      "repo_url": "https://github.com/chongdashu/unreal-5.9-skill",
+      "published_beijing": "2026-12-11 11:22 北京时间",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ]
+    },
+    {
+      "id": "builder:2131325609036898734",
+      "title": "67P - Footsteps on a Comet：在真实彗星地形上完成九个低重力任务",
+      "author": "@oland",
+      "source_url": "https://x.com/oland/status/2131325609036898734",
+      "playable_url": "https://schouenborg.dk/games/footsteps-on-a-comet/",
+      "repo_url": null,
+      "published_beijing": "2026-12-11 17:49 北京时间",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ]
+    },
+    {
+      "id": "builder:2131372223449674087",
+      "title": "CS 1.6 vs tiny vision model：在浏览器里和作者自训的小视觉模型打 1v1",
+      "author": "@dhaiwat",
+      "source_url": "https://x.com/dhaiwat/status/2131372223449674087",
+      "playable_url": "https://cs.dhaiwat.com/",
+      "repo_url": null,
+      "published_beijing": "2026-12-11 20:55 北京时间",
       "verification_tags": [
         "author_claim",
         "untested"
@@ -80,6 +119,58 @@
       "playable_url": "https://mattmullin.space/mars-laser",
       "repo_url": null,
       "published_beijing": "2026-12-11 08:49 北京时间",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ]
+    },
+    {
+      "id": "builder:2131275463679221951",
+      "title": "Safety Match：要先划燃一根火柴才能按下的 React 按钮",
+      "author": "@Dhruxvsharma",
+      "source_url": "https://x.com/Dhruxvsharma/status/2131275463679221951",
+      "playable_url": "https://safety-match.vercel.app/",
+      "repo_url": "https://github.com/dhruxvsharma/safety-match",
+      "published_beijing": "2026-12-11 14:30 北京时间",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ]
+    },
+    {
+      "id": "builder:2131387952072970404",
+      "title": "Runaway Cheese 3D：扮演滚下山的奶酪，甩掉飞扑过来的村民",
+      "author": "@dannyhaodev",
+      "source_url": "https://x.com/dannyhaodev/status/2131387952072970404",
+      "playable_url": "https://snibbly.com/runaway-cheese",
+      "repo_url": null,
+      "published_beijing": "2026-12-11 21:57 北京时间",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ]
+    },
+    {
+      "id": "builder:2131388765037813804",
+      "title": "One Bit at a Time：像电影一样播放、可以随时停下拆解的计算机史互动作品",
+      "author": "@alpaureis",
+      "source_url": "https://x.com/alpaureis/status/2131388765037813804",
+      "playable_url": "https://one-bit-at-a-time.alpaureis.workers.dev/",
+      "repo_url": null,
+      "published_beijing": "2026-12-11 22:00 北京时间",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ]
+    },
+    {
+      "id": "builder:2131389576380059996",
+      "title": "Isograv：在等距视角的微缩世界里驾驶反重力飞行器竞速",
+      "author": "@sergionoodle",
+      "source_url": "https://x.com/sergionoodle/status/2131389576380059996",
+      "playable_url": "https://isograv.codingnoodles.com/",
+      "repo_url": null,
+      "published_beijing": "2026-12-11 22:04 北京时间",
       "verification_tags": [
         "author_claim",
         "untested"
