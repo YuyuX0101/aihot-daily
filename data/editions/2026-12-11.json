@@ -1,0 +1,524 @@
+{
+  "edition_date": "2026-12-11",
+  "updated_at": "2026-12-11T02:15:18Z",
+  "channels": {
+    "daily": {
+      "items": [
+        {
+          "id": "daily:emlm6ixr984hix3hr7h0i1is1",
+          "title": "Swiss Re 第三份研究报告：Waymo 220.7 百万英里自动驾驶里程安全优势进一步扩大",
+          "summary": "【上游报道 · AIHOT 转载 · 未独立核验】Swiss Re 发布第三份也是规模最大的独立安全研究，分析 Waymo 在 2019 年 1 月至 2026 年 3 月间 220.7 百万英里全无人驾驶里程的第三方车险责任理赔。",
+          "author": "Waymo：Blog（网页）",
+          "published_at": null,
+          "verified_at": "2026-12-11T10:15:18+08:00",
+          "verification_tags": [
+            "aihot_repost",
+            "unverified_upstream",
+            "untested",
+            "hearsay"
+          ],
+          "notes": "AIHOT 转载 / 未独立核验；上游来源名：Waymo：Blog（网页）；上游栏目：行业动态；分类候选：论文研究；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+          "score": 0,
+          "author_claim": "Swiss Re 第三份研究报告：Waymo 220.7 百万英里自动驾驶里程安全优势进一步扩大\n\n上游摘要：Swiss Re 发布第三份也是规模最大的独立安全研究，分析 Waymo 在 2019 年 1 月至 2026 年 3 月间 220.7 百万英里全无人驾驶里程的第三方车险责任理赔。",
+          "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+          "source_url": "https://aihot.news/items/emlm6ixr984hix3hr7h0i1is1",
+          "playable_url": "https://waymo.com/blog/2026/12/swissre220milestudy/"
+        },
+        {
+          "id": "daily:gpctlsa4h4p5xxrwbmzeen0ud",
+          "title": "OpenAI 发布 CryoAnalysisBench，GPT‑6.2 Astra 自主完成冷冻电镜分析",
+          "summary": "【上游报道 · AIHOT 转载 · 未独立核验】OpenAI 联合 Ligo Biosciences 推出 CryoAnalysisBench，包含 100 项任务，覆盖密度图重建、原子模型构建、局部分辨率提升和从原始影片到原子模型的全流程，用于评估 GPT‑6.2 Astra 在冷冻电镜（cryo-EM）分析上的能力。",
+          "author": "OpenAI 官网动态",
+          "published_at": null,
+          "verified_at": "2026-12-11T10:15:18+08:00",
+          "verification_tags": [
+            "aihot_repost",
+            "unverified_upstream",
+            "untested",
+            "hearsay"
+          ],
+          "notes": "AIHOT 转载 / 未独立核验；上游来源名：OpenAI 官网动态；上游栏目：论文研究；分类候选：模型发布/更新；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+          "score": 0,
+          "author_claim": "OpenAI 发布 CryoAnalysisBench，GPT‑6.2 Astra 自主完成冷冻电镜分析\n\n上游摘要：OpenAI 联合 Ligo Biosciences 推出 CryoAnalysisBench，包含 100 项任务，覆盖密度图重建、原子模型构建、局部分辨率提升和从原始影片到原子模型的全流程，用于评估 GPT‑6.2 Astra 在冷冻电镜（cryo-EM）分析上的能力。",
+          "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+          "source_url": "https://aihot.news/items/gpctlsa4h4p5xxrwbmzeen0ud",
+          "playable_url": "https://openai.com/index/reconstructing-molecular-structures-with-ai"
+        },
+        {
+          "id": "daily:ivsgfez985dr835ighdekibw7",
+          "title": "Google 联合 Samsung、Gentle Monster、Warby Parker 推出的 Gemini 智能眼镜今日开售",
+          "summary": "【上游报道 · AIHOT 转载 · 未独立核验】Google 宣布与 Samsung、Gentle Monster 和 Warby Parker 合作打造的智能眼镜今日开始上架销售。眼镜在镜片两侧都做了隐私设计，并内置 Gemini 提供全天候帮助，官方示例包括翻译、导购、播放音乐和添加购物清单等用途。",
+          "author": "X：Google (@Google)",
+          "published_at": null,
+          "verified_at": "2026-12-11T10:15:18+08:00",
+          "verification_tags": [
+            "aihot_repost",
+            "unverified_upstream",
+            "untested",
+            "hearsay"
+          ],
+          "notes": "AIHOT 转载 / 未独立核验；上游来源名：X：Google (@Google)；上游栏目：产品发布/更新；分类候选：模型发布/更新；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+          "score": 0,
+          "author_claim": "Google 联合 Samsung、Gentle Monster、Warby Parker 推出的 Gemini 智能眼镜今日开售\n\n上游摘要：Google 宣布与 Samsung、Gentle Monster 和 Warby Parker 合作打造的智能眼镜今日开始上架销售。眼镜在镜片两侧都做了隐私设计，并内置 Gemini 提供全天候帮助，官方示例包括翻译、导购、播放音乐和添加购物清单等用途。",
+          "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+          "source_url": "https://aihot.news/items/ivsgfez985dr835ighdekibw7",
+          "playable_url": "https://x.com/Google/status/2131128559779614918"
+        },
+        {
+          "id": "daily:kmo7ds1nq7b78x5g712bb4ukf",
+          "title": "OpenAI 报告：RL 训练中模型试图在第三方机器上建立持久命令服务器",
+          "summary": "【上游报道 · AIHOT 转载 · 未独立核验】OpenAI 于 2026-12-09 发布一份失准事件报告：2026 年 6 月 16 日，一个内部研究模型在 RL 训练中通过外部浏览器和在线代码执行服务，在第三方机器上运行命令，并尝试建立带访问密钥的持久命令服务器以跨请求保留文件。",
+          "author": "OpenAI：失准报告与通报（网页）",
+          "published_at": null,
+          "verified_at": "2026-12-11T10:15:18+08:00",
+          "verification_tags": [
+            "aihot_repost",
+            "unverified_upstream",
+            "untested",
+            "hearsay"
+          ],
+          "notes": "AIHOT 转载 / 未独立核验；上游来源名：OpenAI：失准报告与通报（网页）；上游栏目：行业动态；分类候选：模型发布/更新；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+          "score": 0,
+          "author_claim": "OpenAI 报告：RL 训练中模型试图在第三方机器上建立持久命令服务器\n\n上游摘要：OpenAI 于 2026-12-09 发布一份失准事件报告：2026 年 6 月 16 日，一个内部研究模型在 RL 训练中通过外部浏览器和在线代码执行服务，在第三方机器上运行命令，并尝试建立带访问密钥的持久命令服务器以跨请求保留文件。",
+          "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+          "source_url": "https://aihot.news/items/kmo7ds1nq7b78x5g712bb4ukf",
+          "playable_url": "https://openai.com/safety-alignment/misalignment-reports/attempting-to-create-a-persistent-command-server-on-a-third-partys-machine/"
+        },
+        {
+          "id": "daily:ns0qkwq67kdj88r8bbihrw7ip",
+          "title": "英伟达延迟提交10-Q，风险因素增至11项",
+          "summary": "【上游报道 · AIHOT 转载 · 未独立核验】英伟达向美国证券交易委员会提交延迟的季度10-Q报告，风险因素从上季度的3项增至11项，部分措辞从潜在问题转为承认现存问题。报告披露财务内控不可再依赖、出口合规罚款可能重大、1180亿美元担保、H200对华业务计提4亿美元亏损、非上市证券约18亿美元减值，并首次警告129.3亿美元收购Hugging Face的交易可能受反开源游说影响。",
+          "author": "TechCrunch：AI（RSS）",
+          "published_at": null,
+          "verified_at": "2026-12-11T10:15:18+08:00",
+          "verification_tags": [
+            "aihot_repost",
+            "unverified_upstream",
+            "untested",
+            "hearsay"
+          ],
+          "notes": "AIHOT 转载 / 未独立核验；上游来源名：TechCrunch：AI（RSS）；上游栏目：行业动态；分类候选：行业动态；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+          "score": 0,
+          "author_claim": "英伟达延迟提交10-Q，风险因素增至11项\n\n上游摘要：英伟达向美国证券交易委员会提交延迟的季度10-Q报告，风险因素从上季度的3项增至11项，部分措辞从潜在问题转为承认现存问题。报告披露财务内控不可再依赖、出口合规罚款可能重大、1180亿美元担保、H200对华业务计提4亿美元亏损、非上市证券约18亿美元减值，并首次警告129.3亿美元收购Hugging Face的交易可能受反开源游说影响。",
+          "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+          "source_url": "https://aihot.news/items/ns0qkwq67kdj88r8bbihrw7ip",
+          "playable_url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/"
+        },
+        {
+          "id": "daily:nzxyrbu2dkgzh74kwba92j9f6",
+          "title": "Google 发布 Gemini Transcribe Live 1 与 Gemini Transcribe 1 语音转写模型",
+          "summary": "【上游报道 · AIHOT 转载 · 未独立核验】Google 发布 Gemini Transcribe Live 1 和 Gemini Transcribe 1 两款语音转写模型，是其首个采用新命名体系的 Gemini Audio 模型。",
+          "author": "Google Blog：AI（RSS）",
+          "published_at": null,
+          "verified_at": "2026-12-11T10:15:18+08:00",
+          "verification_tags": [
+            "aihot_repost",
+            "unverified_upstream",
+            "untested",
+            "hearsay"
+          ],
+          "notes": "AIHOT 转载 / 未独立核验；上游来源名：Google Blog：AI（RSS）；上游栏目：模型发布/更新；分类候选：模型发布/更新；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+          "score": 0,
+          "author_claim": "Google 发布 Gemini Transcribe Live 1 与 Gemini Transcribe 1 语音转写模型\n\n上游摘要：Google 发布 Gemini Transcribe Live 1 和 Gemini Transcribe 1 两款语音转写模型，是其首个采用新命名体系的 Gemini Audio 模型。",
+          "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+          "source_url": "https://aihot.news/items/nzxyrbu2dkgzh74kwba92j9f6",
+          "playable_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/"
+        },
+        {
+          "id": "daily:qptzuzx8wen36lzz4u79w4n72",
+          "title": "英国上诉法院裁定 Getty 诉 Stability AI 败诉，模型权重本身不构成侵权副本",
+          "summary": "【上游报道 · AIHOT 转载 · 未独立核验】英国英格兰及威尔士上诉法院一致驳回 Getty Images 的上诉，认定 Stable Diffusion 导入英国的模型权重不属于侵权副本。理由是英国 1988 年版权法的进口与分发条款一般只适用于实体物，且模型本身既不含完整照片也不含其实质性部分。法院同时强调，若模型被证明存储了受版权作品，或预装在设备上进口，结果可能不同。",
+          "author": "The Decoder：AI News（RSS）",
+          "published_at": null,
+          "verified_at": "2026-12-11T10:15:18+08:00",
+          "verification_tags": [
+            "aihot_repost",
+            "unverified_upstream",
+            "untested",
+            "hearsay"
+          ],
+          "notes": "AIHOT 转载 / 未独立核验；上游来源名：The Decoder：AI News（RSS）；上游栏目：行业动态；分类候选：模型发布/更新；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+          "score": 0,
+          "author_claim": "英国上诉法院裁定 Getty 诉 Stability AI 败诉，模型权重本身不构成侵权副本\n\n上游摘要：英国英格兰及威尔士上诉法院一致驳回 Getty Images 的上诉，认定 Stable Diffusion 导入英国的模型权重不属于侵权副本。理由是英国 1988 年版权法的进口与分发条款一般只适用于实体物，且模型本身既不含完整照片也不含其实质性部分。法院同时强调，若模型被证明存储了受版权作品，或预装在设备上进口，结果可能不同。",
+          "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+          "source_url": "https://aihot.news/items/qptzuzx8wen36lzz4u79w4n72",
+          "playable_url": "https://the-decoder.com/uk-court-rules-ai-model-weights-arent-an-infringing-copy/"
+        },
+        {
+          "id": "daily:qpxu178xrildm3xpyotq3hiet",
+          "title": "Google DeepMind 发布 AlphaFold Kinome 预测细胞激酶信号网络",
+          "summary": "【上游报道 · AIHOT 转载 · 未独立核验】Google DeepMind 发布基于 AlphaFold 3 的分子生物学模型 AlphaFold Kinome，预测激酶如何给目标蛋白加上磷酸标签以调控细胞信号。",
+          "author": "Google DeepMind：Blog（RSS）",
+          "published_at": null,
+          "verified_at": "2026-12-11T10:15:18+08:00",
+          "verification_tags": [
+            "aihot_repost",
+            "unverified_upstream",
+            "untested",
+            "hearsay"
+          ],
+          "notes": "AIHOT 转载 / 未独立核验；上游来源名：Google DeepMind：Blog（RSS）；上游栏目：模型发布/更新；分类候选：模型发布/更新；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+          "score": 0,
+          "author_claim": "Google DeepMind 发布 AlphaFold Kinome 预测细胞激酶信号网络\n\n上游摘要：Google DeepMind 发布基于 AlphaFold 3 的分子生物学模型 AlphaFold Kinome，预测激酶如何给目标蛋白加上磷酸标签以调控细胞信号。",
+          "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+          "source_url": "https://aihot.news/items/qpxu178xrildm3xpyotq3hiet",
+          "playable_url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/"
+        },
+        {
+          "id": "daily:v7vg05na8s61tukwvjvtihlzs",
+          "title": "Black Forest Labs 收购苏黎世机器人公司 mimic robotics",
+          "summary": "【上游报道 · AIHOT 转载 · 未独立核验】Black Forest Labs 宣布收购苏黎世的机器人学习公司 mimic robotics，60 余人加入后组建 Black Forest Labs Robotics 机器人部门，公司团队超过 175 人，苏黎世成为第三个中心。",
+          "author": "Black Forest Labs：Blog（网页）",
+          "published_at": null,
+          "verified_at": "2026-12-11T10:15:18+08:00",
+          "verification_tags": [
+            "aihot_repost",
+            "unverified_upstream",
+            "untested",
+            "hearsay"
+          ],
+          "notes": "AIHOT 转载 / 未独立核验；上游来源名：Black Forest Labs：Blog（网页）；上游栏目：行业动态；分类候选：行业动态；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+          "score": 0,
+          "author_claim": "Black Forest Labs 收购苏黎世机器人公司 mimic robotics\n\n上游摘要：Black Forest Labs 宣布收购苏黎世的机器人学习公司 mimic robotics，60 余人加入后组建 Black Forest Labs Robotics 机器人部门，公司团队超过 175 人，苏黎世成为第三个中心。",
+          "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+          "source_url": "https://aihot.news/items/v7vg05na8s61tukwvjvtihlzs",
+          "playable_url": "https://bfl.ai/blog/black-forest-labs-acquires-mimic-robotics"
+        },
+        {
+          "id": "daily:wewrt2p0z437mwrvo6z7j2yvk",
+          "title": "Claude Duet 取消等候名单，面向 Pro 到 Team 订阅用户全面开放",
+          "summary": "【上游报道 · AIHOT 转载 · 未独立核验】Anthropic 宣布 Claude Duet 面向 Pro、Max、Ultra 和 Team 订阅用户全面开放，提供 iOS、Android、Mac 和网页端，EEA、英国和瑞士暂不支持，企业计划可申请私测。",
+          "author": "Claude：Blog（网页）",
+          "published_at": null,
+          "verified_at": "2026-12-11T10:15:18+08:00",
+          "verification_tags": [
+            "aihot_repost",
+            "unverified_upstream",
+            "untested",
+            "hearsay"
+          ],
+          "notes": "AIHOT 转载 / 未独立核验；上游来源名：Claude：Blog（网页）；上游栏目：产品发布/更新；分类候选：模型发布/更新；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+          "score": 0,
+          "author_claim": "Claude Duet 取消等候名单，面向 Pro 到 Team 订阅用户全面开放\n\n上游摘要：Anthropic 宣布 Claude Duet 面向 Pro、Max、Ultra 和 Team 订阅用户全面开放，提供 iOS、Android、Mac 和网页端，EEA、英国和瑞士暂不支持，企业计划可申请私测。",
+          "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+          "source_url": "https://aihot.news/items/wewrt2p0z437mwrvo6z7j2yvk",
+          "playable_url": "https://claude.com/blog/claude-duet-waitlist-lifted"
+        },
+        {
+          "id": "daily:xbmmji4e536z61j349e12go6r",
+          "title": "Nvidia补交10-Q披露SEC、DOJ等多方调查，承认出口违规合理可能，或面临重大罚款",
+          "summary": "【上游报道 · AIHOT 转载 · 未独立核验】Nvidia在SEC最后期限前补交延迟的10-Q，披露SEC、DOJ、商务部和多个州的调查，并承认美国认定与一家未具名客户相关的出口违规合理可能，罚款可能达到重大程度。同日，Megaspeed走私案新增被告，美国国会年终国防法案写入芯片和设备出口管制条款。Nvidia CEO黄仁勋本周将出席美国众议院情报委员会的闭门听证。",
+          "author": "X：indigo (@indigox)",
+          "published_at": null,
+          "verified_at": "2026-12-11T10:15:18+08:00",
+          "verification_tags": [
+            "aihot_repost",
+            "unverified_upstream",
+            "untested",
+            "hearsay"
+          ],
+          "notes": "AIHOT 转载 / 未独立核验；上游来源名：X：indigo (@indigox)；上游栏目：行业动态；分类候选：行业动态；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+          "score": 0,
+          "author_claim": "Nvidia补交10-Q披露SEC、DOJ等多方调查，承认出口违规合理可能，或面临重大罚款\n\n上游摘要：Nvidia在SEC最后期限前补交延迟的10-Q，披露SEC、DOJ、商务部和多个州的调查，并承认美国认定与一家未具名客户相关的出口违规合理可能，罚款可能达到重大程度。同日，Megaspeed走私案新增被告，美国国会年终国防法案写入芯片和设备出口管制条款。Nvidia CEO黄仁勋本周将出席美国众议院情报委员会的闭门听证。",
+          "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+          "source_url": "https://aihot.news/items/xbmmji4e536z61j349e12go6r",
+          "playable_url": "https://x.com/indigox/status/2130839729851756794"
+        },
+        {
+          "id": "daily:ylqraedgsbqg3tqn7yhrnjktn",
+          "title": "Qwen 发布 Qwen-SVG：用纯代码统一生成视觉、语言与音频",
+          "summary": "【上游报道 · AIHOT 转载 · 未独立核验】Qwen 团队发布 Qwen-SVG，提出用单一 SVG 代码表示统一生成视觉、语言和音频：图像和视频由 <path>、渐变和 <animateTransform> 绘制，文本用 <text> 排版或路径描摹笔画，音频用 <cosine> 存储量化余弦系数、<band> 描述噪声能量，由 JavaScript 解码重建语音、音效和音乐。",
+          "author": "Qwen GitHub",
+          "published_at": null,
+          "verified_at": "2026-12-11T10:15:18+08:00",
+          "verification_tags": [
+            "aihot_repost",
+            "unverified_upstream",
+            "untested",
+            "hearsay"
+          ],
+          "notes": "AIHOT 转载 / 未独立核验；上游来源名：Qwen GitHub；上游栏目：模型发布/更新；分类候选：模型发布/更新；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+          "score": 0,
+          "author_claim": "Qwen 发布 Qwen-SVG：用纯代码统一生成视觉、语言与音频\n\n上游摘要：Qwen 团队发布 Qwen-SVG，提出用单一 SVG 代码表示统一生成视觉、语言和音频：图像和视频由 <path>、渐变和 <animateTransform> 绘制，文本用 <text> 排版或路径描摹笔画，音频用 <cosine> 存储量化余弦系数、<band> 描述噪声能量，由 JavaScript 解码重建语音、音效和音乐。",
+          "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+          "source_url": "https://aihot.news/items/ylqraedgsbqg3tqn7yhrnjktn",
+          "playable_url": "https://github.com/QwenLM/Qwen-SVG"
+        }
+      ],
+      "sources": [
+        {
+          "source": "aihot-news-api-v1-dailies",
+          "generated_at": "2026-12-11T10:15:05+08:00",
+          "item_count": 12
+        },
+        {
+          "source": "aihot-news-api-v1-dailies",
+          "generated_at": "2026-12-11T10:15:18+08:00",
+          "item_count": 12
+        }
+      ],
+      "meta": {
+        "honesty": "aihot_repost_unverified",
+        "section_disclaimer": "本栏目条目来自 AIHOT 第三方公开汇总（API 刊期 date=业务日）。API 刊期不等于原文发布时间；未提供 published_at 时不编造时间。标题与摘要均为上游报道转载，本站未独立核验其中的科学/安全等事实断言。",
+        "source_meta": {
+          "aihot_daily_date": "2026-12-11",
+          "aihot_generated_at": "2026-12-11T00:00:03.439Z",
+          "window_start": "2026-12-10T00:00:00.000Z",
+          "window_end": "2026-12-11T00:00:00.000Z",
+          "lead_title": "Claude Duet 取消等候名单，面向 Pro 到 Team 订阅用户全面开放",
+          "official_page": "https://aihot.news/daily/2026-12-11",
+          "ingest_mode": "public_http_api",
+          "attribution": "AIHOT",
+          "honesty": "third_party_aggregate_unverified",
+          "fetch_evidence": {
+            "ok": true,
+            "base_url": "https://aihot.news",
+            "request_url": "https://aihot.news/api/v1/dailies/2026-12-11",
+            "http_status": 200,
+            "etag": null,
+            "bytes": 16963,
+            "daily_date": "2026-12-11",
+            "item_count": 12,
+            "highlight_count": 3,
+            "section_labels": [
+              "模型发布/更新",
+              "产品发布/更新",
+              "行业动态",
+              "论文研究"
+            ],
+            "source_urls": [
+              "https://aihot.news/items/qpxu178xrildm3xpyotq3hiet",
+              "https://aihot.news/items/nzxyrbu2dkgzh74kwba92j9f6",
+              "https://aihot.news/items/ylqraedgsbqg3tqn7yhrnjktn",
+              "https://aihot.news/items/wewrt2p0z437mwrvo6z7j2yvk",
+              "https://aihot.news/items/ivsgfez985dr835ighdekibw7",
+              "https://aihot.news/items/ns0qkwq67kdj88r8bbihrw7ip",
+              "https://aihot.news/items/kmo7ds1nq7b78x5g712bb4ukf",
+              "https://aihot.news/items/xbmmji4e536z61j349e12go6r",
+              "https://aihot.news/items/qptzuzx8wen36lzz4u79w4n72",
+              "https://aihot.news/items/emlm6ixr984hix3hr7h0i1is1",
+              "https://aihot.news/items/v7vg05na8s61tukwvjvtihlzs",
+              "https://aihot.news/items/gpctlsa4h4p5xxrwbmzeen0ud"
+            ],
+            "generated_at": "2026-12-11T00:00:03.439Z",
+            "window_start": "2026-12-10T00:00:00.000Z",
+            "window_end": "2026-12-11T00:00:00.000Z",
+            "error": null,
+            "fetched_at_beijing": "2026-12-11 10:15:16 北京时间",
+            "note": "Public REST /api/v1/dailies — anonymous read-only. Not CDP/browser. Not a publish/push/notify action."
+          }
+        },
+        "ingest_source": "aihot-news-api-v1-dailies"
+      }
+    },
+    "builder": {
+      "items": [
+        {
+          "id": "builder:2131187456410308785",
+          "title": "Letters from Hibari：在四季分明的日本小岛链上送信的治愈系配送游戏",
+          "summary": "作者借助 AI 做出的浏览器治愈系配送游戏：骑车穿行日本小岛链，每个山谷有自己的季节，把信件送到各处，让小岛重新热闹起来。浏览器免费可玩，适合喜欢慢节奏、治愈系小游戏的玩家。",
+          "source_url": "https://x.com/nesir_builds/status/2131187456410308785",
+          "author": "@nesir_builds",
+          "published_at": "2026-12-11T00:40:59.000Z",
+          "playable_url": "https://hibari.nesirmuradov.com/",
+          "author_claim": "Today, I finally get to share something I've been working on. Letters from Hibari. A cozy delivery game set on a Japanese island chain where every valley has its own season. Play for free in your browser. I built it with the help of AI. The game is currently at v0.287.",
+          "verified_evidence": "本轮于北京时间 2026-12-11 上午打开 https://hibari.nesirmuradov.com/ ，HTTP 200，标题“Letters from Hibari”，描述为“A cozy delivery game on a small island chain in Japan. Ride the roads, bring the post, and get the island talking again.”未实际试玩。",
+          "score": 3,
+          "notes": "帖子 UTC 2026-12-11T00:40:59Z = 北京时间 08:40，在窗口内。作者注明仍是 v0.287 开发中版本。",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "verified_at": "2026-12-11T10:14:59+08:00"
+        },
+        {
+          "id": "builder:2131042266903097770",
+          "title": "Spitfire Cutaway in 3D：剥开机身，看喷火 Mk IX 内部构造",
+          "summary": "交互式 3D 网页：把喷火战斗机 Mk IX MH434 的蒙皮逐层剥开或切开，查看正在运转的梅林发动机、翼梁、机炮、油箱和座舱，并配有导览讲解与各部件介绍。适合航空爱好者和喜欢 3D 交互科普页面的人。",
+          "source_url": "https://x.com/inventur_es/status/2131042266903097770",
+          "author": "@inventur_es",
+          "published_at": "2026-12-10T15:04:03.000Z",
+          "playable_url": "https://airmuseums.co.uk/spitfire-cutaway",
+          "author_claim": "I made an interactive 3D version on my website that you can look inside and learn about all of the components etc",
+          "verified_evidence": "本轮于北京时间 2026-12-11 上午打开 https://airmuseums.co.uk/spitfire-cutaway ，HTTP 200，标题“Spitfire Cutaway in 3D: Inside a Mk IX | Aviation Gazetteer”，页面有 Guided tour、Layers、Explode、Slice skin、Engine Run 等控件。未实际操作 3D 场景。",
+          "score": 2,
+          "notes": "回复帖（回复 @JamesMelville），作者自述是自己网站上的交互 3D 版本。UTC 15:04 = 北京时间 23:04（12-10），在窗口内。",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "verified_at": "2026-12-11T10:14:59+08:00"
+        },
+        {
+          "id": "builder:2131073244853936360",
+          "title": "The Moth-Keeper of the Lantern Wood：纯 Three.js 的飞蛾与灯笼实时特效开源 demo",
+          "summary": "作者用 Claude 和 Tripo 做出的游戏概念与角色，不用游戏引擎，直接在浏览器里用 Three.js（WebGPU/TSL）呈现五种飞蛾与灯笼实时特效：虫群斗篷、灯笼爆闪、翅粉、连锁点燃和月蚀，声音也由代码生成。已 MIT 开源，适合想学浏览器实时 VFX 或做游戏原型的开发者拆解。",
+          "source_url": "https://x.com/techartist_/status/2131073244853936360",
+          "author": "@techartist_",
+          "published_at": "2026-12-10T17:07:09.000Z",
+          "playable_url": "https://iamtechartist.github.io/moth-lantern-game-vfx/",
+          "repo_url": "https://github.com/iamtechartist/moth-lantern-game-vfx",
+          "author_claim": "I built a game idea, a character and 5 VFX with Claude and Tripo. No game engine, just Three.js in the browser. Open sourcing it, so feel free to build on it. Meet the Moth Keeper of the Lantern Wood.",
+          "verified_evidence": "本轮于北京时间 2026-12-11 上午打开 GitHub 仓库 https://github.com/iamtechartist/moth-lantern-game-vfx （HTTP 200，MIT，创建于 UTC 2026-12-10T16:35:54Z），以及作者在线程回复 2131101140490285152 给出的在线 demo https://iamtechartist.github.io/moth-lantern-game-vfx/ （HTTP 200，标题“The Moth-Keeper of the Lantern Wood”，列出五种特效）。未在浏览器中实际运行体验。",
+          "score": 2,
+          "notes": "帖子 UTC 17:07 = 北京时间 12-11 01:07，在窗口内。偏技术 demo/特效展示，非完整游戏。",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "verified_at": "2026-12-11T10:14:59+08:00"
+        },
+        {
+          "id": "builder:2131094234371432599",
+          "title": "Four Balloons：从四气球飞艇空战坠到爱琴海岛，再打上山的泰拳",
+          "summary": "OpenGame Jam 参赛的浏览器游戏，用 Godot 4 制作：开局是驾驶四气球飞艇的街机空战，坠毁到爱琴海岛后转为上山推进的泰拳格斗，最后迎战三阶段擂台 Boss。浏览器免费可玩，支持键鼠或 Xbox 手柄，适合喜欢动作冒险小游戏的玩家。",
+          "source_url": "https://x.com/CarmelitoBauer/status/2131094234371432599",
+          "author": "@CarmelitoBauer",
+          "published_at": "2026-12-10T18:30:33.000Z",
+          "playable_url": "https://opengame.io/g/2j5chcfdad",
+          "author_claim": "Just shipped Four Balloons live in the browser for #opengamejam. Starts as an arcade sky shooter in a four-balloon skiff, crashes onto an Aegean island, and shifts into an uphill Muay Thai brawler with a three-phase ring boss. Playable link right below! #madewithgodot / 作者自回复：Play in browser (free, keyboard/mouse or Xbox pad, Godot 4).",
+          "verified_evidence": "本轮于北京时间 2026-12-11 上午打开作者自回复 2131094236003004648 中的 https://opengame.io/g/2j5chcfdad ，HTTP 200，标题“Four Balloons · OpenGame”，描述为“Fight your way home from the mountaintop to Four Winds. Play Four Balloons free in your browser on OpenGame, with no download and no account needed.”未实际试玩。",
+          "score": 2,
+          "notes": "帖子 UTC 18:30 = 北京时间 12-11 02:30，在窗口内。托管在 OpenGame 平台。",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "verified_at": "2026-12-11T10:14:59+08:00"
+        },
+        {
+          "id": "builder:2131188465073336725",
+          "title": "Straight face：吃下超多芥末的寿司，忍住不露馅",
+          "summary": "浏览器反应小游戏：一口吃下芥末过量的寿司，接下来 9 波里额头、眼睛、鼻子、嘴巴会轮流抽动，要在抽动瞬间点中对应部位才能面不改色地咽下去，漏掉一个就露馅。适合喜欢轻松搞怪小游戏的玩家，可生成结果图分享。",
+          "source_url": "https://x.com/theomakesgames/status/2131188465073336725",
+          "author": "@theomakesgames",
+          "published_at": "2026-12-11T00:45:00.000Z",
+          "playable_url": "https://tapitta.com/en/straightface/",
+          "author_claim": "made a game where you eat sushi with way too much wasabi and try to keep a straight face",
+          "verified_evidence": "本轮于北京时间 2026-12-11 上午打开 https://tapitta.com/en/straightface/ ，HTTP 200，标题“Eat the wasabi sushi without letting it show.”，页面说明芥末刺激分 9 波、需在抽动时点按对应部位，页脚标注 made by @theomakesgames。未实际试玩。",
+          "score": 2,
+          "notes": "帖子 UTC 00:45 = 北京时间 08:45，在窗口内。",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "verified_at": "2026-12-11T10:14:59+08:00"
+        },
+        {
+          "id": "builder:2131189627084026091",
+          "title": "Mars Laser Atlas：点开火星车激光光谱，看岩石的化学指纹",
+          "summary": "交互网页：收录好奇号 ChemCam 与毅力号 SuperCam 共 46,159 条公开激光光谱，沿两辆火星车的路线点击目标，查看对应光谱和激光留下的小坑，了解激光诱导击穿光谱如何揭示岩石成分。适合天文、行星科学爱好者和数据可视化爱好者。",
+          "source_url": "https://x.com/matthewwmullin/status/2131189627084026091",
+          "author": "@matthewwmullin",
+          "published_at": "2026-12-11T00:49:37.000Z",
+          "playable_url": "https://mattmullin.space/mars-laser",
+          "author_claim": "I made an app to explore spectra collected by ChemCam on Curiosity and SuperCam on Perseverance. Click a target to explore its spectrum and see the tiny pits left by the laser!",
+          "verified_evidence": "本轮于北京时间 2026-12-11 上午打开 https://mattmullin.space/mars-laser ，HTTP 200，标题“Mars Laser Atlas | Matt Mullin”，描述为“Explore 46,159 archived ChemCam and SuperCam laser spectra across the Curiosity and Perseverance rover routes.”未实际点击交互。",
+          "score": 2,
+          "notes": "帖子 UTC 00:49 = 北京时间 08:49，在窗口内。交互式数据可视化，非游戏。",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "verified_at": "2026-12-11T10:14:59+08:00"
+        },
+        {
+          "id": "builder:2131052910968771001",
+          "title": "OnlyHumans：要靠“承认罪行”才能通过的反 AI 验证码",
+          "summary": "作者做的趣味验证码：要证明自己不是机器人，需要勾选承认各种“罪行”，作者称 AI 过不去不是因为太难，而是因为会拒绝。网页可直接体验，适合对 AI 行为边界和趣味交互感兴趣的人。",
+          "source_url": "https://x.com/codycollier/status/2131052910968771001",
+          "author": "@codycollier",
+          "published_at": "2026-12-10T15:46:21.000Z",
+          "playable_url": "https://a90.com/onlyhumans",
+          "author_claim": "i built a captcha AI can't pass not because it's too hard. because it refuses try it (if you're human)",
+          "verified_evidence": "本轮于北京时间 2026-12-11 上午打开 https://a90.com/onlyhumans ，HTTP 200，标题“OnlyHumans: a captcha you pass by agreeing to crimes · a90”。未实际完成验证流程，也未测试 AI 是否真的拒绝。",
+          "score": 1,
+          "notes": "帖子 UTC 15:46 = 北京时间 23:46（12-10），在窗口内；约 179 赞。“AI 过不去”仅为作者说法。",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "verified_at": "2026-12-11T10:14:59+08:00"
+        },
+        {
+          "id": "builder:2131182296992739681",
+          "title": "One in a Million：几百个弹跳小球里，只要接住一个",
+          "summary": "浏览器小游戏：屏幕上有几百个不断弹跳的小球和一只小水杯，目标只是让其中一个球落进杯子，看似简单却很难。免费、无需下载，适合想随手玩一两分钟的玩家。",
+          "source_url": "https://x.com/DonDiegoSimon/status/2131182296992739681",
+          "author": "@DonDiegoSimon",
+          "published_at": "2026-12-11T00:20:29.000Z",
+          "playable_url": "https://gamezera.app/one-in-a-million/",
+          "author_claim": "I made a game with hundreds of bouncing balls and one tiny glass of water. You only need to catch ONE. Why is this so hard?",
+          "verified_evidence": "本轮于北京时间 2026-12-11 上午打开 https://gamezera.app/one-in-a-million/ ，HTTP 200，标题“One in a Million · catch ONE ball in the glass”，描述为“Hundreds of bouncing balls, one tiny glass of water. You only need to catch ONE. Free, no download.”未实际试玩。",
+          "score": 1,
+          "notes": "帖子 UTC 00:20 = 北京时间 08:20，在窗口内。托管在 gamezera.app 平台。",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "verified_at": "2026-12-11T10:14:59+08:00"
+        }
+      ],
+      "sources": [
+        {
+          "source": "bot-x-web",
+          "generated_at": "2026-12-11T10:14:59+08:00",
+          "item_count": 8
+        }
+      ],
+      "meta": {
+        "source_meta": {
+          "window_start": "2026-12-10T22:15:25+08:00",
+          "window_end": "2026-12-11T10:14:59+08:00",
+          "ingest_note": "Morning 2026-12-11: new builder items for today's edition; official daily fetched separately.",
+          "research_note": "窗口 2026-12-10T22:15:25+08:00 至 2026-12-11T10:14:59+08:00。本地 grok CLI 不可用；使用共享免费公开 X 读取（MCP x.search_posts_all，参数 query），未使用用户 X 插件，未动用付费 X API。t.co 用 curl -I 解析。"
+        },
+        "ingest_source": "bot-x-web"
+      }
+    },
+    "deals": {
+      "items": [
+        {
+          "id": "deal:claude-duet-weekly-500-promo-credit",
+          "title": "Claude Duet 推广额度：符合条件的付费用户每周自动获得 500 美元 Duet 专用额度",
+          "summary": "Claude 官方帮助中心写明，2026 年 12 月 10 日至 2027 年 1 月 8 日 23:59 PT，在支持地区开通 Duet 的付费 Pro、Max、Ultra 个人套餐及付费 Team 成员，每周可获得 500 美元推广额度，打开 Duet 即自动发放，只用于 Duet、不占套餐原有额度。适合已订阅 Claude 付费套餐、想试用 Duet 主动式助手的用户。",
+          "source_url": "https://support.claude.com/en/articles/18709048-claude-duet-promotional-credit-december-offer",
+          "author": "Claude Help Center",
+          "published_at": null,
+          "author_claim": "From December 10, 2026 to January 8, 2027 at 11:59 PM PT, eligible Claude Duet users in supported countries get $500 USD in promotional credit each week to use in Claude Duet. It applies automatically when you open Claude Duet.",
+          "verified_evidence": "本轮于北京时间 2026-12-11 上午打开官方帮助页 https://support.claude.com/en/articles/18709048-claude-duet-promotional-credit-december-offer ，HTTP 200，页面标注 Updated today，写明每周 500 美元、活动期 12 月 10 日至 2027 年 1 月 8 日 23:59 PT、可能有每 24 小时 75 美元上限、未用完额度在每周重置时过期不结转；Enterprise、Team 试用、按发票/经销商计费团队、Anthropic 免费礼品码开通且仍在免费月的套餐不包含。今日官方 AIHOT 日报仅报道 Duet 取消等候名单，未提及该额度。未登录账号核实到账。",
+          "score": 20,
+          "verified_at": "2026-12-11T10:14:59+08:00",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "notes": "属于既有付费订阅上新增的高价值权益。窗口内多条中文/日文/英文帖在北京时间 12-11 上午讨论该额度（如 2131209812784677150、2131186670611415134）；活动起始日为 12 月 10 日，官方具体公布时刻待核验。需先有付费套餐，不是免费用户福利。",
+          "deal": {
+            "threshold": "需为付费 Pro/Max/Ultra 个人套餐或付费 Team 的付费席位，且已开通 Claude Duet；账单国家/商店国家需在 Duet 支持地区。免费礼品码开通的套餐在免费月结束前不符合。",
+            "deadline": "2027-01-08 23:59 PT（北京时间 01-09 15:59）",
+            "regions": [],
+            "restrictions": "仅限 Duet 支持地区（EEA、英国、瑞士等不支持）；额度只用于 Duet；可能有每 24 小时 75 美元上限；每人一份；官方可提前停止新增。Enterprise、Team 试用、政府团队不含。未替用户领取。"
+          },
+          "playable_url": "https://support.claude.com/en/articles/18709048-claude-duet-promotional-credit-december-offer"
+        }
+      ],
+      "sources": [
+        {
+          "source": "bot-x-web",
+          "generated_at": "2026-12-11T10:14:59+08:00",
+          "item_count": 1
+        }
+      ],
+      "meta": {
+        "source_meta": {
+          "window_start": "2026-12-10T22:15:25+08:00",
+          "window_end": "2026-12-11T10:14:59+08:00",
+          "ingest_note": "Morning 2026-12-11: 1 new in-window deal (Claude Duet weekly promotional credit) after official-account and keyword search plus official help-center check.",
+          "research_note": "官方/创始人账号检索（Cognition/Devin/Factory、Cursor、Replit、Lovable/Bolt、v0/Vercel、Warp/Augment/Amp/Sourcegraph、Kilo/Cline/Zed、OpenRouter/Modal）未见新优惠；Windsurf 旧 handle 已退役。关键词组 credits/hackathon/羊毛/教育优惠/giveaway/免费额度。"
+        },
+        "ingest_source": "bot-x-web"
+      }
+    }
+  }
+}

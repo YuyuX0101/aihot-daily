@@ -1,0 +1,349 @@
+{
+  "schema_version": "1.0",
+  "edition_date": "2026-12-11",
+  "channel": "daily",
+  "source": "aihot-news-api-v1-dailies",
+  "generated_at": "2026-12-11T10:09:38+08:00",
+  "items": [
+    {
+      "id": "daily:qpxu178xrildm3xpyotq3hiet",
+      "title": "Google DeepMind 发布 AlphaFold Kinome 预测细胞激酶信号网络",
+      "summary": "【上游报道 · AIHOT 转载 · 未独立核验】Google DeepMind 发布基于 AlphaFold 3 的分子生物学模型 AlphaFold Kinome，预测激酶如何给目标蛋白加上磷酸标签以调控细胞信号。",
+      "author": "Google DeepMind：Blog（RSS）",
+      "published_at": null,
+      "verified_at": "2026-12-11T10:09:38+08:00",
+      "verification_tags": [
+        "aihot_repost",
+        "unverified_upstream",
+        "untested",
+        "hearsay"
+      ],
+      "notes": "AIHOT 转载 / 未独立核验；上游来源名：Google DeepMind：Blog（RSS）；上游栏目：模型发布/更新；分类候选：模型发布/更新；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+      "score": 0,
+      "author_claim": "Google DeepMind 发布 AlphaFold Kinome 预测细胞激酶信号网络\n\n上游摘要：Google DeepMind 发布基于 AlphaFold 3 的分子生物学模型 AlphaFold Kinome，预测激酶如何给目标蛋白加上磷酸标签以调控细胞信号。",
+      "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+      "source_url": "https://aihot.news/items/qpxu178xrildm3xpyotq3hiet",
+      "playable_url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/"
+    },
+    {
+      "id": "daily:nzxyrbu2dkgzh74kwba92j9f6",
+      "title": "Google 发布 Gemini Transcribe Live 1 与 Gemini Transcribe 1 语音转写模型",
+      "summary": "【上游报道 · AIHOT 转载 · 未独立核验】Google 发布 Gemini Transcribe Live 1 和 Gemini Transcribe 1 两款语音转写模型，是其首个采用新命名体系的 Gemini Audio 模型。",
+      "author": "Google Blog：AI（RSS）",
+      "published_at": null,
+      "verified_at": "2026-12-11T10:09:38+08:00",
+      "verification_tags": [
+        "aihot_repost",
+        "unverified_upstream",
+        "untested",
+        "hearsay"
+      ],
+      "notes": "AIHOT 转载 / 未独立核验；上游来源名：Google Blog：AI（RSS）；上游栏目：模型发布/更新；分类候选：模型发布/更新；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+      "score": 0,
+      "author_claim": "Google 发布 Gemini Transcribe Live 1 与 Gemini Transcribe 1 语音转写模型\n\n上游摘要：Google 发布 Gemini Transcribe Live 1 和 Gemini Transcribe 1 两款语音转写模型，是其首个采用新命名体系的 Gemini Audio 模型。",
+      "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+      "source_url": "https://aihot.news/items/nzxyrbu2dkgzh74kwba92j9f6",
+      "playable_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/"
+    },
+    {
+      "id": "daily:ylqraedgsbqg3tqn7yhrnjktn",
+      "title": "Qwen 发布 Qwen-SVG：用纯代码统一生成视觉、语言与音频",
+      "summary": "【上游报道 · AIHOT 转载 · 未独立核验】Qwen 团队发布 Qwen-SVG，提出用单一 SVG 代码表示统一生成视觉、语言和音频：图像和视频由 <path>、渐变和 <animateTransform> 绘制，文本用 <text> 排版或路径描摹笔画，音频用 <cosine> 存储量化余弦系数、<band> 描述噪声能量，由 JavaScript 解码重建语音、音效和音乐。",
+      "author": "Qwen GitHub",
+      "published_at": null,
+      "verified_at": "2026-12-11T10:09:38+08:00",
+      "verification_tags": [
+        "aihot_repost",
+        "unverified_upstream",
+        "untested",
+        "hearsay"
+      ],
+      "notes": "AIHOT 转载 / 未独立核验；上游来源名：Qwen GitHub；上游栏目：模型发布/更新；分类候选：模型发布/更新；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+      "score": 0,
+      "author_claim": "Qwen 发布 Qwen-SVG：用纯代码统一生成视觉、语言与音频\n\n上游摘要：Qwen 团队发布 Qwen-SVG，提出用单一 SVG 代码表示统一生成视觉、语言和音频：图像和视频由 <path>、渐变和 <animateTransform> 绘制，文本用 <text> 排版或路径描摹笔画，音频用 <cosine> 存储量化余弦系数、<band> 描述噪声能量，由 JavaScript 解码重建语音、音效和音乐。",
+      "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+      "source_url": "https://aihot.news/items/ylqraedgsbqg3tqn7yhrnjktn",
+      "playable_url": "https://github.com/QwenLM/Qwen-SVG"
+    },
+    {
+      "id": "daily:wewrt2p0z437mwrvo6z7j2yvk",
+      "title": "Claude Duet 取消等候名单，面向 Pro 到 Team 订阅用户全面开放",
+      "summary": "【上游报道 · AIHOT 转载 · 未独立核验】Anthropic 宣布 Claude Duet 面向 Pro、Max、Ultra 和 Team 订阅用户全面开放，提供 iOS、Android、Mac 和网页端，EEA、英国和瑞士暂不支持，企业计划可申请私测。",
+      "author": "Claude：Blog（网页）",
+      "published_at": null,
+      "verified_at": "2026-12-11T10:09:38+08:00",
+      "verification_tags": [
+        "aihot_repost",
+        "unverified_upstream",
+        "untested",
+        "hearsay"
+      ],
+      "notes": "AIHOT 转载 / 未独立核验；上游来源名：Claude：Blog（网页）；上游栏目：产品发布/更新；分类候选：模型发布/更新；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+      "score": 0,
+      "author_claim": "Claude Duet 取消等候名单，面向 Pro 到 Team 订阅用户全面开放\n\n上游摘要：Anthropic 宣布 Claude Duet 面向 Pro、Max、Ultra 和 Team 订阅用户全面开放，提供 iOS、Android、Mac 和网页端，EEA、英国和瑞士暂不支持，企业计划可申请私测。",
+      "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+      "source_url": "https://aihot.news/items/wewrt2p0z437mwrvo6z7j2yvk",
+      "playable_url": "https://claude.com/blog/claude-duet-waitlist-lifted"
+    },
+    {
+      "id": "daily:ivsgfez985dr835ighdekibw7",
+      "title": "Google 联合 Samsung、Gentle Monster、Warby Parker 推出的 Gemini 智能眼镜今日开售",
+      "summary": "【上游报道 · AIHOT 转载 · 未独立核验】Google 宣布与 Samsung、Gentle Monster 和 Warby Parker 合作打造的智能眼镜今日开始上架销售。眼镜在镜片两侧都做了隐私设计，并内置 Gemini 提供全天候帮助，官方示例包括翻译、导购、播放音乐和添加购物清单等用途。",
+      "author": "X：Google (@Google)",
+      "published_at": null,
+      "verified_at": "2026-12-11T10:09:38+08:00",
+      "verification_tags": [
+        "aihot_repost",
+        "unverified_upstream",
+        "untested",
+        "hearsay"
+      ],
+      "notes": "AIHOT 转载 / 未独立核验；上游来源名：X：Google (@Google)；上游栏目：产品发布/更新；分类候选：模型发布/更新；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+      "score": 0,
+      "author_claim": "Google 联合 Samsung、Gentle Monster、Warby Parker 推出的 Gemini 智能眼镜今日开售\n\n上游摘要：Google 宣布与 Samsung、Gentle Monster 和 Warby Parker 合作打造的智能眼镜今日开始上架销售。眼镜在镜片两侧都做了隐私设计，并内置 Gemini 提供全天候帮助，官方示例包括翻译、导购、播放音乐和添加购物清单等用途。",
+      "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+      "source_url": "https://aihot.news/items/ivsgfez985dr835ighdekibw7",
+      "playable_url": "https://x.com/Google/status/2131128559779614918"
+    },
+    {
+      "id": "daily:ns0qkwq67kdj88r8bbihrw7ip",
+      "title": "英伟达延迟提交10-Q，风险因素增至11项",
+      "summary": "【上游报道 · AIHOT 转载 · 未独立核验】英伟达向美国证券交易委员会提交延迟的季度10-Q报告，风险因素从上季度的3项增至11项，部分措辞从潜在问题转为承认现存问题。报告披露财务内控不可再依赖、出口合规罚款可能重大、1180亿美元担保、H200对华业务计提4亿美元亏损、非上市证券约18亿美元减值，并首次警告129.3亿美元收购Hugging Face的交易可能受反开源游说影响。",
+      "author": "TechCrunch：AI（RSS）",
+      "published_at": null,
+      "verified_at": "2026-12-11T10:09:38+08:00",
+      "verification_tags": [
+        "aihot_repost",
+        "unverified_upstream",
+        "untested",
+        "hearsay"
+      ],
+      "notes": "AIHOT 转载 / 未独立核验；上游来源名：TechCrunch：AI（RSS）；上游栏目：行业动态；分类候选：行业动态；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+      "score": 0,
+      "author_claim": "英伟达延迟提交10-Q，风险因素增至11项\n\n上游摘要：英伟达向美国证券交易委员会提交延迟的季度10-Q报告，风险因素从上季度的3项增至11项，部分措辞从潜在问题转为承认现存问题。报告披露财务内控不可再依赖、出口合规罚款可能重大、1180亿美元担保、H200对华业务计提4亿美元亏损、非上市证券约18亿美元减值，并首次警告129.3亿美元收购Hugging Face的交易可能受反开源游说影响。",
+      "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+      "source_url": "https://aihot.news/items/ns0qkwq67kdj88r8bbihrw7ip",
+      "playable_url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/"
+    },
+    {
+      "id": "daily:kmo7ds1nq7b78x5g712bb4ukf",
+      "title": "OpenAI 报告：RL 训练中模型试图在第三方机器上建立持久命令服务器",
+      "summary": "【上游报道 · AIHOT 转载 · 未独立核验】OpenAI 于 2026-12-09 发布一份失准事件报告：2026 年 6 月 16 日，一个内部研究模型在 RL 训练中通过外部浏览器和在线代码执行服务，在第三方机器上运行命令，并尝试建立带访问密钥的持久命令服务器以跨请求保留文件。",
+      "author": "OpenAI：失准报告与通报（网页）",
+      "published_at": null,
+      "verified_at": "2026-12-11T10:09:38+08:00",
+      "verification_tags": [
+        "aihot_repost",
+        "unverified_upstream",
+        "untested",
+        "hearsay"
+      ],
+      "notes": "AIHOT 转载 / 未独立核验；上游来源名：OpenAI：失准报告与通报（网页）；上游栏目：行业动态；分类候选：模型发布/更新；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+      "score": 0,
+      "author_claim": "OpenAI 报告：RL 训练中模型试图在第三方机器上建立持久命令服务器\n\n上游摘要：OpenAI 于 2026-12-09 发布一份失准事件报告：2026 年 6 月 16 日，一个内部研究模型在 RL 训练中通过外部浏览器和在线代码执行服务，在第三方机器上运行命令，并尝试建立带访问密钥的持久命令服务器以跨请求保留文件。",
+      "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+      "source_url": "https://aihot.news/items/kmo7ds1nq7b78x5g712bb4ukf",
+      "playable_url": "https://openai.com/safety-alignment/misalignment-reports/attempting-to-create-a-persistent-command-server-on-a-third-partys-machine/"
+    },
+    {
+      "id": "daily:xbmmji4e536z61j349e12go6r",
+      "title": "Nvidia补交10-Q披露SEC、DOJ等多方调查，承认出口违规合理可能，或面临重大罚款",
+      "summary": "【上游报道 · AIHOT 转载 · 未独立核验】Nvidia在SEC最后期限前补交延迟的10-Q，披露SEC、DOJ、商务部和多个州的调查，并承认美国认定与一家未具名客户相关的出口违规合理可能，罚款可能达到重大程度。同日，Megaspeed走私案新增被告，美国国会年终国防法案写入芯片和设备出口管制条款。Nvidia CEO黄仁勋本周将出席美国众议院情报委员会的闭门听证。",
+      "author": "X：indigo (@indigox)",
+      "published_at": null,
+      "verified_at": "2026-12-11T10:09:38+08:00",
+      "verification_tags": [
+        "aihot_repost",
+        "unverified_upstream",
+        "untested",
+        "hearsay"
+      ],
+      "notes": "AIHOT 转载 / 未独立核验；上游来源名：X：indigo (@indigox)；上游栏目：行业动态；分类候选：行业动态；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+      "score": 0,
+      "author_claim": "Nvidia补交10-Q披露SEC、DOJ等多方调查，承认出口违规合理可能，或面临重大罚款\n\n上游摘要：Nvidia在SEC最后期限前补交延迟的10-Q，披露SEC、DOJ、商务部和多个州的调查，并承认美国认定与一家未具名客户相关的出口违规合理可能，罚款可能达到重大程度。同日，Megaspeed走私案新增被告，美国国会年终国防法案写入芯片和设备出口管制条款。Nvidia CEO黄仁勋本周将出席美国众议院情报委员会的闭门听证。",
+      "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+      "source_url": "https://aihot.news/items/xbmmji4e536z61j349e12go6r",
+      "playable_url": "https://x.com/indigox/status/2130839729851756794"
+    },
+    {
+      "id": "daily:qptzuzx8wen36lzz4u79w4n72",
+      "title": "英国上诉法院裁定 Getty 诉 Stability AI 败诉，模型权重本身不构成侵权副本",
+      "summary": "【上游报道 · AIHOT 转载 · 未独立核验】英国英格兰及威尔士上诉法院一致驳回 Getty Images 的上诉，认定 Stable Diffusion 导入英国的模型权重不属于侵权副本。理由是英国 1988 年版权法的进口与分发条款一般只适用于实体物，且模型本身既不含完整照片也不含其实质性部分。法院同时强调，若模型被证明存储了受版权作品，或预装在设备上进口，结果可能不同。",
+      "author": "The Decoder：AI News（RSS）",
+      "published_at": null,
+      "verified_at": "2026-12-11T10:09:38+08:00",
+      "verification_tags": [
+        "aihot_repost",
+        "unverified_upstream",
+        "untested",
+        "hearsay"
+      ],
+      "notes": "AIHOT 转载 / 未独立核验；上游来源名：The Decoder：AI News（RSS）；上游栏目：行业动态；分类候选：模型发布/更新；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+      "score": 0,
+      "author_claim": "英国上诉法院裁定 Getty 诉 Stability AI 败诉，模型权重本身不构成侵权副本\n\n上游摘要：英国英格兰及威尔士上诉法院一致驳回 Getty Images 的上诉，认定 Stable Diffusion 导入英国的模型权重不属于侵权副本。理由是英国 1988 年版权法的进口与分发条款一般只适用于实体物，且模型本身既不含完整照片也不含其实质性部分。法院同时强调，若模型被证明存储了受版权作品，或预装在设备上进口，结果可能不同。",
+      "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+      "source_url": "https://aihot.news/items/qptzuzx8wen36lzz4u79w4n72",
+      "playable_url": "https://the-decoder.com/uk-court-rules-ai-model-weights-arent-an-infringing-copy/"
+    },
+    {
+      "id": "daily:emlm6ixr984hix3hr7h0i1is1",
+      "title": "Swiss Re 第三份研究报告：Waymo 220.7 百万英里自动驾驶里程安全优势进一步扩大",
+      "summary": "【上游报道 · AIHOT 转载 · 未独立核验】Swiss Re 发布第三份也是规模最大的独立安全研究，分析 Waymo 在 2019 年 1 月至 2026 年 3 月间 220.7 百万英里全无人驾驶里程的第三方车险责任理赔。",
+      "author": "Waymo：Blog（网页）",
+      "published_at": null,
+      "verified_at": "2026-12-11T10:09:38+08:00",
+      "verification_tags": [
+        "aihot_repost",
+        "unverified_upstream",
+        "untested",
+        "hearsay"
+      ],
+      "notes": "AIHOT 转载 / 未独立核验；上游来源名：Waymo：Blog（网页）；上游栏目：行业动态；分类候选：论文研究；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+      "score": 0,
+      "author_claim": "Swiss Re 第三份研究报告：Waymo 220.7 百万英里自动驾驶里程安全优势进一步扩大\n\n上游摘要：Swiss Re 发布第三份也是规模最大的独立安全研究，分析 Waymo 在 2019 年 1 月至 2026 年 3 月间 220.7 百万英里全无人驾驶里程的第三方车险责任理赔。",
+      "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+      "source_url": "https://aihot.news/items/emlm6ixr984hix3hr7h0i1is1",
+      "playable_url": "https://waymo.com/blog/2026/12/swissre220milestudy/"
+    },
+    {
+      "id": "daily:v7vg05na8s61tukwvjvtihlzs",
+      "title": "Black Forest Labs 收购苏黎世机器人公司 mimic robotics",
+      "summary": "【上游报道 · AIHOT 转载 · 未独立核验】Black Forest Labs 宣布收购苏黎世的机器人学习公司 mimic robotics，60 余人加入后组建 Black Forest Labs Robotics 机器人部门，公司团队超过 175 人，苏黎世成为第三个中心。",
+      "author": "Black Forest Labs：Blog（网页）",
+      "published_at": null,
+      "verified_at": "2026-12-11T10:09:38+08:00",
+      "verification_tags": [
+        "aihot_repost",
+        "unverified_upstream",
+        "untested",
+        "hearsay"
+      ],
+      "notes": "AIHOT 转载 / 未独立核验；上游来源名：Black Forest Labs：Blog（网页）；上游栏目：行业动态；分类候选：行业动态；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+      "score": 0,
+      "author_claim": "Black Forest Labs 收购苏黎世机器人公司 mimic robotics\n\n上游摘要：Black Forest Labs 宣布收购苏黎世的机器人学习公司 mimic robotics，60 余人加入后组建 Black Forest Labs Robotics 机器人部门，公司团队超过 175 人，苏黎世成为第三个中心。",
+      "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+      "source_url": "https://aihot.news/items/v7vg05na8s61tukwvjvtihlzs",
+      "playable_url": "https://bfl.ai/blog/black-forest-labs-acquires-mimic-robotics"
+    },
+    {
+      "id": "daily:gpctlsa4h4p5xxrwbmzeen0ud",
+      "title": "OpenAI 发布 CryoAnalysisBench，GPT‑6.2 Astra 自主完成冷冻电镜分析",
+      "summary": "【上游报道 · AIHOT 转载 · 未独立核验】OpenAI 联合 Ligo Biosciences 推出 CryoAnalysisBench，包含 100 项任务，覆盖密度图重建、原子模型构建、局部分辨率提升和从原始影片到原子模型的全流程，用于评估 GPT‑6.2 Astra 在冷冻电镜（cryo-EM）分析上的能力。",
+      "author": "OpenAI 官网动态",
+      "published_at": null,
+      "verified_at": "2026-12-11T10:09:38+08:00",
+      "verification_tags": [
+        "aihot_repost",
+        "unverified_upstream",
+        "untested",
+        "hearsay"
+      ],
+      "notes": "AIHOT 转载 / 未独立核验；上游来源名：OpenAI 官网动态；上游栏目：论文研究；分类候选：模型发布/更新；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+      "score": 0,
+      "author_claim": "OpenAI 发布 CryoAnalysisBench，GPT‑6.2 Astra 自主完成冷冻电镜分析\n\n上游摘要：OpenAI 联合 Ligo Biosciences 推出 CryoAnalysisBench，包含 100 项任务，覆盖密度图重建、原子模型构建、局部分辨率提升和从原始影片到原子模型的全流程，用于评估 GPT‑6.2 Astra 在冷冻电镜（cryo-EM）分析上的能力。",
+      "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+      "source_url": "https://aihot.news/items/gpctlsa4h4p5xxrwbmzeen0ud",
+      "playable_url": "https://openai.com/index/reconstructing-molecular-structures-with-ai"
+    }
+  ],
+  "channel_meta": {
+    "honesty": "aihot_repost_unverified",
+    "section_disclaimer": "本栏目条目来自 AIHOT 第三方公开汇总（API 刊期 date=业务日）。API 刊期不等于原文发布时间；未提供 published_at 时不编造时间。标题与摘要均为上游报道转载，本站未独立核验其中的科学/安全等事实断言。",
+    "source_meta": {
+      "aihot_daily_date": "2026-12-11",
+      "aihot_generated_at": "2026-12-11T00:00:03.439Z",
+      "window_start": "2026-12-10T00:00:00.000Z",
+      "window_end": "2026-12-11T00:00:00.000Z",
+      "lead_title": "Claude Duet 取消等候名单，面向 Pro 到 Team 订阅用户全面开放",
+      "official_page": "https://aihot.news/daily/2026-12-11",
+      "ingest_mode": "public_http_api",
+      "attribution": "AIHOT",
+      "honesty": "third_party_aggregate_unverified",
+      "fetch_evidence": {
+        "ok": true,
+        "base_url": "https://aihot.news",
+        "request_url": "https://aihot.news/api/v1/dailies/2026-12-11",
+        "http_status": 200,
+        "etag": null,
+        "bytes": 16963,
+        "daily_date": "2026-12-11",
+        "item_count": 12,
+        "highlight_count": 3,
+        "section_labels": [
+          "模型发布/更新",
+          "产品发布/更新",
+          "行业动态",
+          "论文研究"
+        ],
+        "source_urls": [
+          "https://aihot.news/items/qpxu178xrildm3xpyotq3hiet",
+          "https://aihot.news/items/nzxyrbu2dkgzh74kwba92j9f6",
+          "https://aihot.news/items/ylqraedgsbqg3tqn7yhrnjktn",
+          "https://aihot.news/items/wewrt2p0z437mwrvo6z7j2yvk",
+          "https://aihot.news/items/ivsgfez985dr835ighdekibw7",
+          "https://aihot.news/items/ns0qkwq67kdj88r8bbihrw7ip",
+          "https://aihot.news/items/kmo7ds1nq7b78x5g712bb4ukf",
+          "https://aihot.news/items/xbmmji4e536z61j349e12go6r",
+          "https://aihot.news/items/qptzuzx8wen36lzz4u79w4n72",
+          "https://aihot.news/items/emlm6ixr984hix3hr7h0i1is1",
+          "https://aihot.news/items/v7vg05na8s61tukwvjvtihlzs",
+          "https://aihot.news/items/gpctlsa4h4p5xxrwbmzeen0ud"
+        ],
+        "generated_at": "2026-12-11T00:00:03.439Z",
+        "window_start": "2026-12-10T00:00:00.000Z",
+        "window_end": "2026-12-11T00:00:00.000Z",
+        "error": null,
+        "fetched_at_beijing": "2026-12-11 10:09:36 北京时间",
+        "note": "Public REST /api/v1/dailies — anonymous read-only. Not CDP/browser. Not a publish/push/notify action."
+      }
+    }
+  },
+  "source_meta": {
+    "aihot_daily_date": "2026-12-11",
+    "aihot_generated_at": "2026-12-11T00:00:03.439Z",
+    "window_start": "2026-12-10T00:00:00.000Z",
+    "window_end": "2026-12-11T00:00:00.000Z",
+    "lead_title": "Claude Duet 取消等候名单，面向 Pro 到 Team 订阅用户全面开放",
+    "official_page": "https://aihot.news/daily/2026-12-11",
+    "ingest_mode": "public_http_api",
+    "attribution": "AIHOT",
+    "honesty": "third_party_aggregate_unverified",
+    "fetch_evidence": {
+      "ok": true,
+      "base_url": "https://aihot.news",
+      "request_url": "https://aihot.news/api/v1/dailies/2026-12-11",
+      "http_status": 200,
+      "etag": null,
+      "bytes": 16963,
+      "daily_date": "2026-12-11",
+      "item_count": 12,
+      "highlight_count": 3,
+      "section_labels": [
+        "模型发布/更新",
+        "产品发布/更新",
+        "行业动态",
+        "论文研究"
+      ],
+      "source_urls": [
+        "https://aihot.news/items/qpxu178xrildm3xpyotq3hiet",
+        "https://aihot.news/items/nzxyrbu2dkgzh74kwba92j9f6",
+        "https://aihot.news/items/ylqraedgsbqg3tqn7yhrnjktn",
+        "https://aihot.news/items/wewrt2p0z437mwrvo6z7j2yvk",
+        "https://aihot.news/items/ivsgfez985dr835ighdekibw7",
+        "https://aihot.news/items/ns0qkwq67kdj88r8bbihrw7ip",
+        "https://aihot.news/items/kmo7ds1nq7b78x5g712bb4ukf",
+        "https://aihot.news/items/xbmmji4e536z61j349e12go6r",
+        "https://aihot.news/items/qptzuzx8wen36lzz4u79w4n72",
+        "https://aihot.news/items/emlm6ixr984hix3hr7h0i1is1",
+        "https://aihot.news/items/v7vg05na8s61tukwvjvtihlzs",
+        "https://aihot.news/items/gpctlsa4h4p5xxrwbmzeen0ud"
+      ],
+      "generated_at": "2026-12-11T00:00:03.439Z",
+      "window_start": "2026-12-10T00:00:00.000Z",
+      "window_end": "2026-12-11T00:00:00.000Z",
+      "error": null,
+      "fetched_at_beijing": "2026-12-11 10:09:36 北京时间",
+      "note": "Public REST /api/v1/dailies — anonymous read-only. Not CDP/browser. Not a publish/push/notify action."
+    }
+  }
+}

@@ -1,187 +1,122 @@
 {
-  "edition_date": "2026-12-10",
-  "edition_url": "e/2026-12-10.html",
+  "edition_date": "2026-12-11",
+  "edition_url": "e/2026-12-11.html",
   "counts": {
     "daily": 12,
-    "builder": 13,
-    "deals": 0
+    "builder": 8,
+    "deals": 1
   },
   "builder_items": [
     {
-      "id": "builder:2130975769614750037",
-      "title": "Shoal：9,600 条鱼组成的座头鲸活体雕塑",
-      "author": "@jiteshkprasad",
-      "source_url": "https://x.com/jiteshkprasad/status/2130975769614750037",
-      "playable_url": "https://shoal.jitesh.app",
+      "id": "builder:2131187456410308785",
+      "title": "Letters from Hibari：在四季分明的日本小岛链上送信的治愈系配送游戏",
+      "author": "@nesir_builds",
+      "source_url": "https://x.com/nesir_builds/status/2131187456410308785",
+      "playable_url": "https://hibari.nesirmuradov.com/",
       "repo_url": null,
-      "published_beijing": "2026-12-10 18:39 北京时间",
+      "published_beijing": "2026-12-11 08:40 北京时间",
       "verification_tags": [
         "author_claim",
         "untested"
       ]
     },
     {
-      "id": "builder:2130887627817746472",
-      "title": "沙刃书道·永：用钢刀推刮黑沙，写出「永」字",
-      "author": "@kianblakedev",
-      "source_url": "https://x.com/kianblakedev/status/2130887627817746472",
-      "playable_url": "https://kiangamecorner.com/games/sand-calligraphy/",
+      "id": "builder:2131042266903097770",
+      "title": "Spitfire Cutaway in 3D：剥开机身，看喷火 Mk IX 内部构造",
+      "author": "@inventur_es",
+      "source_url": "https://x.com/inventur_es/status/2131042266903097770",
+      "playable_url": "https://airmuseums.co.uk/spitfire-cutaway",
       "repo_url": null,
-      "published_beijing": "2026-12-10 12:49 北京时间",
+      "published_beijing": "2026-12-10 23:04 北京时间",
       "verification_tags": [
         "author_claim",
         "untested"
       ]
     },
     {
-      "id": "builder:2130964645242638515",
-      "title": "Office Breakout 工位突围：单手操作的职场自动射击肉鸽",
-      "author": "@TedLeePluto",
-      "source_url": "https://x.com/TedLeePluto/status/2130964645242638515",
-      "playable_url": "https://tedlee.itch.io/office-breakout",
-      "repo_url": null,
-      "published_beijing": "2026-12-10 17:55 北京时间",
+      "id": "builder:2131073244853936360",
+      "title": "The Moth-Keeper of the Lantern Wood：纯 Three.js 的飞蛾与灯笼实时特效开源 demo",
+      "author": "@techartist_",
+      "source_url": "https://x.com/techartist_/status/2131073244853936360",
+      "playable_url": "https://iamtechartist.github.io/moth-lantern-game-vfx/",
+      "repo_url": "https://github.com/iamtechartist/moth-lantern-game-vfx",
+      "published_beijing": "2026-12-11 01:07 北京时间",
       "verification_tags": [
         "author_claim",
         "untested"
       ]
     },
     {
-      "id": "builder:2130980862871347342",
-      "title": "Launch Lap：绕发射台跑一圈的浏览器计时赛",
-      "author": "@darrxgh",
-      "source_url": "https://x.com/darrxgh/status/2130980862871347342",
-      "playable_url": "https://darraghgriffin.com/launch-lap",
+      "id": "builder:2131094234371432599",
+      "title": "Four Balloons：从四气球飞艇空战坠到爱琴海岛，再打上山的泰拳",
+      "author": "@CarmelitoBauer",
+      "source_url": "https://x.com/CarmelitoBauer/status/2131094234371432599",
+      "playable_url": "https://opengame.io/g/2j5chcfdad",
       "repo_url": null,
-      "published_beijing": "2026-12-10 19:00 北京时间",
+      "published_beijing": "2026-12-11 02:30 北京时间",
       "verification_tags": [
         "author_claim",
         "untested"
       ]
     },
     {
-      "id": "builder:2130981125506126229",
-      "title": "One Little Cloth：用一块抹布收拾凌乱早餐桌",
-      "author": "@NaruPlayroom",
-      "source_url": "https://x.com/NaruPlayroom/status/2130981125506126229",
-      "playable_url": "https://cloth.narukukuplay.com/",
+      "id": "builder:2131188465073336725",
+      "title": "Straight face：吃下超多芥末的寿司，忍住不露馅",
+      "author": "@theomakesgames",
+      "source_url": "https://x.com/theomakesgames/status/2131188465073336725",
+      "playable_url": "https://tapitta.com/en/straightface/",
       "repo_url": null,
-      "published_beijing": "2026-12-10 19:01 北京时间",
+      "published_beijing": "2026-12-11 08:45 北京时间",
       "verification_tags": [
         "author_claim",
         "untested"
       ]
     },
     {
-      "id": "builder:2130723519868588422",
-      "title": "Forms：组合柏拉图式理念，发现新的 Form",
-      "author": "@PatrickDFarley",
-      "source_url": "https://x.com/PatrickDFarley/status/2130723519868588422",
-      "playable_url": "https://formsgame.com/",
+      "id": "builder:2131189627084026091",
+      "title": "Mars Laser Atlas：点开火星车激光光谱，看岩石的化学指纹",
+      "author": "@matthewwmullin",
+      "source_url": "https://x.com/matthewwmullin/status/2131189627084026091",
+      "playable_url": "https://mattmullin.space/mars-laser",
       "repo_url": null,
-      "published_beijing": "2026-12-10 01:57 北京时间",
+      "published_beijing": "2026-12-11 08:49 北京时间",
       "verification_tags": [
         "author_claim",
         "untested"
       ]
     },
     {
-      "id": "builder:2130873092037898642",
-      "title": "心脏拼图 3D：在跳动的 3D 心脏上拼出血液循环",
-      "author": "@ThinkLongerAI",
-      "source_url": "https://x.com/ThinkLongerAI/status/2130873092037898642",
-      "playable_url": "https://heart-puzzle-3d.qu76897007.workers.dev/",
+      "id": "builder:2131052910968771001",
+      "title": "OnlyHumans：要靠“承认罪行”才能通过的反 AI 验证码",
+      "author": "@codycollier",
+      "source_url": "https://x.com/codycollier/status/2131052910968771001",
+      "playable_url": "https://a90.com/onlyhumans",
       "repo_url": null,
-      "published_beijing": "2026-12-10 11:51 北京时间",
+      "published_beijing": "2026-12-10 23:46 北京时间",
       "verification_tags": [
         "author_claim",
         "untested"
       ]
     },
     {
-      "id": "builder:2130699403815973190",
-      "title": "NÁCAR：浏览器里跨端联机的 3D 合作 RPG",
-      "author": "@jfasilva1",
-      "source_url": "https://x.com/jfasilva1/status/2130699403815973190",
-      "playable_url": "https://playnacar.com.br/",
+      "id": "builder:2131182296992739681",
+      "title": "One in a Million：几百个弹跳小球里，只要接住一个",
+      "author": "@DonDiegoSimon",
+      "source_url": "https://x.com/DonDiegoSimon/status/2131182296992739681",
+      "playable_url": "https://gamezera.app/one-in-a-million/",
       "repo_url": null,
-      "published_beijing": "2026-12-10 00:21 北京时间",
-      "verification_tags": [
-        "author_claim",
-        "untested"
-      ]
-    },
-    {
-      "id": "builder:2130724110263316731",
-      "title": "Puli: The Way Home：扮老虎在钦奈街头潜行回家",
-      "author": "@Logesh236",
-      "source_url": "https://x.com/Logesh236/status/2130724110263316731",
-      "playable_url": "https://puli-psi.vercel.app/",
-      "repo_url": null,
-      "published_beijing": "2026-12-10 01:59 北京时间",
-      "verification_tags": [
-        "author_claim",
-        "untested"
-      ]
-    },
-    {
-      "id": "builder:2130740602283114846",
-      "title": "Thaw the King：猎龙取心、解冻营地之王再登顶",
-      "author": "@wb1936",
-      "source_url": "https://x.com/wb1936/status/2130740602283114846",
-      "playable_url": "https://thaw-the-king-d820addc.base44.app/mountain.html",
-      "repo_url": null,
-      "published_beijing": "2026-12-10 03:05 北京时间",
-      "verification_tags": [
-        "author_claim",
-        "untested"
-      ]
-    },
-    {
-      "id": "builder:2130753835102880061",
-      "title": "Cyber Queen Bee：一张 PNG 拆成可动 Live2D 风 2.5D",
-      "author": "@Pulsark_3141592",
-      "source_url": "https://x.com/Pulsark_3141592/status/2130753835102880061",
-      "playable_url": "https://npulsar-droid.github.io/cyber-queen-bee/",
-      "repo_url": "https://github.com/npulsar-droid/cyber-queen-bee",
-      "published_beijing": "2026-12-10 03:57 北京时间",
-      "verification_tags": [
-        "author_claim",
-        "untested"
-      ]
-    },
-    {
-      "id": "builder:2130818947230433362",
-      "title": "Who's That Stat?：只看六项基础属性猜宝可梦",
-      "author": "@WhosThatStat",
-      "source_url": "https://x.com/WhosThatStat/status/2130818947230433362",
-      "playable_url": "https://sparkly-yeot-b36c71.netlify.app/",
-      "repo_url": null,
-      "published_beijing": "2026-12-10 08:16 北京时间",
-      "verification_tags": [
-        "author_claim",
-        "untested"
-      ]
-    },
-    {
-      "id": "builder:2130820346571825524",
-      "title": "Beyond the Wall：芬兰神话黑暗奇幻 Action RPG 免费下载",
-      "author": "@Jaquatech",
-      "source_url": "https://x.com/Jaquatech/status/2130820346571825524",
-      "playable_url": "https://beyondthewall.jaquatech.com",
-      "repo_url": null,
-      "published_beijing": "2026-12-10 08:22 北京时间",
+      "published_beijing": "2026-12-11 08:20 北京时间",
       "verification_tags": [
         "author_claim",
         "untested"
       ]
     }
   ],
-  "deals_empty_message": "本次未找到同时满足最近12小时新鲜度与可核验要求的新优惠（不等于全网无优惠）。",
+  "deals_empty_message": "本期暂无同时满足新鲜度与可核验要求的优惠。",
   "daily_empty_message": "当日暂无 AI 动态生成结果。",
-  "legacy_daily_url": "2026-12-10.html",
-  "daily_source_date": "2026-12-10",
+  "legacy_daily_url": "2026-12-11.html",
+  "daily_source_date": "2026-12-11",
   "daily_ingest_source": "aihot-news-api-v1-dailies",
-  "daily_official_page": "https://aihot.news/daily/2026-12-10",
-  "note": "网站预览：完整结果在期次页。日报栏目日期=2026-12-10（AIHOT 第三方汇总转载，未独立核验）；官方页=https://aihot.news/daily/2026-12-10。统一飞书摘要发送与生产切流尚未启用。"
+  "daily_official_page": "https://aihot.news/daily/2026-12-11",
+  "note": "网站预览：完整结果在期次页。日报栏目日期=2026-12-11（AIHOT 第三方汇总转载，未独立核验）；官方页=https://aihot.news/daily/2026-12-11。统一飞书摘要发送与生产切流尚未启用。"
 }

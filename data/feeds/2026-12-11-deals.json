@@ -1,0 +1,39 @@
+{
+  "schema_version": "1.0",
+  "edition_date": "2026-12-11",
+  "channel": "deals",
+  "source": "bot-x-web",
+  "generated_at": "2026-12-11T10:14:59+08:00",
+  "items": [
+    {
+      "id": "deal:claude-duet-weekly-500-promo-credit",
+      "title": "Claude Duet 推广额度：符合条件的付费用户每周自动获得 500 美元 Duet 专用额度",
+      "summary": "Claude 官方帮助中心写明，2026 年 12 月 10 日至 2027 年 1 月 8 日 23:59 PT，在支持地区开通 Duet 的付费 Pro、Max、Ultra 个人套餐及付费 Team 成员，每周可获得 500 美元推广额度，打开 Duet 即自动发放，只用于 Duet、不占套餐原有额度。适合已订阅 Claude 付费套餐、想试用 Duet 主动式助手的用户。",
+      "source_url": "https://support.claude.com/en/articles/18709048-claude-duet-promotional-credit-december-offer",
+      "author": "Claude Help Center",
+      "published_at": null,
+      "author_claim": "From December 10, 2026 to January 8, 2027 at 11:59 PM PT, eligible Claude Duet users in supported countries get $500 USD in promotional credit each week to use in Claude Duet. It applies automatically when you open Claude Duet.",
+      "verified_evidence": "本轮于北京时间 2026-12-11 上午打开官方帮助页 https://support.claude.com/en/articles/18709048-claude-duet-promotional-credit-december-offer ，HTTP 200，页面标注 Updated today，写明每周 500 美元、活动期 12 月 10 日至 2027 年 1 月 8 日 23:59 PT、可能有每 24 小时 75 美元上限、未用完额度在每周重置时过期不结转；Enterprise、Team 试用、按发票/经销商计费团队、Anthropic 免费礼品码开通且仍在免费月的套餐不包含。今日官方 AIHOT 日报仅报道 Duet 取消等候名单，未提及该额度。未登录账号核实到账。",
+      "score": 20,
+      "verified_at": "2026-12-11T10:14:59+08:00",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "notes": "属于既有付费订阅上新增的高价值权益。窗口内多条中文/日文/英文帖在北京时间 12-11 上午讨论该额度（如 2131209812784677150、2131186670611415134）；活动起始日为 12 月 10 日，官方具体公布时刻待核验。需先有付费套餐，不是免费用户福利。",
+      "deal": {
+        "threshold": "需为付费 Pro/Max/Ultra 个人套餐或付费 Team 的付费席位，且已开通 Claude Duet；账单国家/商店国家需在 Duet 支持地区。免费礼品码开通的套餐在免费月结束前不符合。",
+        "deadline": "2027-01-08 23:59 PT（北京时间 01-09 15:59）",
+        "regions": [],
+        "restrictions": "仅限 Duet 支持地区（EEA、英国、瑞士等不支持）；额度只用于 Duet；可能有每 24 小时 75 美元上限；每人一份；官方可提前停止新增。Enterprise、Team 试用、政府团队不含。未替用户领取。"
+      },
+      "playable_url": "https://support.claude.com/en/articles/18709048-claude-duet-promotional-credit-december-offer"
+    }
+  ],
+  "source_meta": {
+    "window_start": "2026-12-10T22:15:25+08:00",
+    "window_end": "2026-12-11T10:14:59+08:00",
+    "ingest_note": "Morning 2026-12-11: 1 new in-window deal (Claude Duet weekly promotional credit) after official-account and keyword search plus official help-center check.",
+    "research_note": "官方/创始人账号检索（Cognition/Devin/Factory、Cursor、Replit、Lovable/Bolt、v0/Vercel、Warp/Augment/Amp/Sourcegraph、Kilo/Cline/Zed、OpenRouter/Modal）未见新优惠；Windsurf 旧 handle 已退役。关键词组 credits/hackathon/羊毛/教育优惠/giveaway/免费额度。"
+  }
+}

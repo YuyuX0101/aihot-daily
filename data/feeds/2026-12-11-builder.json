@@ -1,0 +1,160 @@
+{
+  "schema_version": "1.0",
+  "edition_date": "2026-12-11",
+  "channel": "builder",
+  "source": "bot-x-web",
+  "generated_at": "2026-12-11T10:14:59+08:00",
+  "items": [
+    {
+      "id": "builder:2131187456410308785",
+      "title": "Letters from Hibari：在四季分明的日本小岛链上送信的治愈系配送游戏",
+      "summary": "作者借助 AI 做出的浏览器治愈系配送游戏：骑车穿行日本小岛链，每个山谷有自己的季节，把信件送到各处，让小岛重新热闹起来。浏览器免费可玩，适合喜欢慢节奏、治愈系小游戏的玩家。",
+      "source_url": "https://x.com/nesir_builds/status/2131187456410308785",
+      "author": "@nesir_builds",
+      "published_at": "2026-12-11T00:40:59.000Z",
+      "playable_url": "https://hibari.nesirmuradov.com/",
+      "author_claim": "Today, I finally get to share something I've been working on. Letters from Hibari. A cozy delivery game set on a Japanese island chain where every valley has its own season. Play for free in your browser. I built it with the help of AI. The game is currently at v0.287.",
+      "verified_evidence": "本轮于北京时间 2026-12-11 上午打开 https://hibari.nesirmuradov.com/ ，HTTP 200，标题“Letters from Hibari”，描述为“A cozy delivery game on a small island chain in Japan. Ride the roads, bring the post, and get the island talking again.”未实际试玩。",
+      "score": 3,
+      "notes": "帖子 UTC 2026-12-11T00:40:59Z = 北京时间 08:40，在窗口内。作者注明仍是 v0.287 开发中版本。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "verified_at": "2026-12-11T10:14:59+08:00"
+    },
+    {
+      "id": "builder:2131188465073336725",
+      "title": "Straight face：吃下超多芥末的寿司，忍住不露馅",
+      "summary": "浏览器反应小游戏：一口吃下芥末过量的寿司，接下来 9 波里额头、眼睛、鼻子、嘴巴会轮流抽动，要在抽动瞬间点中对应部位才能面不改色地咽下去，漏掉一个就露馅。适合喜欢轻松搞怪小游戏的玩家，可生成结果图分享。",
+      "source_url": "https://x.com/theomakesgames/status/2131188465073336725",
+      "author": "@theomakesgames",
+      "published_at": "2026-12-11T00:45:00.000Z",
+      "playable_url": "https://tapitta.com/en/straightface/",
+      "author_claim": "made a game where you eat sushi with way too much wasabi and try to keep a straight face",
+      "verified_evidence": "本轮于北京时间 2026-12-11 上午打开 https://tapitta.com/en/straightface/ ，HTTP 200，标题“Eat the wasabi sushi without letting it show.”，页面说明芥末刺激分 9 波、需在抽动时点按对应部位，页脚标注 made by @theomakesgames。未实际试玩。",
+      "score": 2,
+      "notes": "帖子 UTC 00:45 = 北京时间 08:45，在窗口内。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "verified_at": "2026-12-11T10:14:59+08:00"
+    },
+    {
+      "id": "builder:2131073244853936360",
+      "title": "The Moth-Keeper of the Lantern Wood：纯 Three.js 的飞蛾与灯笼实时特效开源 demo",
+      "summary": "作者用 Claude 和 Tripo 做出的游戏概念与角色，不用游戏引擎，直接在浏览器里用 Three.js（WebGPU/TSL）呈现五种飞蛾与灯笼实时特效：虫群斗篷、灯笼爆闪、翅粉、连锁点燃和月蚀，声音也由代码生成。已 MIT 开源，适合想学浏览器实时 VFX 或做游戏原型的开发者拆解。",
+      "source_url": "https://x.com/techartist_/status/2131073244853936360",
+      "author": "@techartist_",
+      "published_at": "2026-12-10T17:07:09.000Z",
+      "playable_url": "https://iamtechartist.github.io/moth-lantern-game-vfx/",
+      "repo_url": "https://github.com/iamtechartist/moth-lantern-game-vfx",
+      "author_claim": "I built a game idea, a character and 5 VFX with Claude and Tripo. No game engine, just Three.js in the browser. Open sourcing it, so feel free to build on it. Meet the Moth Keeper of the Lantern Wood.",
+      "verified_evidence": "本轮于北京时间 2026-12-11 上午打开 GitHub 仓库 https://github.com/iamtechartist/moth-lantern-game-vfx （HTTP 200，MIT，创建于 UTC 2026-12-10T16:35:54Z），以及作者在线程回复 2131101140490285152 给出的在线 demo https://iamtechartist.github.io/moth-lantern-game-vfx/ （HTTP 200，标题“The Moth-Keeper of the Lantern Wood”，列出五种特效）。未在浏览器中实际运行体验。",
+      "score": 2,
+      "notes": "帖子 UTC 17:07 = 北京时间 12-11 01:07，在窗口内。偏技术 demo/特效展示，非完整游戏。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "verified_at": "2026-12-11T10:14:59+08:00"
+    },
+    {
+      "id": "builder:2131182296992739681",
+      "title": "One in a Million：几百个弹跳小球里，只要接住一个",
+      "summary": "浏览器小游戏：屏幕上有几百个不断弹跳的小球和一只小水杯，目标只是让其中一个球落进杯子，看似简单却很难。免费、无需下载，适合想随手玩一两分钟的玩家。",
+      "source_url": "https://x.com/DonDiegoSimon/status/2131182296992739681",
+      "author": "@DonDiegoSimon",
+      "published_at": "2026-12-11T00:20:29.000Z",
+      "playable_url": "https://gamezera.app/one-in-a-million/",
+      "author_claim": "I made a game with hundreds of bouncing balls and one tiny glass of water. You only need to catch ONE. Why is this so hard?",
+      "verified_evidence": "本轮于北京时间 2026-12-11 上午打开 https://gamezera.app/one-in-a-million/ ，HTTP 200，标题“One in a Million · catch ONE ball in the glass”，描述为“Hundreds of bouncing balls, one tiny glass of water. You only need to catch ONE. Free, no download.”未实际试玩。",
+      "score": 1,
+      "notes": "帖子 UTC 00:20 = 北京时间 08:20，在窗口内。托管在 gamezera.app 平台。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "verified_at": "2026-12-11T10:14:59+08:00"
+    },
+    {
+      "id": "builder:2131052910968771001",
+      "title": "OnlyHumans：要靠“承认罪行”才能通过的反 AI 验证码",
+      "summary": "作者做的趣味验证码：要证明自己不是机器人，需要勾选承认各种“罪行”，作者称 AI 过不去不是因为太难，而是因为会拒绝。网页可直接体验，适合对 AI 行为边界和趣味交互感兴趣的人。",
+      "source_url": "https://x.com/codycollier/status/2131052910968771001",
+      "author": "@codycollier",
+      "published_at": "2026-12-10T15:46:21.000Z",
+      "playable_url": "https://a90.com/onlyhumans",
+      "author_claim": "i built a captcha AI can't pass not because it's too hard. because it refuses try it (if you're human)",
+      "verified_evidence": "本轮于北京时间 2026-12-11 上午打开 https://a90.com/onlyhumans ，HTTP 200，标题“OnlyHumans: a captcha you pass by agreeing to crimes · a90”。未实际完成验证流程，也未测试 AI 是否真的拒绝。",
+      "score": 1,
+      "notes": "帖子 UTC 15:46 = 北京时间 23:46（12-10），在窗口内；约 179 赞。“AI 过不去”仅为作者说法。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "verified_at": "2026-12-11T10:14:59+08:00"
+    },
+    {
+      "id": "builder:2131042266903097770",
+      "title": "Spitfire Cutaway in 3D：剥开机身，看喷火 Mk IX 内部构造",
+      "summary": "交互式 3D 网页：把喷火战斗机 Mk IX MH434 的蒙皮逐层剥开或切开，查看正在运转的梅林发动机、翼梁、机炮、油箱和座舱，并配有导览讲解与各部件介绍。适合航空爱好者和喜欢 3D 交互科普页面的人。",
+      "source_url": "https://x.com/inventur_es/status/2131042266903097770",
+      "author": "@inventur_es",
+      "published_at": "2026-12-10T15:04:03.000Z",
+      "playable_url": "https://airmuseums.co.uk/spitfire-cutaway",
+      "author_claim": "I made an interactive 3D version on my website that you can look inside and learn about all of the components etc",
+      "verified_evidence": "本轮于北京时间 2026-12-11 上午打开 https://airmuseums.co.uk/spitfire-cutaway ，HTTP 200，标题“Spitfire Cutaway in 3D: Inside a Mk IX | Aviation Gazetteer”，页面有 Guided tour、Layers、Explode、Slice skin、Engine Run 等控件。未实际操作 3D 场景。",
+      "score": 2,
+      "notes": "回复帖（回复 @JamesMelville），作者自述是自己网站上的交互 3D 版本。UTC 15:04 = 北京时间 23:04（12-10），在窗口内。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "verified_at": "2026-12-11T10:14:59+08:00"
+    },
+    {
+      "id": "builder:2131094234371432599",
+      "title": "Four Balloons：从四气球飞艇空战坠到爱琴海岛，再打上山的泰拳",
+      "summary": "OpenGame Jam 参赛的浏览器游戏，用 Godot 4 制作：开局是驾驶四气球飞艇的街机空战，坠毁到爱琴海岛后转为上山推进的泰拳格斗，最后迎战三阶段擂台 Boss。浏览器免费可玩，支持键鼠或 Xbox 手柄，适合喜欢动作冒险小游戏的玩家。",
+      "source_url": "https://x.com/CarmelitoBauer/status/2131094234371432599",
+      "author": "@CarmelitoBauer",
+      "published_at": "2026-12-10T18:30:33.000Z",
+      "playable_url": "https://opengame.io/g/2j5chcfdad",
+      "author_claim": "Just shipped Four Balloons live in the browser for #opengamejam. Starts as an arcade sky shooter in a four-balloon skiff, crashes onto an Aegean island, and shifts into an uphill Muay Thai brawler with a three-phase ring boss. Playable link right below! #madewithgodot / 作者自回复：Play in browser (free, keyboard/mouse or Xbox pad, Godot 4).",
+      "verified_evidence": "本轮于北京时间 2026-12-11 上午打开作者自回复 2131094236003004648 中的 https://opengame.io/g/2j5chcfdad ，HTTP 200，标题“Four Balloons · OpenGame”，描述为“Fight your way home from the mountaintop to Four Winds. Play Four Balloons free in your browser on OpenGame, with no download and no account needed.”未实际试玩。",
+      "score": 2,
+      "notes": "帖子 UTC 18:30 = 北京时间 12-11 02:30，在窗口内。托管在 OpenGame 平台。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "verified_at": "2026-12-11T10:14:59+08:00"
+    },
+    {
+      "id": "builder:2131189627084026091",
+      "title": "Mars Laser Atlas：点开火星车激光光谱，看岩石的化学指纹",
+      "summary": "交互网页：收录好奇号 ChemCam 与毅力号 SuperCam 共 46,159 条公开激光光谱，沿两辆火星车的路线点击目标，查看对应光谱和激光留下的小坑，了解激光诱导击穿光谱如何揭示岩石成分。适合天文、行星科学爱好者和数据可视化爱好者。",
+      "source_url": "https://x.com/matthewwmullin/status/2131189627084026091",
+      "author": "@matthewwmullin",
+      "published_at": "2026-12-11T00:49:37.000Z",
+      "playable_url": "https://mattmullin.space/mars-laser",
+      "author_claim": "I made an app to explore spectra collected by ChemCam on Curiosity and SuperCam on Perseverance. Click a target to explore its spectrum and see the tiny pits left by the laser!",
+      "verified_evidence": "本轮于北京时间 2026-12-11 上午打开 https://mattmullin.space/mars-laser ，HTTP 200，标题“Mars Laser Atlas | Matt Mullin”，描述为“Explore 46,159 archived ChemCam and SuperCam laser spectra across the Curiosity and Perseverance rover routes.”未实际点击交互。",
+      "score": 2,
+      "notes": "帖子 UTC 00:49 = 北京时间 08:49，在窗口内。交互式数据可视化，非游戏。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "verified_at": "2026-12-11T10:14:59+08:00"
+    }
+  ],
+  "source_meta": {
+    "window_start": "2026-12-10T22:15:25+08:00",
+    "window_end": "2026-12-11T10:14:59+08:00",
+    "ingest_note": "Morning 2026-12-11: new builder items for today's edition; official daily fetched separately.",
+    "research_note": "窗口 2026-12-10T22:15:25+08:00 至 2026-12-11T10:14:59+08:00。本地 grok CLI 不可用；使用共享免费公开 X 读取（MCP x.search_posts_all，参数 query），未使用用户 X 插件，未动用付费 X API。t.co 用 curl -I 解析。"
+  }
+}
