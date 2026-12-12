@@ -1,0 +1,142 @@
+{
+  "schema_version": "1.0",
+  "edition_date": "2026-12-12",
+  "channel": "builder",
+  "source": "bot-x-web",
+  "generated_at": "2026-12-12T10:08:36+08:00",
+  "items": [
+    {
+      "id": "builder:2131472985521607127",
+      "title": "Slopwater：驾驶小潜艇潜入外星海洋，循声呐找到沉没遗迹",
+      "summary": "Theo 用 GPT-6.3 Astra 做的浏览器水下探索游戏，驾驶一艘小潜艇在外星海洋里航行，跟着声呐去寻找沉没的遗迹，作者自述玩了好几个小时。浏览器直接打开即可游玩，评论区有玩家反馈手机上也能玩，适合喜欢 Subnautica、Outer Wilds 式探索氛围的玩家。",
+      "source_url": "https://x.com/theo/status/2131472985521607127",
+      "author": "@theo",
+      "published_at": "2026-12-11T19:35:35.000Z",
+      "playable_url": "https://games.tslop.org/slopwater/",
+      "author_claim": "Fishslop was too easy for GPT-6.3 Astra. So I went further. Introducing Slopwater, a genuinely good game I have spent hours playing. Available now in browser.",
+      "verified_evidence": "本轮于北京时间 2026-12-12 上午打开作者自回复 2131473050340393137 给出的 https://games.tslop.org/slopwater/ ，HTTP 200，标题“Slopwater”，描述为“Pilot a tiny sub through an alien ocean. Follow the sonar to sunken ruins.”，页面有“← TSlop Games”返回入口。未实际试玩。",
+      "score": 3,
+      "notes": "主帖 UTC 19:35 = 北京时间 12-12 03:35，在窗口内。作者在回复中说想做介于 Subnautica、Outer Wilds 和 Journey 之间的体验。Theo 是 t3.gg 创始人、开发者兼 YouTuber，作品为一手发布。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "verified_at": "2026-12-12T10:08:36+08:00"
+    },
+    {
+      "id": "builder:2131434979708092881",
+      "title": "Elderbrook：手绘风浏览器 JRPG，在小村里度过最后一个午后",
+      "summary": "资深 3D 美术兼开发者 @nicreid3d 做的小型手绘风 JRPG，玩家在 Elderbrook 村度过最后一个午后，和村民对话、完成一段小任务，带立绘对话。浏览器直接可玩，电脑上推荐键盘或手柄，手机横屏可用左侧拖动行走、右侧点按对话。",
+      "source_url": "https://x.com/nicreid3d/status/2131434979708092881",
+      "author": "@nicreid3d",
+      "published_at": "2026-12-11T17:04:33.000Z",
+      "playable_url": "https://elderbrook.pages.dev/",
+      "author_claim": "One last drink with Garrick before Sol ships out. Portrait dialogue, a short quest, locked at 60fps. More Elderbrook. / Play it in your browser. Built on @threejs.",
+      "verified_evidence": "本轮于北京时间 2026-12-12 上午打开 https://elderbrook.pages.dev/ ，HTTP 200，标题“Elderbrook”，描述为“A tiny hand-painted JRPG you can play in your browser: one last afternoon in the village of Elderbrook…”，页面提示电脑端适合键盘或手柄，手机横屏操作。未实际试玩。",
+      "score": 2,
+      "notes": "帖子 UTC 17:04 = 北京时间 12-12 01:04，在窗口内。链接来自作者在自己主帖下的回复。作者简介提到参与过 Diablo IV、Hearthstone 等项目。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "verified_at": "2026-12-12T10:08:36+08:00"
+    },
+    {
+      "id": "builder:2131403836845867351",
+      "title": "CYBER TANK ASSAULT：致敬南梦宫 Assault 的浏览器坦克射击游戏",
+      "summary": "日本个人开发者 @amantter 用约 7 天、全程和 AI 对话完成的浏览器 3D 坦克射击游戏，灵感来自南梦宫的 Assault，用鼠标加 WASD 操作，作者称也支持手柄。在 itch.io 免费在线游玩，适合喜欢复古街机射击的玩家。",
+      "source_url": "https://x.com/amantter/status/2131403836845867351",
+      "author": "@amantter",
+      "published_at": "2026-12-11T15:00:48.000Z",
+      "playable_url": "https://aman-itch.itch.io/cyber-tank-assault",
+      "author_claim": "「CYBER TANK ASSAULT」を公開しました♪ …操作は「マウス+WASD」にて気軽に遊べるゲームにしてます。…ナムコのアサルトをイメージしたゲームとなっています。製作期間は7日程で全てAI君とお話しながら製作しました。",
+      "verified_evidence": "本轮于北京时间 2026-12-12 上午打开 https://aman-itch.itch.io/cyber-tank-assault ，HTTP 200，标题“CYBER TANK ASSAULT by aman_itch”，itch.io 页面显示约 11 小时前发布（对应北京时间 12-11 晚间），分类为 Shooter，页面说明与帖子一致。未实际试玩。",
+      "score": 2,
+      "notes": "帖子 UTC 15:00 = 北京时间 12-11 23:00，在窗口内。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "verified_at": "2026-12-12T10:08:36+08:00"
+    },
+    {
+      "id": "builder:2131507943489310998",
+      "title": "India — Follow the Sun：点一点，让金色曼陀罗在六个印度风景里荡开",
+      "summary": "开发者 @JayDevSG 用 GPT-6.3 Astra 和 Three.js 做的交互式网页，包含六个插画风格的印度风景：点击喀拉拉的水面，金色曼陀罗会在回水区荡开，还可以切换光线，并观看一段 36 秒短片，美术由 @imsethidev 绘制。浏览器直接体验，适合喜欢交互艺术和创意网页的读者。",
+      "source_url": "https://x.com/JayDevSG/status/2131507943489310998",
+      "author": "@JayDevSG",
+      "published_at": "2026-12-11T21:54:29.000Z",
+      "playable_url": "https://jaydev-27.github.io/india-follow-the-sun/",
+      "author_claim": "Tap the water in Kerala and a golden mandala ripples across the backwaters. I built India — Follow the Sun, six interactive landscapes and a 36-second film. Built using GPT-6.3 Astra & Three.js. Art by @imsethidev.",
+      "verified_evidence": "本轮于北京时间 2026-12-12 上午打开 https://jaydev-27.github.io/india-follow-the-sun/ ，HTTP 200，标题“India — Follow the Sun”，描述为“Explore six illustrated Indian landscapes. Tap to send a golden mandala across the scene, change the light and watch Jatin’s 36-second film.”未实际操作。",
+      "score": 2,
+      "notes": "帖子 UTC 21:54 = 北京时间 12-12 05:54，在窗口内。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "verified_at": "2026-12-12T10:08:36+08:00"
+    },
+    {
+      "id": "builder:2131531978856189965",
+      "title": "Glass Pong：在碎玻璃球场上打球，看激光球被玻璃折射改变路线",
+      "summary": "开发者 @metalturtle297 用 Three.js 做的变体乒乓游戏，球场是一整块磨砂双色玻璃，中间布满高低不一的厚玻璃碎片，红色激光球在碰到碎片时会发生折射。和电脑对手对战，浏览器直接可玩，适合喜欢物理小游戏和视觉效果的玩家。",
+      "source_url": "https://x.com/metalturtle297/status/2131531978856189965",
+      "author": "@metalturtle297",
+      "published_at": "2026-12-11T23:30:00.000Z",
+      "playable_url": "https://mazepong.metalturtle.net/glasspong/",
+      "author_claim": "Made a pong game where the ball gets refracted through the glass shards play here",
+      "verified_evidence": "本轮于北京时间 2026-12-12 上午打开 https://mazepong.metalturtle.net/glasspong/ ，HTTP 200，标题“Glass Pong”，页面显示“You 0 : 0 CPU”和 Play 按钮，页面描述写明玻璃碎片球场与激光球折射。未实际试玩。",
+      "score": 2,
+      "notes": "帖子 UTC 23:30 = 北京时间 12-12 07:30，在窗口内。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "verified_at": "2026-12-12T10:08:36+08:00"
+    },
+    {
+      "id": "builder:2131529203673895312",
+      "title": "AIウケする短歌を作ろう：投稿一首短歌，让 AI 歌人打分讲评",
+      "summary": "个人开发者 @ntigravity_Q 发布的日语短歌小游戏：投稿自己写的一首短歌和全文假名读音，AI 歌人以 100 分制辛辣评分，并给出约 400 字讲评，排行榜按高分排列，可以看到大家的短歌和讲评。网页直接参与，适合喜欢日语短歌或想看 AI 文学点评的读者。",
+      "source_url": "https://x.com/ntigravity_Q/status/2131529203673895312",
+      "author": "@ntigravity_Q",
+      "published_at": "2026-12-11T23:18:58.000Z",
+      "playable_url": "https://mini.worldq.app/apps/ai-tanka",
+      "author_claim": "ゲーム「AIウケする短歌を作ろう 」を公開しました！ 自作の一首を投稿すると、AIが100点満点で辛口採点して、400文字程度の講評を返します。ランキングでは、みんなの短歌と講評も読めます。",
+      "verified_evidence": "本轮于北京时间 2026-12-12 上午打开 https://mini.worldq.app/apps/ai-tanka ，HTTP 200，标题“AIウケする短歌を作ろう | MiniApp Hub”，描述为“短歌と全文のひらがなを投稿すると、AI歌人が100点満点で採点。作者名と一首が高得点順に並ぶ歌合です。”，页面标注创作者 Hatsu @ ntigravity_Q。未实际投稿体验。",
+      "score": 1,
+      "notes": "帖子 UTC 23:18 = 北京时间 12-12 07:18，在窗口内。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "verified_at": "2026-12-12T10:08:36+08:00"
+    },
+    {
+      "id": "builder:2131409615891906942",
+      "title": "小年桌面：用 Claude Code 做的 Windows 桌面分区整理工具，已开源",
+      "summary": "开发者 @xxuln1 用 Claude Code 做的 Windows 桌面整理工具：把桌面划成多块磨砂分区，可拖动、缩放、换背景，支持一键切换整套分区布局、双击 Ctrl 用拼音首字母搜索程序、新下载文件自动归档和每日布局快照。免费无广告，Win10/11 下载 exe 即可使用，代码已在 GitHub 开源，适合桌面图标杂乱的 Windows 用户。",
+      "source_url": "https://x.com/xxuln1/status/2131409615891906942",
+      "author": "@xxuln1",
+      "published_at": "2026-12-11T15:23:46.000Z",
+      "playable_url": "https://github.com/HHLTGITHUB/xn_desktop",
+      "author_claim": "最终决定，全部开源了！受不了 Windows 桌面上乱七八糟的图标和文件了，我用 Claude Code 自己做了个桌面整理工具：《小年桌面》 iPhone UI风格，保证全开源，完全免费，无广告！！！",
+      "verified_evidence": "本轮于北京时间 2026-12-12 上午打开 https://github.com/HHLTGITHUB/xn_desktop ，HTTP 200，仓库描述为“小年桌面：Windows 桌面整理工具，自由分区 + 拼音程序搜索，免费无广告”。未下载安装实测。",
+      "score": 2,
+      "notes": "帖子 UTC 15:23 = 北京时间 12-11 23:23，在窗口内。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "verified_at": "2026-12-12T10:08:36+08:00",
+      "repo_url": "https://github.com/HHLTGITHUB/xn_desktop"
+    }
+  ],
+  "source_meta": {
+    "window_start": "2026-12-11T22:16:06+08:00",
+    "window_end": "2026-12-12T10:07:54+08:00",
+    "ingest_note": "Morning 2026-12-12: new builder items for today's edition; official daily fetched separately.",
+    "research_note": "窗口 2026-12-11T22:16:06+08:00 至 2026-12-12T10:07:54+08:00。本地 grok CLI 不可用；使用共享免费公开 X 读取（MCP x.search_posts_all / get_posts_by_ids），未使用用户 X 插件，未动用付费 X API。t.co 用 curl -I 解析。"
+  }
+}

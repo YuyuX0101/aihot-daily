@@ -1,202 +1,98 @@
 {
-  "edition_date": "2026-12-11",
-  "edition_url": "e/2026-12-11.html",
+  "edition_date": "2026-12-12",
+  "edition_url": "e/2026-12-12.html",
   "counts": {
     "daily": 12,
-    "builder": 15,
-    "deals": 2
+    "builder": 7,
+    "deals": 1
   },
   "builder_items": [
     {
-      "id": "builder:2131187456410308785",
-      "title": "Letters from Hibari：在四季分明的日本小岛链上送信的治愈系配送游戏",
-      "author": "@nesir_builds",
-      "source_url": "https://x.com/nesir_builds/status/2131187456410308785",
-      "playable_url": "https://hibari.nesirmuradov.com/",
+      "id": "builder:2131472985521607127",
+      "title": "Slopwater：驾驶小潜艇潜入外星海洋，循声呐找到沉没遗迹",
+      "author": "@theo",
+      "source_url": "https://x.com/theo/status/2131472985521607127",
+      "playable_url": "https://games.tslop.org/slopwater/",
       "repo_url": null,
-      "published_beijing": "2026-12-11 08:40 北京时间",
+      "published_beijing": "2026-12-12 03:35 北京时间",
       "verification_tags": [
         "author_claim",
         "untested"
       ]
     },
     {
-      "id": "builder:2131228091817341325",
-      "title": "Six-Shot Sheriff：Virtua Cop 式的狂野西部轨道射击，浏览器里直接开玩",
-      "author": "@chongdashu",
-      "source_url": "https://x.com/chongdashu/status/2131228091817341325",
-      "playable_url": "https://opengame.io/g/ng6mx6pxhb",
-      "repo_url": "https://github.com/chongdashu/unreal-5.9-skill",
-      "published_beijing": "2026-12-11 11:22 北京时间",
-      "verification_tags": [
-        "author_claim",
-        "untested"
-      ]
-    },
-    {
-      "id": "builder:2131325609036898734",
-      "title": "67P - Footsteps on a Comet：在真实彗星地形上完成九个低重力任务",
-      "author": "@oland",
-      "source_url": "https://x.com/oland/status/2131325609036898734",
-      "playable_url": "https://schouenborg.dk/games/footsteps-on-a-comet/",
+      "id": "builder:2131403836845867351",
+      "title": "CYBER TANK ASSAULT：致敬南梦宫 Assault 的浏览器坦克射击游戏",
+      "author": "@amantter",
+      "source_url": "https://x.com/amantter/status/2131403836845867351",
+      "playable_url": "https://aman-itch.itch.io/cyber-tank-assault",
       "repo_url": null,
-      "published_beijing": "2026-12-11 17:49 北京时间",
+      "published_beijing": "2026-12-11 23:00 北京时间",
       "verification_tags": [
         "author_claim",
         "untested"
       ]
     },
     {
-      "id": "builder:2131372223449674087",
-      "title": "CS 1.6 vs tiny vision model：在浏览器里和作者自训的小视觉模型打 1v1",
-      "author": "@dhaiwat",
-      "source_url": "https://x.com/dhaiwat/status/2131372223449674087",
-      "playable_url": "https://cs.dhaiwat.com/",
+      "id": "builder:2131409615891906942",
+      "title": "小年桌面：用 Claude Code 做的 Windows 桌面分区整理工具，已开源",
+      "author": "@xxuln1",
+      "source_url": "https://x.com/xxuln1/status/2131409615891906942",
+      "playable_url": "https://github.com/HHLTGITHUB/xn_desktop",
+      "repo_url": "https://github.com/HHLTGITHUB/xn_desktop",
+      "published_beijing": "2026-12-11 23:23 北京时间",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ]
+    },
+    {
+      "id": "builder:2131434979708092881",
+      "title": "Elderbrook：手绘风浏览器 JRPG，在小村里度过最后一个午后",
+      "author": "@nicreid3d",
+      "source_url": "https://x.com/nicreid3d/status/2131434979708092881",
+      "playable_url": "https://elderbrook.pages.dev/",
       "repo_url": null,
-      "published_beijing": "2026-12-11 20:55 北京时间",
+      "published_beijing": "2026-12-12 01:04 北京时间",
       "verification_tags": [
         "author_claim",
         "untested"
       ]
     },
     {
-      "id": "builder:2131042266903097770",
-      "title": "Spitfire Cutaway in 3D：剥开机身，看喷火 Mk IX 内部构造",
-      "author": "@inventur_es",
-      "source_url": "https://x.com/inventur_es/status/2131042266903097770",
-      "playable_url": "https://airmuseums.co.uk/spitfire-cutaway",
+      "id": "builder:2131507943489310998",
+      "title": "India — Follow the Sun：点一点，让金色曼陀罗在六个印度风景里荡开",
+      "author": "@JayDevSG",
+      "source_url": "https://x.com/JayDevSG/status/2131507943489310998",
+      "playable_url": "https://jaydev-27.github.io/india-follow-the-sun/",
       "repo_url": null,
-      "published_beijing": "2026-12-10 23:04 北京时间",
+      "published_beijing": "2026-12-12 05:54 北京时间",
       "verification_tags": [
         "author_claim",
         "untested"
       ]
     },
     {
-      "id": "builder:2131073244853936360",
-      "title": "The Moth-Keeper of the Lantern Wood：纯 Three.js 的飞蛾与灯笼实时特效开源 demo",
-      "author": "@techartist_",
-      "source_url": "https://x.com/techartist_/status/2131073244853936360",
-      "playable_url": "https://iamtechartist.github.io/moth-lantern-game-vfx/",
-      "repo_url": "https://github.com/iamtechartist/moth-lantern-game-vfx",
-      "published_beijing": "2026-12-11 01:07 北京时间",
-      "verification_tags": [
-        "author_claim",
-        "untested"
-      ]
-    },
-    {
-      "id": "builder:2131094234371432599",
-      "title": "Four Balloons：从四气球飞艇空战坠到爱琴海岛，再打上山的泰拳",
-      "author": "@CarmelitoBauer",
-      "source_url": "https://x.com/CarmelitoBauer/status/2131094234371432599",
-      "playable_url": "https://opengame.io/g/2j5chcfdad",
+      "id": "builder:2131531978856189965",
+      "title": "Glass Pong：在碎玻璃球场上打球，看激光球被玻璃折射改变路线",
+      "author": "@metalturtle297",
+      "source_url": "https://x.com/metalturtle297/status/2131531978856189965",
+      "playable_url": "https://mazepong.metalturtle.net/glasspong/",
       "repo_url": null,
-      "published_beijing": "2026-12-11 02:30 北京时间",
+      "published_beijing": "2026-12-12 07:30 北京时间",
       "verification_tags": [
         "author_claim",
         "untested"
       ]
     },
     {
-      "id": "builder:2131188465073336725",
-      "title": "Straight face：吃下超多芥末的寿司，忍住不露馅",
-      "author": "@theomakesgames",
-      "source_url": "https://x.com/theomakesgames/status/2131188465073336725",
-      "playable_url": "https://tapitta.com/en/straightface/",
+      "id": "builder:2131529203673895312",
+      "title": "AIウケする短歌を作ろう：投稿一首短歌，让 AI 歌人打分讲评",
+      "author": "@ntigravity_Q",
+      "source_url": "https://x.com/ntigravity_Q/status/2131529203673895312",
+      "playable_url": "https://mini.worldq.app/apps/ai-tanka",
       "repo_url": null,
-      "published_beijing": "2026-12-11 08:45 北京时间",
-      "verification_tags": [
-        "author_claim",
-        "untested"
-      ]
-    },
-    {
-      "id": "builder:2131189627084026091",
-      "title": "Mars Laser Atlas：点开火星车激光光谱，看岩石的化学指纹",
-      "author": "@matthewwmullin",
-      "source_url": "https://x.com/matthewwmullin/status/2131189627084026091",
-      "playable_url": "https://mattmullin.space/mars-laser",
-      "repo_url": null,
-      "published_beijing": "2026-12-11 08:49 北京时间",
-      "verification_tags": [
-        "author_claim",
-        "untested"
-      ]
-    },
-    {
-      "id": "builder:2131275463679221951",
-      "title": "Safety Match：要先划燃一根火柴才能按下的 React 按钮",
-      "author": "@Dhruxvsharma",
-      "source_url": "https://x.com/Dhruxvsharma/status/2131275463679221951",
-      "playable_url": "https://safety-match.vercel.app/",
-      "repo_url": "https://github.com/dhruxvsharma/safety-match",
-      "published_beijing": "2026-12-11 14:30 北京时间",
-      "verification_tags": [
-        "author_claim",
-        "untested"
-      ]
-    },
-    {
-      "id": "builder:2131387952072970404",
-      "title": "Runaway Cheese 3D：扮演滚下山的奶酪，甩掉飞扑过来的村民",
-      "author": "@dannyhaodev",
-      "source_url": "https://x.com/dannyhaodev/status/2131387952072970404",
-      "playable_url": "https://snibbly.com/runaway-cheese",
-      "repo_url": null,
-      "published_beijing": "2026-12-11 21:57 北京时间",
-      "verification_tags": [
-        "author_claim",
-        "untested"
-      ]
-    },
-    {
-      "id": "builder:2131388765037813804",
-      "title": "One Bit at a Time：像电影一样播放、可以随时停下拆解的计算机史互动作品",
-      "author": "@alpaureis",
-      "source_url": "https://x.com/alpaureis/status/2131388765037813804",
-      "playable_url": "https://one-bit-at-a-time.alpaureis.workers.dev/",
-      "repo_url": null,
-      "published_beijing": "2026-12-11 22:00 北京时间",
-      "verification_tags": [
-        "author_claim",
-        "untested"
-      ]
-    },
-    {
-      "id": "builder:2131389576380059996",
-      "title": "Isograv：在等距视角的微缩世界里驾驶反重力飞行器竞速",
-      "author": "@sergionoodle",
-      "source_url": "https://x.com/sergionoodle/status/2131389576380059996",
-      "playable_url": "https://isograv.codingnoodles.com/",
-      "repo_url": null,
-      "published_beijing": "2026-12-11 22:04 北京时间",
-      "verification_tags": [
-        "author_claim",
-        "untested"
-      ]
-    },
-    {
-      "id": "builder:2131052910968771001",
-      "title": "OnlyHumans：要靠“承认罪行”才能通过的反 AI 验证码",
-      "author": "@codycollier",
-      "source_url": "https://x.com/codycollier/status/2131052910968771001",
-      "playable_url": "https://a90.com/onlyhumans",
-      "repo_url": null,
-      "published_beijing": "2026-12-10 23:46 北京时间",
-      "verification_tags": [
-        "author_claim",
-        "untested"
-      ]
-    },
-    {
-      "id": "builder:2131182296992739681",
-      "title": "One in a Million：几百个弹跳小球里，只要接住一个",
-      "author": "@DonDiegoSimon",
-      "source_url": "https://x.com/DonDiegoSimon/status/2131182296992739681",
-      "playable_url": "https://gamezera.app/one-in-a-million/",
-      "repo_url": null,
-      "published_beijing": "2026-12-11 08:20 北京时间",
+      "published_beijing": "2026-12-12 07:18 北京时间",
       "verification_tags": [
         "author_claim",
         "untested"
@@ -205,9 +101,9 @@
   ],
   "deals_empty_message": "本期暂无同时满足新鲜度与可核验要求的优惠。",
   "daily_empty_message": "当日暂无 AI 动态生成结果。",
-  "legacy_daily_url": "2026-12-11.html",
-  "daily_source_date": "2026-12-11",
+  "legacy_daily_url": "2026-12-12.html",
+  "daily_source_date": "2026-12-12",
   "daily_ingest_source": "aihot-news-api-v1-dailies",
-  "daily_official_page": "https://aihot.news/daily/2026-12-11",
-  "note": "网站预览：完整结果在期次页。日报栏目日期=2026-12-11（AIHOT 第三方汇总转载，未独立核验）；官方页=https://aihot.news/daily/2026-12-11。统一飞书摘要发送与生产切流尚未启用。"
+  "daily_official_page": "https://aihot.news/daily/2026-12-12",
+  "note": "网站预览：完整结果在期次页。日报栏目日期=2026-12-12（AIHOT 第三方汇总转载，未独立核验）；官方页=https://aihot.news/daily/2026-12-12。统一飞书摘要发送与生产切流尚未启用。"
 }

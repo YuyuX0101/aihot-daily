@@ -1,0 +1,39 @@
+{
+  "schema_version": "1.0",
+  "edition_date": "2026-12-12",
+  "channel": "deals",
+  "source": "bot-x-web",
+  "generated_at": "2026-12-12T10:08:36+08:00",
+  "items": [
+    {
+      "id": "deal:codex-gpt63-launch-usage-reset-2026-12-12",
+      "title": "Codex 用量重置：GPT-6.3 Astra 发布后官方宣布北京时间 12-12 中午 12 点前完成重置",
+      "summary": "Codex 负责人 Tibo 在 GPT-6.3 Astra 发布当晚发帖称将进行一次用量重置，北京时间 12 月 12 日中午 12:00（8pm PST）前落地；同日官方宣布付费套餐使用 GPT-6.3 Astra 的用量额度为此前 Astra 模型的 3 倍。适合已订阅 ChatGPT/Codex 付费套餐、想在周末多用新模型跑编程任务的用户，可在用量页查看是否已重置。",
+      "source_url": "https://x.com/thsottiaux/status/2131494304573215049",
+      "author": "@thsottiaux",
+      "published_at": "2026-12-11T21:00:18.000Z",
+      "author_claim": "Fun fact, 3X usage for GPT-6.3 Astra means that the resets hit 3X harder. Another fun fact, today is OpenAI's 11th birthday. It's December 11. Tweet went out at 11:11. Two reasons to celebrate. Reset lands by 8pm PST. Enjoy.",
+      "verified_evidence": "本轮于北京时间 2026-12-12 上午通过公共 X 读取读取 @thsottiaux（简介为 Codex & ChatGPT @OpenAI）的帖子 2131494304573215049（UTC 2026-12-11T21:00:18Z = 北京时间 12-12 05:00），原文写明“Reset lands by 8pm PST”，即北京时间 12-12 12:00 前；该帖被 @OpenAI 转发。同账号帖子 2131473806346813510 写明付费套餐使用 GPT-6.3 Astra 的用量为此前 Astra 模型的 3 倍。V2EX 帖 https://www.v2ex.com/t/1264056 （北京时间 09:29 起）讨论这次附带的重置。原帖未写明适用哪些套餐，适用范围待核验。未登录账号核实是否到账。",
+      "score": 15,
+      "verified_at": "2026-12-12T10:08:36+08:00",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "notes": "属于活动白送的用量恢复。截至窗口结束（北京时间约 10:08）重置尚未到承诺时间，是否已落地待核验。社区讨论提到部分用户手里还有即将到期的存量重置卡；存量重置卡与本次重置如何叠加官方未说明，待核验。此前各期未收录 Codex 重置。",
+      "deal": {
+        "threshold": "面向 Codex 用户的用量重置；原帖未写明适用套餐范围，付费档说法来自社区转述，待核验。无需手动领取的说法待核验。",
+        "deadline": "12-12 12:00 前落地（北京时间）",
+        "regions": [],
+        "restrictions": "重置只恢复用量额度，不改变套餐价格；适用范围与是否影响存量重置卡官方未说明。未替用户操作账号。"
+      },
+      "playable_url": "https://chatgpt.com/codex/settings/usage"
+    }
+  ],
+  "source_meta": {
+    "window_start": "2026-12-11T22:16:06+08:00",
+    "window_end": "2026-12-12T10:07:54+08:00",
+    "ingest_note": "Morning 2026-12-12: 1 new in-window deal (Codex usage reset announced with GPT-6.3 Astra launch).",
+    "research_note": "官方/创始人账号检索（Cognition/Devin、Factory、Cursor、Windsurf、Replit、Lovable/Bolt、v0/Vercel、Warp/Augment/Amp、Kilo/Cline/Zed、OpenRouter/Modal）未见新优惠。关键词组 free credits/usage reset/羊毛/学生优惠/giveaway/hackathon credits；另查 V2EX 热门与 promotions、HN 最新。未收录：Claude Duet 每周额度与 ZCode 周末福利（前一日已发布）、Claude Enterprise 激活额度（官方页面为 2026 年 6 月旧活动）、GLM Coding Plan 体验卡（此前已评估为旧活动）、JetBrains 双十二五折（11-26 开始，非窗口内新增）、Apart 黑客松额度（未见新增证据）、各类中转/代充/转售。"
+  }
+}
