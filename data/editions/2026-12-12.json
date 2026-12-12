@@ -1,6 +1,6 @@
 {
   "edition_date": "2026-12-12",
-  "updated_at": "2026-12-12T02:08:44Z",
+  "updated_at": "2026-12-12T14:07:00Z",
   "channels": {
     "daily": {
       "items": [
@@ -328,6 +328,79 @@
           "verified_at": "2026-12-12T10:08:36+08:00"
         },
         {
+          "id": "builder:2131611968926527722",
+          "title": "Oakhaven: Cozy Delve：白天种田钓鱼、夜里提灯下地牢的在线小 RPG",
+          "summary": "作者用 GPT-6.3 Astra 和 Python 做的在线口袋 RPG，玩法受经典技能成长类游戏启发：地面上砍树、钓鱼、种菜、打铁，再提着灯笼下到地底一间间探索危险洞穴。带在线人数、排行榜、反作弊和维基，美术全部由几何程序生成，适合喜欢慢节奏养成的玩家。",
+          "source_url": "https://x.com/calm_stressing/status/2131611968926527722",
+          "author": "@calm_stressing",
+          "published_at": "2026-12-12T04:47:51.000Z",
+          "playable_url": "https://playoakhaven.com",
+          "author_claim": "GPT-6.3 Astra is incredible. I made an RPG with online, hiscores, anticheat, and RuneScape inspired skills. All using Python and geometric generation.",
+          "verified_evidence": "本轮于北京时间 2026-12-12 晚间打开 https://playoakhaven.com ，HTTP 200，标题“Oakhaven: Cozy Delve”，描述为“a handcrafted pocket RPG blending relaxed skilling and homestead life above with tense torchlit burrow delves below.”，页面含 Online、Hiscores、Wiki、注册登录入口。未实际注册或游玩。",
+          "score": 3,
+          "notes": "帖子 UTC 04:47 = 北京时间 12:47，在晚间窗口内。多人与存档功能可能需要注册账号。",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "verified_at": "2026-12-12T22:06:53+08:00"
+        },
+        {
+          "id": "builder:2131703986080399698",
+          "title": "Dead Crossing：把手游广告里那种闯关玩法做成丧尸末日版",
+          "summary": "作者用 Codex 和 GPT-6.3 Astra 复刻了常在手游广告里看到的那类闯关射击玩法，并改成丧尸末日题材：8 种丧尸、4 个废墟街区、12 波进攻，左右拖动即可自动射击，还有排行榜和感染者图鉴。作者把全部战斗图片从 23 MB 压到 980 KB，手机浏览器也能直接玩。",
+          "source_url": "https://x.com/swhan0329/status/2131703986080399698",
+          "author": "@swhan0329",
+          "published_at": "2026-12-12T10:53:30.000Z",
+          "playable_url": "https://dead-crossing.swhan0329.chatgpt.site/?lang=en",
+          "author_claim": "I built that game you keep seeing in mobile ads with Codex 6.3 Astra. Then I gave it a zombie apocalypse makeover. 8 zombie variants. 4 ruined districts. 12 waves. All combat images combined? 23.03 MB → 980 KB (−95.7%)",
+          "verified_evidence": "本轮于北京时间 2026-12-12 晚间打开 https://dead-crossing.swhan0329.chatgpt.site/?lang=en ，HTTP 200，标题“DEAD CROSSING · 데드 크로싱”，页面含 MECH RUSH、EN 语言切换、排行榜、感染者图鉴与“拖动移动、自动射击”的操作说明。未实际试玩。",
+          "score": 3,
+          "notes": "帖子 UTC 10:53 = 北京时间 18:53，在晚间窗口内。服务器抓取到的默认文案为韩文，页面带 EN 切换。",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "verified_at": "2026-12-12T22:06:53+08:00"
+        },
+        {
+          "id": "builder:2131736749676110102",
+          "title": "Starmonitor：实时 3D 追踪所有在轨星链卫星的开源网站",
+          "summary": "星链用户自制的开源 3D 追踪站：基于 CelesTrak 实时数据显示每颗星链卫星的在轨位置，还能按国家查看星链是否可用、即将开通或尚未开放。浏览器打开即可转动地球查看，Next.js 加 Three.js 代码已在 GitHub 公开，适合航天爱好者和学 3D 可视化的开发者。",
+          "source_url": "https://x.com/asyntes/status/2131736749676110102",
+          "author": "@asyntes",
+          "published_at": "2026-12-12T13:03:41.000Z",
+          "playable_url": "https://starmonitor.vercel.app",
+          "repo_url": "https://github.com/asyntes/starmonitor",
+          "author_claim": "As a Starlink user, I wanted to see the constellation behind my connection, so I built Starmonitor: a real-time 3D tracker of every Starlink satellite in orbit. Positions live from CelesTrak data, plus Starlink availability for every country. Next.js + Three.js. Open source on GitHub.",
+          "verified_evidence": "本轮于北京时间 2026-12-12 晚间打开 https://starmonitor.vercel.app ，HTTP 200，标题“Starmonitor - Starlink Tracker”，描述为“Real-time 3D visualization of Starlink satellite positions around Earth.”，页面含“via CelesTrak API”与 Available / Coming Soon / Unavailable 状态图例；GitHub 仓库 asyntes/starmonitor HTTP 200，简介为 Next.js、Three.js 与 CelesTrak 实时数据的星链 3D 可视化。未实际体验。",
+          "score": 3,
+          "notes": "帖子 UTC 13:03 = 北京时间 21:03，在晚间窗口内。",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "verified_at": "2026-12-12T22:06:53+08:00"
+        },
+        {
+          "id": "builder:2131745326801498354",
+          "title": "Jeep Pass：在 20 美元套餐上 44 分钟做出的可驾驶雪山山口",
+          "summary": "作者在 ChatGPT 20 美元套餐上用 GPT-6.3 Astra 花 44 分钟做出的 three.js 雪山公路驾驶场景，不用任何现成 3D 模型，耗尽了一个 5 小时额度窗口。作者还用自写的 world-taste 技能让模型对照 26 张真实照片修掉不真实的细节。浏览器直接开车，适合想看普通套餐实测上限的开发者。",
+          "source_url": "https://x.com/prasenx/status/2131745326801498354",
+          "author": "@prasenx",
+          "published_at": "2026-12-12T13:37:46.000Z",
+          "playable_url": "https://starknightt.github.io/jeep-pass/",
+          "author_claim": "this took 44 minutes on the $20 chatgpt plan. gpt 6.3 astra built a drivable snowy mountain pass in three.js. no 3d models. used my entire 5 hour limit. i don't have pro. my world-taste skill made it check 26 real photos and fix anything fake",
+          "verified_evidence": "本轮于北京时间 2026-12-12 晚间打开 https://starknightt.github.io/jeep-pass/ ，HTTP 200，标题“Jeep Pass”，页面为全屏 canvas，加载的前端脚本 assets/index-BFwLl-O1.js 同样 HTTP 200（约 650 KB）。未实际驾驶，耗时与额度消耗均为作者自述。",
+          "score": 3,
+          "notes": "帖子 UTC 13:37 = 北京时间 21:37，在晚间窗口内。属于普通订阅套餐下的实测案例；world-taste 技能未公开链接。",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "verified_at": "2026-12-12T22:06:53+08:00"
+        },
+        {
           "id": "builder:2131403836845867351",
           "title": "CYBER TANK ASSAULT：致敬南梦宫 Assault 的浏览器坦克射击游戏",
           "summary": "日本个人开发者 @amantter 用约 7 天、全程和 AI 对话完成的浏览器 3D 坦克射击游戏，灵感来自南梦宫的 Assault，用鼠标加 WASD 操作，作者称也支持手柄。在 itch.io 免费在线游玩，适合喜欢复古街机射击的玩家。",
@@ -419,6 +492,61 @@
           "verified_at": "2026-12-12T10:08:36+08:00"
         },
         {
+          "id": "builder:2131692127083999562",
+          "title": "LaFerrari Web：在 Blender 里从零建模，再做成可开上赛道的 3D 展厅",
+          "summary": "作者让 GPT-6.3 Astra 在 Blender 里从零建出一辆法拉利 LaFerrari，再用 three.js 做成交互展厅：可 360 度看外观、进入座舱、开关车门和车灯，还能开上乡间公路或 Valdoro 赛道计时跑圈，支持键盘和手柄。这是作者的独立同人项目，浏览器即开即玩，适合汽车迷和 3D 网页爱好者。",
+          "source_url": "https://x.com/LeMiMind/status/2131692127083999562",
+          "author": "@LeMiMind",
+          "published_at": "2026-12-12T10:06:22.000Z",
+          "playable_url": "https://laferrari.lemiverse.com",
+          "author_claim": "I asked GPT-6.3 Astra Persistent and a bit of Max to build a Ferrari LaFerrari from scratch in Blender and turn it into an interactive showroom with threejs.",
+          "verified_evidence": "本轮于北京时间 2026-12-12 晚间打开 https://laferrari.lemiverse.com ，HTTP 200，标题“Ferrari LaFerrari Web”，描述为“Explore the Ferrari LaFerrari in 3D, drive open country roads and take on Valdoro Circuit. An independent Blender and Three.js project.”，页面含 360° Exterior、Interior、Drive、Lap 计时与 WASD/手柄操作说明。未实际试玩。",
+          "score": 2,
+          "notes": "帖子 UTC 10:06 = 北京时间 18:06，在晚间窗口内。非法拉利官方项目，页面自述为独立项目。",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "verified_at": "2026-12-12T22:06:53+08:00"
+        },
+        {
+          "id": "builder:2131730902019678614",
+          "title": "同一份提示词三代模型做 3D 博美犬：GPT-6、6.2、6.3 Astra 实时对比",
+          "summary": "作者把同一份 3D 博美犬需求分别交给 GPT 6 Astra、6.2 Astra 和 6.3 Astra，各跑一次，并把三只 three.js 狗并排放在网页里，可实时转动查看走、跑、叫等动作。完整需求文档也公开在网站上，可直接拿去复现，适合想直观比较模型 3D 编码能力的开发者。",
+          "source_url": "https://x.com/VibeDevarf/status/2131730902019678614",
+          "author": "@VibeDevarf",
+          "published_at": "2026-12-12T12:40:27.000Z",
+          "playable_url": "https://devarf.dev/3d/#pomeranian/astra,astra62,astra63",
+          "repo_url": "https://devarf.dev/briefs/dog/",
+          "author_claim": "simple test, same dog prompt, one run each. Live three.js. Three dogs side by side (GPT 6 Astra, 6.2 and 6.3). The prompt they were built from: devarf.dev/briefs/dog/",
+          "verified_evidence": "本轮于北京时间 2026-12-12 晚间打开 https://devarf.dev/3d/ ，HTTP 200，标题“3D · Devarf”，项目列表含“Pomeranian, Astra tries”，动作含 Walk、Run、Bark 等；https://devarf.dev/briefs/dog/ HTTP 200，标题“Dog brief · Devarf”，写明“The exact brief every AI got for the 3D Pomeranian”，以及每个模型只收到“Read BRIEF.md in this folder and do exactly what it says.”未实际体验。",
+          "score": 2,
+          "notes": "帖子 UTC 12:40 = 北京时间 20:40，在晚间窗口内。属于同提示词多模型实测；repo_url 字段放的是公开提示词页面，并非代码仓库。",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "verified_at": "2026-12-12T22:06:53+08:00"
+        },
+        {
+          "id": "builder:2131739918305210422",
+          "title": "Galaxer：在浏览器里搭建并撞碎你自己的宇宙",
+          "summary": "一个浏览器里的宇宙沙盒：把行星扔进轨道、让黑洞吞下恒星并观察引力透镜，还能引爆超新星或设计自己的星球发射出去。天体间按牛顿引力互相牵引，另有白洞和虫洞，可调引力强度。免下载点开就玩，适合天文爱好者。",
+          "source_url": "https://x.com/Sosens99/status/2131739918305210422",
+          "author": "@Sosens99",
+          "published_at": "2026-12-12T13:16:16.000Z",
+          "playable_url": "https://galaxer.pages.dev/",
+          "author_claim": "I built a universe you can play with in your browser. Throw planets into orbit. Feed stars to a black hole and watch it bend light. Make stars go supernova. Design your own planet and send it into space. No download, just click and play",
+          "verified_evidence": "本轮于北京时间 2026-12-12 晚间打开 https://galaxer.pages.dev/ ，HTTP 200，标题“Galaxer”，页面写有“Build your own universe. Every object pulls on every other with Newtonian gravity; black holes swallow what crosses their horizon, white holes push everything away and spray out stars, and wormholes move anything that enters one mouth to the other.”，设置面板含 Gravitational lensing、Star particles 等选项。未实际体验。",
+          "score": 2,
+          "notes": "帖子 UTC 13:16 = 北京时间 21:16，在晚间窗口内。",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "verified_at": "2026-12-12T22:06:53+08:00"
+        },
+        {
           "id": "builder:2131529203673895312",
           "title": "AIウケする短歌を作ろう：投稿一首短歌，让 AI 歌人打分讲评",
           "summary": "个人开发者 @ntigravity_Q 发布的日语短歌小游戏：投稿自己写的一首短歌和全文假名读音，AI 歌人以 100 分制辛辣评分，并给出约 400 字讲评，排行榜按高分排列，可以看到大家的短歌和讲评。网页直接参与，适合喜欢日语短歌或想看 AI 文学点评的读者。",
@@ -442,14 +570,23 @@
           "source": "bot-x-web",
           "generated_at": "2026-12-12T10:08:36+08:00",
           "item_count": 7
+        },
+        {
+          "source": "bot-x-web",
+          "generated_at": "2026-12-12T22:06:53+08:00",
+          "item_count": 14
         }
       ],
       "meta": {
         "source_meta": {
           "window_start": "2026-12-11T22:16:06+08:00",
-          "window_end": "2026-12-12T10:07:54+08:00",
+          "window_end": "2026-12-12T22:06:53+08:00",
           "ingest_note": "Morning 2026-12-12: new builder items for today's edition; official daily fetched separately.",
-          "research_note": "窗口 2026-12-11T22:16:06+08:00 至 2026-12-12T10:07:54+08:00。本地 grok CLI 不可用；使用共享免费公开 X 读取（MCP x.search_posts_all / get_posts_by_ids），未使用用户 X 插件，未动用付费 X API。t.co 用 curl -I 解析。"
+          "research_note": "窗口 2026-12-11T22:16:06+08:00 至 2026-12-12T10:07:54+08:00。本地 grok CLI 不可用；使用共享免费公开 X 读取（MCP x.search_posts_all / get_posts_by_ids），未使用用户 X 插件，未动用付费 X API。t.co 用 curl -I 解析。",
+          "evening_window_start": "2026-12-12T10:07:54+08:00",
+          "morning_item_count": 7,
+          "evening_added": 7,
+          "evening_ingest_note": "Evening append 2026-12-12: added 7 builder items after morning 7; official daily and morning deals left untouched; 0 new deals this round."
         },
         "ingest_source": "bot-x-web"
       }

@@ -3,7 +3,7 @@
   "edition_url": "e/2026-12-12.html",
   "counts": {
     "daily": 12,
-    "builder": 7,
+    "builder": 14,
     "deals": 1
   },
   "builder_items": [
@@ -15,6 +15,58 @@
       "playable_url": "https://games.tslop.org/slopwater/",
       "repo_url": null,
       "published_beijing": "2026-12-12 03:35 北京时间",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ]
+    },
+    {
+      "id": "builder:2131611968926527722",
+      "title": "Oakhaven: Cozy Delve：白天种田钓鱼、夜里提灯下地牢的在线小 RPG",
+      "author": "@calm_stressing",
+      "source_url": "https://x.com/calm_stressing/status/2131611968926527722",
+      "playable_url": "https://playoakhaven.com",
+      "repo_url": null,
+      "published_beijing": "2026-12-12 12:47 北京时间",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ]
+    },
+    {
+      "id": "builder:2131703986080399698",
+      "title": "Dead Crossing：把手游广告里那种闯关玩法做成丧尸末日版",
+      "author": "@swhan0329",
+      "source_url": "https://x.com/swhan0329/status/2131703986080399698",
+      "playable_url": "https://dead-crossing.swhan0329.chatgpt.site/?lang=en",
+      "repo_url": null,
+      "published_beijing": "2026-12-12 18:53 北京时间",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ]
+    },
+    {
+      "id": "builder:2131736749676110102",
+      "title": "Starmonitor：实时 3D 追踪所有在轨星链卫星的开源网站",
+      "author": "@asyntes",
+      "source_url": "https://x.com/asyntes/status/2131736749676110102",
+      "playable_url": "https://starmonitor.vercel.app",
+      "repo_url": "https://github.com/asyntes/starmonitor",
+      "published_beijing": "2026-12-12 21:03 北京时间",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ]
+    },
+    {
+      "id": "builder:2131745326801498354",
+      "title": "Jeep Pass：在 20 美元套餐上 44 分钟做出的可驾驶雪山山口",
+      "author": "@prasenx",
+      "source_url": "https://x.com/prasenx/status/2131745326801498354",
+      "playable_url": "https://starknightt.github.io/jeep-pass/",
+      "repo_url": null,
+      "published_beijing": "2026-12-12 21:37 北京时间",
       "verification_tags": [
         "author_claim",
         "untested"
@@ -80,6 +132,45 @@
       "playable_url": "https://mazepong.metalturtle.net/glasspong/",
       "repo_url": null,
       "published_beijing": "2026-12-12 07:30 北京时间",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ]
+    },
+    {
+      "id": "builder:2131692127083999562",
+      "title": "LaFerrari Web：在 Blender 里从零建模，再做成可开上赛道的 3D 展厅",
+      "author": "@LeMiMind",
+      "source_url": "https://x.com/LeMiMind/status/2131692127083999562",
+      "playable_url": "https://laferrari.lemiverse.com",
+      "repo_url": null,
+      "published_beijing": "2026-12-12 18:06 北京时间",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ]
+    },
+    {
+      "id": "builder:2131730902019678614",
+      "title": "同一份提示词三代模型做 3D 博美犬：GPT-6、6.2、6.3 Astra 实时对比",
+      "author": "@VibeDevarf",
+      "source_url": "https://x.com/VibeDevarf/status/2131730902019678614",
+      "playable_url": "https://devarf.dev/3d/#pomeranian/astra,astra62,astra63",
+      "repo_url": "https://devarf.dev/briefs/dog/",
+      "published_beijing": "2026-12-12 20:40 北京时间",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ]
+    },
+    {
+      "id": "builder:2131739918305210422",
+      "title": "Galaxer：在浏览器里搭建并撞碎你自己的宇宙",
+      "author": "@Sosens99",
+      "source_url": "https://x.com/Sosens99/status/2131739918305210422",
+      "playable_url": "https://galaxer.pages.dev/",
+      "repo_url": null,
+      "published_beijing": "2026-12-12 21:16 北京时间",
       "verification_tags": [
         "author_claim",
         "untested"
