@@ -59,7 +59,37 @@
       }
       sync();
     };
+    const position = () => {
+      const rect = trigger.getBoundingClientRect();
+      const below = innerHeight - rect.bottom;
+      const above = below < 220 && rect.top > below;
+      menu.classList.toggle('above', above);
+      menu.style.maxHeight = Math.min(340, Math.max(0, (above ? rect.top : below) - 18)) + 'px';
+    };
+    window.addEventListener('resize', () => { if (!menu.hidden) position(); });
+    window.addEventListener('scroll', () => { if (!menu.hidden) position(); });
+    menu.addEventListener('keydown', event => {
+      const options = Array.from(menu.children);
+      const index = options.indexOf(document.activeElement);
+      const next = {
+        ArrowDown: Math.min(index + 1, options.length - 1),
+        ArrowUp: Math.max(0, index - 1),
+        Home: 0,
+        End: options.length - 1
+      }[event.key];
+      if (next !== undefined) {
+        event.preventDefault();
+        options[next].focus();
+      } else if (event.key === 'Tab') {
+        close();
+        trigger.focus();
+      }
+    });
+    shell.addEventListener('focusout', event => {
+      if (event.relatedTarget && !shell.contains(event.relatedTarget)) close();
+    });
     const open = () => {
+      position();
       menu.hidden = false;
       trigger.setAttribute('aria-expanded', 'true');
       menu.querySelector('[aria-pressed="true"]')?.focus();
@@ -69,7 +99,7 @@
       else close();
     });
     trigger.addEventListener('keydown', event => {
-      if (event.key === 'ArrowDown') {
+      if (event.key === 'ArrowDown' || event.key === 'ArrowUp') {
         event.preventDefault();
         open();
       }

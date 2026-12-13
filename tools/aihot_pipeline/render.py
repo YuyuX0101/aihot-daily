@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import re
 from typing import Any
 
 from .sanitize import escape_text, validate_url
@@ -11,13 +12,6 @@ CHANNEL_TITLES = {
     "daily": "AI 日报 · AI 动态",
     "builder": "Builder 一手作品速报",
     "deals": "AI 羊毛雷达",
-}
-
-PAGE_COVERS = {
-    "daily": "page-daily.webp",
-    "builder": "page-builder.webp",
-    "deals": "page-deals.webp",
-    "editions": "page-editions.webp",
 }
 
 # Editorial descriptions of the November 22 projects.
@@ -37,6 +31,16 @@ DEFAULT_EMPTY = {
 }
 
 
+def daily_headline(item: dict[str, Any]) -> str:
+    title = item.get("title") or ""
+    if not title.startswith(("https://", "http://")):
+        return title
+    account = re.match(r"https://(?:www[.])?x[.]com/(\w+)/status/", title)
+    if account:
+        return f"分享了 {account[1]} 的一条动态"
+    return "查看来源分享的链接"
+
+
 def date_select(dates: list[str], current: str, *, url_template: str | None = None) -> str:
     days = sorted(set(dates) | {current}, reverse=True)
     options = "".join(
@@ -45,8 +49,8 @@ def date_select(dates: list[str], current: str, *, url_template: str | None = No
     )
     navigation = f' data-url-template="{escape_text(url_template)}"' if url_template else ""
     return (
-        '<label class="date-picker">'
-        f'<select data-date-picker{navigation} aria-label="选择内容日期">{options}</select></label>'
+        '<div class="date-picker">'
+        f'<select data-date-picker{navigation} aria-label="选择内容日期">{options}</select></div>'
     )
 
 
@@ -267,30 +271,25 @@ def page_shell(
     home_href: str = "../index.html",
     demo_banner: str | None = None,
 ) -> str:
-    if css_href.startswith("assets/"):
-        nav = {
-            "home": ("首页", "index.html"),
-            "daily": ("日报", "daily/index.html"),
-            "builder": ("AI Builder", "builder/index.html"),
-            "deals": ("羊毛", "deals/index.html"),
-            "editions": ("期次", "e/index.html"),
-        }
-    else:
-        nav = {
-            "home": ("首页", home_href),
-            "daily": ("日报", "../daily/index.html"),
-            "builder": ("AI Builder", "../builder/index.html"),
-            "deals": ("羊毛", "../deals/index.html"),
-            "editions": ("期次", "../e/index.html"),
-        }
+    root = "" if css_href.startswith("assets/") else "../"
+    nav = {
+        "home": ("首页", root + "index.html" if not root else home_href),
+        "daily": ("热点日报", root + "daily/index.html"),
+        "builder": ("AI Builder", root + "builder/index.html"),
+        "deals": ("羊毛雷达", root + "deals/index.html"),
+        "voices": ("X 动态", root + "voices/index.html"),
+        "editions": ("期次归档", root + "e/index.html"),
+    }
 
     links = []
     for key, (label, href) in nav.items():
         current = ' aria-current="page"' if key == active_nav else ""
         cls = ' class="active"' if key == active_nav else ""
-        links.append(
-            f'<a{cls}{current} href="{href}">{escape_text(label)}</a>'
-        )
+        compact = {"daily": "日报", "editions": "归档", "deals": "羊毛"}.get(key)
+        text = escape_text(label)
+        if compact:
+            text = f'<span class="full-label">{text}</span><span class="short-label">{compact}</span>'
+        links.append(f'<a{cls}{current} href="{href}">{text}</a>')
 
     banner = ""
     if demo_banner:
@@ -306,13 +305,6 @@ def page_shell(
         f'<header class="inner-heading"><p class="section-meta">{escape_text(kicker)}</p>'
         f'<h1>{escape_text(heading)}</h1><p class="page-lead">{escape_text(lead)}</p></header>'
     )
-    cover_name = PAGE_COVERS.get(active_nav)
-    if not is_home and cover_name:
-        cover_href = f"{css_href.rsplit('/', 1)[0]}/covers/{cover_name}"
-        heading_html = (
-            f'<section class="inner-hero"><img class="inner-cover-image" src="{cover_href}" '
-            f'alt="" width="2048" height="688">{heading_html}</section>'
-        )
     snapshot_link = '<link rel="alternate" type="application/json" href="data/home_snapshot.json">' if is_home else ""
     return f"""<!DOCTYPE html>
 <html lang="zh-CN">
@@ -320,26 +312,37 @@ def page_shell(
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>{escape_text(title)}</title>
-<link rel="stylesheet" href="{css_href}?v=ai-daily-22">
-<link rel="icon" type="image/png" href="{css_href.rsplit('/', 1)[0]}/favicon.png?v=1">
+<link rel="stylesheet" href="{css_href}?v=signal-2">
+<link rel="icon" type="image/svg+xml" href="{root}assets/mark.svg">
 {snapshot_link}
 </head>
-<body>
+<body data-root="{root}">
+<script src="{root}assets/site.js?v=2" defer></script>
+<script src="{root}assets/orbit.js?v=1" defer></script>
 <a class="skip-link" href="#main">跳到正文</a>
 <header class="site-header">
   <div class="site-header-inner">
-    <a class="brand" href="{nav['home'][1]}" aria-label="AI 日报首页"><span class="brand-name">AI 日报</span><span class="brand-en">AI DAILY</span></a>
+    <a class="brand" href="{nav['home'][1]}" aria-label="AI 日报首页"><img src="{root}assets/mark.svg" alt="" width="36" height="36">AI 日报</a>
     <nav class="nav-links" id="site-nav" aria-label="主导航">
       {''.join(links)}
     </nav>
+    <div class="tools">
+      <button class="search-launch" data-icon="search" aria-label="搜索全站">搜索<kbd>⌘ K</kbd></button>
+      <button class="saved-launch" data-icon="bookmark" aria-label="我的收藏" title="我的收藏"></button>
+    </div>
   </div>
 </header>
+<dialog id="library" aria-labelledby="library-title">
+  <header><h2 id="library-title">站内搜索</h2><button data-icon="close" aria-label="关闭"></button></header>
+  <input type="search" aria-label="搜索内容" placeholder="搜索标题、摘要或作者…" autocomplete="off">
+  <div class="matches" aria-live="polite"></div>
+</dialog>
 {banner}
 <main class="{page_class}" id="main">
 {heading_html}
 {body}
 </main>
-<script src="{css_href.rsplit('/', 1)[0]}/date-picker.js?v=3" defer></script>
+<script src="{css_href.rsplit('/', 1)[0]}/date-picker.js?v=4" defer></script>
 </body>
 </html>
 """

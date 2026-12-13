@@ -15,83 +15,181 @@
     deals: '本期暂无优惠记录。'
   };
   let activeDay = '';
-  let availableDates = [];
-  let coverDay = '';
   let generation = 0;
   const rendered = new Map();
-  const cover = document.getElementById('cover-image');
-  const defaultCover = cover.src;
+  const {el,link,icon,bookmark,syncButtons} = Daily;
+  const tabs = [...document.querySelectorAll('[data-channel]')];
+  const dock = document.querySelector('.home .section-dock');
+  function slide() {
+    const active = tabs.find(tab => tab.getAttribute('aria-pressed') === 'true');
+    dock.style.setProperty('--slide-x',active.offsetLeft+'px');
+    dock.style.setProperty('--slide-w',active.offsetWidth+'px');
+    document.body.dataset.channel = active.dataset.channel;
+  }
+  const tabSize = new ResizeObserver(slide);
+  tabs.forEach(tab => tabSize.observe(tab));
+  tabSize.observe(dock);
+  function select(name) {
+    for (const tab of tabs) {
+      const active = tab.dataset.channel === name;
+      tab.setAttribute('aria-pressed',String(active));
+      document.getElementById(tab.dataset.channel).hidden = !active;
+    }
+    slide();
+  }
+  for (const tab of tabs) tab.onclick = () => select(tab.dataset.channel);
+  const density = document.querySelector('#density');
+  density.onclick = () => {
+    const compact = document.querySelector('#today').classList.toggle('compact');
+    density.setAttribute('aria-pressed',String(compact));
+    density.title = compact ? '切换为摘要视图' : '切换为紧凑视图';
+    density.setAttribute('aria-label',density.title);
+    density.replaceChildren(icon(compact ? 'cards' : 'list'));
+  };
 
-  function textElement(tag, value, className = '') {
-    const node = document.createElement(tag);
-    node.textContent = value;
-    if (className) node.className = className;
-    return node;
+  function sourceInfo(entry) {
+    const name = (entry.meta || 'AI 日报').replace(/^X[：:]\s*/, '').replace(/[（(].*$/, '').split('：')[0].trim();
+    const badge = el('span','publisher');
+    if (name === 'TechCrunch') badge.append(el('b','tc','TC'));
+    else if (name === 'Hacker News') badge.append(el('b','hn','Y'));
+    else if (/^X[：:]|^@/.test(entry.meta)) badge.append(icon('x'));
+    else badge.append(el('b','letter',name.charAt(0)));
+    badge.append(name);
+    return badge;
   }
 
-  function showCover(day) {
-    if (coverDay === day) return;
-    coverDay = day;
-    cover.hidden = false;
-    cover.onerror = () => {
-      cover.onerror = null;
-      if (cover.src !== defaultCover) cover.src = defaultCover;
-      else cover.hidden = true;
-    };
-    cover.src = 'assets/covers/' + day + '.webp';
+  // Keep browsing in place. Source links and bookmarks on the cards stay independent.
+  const reader = el('dialog','reader');
+  reader.id = 'reader';
+  reader.setAttribute('aria-labelledby','reader-title');
+  const top = el('header','');
+  const position = el('span','reader-position');
+  const dismiss = el('button','');
+  dismiss.setAttribute('aria-label','关闭阅读');
+  dismiss.append(icon('close'));
+  dismiss.onclick = () => reader.close();
+  const body = el('div','reader-body');
+  body.setAttribute('aria-live','polite');
+  const nav = el('footer','reader-nav');
+  const prev = el('button','','上一篇');
+  const next = el('button','','下一篇');
+  prev.prepend(icon('right'));
+  next.append(icon('right'));
+  const actions = el('div','story-foot');
+  top.append(position,dismiss);
+  nav.append(prev,next);
+  reader.append(top,body,actions,nav);
+  document.body.append(reader);
+  let group, current, day;
+  function showStory(index) {
+    if (index < 0 || index >= group.length) return;
+    const entry = group[index];
+    const title = el('h2','',entry.title);
+    title.id = 'reader-title';
+    position.textContent = (entry.day || day)+'　·　'+(index+1)+' / '+group.length;
+    const source = sourceInfo(entry);
+    source.append(el('span','topic',entry.topic || '历史日报'));
+    const copy = el('p','',entry.summary || '这条动态只有链接，可以前往原帖阅读。');
+    const text = el('div','reader-text');
+    text.append(source,title,copy);
+    body.replaceChildren(text);
+    body.scrollTop = 0;
+    actions.replaceChildren(...sourceLinks(entry),bookmark({title:entry.title,url:entry.href,day:entry.day || day,meta:entry.meta}));
+    syncButtons();
+    prev.disabled = index === 0;
+    next.disabled = index === group.length-1;
+    if (reader.open && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      text.animate([{transform:'translateX('+(index > current ? 24 : -24)+'px)',opacity:0},{transform:'none',opacity:1}], {duration:260,easing:'ease-out'});
+    }
+    current = index;
+  }
+  prev.onclick = () => showStory(current-1);
+  next.onclick = () => showStory(current+1);
+  reader.onkeydown = event => {
+    if (event.key === 'ArrowLeft') prev.click();
+    if (event.key === 'ArrowRight') next.click();
+  };
+  reader.onclick = e => {
+    if (e.target !== reader) return;
+    const rect = reader.getBoundingClientRect();
+    if (e.clientX < rect.left || e.clientX > rect.right || e.clientY < rect.top || e.clientY > rect.bottom) reader.close();
+  };
+  let touch;
+  body.addEventListener('touchstart', e => {touch = e.touches.length === 1 ? e.touches[0] : null;},{passive:true});
+  body.addEventListener('touchend', e => {
+    if (!touch || window.getSelection().toString()) return;
+    const dx = e.changedTouches[0].clientX - touch.clientX;
+    const dy = e.changedTouches[0].clientY - touch.clientY;
+    if (Math.abs(dx)>60 && Math.abs(dx)>Math.abs(dy)*2) showStory(current+(dx<0?1:-1));
+    touch = null;
+  });
+  reader.onclose = () => { group = null; };
+  function sourceLinks(entry) {
+    const links = [];
+    if (entry.sourceLabel === '作者原帖' && entry.href !== entry.sourceHref) {
+      links.push(link(entry.href,'entry-source','打开作品'));
+    }
+    links.push(link(entry.sourceHref || entry.href, 'entry-source',entry.sourceLabel || '查看日报'));
+    for (const a of links) a.append(icon('arrow'));
+    return links;
   }
 
   function present(channel, entries, message, context = '') {
-    const signature = JSON.stringify([entries, message, context]);
+    const signature = JSON.stringify([entries, message, context, activeDay]);
     if (rendered.get(channel) === signature) return;
     rendered.set(channel, signature);
     const panel = document.getElementById(channel);
     const output = panel.querySelector('.channel-content');
-    panel.classList.toggle('unpublished', !entries.length);
-    panel.querySelector('.item-total').textContent = context || (entries.length ? entries.length + ' 条' : '暂无收录');
+    document.querySelector('[data-channel="'+channel+'"] small').textContent = entries.length;
     output.replaceChildren();
+    if (context) output.append(el('small','context',context));
     if (!entries.length) {
-      output.append(textElement('p', message, 'empty-message'));
+      output.append(el('p','empty-message',message));
       return;
     }
+    // A link-only share has no headline. Keep it accessible after the written reports.
+    entries.sort((a,b) => Number(a.share || false) - Number(b.share || false));
+    let index = 0;
     for (const entry of entries) {
-      const article = document.createElement('article');
-      article.className = 'desk-entry';
-      const copy = document.createElement('div');
-      copy.className = 'entry-copy';
-      const titleLink = document.createElement('a');
-      titleLink.className = 'entry-title';
-      titleLink.href = entry.href;
-      if (/^https:\/\//.test(entry.href)) {
-        titleLink.target = '_blank';
-        titleLink.rel = 'noopener noreferrer';
-      }
-      titleLink.append(textElement('strong', entry.title));
-      copy.append(titleLink);
-      if (entry.summary) copy.append(textElement('span', entry.summary, 'entry-summary'));
-      if (entry.meta) copy.append(textElement('small', entry.meta, 'entry-meta'));
-      if (entry.sourceHref) {
-        const actions = document.createElement('div');
-        actions.className = 'entry-actions';
-        const source = document.createElement('a');
-        source.className = 'entry-source';
-        source.href = entry.sourceHref;
-        source.target = '_blank';
-        source.rel = 'noopener noreferrer';
-        source.textContent = entry.sourceLabel || '查看来源';
-        actions.append(source);
-        copy.append(actions);
-      }
-      article.append(copy);
+      const ordinal = index++;
+      const article = el('article','story');
+      const head = el('header','story-head');
+      head.append(sourceInfo(entry),el('span','topic', entry.topic || '历史日报'));
+      head.append(bookmark({title:entry.title,url:entry.href,meta:entry.meta,day:entry.day || activeDay}));
+      const title = el('button','headline',entry.title);
+      title.setAttribute('aria-haspopup','dialog');
+      article.onclick = event => {
+        if (event.target.closest('a,.bookmark') || window.getSelection().toString()) return;
+        group = entries;
+        day = activeDay;
+        showStory(ordinal);
+        title.focus({preventScroll:true});
+        reader.showModal();
+      };
+      article.append(head, title);
+      if (entry.summary && entry.summary !== entry.title) article.append(el('p','summary',entry.summary));
+      const foot = el('footer','story-foot');
+      const read = el('span','read-cue','专注阅读');
+      read.append(icon('right'));
+      foot.append(...sourceLinks(entry),read);
+      article.append(foot);
       output.append(article);
     }
+    syncButtons();
   }
 
   function arrange(results) {
-    const counts = Object.fromEntries(results.map(result => [result.key, result.entries.length]));
-    const dailyHeavy = counts.daily >= 7 && counts.daily > counts.builder;
-    const flow = document.getElementById('today');
-    flow.classList.toggle('daily-heavy', dailyHeavy);
+    const stats = document.querySelector('.stats');
+    const signature = results.map(result => result.entries.length).join(',');
+    if (stats.dataset.counts === signature) return;
+    stats.dataset.counts = signature;
+    stats.replaceChildren();
+    for (const [i, {key, entries}] of results.entries()) {
+      const stat = el('button','');
+      stat.append(el('strong','',entries.length), ['条热点','个作品','个优惠'][i]);
+      stat.onclick = () => select(key);
+      stats.append(stat);
+    }
   }
 
   async function get(path, type = 'json') {
@@ -102,22 +200,18 @@
 
   async function load() {
     const now = new Date();
-    const day = preview || calendar.format(now);
+    const today = calendar.format(now);
+    let day = preview || today;
+    let availableDates = [];
     const revision = ++generation;
-    showCover(day);
-    if (day !== activeDay) {
-      for (const key of Object.keys(pending)) present(key, [], '正在读取当日内容…');
-    }
-    activeDay = day;
-    const label = document.getElementById('business-day');
-    label.dateTime = day;
-    label.textContent = dateLabel.format(new Date(day + 'T12:00:00+08:00')) + ' · 北京时间' + (preview ? ' · 指定日期预览' : '');
-
     const [unified, archive] = await Promise.allSettled([
       get('data/editions_index.json').then(dates => {
         availableDates = dates;
         if (dates.includes(day)) return get('data/editions/' + day + '.json');
-        if (!preview) return null;
+        if (!preview) {
+          if (!dates[0] || dates[0] > day) return null;
+          return get('data/editions/' + dates[0] + '.json');
+        }
         return get('data/previews/' + day + '-daily.json').then(feed => {
           if (feed.edition_date !== day || feed.channel !== 'daily') throw new Error('Preview date mismatch');
           return {edition_date: day, channels: {daily: feed}, previewFeed: true};
@@ -127,10 +221,21 @@
     ]);
     if (generation !== revision) return;
     const issue = unified.value;
+    if (!preview && !archive.value && issue && issue.edition_date === availableDates[0]) day = issue.edition_date;
+    if (activeDay !== day || activeDay !== today) {
+      activeDay = day;
+      const label = document.getElementById('business-day');
+      label.dateTime = day;
+      const date = new Date(day + 'T12:00:00+08:00');
+      label.replaceChildren(icon('calendar'), dateLabel.format(date).replace('日星','日　星'));
+      tabs[0].querySelector('.tab-label').textContent = day === today ? '今日热点' : '本期热点';
+      if (day !== today) document.getElementById('cover-title').firstChild.data = preview ? '当日 ' : '最新 ';
+      else document.getElementById('cover-title').firstChild.data = '今日 ';
+    }
     const channels = issue && issue.edition_date === day ? issue.channels : {};
     let recentIssue = null;
     const recentDay = availableDates[0] || '';
-    const needsRecent = ['builder', 'deals'].some(key => !(channels[key]?.items || []).length);
+    const needsRecent = !preview && ['builder', 'deals'].some(key => !(channels[key]?.items || []).length);
     if (needsRecent && recentDay && recentDay !== day) {
       try {
         recentIssue = await get('data/editions/' + recentDay + '.json');
@@ -162,8 +267,14 @@
           sourceLabel = 'AIHOT 条目';
         }
         if (key === 'daily') {
+          const share = /^https?:/.test(item.title);
+          const author = item.title.match(/^https:\/\/(?:www[.])?x[.]com\/(\w+)\/status\//)?.[1];
+          const shareTitle = author ? '分享了 ' + author + ' 的一条动态' : '查看来源分享的链接';
           return {
-            title: item.title,
+            share,
+            title: share ? shareTitle : item.title,
+            summary: share ? '' : (item.summary || '').replace(/^【[^】]+】\s*/, ''),
+            topic: item.notes?.match(/上游栏目：([^；]+)/)?.[1] || '行业动态',
             meta: item.author || 'AIHOT',
             href,
             sourceHref,
@@ -183,7 +294,7 @@
         return {
           title,
           summary,
-          meta: key === 'builder' ? (item.author ? '作者 · ' + item.author : '独立开发者作品') : '优惠详情与适用条件见期次页',
+          meta: item.author || 'AI 日报', day: entryDay, topic: key === 'builder' ? 'AI Builder' : '羊毛雷达',
           href,
           sourceHref,
           sourceLabel

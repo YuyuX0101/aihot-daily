@@ -4,24 +4,35 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>AI Builder · AI 日报</title>
-<link rel="stylesheet" href="../assets/editorial.css?v=ai-daily-22">
-<link rel="icon" type="image/png" href="../assets/favicon.png?v=1">
+<link rel="stylesheet" href="../assets/editorial.css?v=signal-2">
+<link rel="icon" type="image/svg+xml" href="../assets/mark.svg">
 
 </head>
-<body>
+<body data-root="../">
+<script src="../assets/site.js?v=2" defer></script>
+<script src="../assets/orbit.js?v=1" defer></script>
 <a class="skip-link" href="#main">跳到正文</a>
 <header class="site-header">
   <div class="site-header-inner">
-    <a class="brand" href="../index.html" aria-label="AI 日报首页"><span class="brand-name">AI 日报</span><span class="brand-en">AI DAILY</span></a>
+    <a class="brand" href="../index.html" aria-label="AI 日报首页"><img src="../assets/mark.svg" alt="" width="36" height="36">AI 日报</a>
     <nav class="nav-links" id="site-nav" aria-label="主导航">
-      <a href="../index.html">首页</a><a href="../daily/index.html">日报</a><a class="active" aria-current="page" href="../builder/index.html">AI Builder</a><a href="../deals/index.html">羊毛</a><a href="../e/index.html">期次</a>
+      <a href="../index.html">首页</a><a href="../daily/index.html"><span class="full-label">热点日报</span><span class="short-label">日报</span></a><a class="active" aria-current="page" href="../builder/index.html">AI Builder</a><a href="../deals/index.html"><span class="full-label">羊毛雷达</span><span class="short-label">羊毛</span></a><a href="../voices/index.html">X 动态</a><a href="../e/index.html"><span class="full-label">期次归档</span><span class="short-label">归档</span></a>
     </nav>
+    <div class="tools">
+      <button class="search-launch" data-icon="search" aria-label="搜索全站">搜索<kbd>⌘ K</kbd></button>
+      <button class="saved-launch" data-icon="bookmark" aria-label="我的收藏" title="我的收藏"></button>
+    </div>
   </div>
 </header>
+<dialog id="library" aria-labelledby="library-title">
+  <header><h2 id="library-title">站内搜索</h2><button data-icon="close" aria-label="关闭"></button></header>
+  <input type="search" aria-label="搜索内容" placeholder="搜索标题、摘要或作者…" autocomplete="off">
+  <div class="matches" aria-live="polite"></div>
+</dialog>
 
 <main class="page page-wide" id="main">
-<section class="inner-hero"><img class="inner-cover-image" src="../assets/covers/page-builder.webp" alt="" width="2048" height="688"><header class="inner-heading"><p class="section-meta">每日精选</p><h1>AI Builder</h1><p class="page-lead">作品、作者声明与体验入口。</p></header></section>
-<div class="page-toolbar"><label class="date-picker"><select data-date-picker aria-label="选择内容日期"><option value="2026-12-13" selected>2026-12-13</option><option value="2026-12-12">2026-12-12</option><option value="2026-12-11">2026-12-11</option><option value="2026-12-10">2026-12-10</option><option value="2026-12-09">2026-12-09</option><option value="2026-12-08">2026-12-08</option><option value="2026-12-07">2026-12-07</option><option value="2026-12-06">2026-12-06</option><option value="2026-12-05">2026-12-05</option><option value="2026-12-04">2026-12-04</option><option value="2026-12-03">2026-12-03</option><option value="2026-12-02">2026-12-02</option><option value="2026-12-01">2026-12-01</option><option value="2026-11-30">2026-11-30</option><option value="2026-11-29">2026-11-29</option><option value="2026-11-28">2026-11-28</option><option value="2026-11-22">2026-11-22</option></select></label></div><section class="date-panel" data-date-panel="2026-12-13"><div class="date-panel-meta"><span>2026-12-13</span><span>13 条</span></div><div class="project-grid"><article class="project">
+<header class="inner-heading"><p class="section-meta">每日精选</p><h1>AI Builder</h1><p class="page-lead">作品、作者声明与体验入口。</p></header>
+<div class="page-toolbar"><div class="date-picker"><select data-date-picker aria-label="选择内容日期"><option value="2026-12-13" selected>2026-12-13</option><option value="2026-12-12">2026-12-12</option><option value="2026-12-11">2026-12-11</option><option value="2026-12-10">2026-12-10</option><option value="2026-12-09">2026-12-09</option><option value="2026-12-08">2026-12-08</option><option value="2026-12-07">2026-12-07</option><option value="2026-12-06">2026-12-06</option><option value="2026-12-05">2026-12-05</option><option value="2026-12-04">2026-12-04</option><option value="2026-12-03">2026-12-03</option><option value="2026-12-02">2026-12-02</option><option value="2026-12-01">2026-12-01</option><option value="2026-11-30">2026-11-30</option><option value="2026-11-29">2026-11-29</option><option value="2026-11-28">2026-11-28</option><option value="2026-11-22">2026-11-22</option></select></div></div><section class="date-panel" data-date-panel="2026-12-13"><div class="date-panel-meta"><span>2026-12-13</span><span>13 条</span></div><div class="project-grid"><article class="project">
 <span class="content-index">01</span><div class="project-body"><div class="project-kind"></div>
 <h3>Vesper · The Sunken Oracle</h3><p class="intro">作者用 GPT-6.3 Astra、Three.js 和 Metal 做的实时程序化 3D 艺术页面，连人物面部都由代码生成，作者称整个场景接近 1000 万个三角面。可点击开声音、拖动环绕观看，按 T 看三角网格、按 W 切换水面，适合喜欢 3D 视觉的人欣赏。</p>
 <div class="project-footer"><div class="creator">@samarabalb<small>2026-12-12 23:52 北京时间</small></div>
@@ -1071,6 +1082,6 @@
 <div class="project-footer"><div class="creator">별마실 (@byeolmasil)<small>2026-11-21 22:02 北京时间</small></div>
 <div class="actions"><a class="item-link" href="https://tiny-orbits.vercel.app/?lang=en" rel="noopener noreferrer" target="_blank">打开作品</a><a class="item-link" href="https://x.com/byeolmasil/status/2124141427672134013" rel="noopener noreferrer" target="_blank">作者原帖</a></div></div></div></article></div></section>
 </main>
-<script src="../assets/date-picker.js?v=3" defer></script>
+<script src="../assets/date-picker.js?v=4" defer></script>
 </body>
 </html>

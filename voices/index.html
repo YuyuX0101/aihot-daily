@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>X 动态 · AI 日报</title>
+<link rel="stylesheet" href="../assets/editorial.css?v=signal-2">
+<link rel="icon" type="image/svg+xml" href="../assets/mark.svg">
+
+</head>
+<body data-root="../">
+<script src="../assets/site.js?v=2" defer></script>
+<script src="../assets/orbit.js?v=1" defer></script>
+<a class="skip-link" href="#main">跳到正文</a>
+<header class="site-header">
+  <div class="site-header-inner">
+    <a class="brand" href="../index.html" aria-label="AI 日报首页"><img src="../assets/mark.svg" alt="" width="36" height="36">AI 日报</a>
+    <nav class="nav-links" id="site-nav" aria-label="主导航">
+      <a href="../index.html">首页</a><a href="../daily/index.html"><span class="full-label">热点日报</span><span class="short-label">日报</span></a><a href="../builder/index.html">AI Builder</a><a href="../deals/index.html"><span class="full-label">羊毛雷达</span><span class="short-label">羊毛</span></a><a class="active" aria-current="page" href="../voices/index.html">X 动态</a><a href="../e/index.html"><span class="full-label">期次归档</span><span class="short-label">归档</span></a>
+    </nav>
+    <div class="tools">
+      <button class="search-launch" data-icon="search" aria-label="搜索全站">搜索<kbd>⌘ K</kbd></button>
+      <button class="saved-launch" data-icon="bookmark" aria-label="我的收藏" title="我的收藏"></button>
+    </div>
+  </div>
+</header>
+<dialog id="library" aria-labelledby="library-title">
+  <header><h2 id="library-title">站内搜索</h2><button data-icon="close" aria-label="关闭"></button></header>
+  <input type="search" aria-label="搜索内容" placeholder="搜索标题、摘要或作者…" autocomplete="off">
+  <div class="matches" aria-live="polite"></div>
+</dialog>
+
+<main class="page page-wide" id="main">
+<header class="inner-heading"><p class="section-meta">X</p><h1>X 人物动态</h1><p class="page-lead">按发帖时间倒序排列，点击内容查看 X 原帖。</p></header>
+
+<section id="voices" class="timeline" aria-labelledby="voice-title">
+  <header><h2 id="voice-title">关注人物</h2><button id="refresh" title="检查更新" aria-label="检查更新" data-icon="refresh"></button></header>
+  <small id="sync-state" role="status"></small>
+  <div id="people" aria-label="按人物筛选"></div>
+  <div id="posts">正在读取动态…</div>
+</section>
+<script src="../assets/voices.js?v=1" defer></script>
+</main>
+<script src="../assets/date-picker.js?v=4" defer></script>
+</body>
+</html>

@@ -1,12 +1,11 @@
 """Static navigation and today's two-column reading layout."""
 
-from datetime import date
 from html.parser import HTMLParser
 from typing import Any
 
 from .ingest import load_edition
 from .paths import REPO_ROOT
-from .render import date_select, page_shell
+from .render import daily_headline, date_select, page_shell
 from .sanitize import escape_text, validate_url
 
 
@@ -77,8 +76,10 @@ def _daily_item_html(item: dict[str, Any], day: str, index: int) -> str:
     summary = (item.get("summary") or item.get("author_claim") or "").removeprefix(
         "【上游报道 · AIHOT 转载 · 未独立核验】"
     ).strip()
+    if summary == item.get("title") and summary.startswith(("http://", "https://")):
+        summary = "原帖仅含分享链接。"
     return f'''<article class="item daily-reading-item" id="daily-{escape_text(day)}-{index}">
-<span class="content-index">{index:02}</span><h3 class="item-title">{escape_text(item.get("title"))}</h3>
+<span class="content-index">{index:02}</span><h3 class="item-title">{escape_text(daily_headline(item))}</h3>
 <div class="item-meta"><span>{escape_text(item.get("author") or "AIHOT")}</span></div>
 <p class="reading-copy">{escape_text(summary)}</p>{link}</article>'''
 
@@ -138,34 +139,60 @@ def daily_archive(days: list[str], edition_days: list[str]) -> str:
                       body=body, active_nav="daily")
 
 
+def voices_panel(*, compact: bool) -> str:
+    root = "" if compact else "../"
+    heading = ('<h2 id="voice-title" data-icon="x">人物动态</h2>' if compact else
+               '<h2 id="voice-title">关注人物</h2>')
+    more = '<a class="more" href="voices/index.html" data-icon="right">查看全部</a>' if compact else ''
+    return f"""
+<section id="voices" class="{'rail' if compact else 'timeline'}" aria-labelledby="voice-title">
+  <header>{heading}<button id="refresh" title="检查更新" aria-label="检查更新" data-icon="refresh"></button>{more}</header>
+  <small id="sync-state" role="status"></small>
+  <div id="people" aria-label="按人物筛选"></div>
+  <div id="posts">正在读取动态…</div>
+</section>
+<script src="{root}assets/voices.js?v=1" defer></script>"""
+
+
+def build_voices() -> str:
+    return page_shell(title="X 动态 · AI 日报", kicker="X", heading="X 人物动态",
+                      lead="按发帖时间倒序排列，点击内容查看 X 原帖。", active_nav="voices",
+                      body=voices_panel(compact=False))
+
+
 def build_home() -> str:
-    sections = {}
-    for key, index, english, title, archive, label in (
-        ("daily", "01", "DAILY", "AIHOT", "daily/index.html", "全部日报"),
-        ("builder", "02", "MAKERS", "AI Builder", "builder/index.html", "全部作品"),
-        ("deals", "03", "DEALS", "羊毛雷达", "deals/index.html", "全部优惠"),
+    tabs, sections = [], []
+    for key, icon, title, label in (
+        ("daily", "flame", "今日热点", "全部日报"),
+        ("builder", "box", "AI Builder", "全部作品"),
+        ("deals", "gift", "羊毛雷达", "全部优惠"),
     ):
-        sections[key] = f"""
-<section id="{key}" class="news-section desk-{key}" tabindex="-1" aria-labelledby="{key}-title">
-  <header class="section-heading">
-    <div><p class="section-index">{index} / {english}</p><h2 id="{key}-title">{title}</h2></div>
-    <div class="section-aside"><small class="item-total"></small><a class="archive-link" href="{archive}">{label}</a></div>
-  </header>
+        tabs.append(f'<button data-channel="{key}" data-icon="{icon}" aria-controls="{key}" '
+                    f'aria-pressed="{str(key == "daily").lower()}"><span class="tab-label">{title}</span><small></small></button>')
+        hidden = "" if key == "daily" else " hidden"
+        sections.append(f"""
+<section id="{key}" class="news-section desk-{key}" aria-label="{title}"{hidden}>
   <div class="channel-content" aria-live="polite"><p>正在读取当日内容…</p></div>
-</section>"""
-    body = """
+  <a class="archive-link" href="{key}/index.html" data-icon="right">{label}</a>
+</section>""")
+    body = f"""
 <section class="cover" aria-labelledby="cover-title">
-  <img id="cover-image" class="cover-image" src="assets/covers/2026-11-28.webp" alt="" width="2048" height="896" fetchpriority="high">
   <div class="cover-copy">
-    <time id="business-day" class="issue-date">北京时间</time>
-    <h1 id="cover-title">AI 日报</h1>
-    <p class="cover-deck">今天值得关注的 AI 新知、作品与优惠。</p>
+    <time id="business-day" class="issue-date" data-icon="calendar">北京时间</time>
+    <h1 id="cover-title">今日 <span>AI</span> 速览</h1>
+    <div class="stats"></div>
   </div>
 </section>
 <div id="today" class="reading-flow" aria-label="今日统一期次">
-""" + '<div class="left-column">' + sections["daily"] + sections["deals"] + '</div>' + sections["builder"] + """</div>
-<nav class="section-dock" aria-label="跳至本期栏目"><a href="#daily">AIHOT</a><a href="#builder">作品</a><a href="#deals">羊毛</a></nav>
-<noscript>请启用 JavaScript 查看北京时间当天的内容，或使用各栏目归档入口。</noscript>
-<script src="assets/today.js?v=11" defer></script>"""
-    return page_shell(title="AI 日报 · 每日新知", kicker="", heading="", lead="", body=body,
+  <div class="left-column">
+    <nav class="section-dock" aria-label="切换本期栏目">{''.join(tabs)}
+      <button id="density" data-icon="list" title="切换为紧凑视图" aria-label="切换为紧凑视图" aria-pressed="false"></button>
+    </nav>
+{''.join(sections)}
+  </div>
+{voices_panel(compact=True)}
+</div>
+<noscript>请启用 JavaScript 查看首页，或从导航进入各栏目归档。</noscript>
+<script src="assets/today.js?v=13" defer></script>"""
+    return page_shell(title="AI 日报 · 今日 AI 速览", kicker="", heading="", lead="", body=body,
                       active_nav="home", css_href="assets/editorial.css", home_href="index.html")

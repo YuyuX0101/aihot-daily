@@ -1,0 +1,107 @@
+{
+  "people": {
+    "thsottiaux": "Tibo",
+    "sama": "Sam Altman",
+    "karpathy": "Andrej Karpathy",
+    "adocomplete": "Ado Kukic",
+    "sundarpichai": "Sundar Pichai",
+    "fchollet": "François Chollet",
+    "poteto": "Lauren Tan",
+    "rohanpaul_ai": "Rohan Paul"
+  },
+  "posts": [
+    {
+      "id": "2131982894872789205",
+      "handle": "thsottiaux",
+      "published_at": "2026-12-13T05:21:47+00:00",
+      "text": "",
+      "summary": "OpenAI 的 Codex 与 ChatGPT 负责人 Tibo 发帖称，觉得自己订错档位、想试 GPT-6.3 Astra 的人可以私信他，他会送一个月 Pro 100，共 500 个兑换码。名额有限、由本人发放，不是公开抽奖；发放规则和截止时间原帖都没写。适合想先试高档位再决定是否升级的用户。",
+      "archive_claim": "If you have FOMO and feel that you are on the wrong subscription, then DM me and will gift you a free month of Pro 100 to try out GPT-6.3 Astra. I have 500 codes to hand out."
+    },
+    {
+      "id": "2131826423690109002",
+      "handle": "adocomplete",
+      "published_at": "2026-12-12T19:00:01+00:00",
+      "text": "",
+      "summary": "Anthropic 开发者关系的 Ado Kukic 演示 Claude Code 的 Learn by Doing 输出风格：Claude 给出含 Context、Your Task 和 Guidance 的提示后暂停，等你写完代码并确认，它会先点评一条见解再继续。开启方式为在 v2.1.269 及以上版本运行 /output-style learning。"
+    },
+    {
+      "id": "2131494304573215049",
+      "handle": "thsottiaux",
+      "published_at": "2026-12-11T21:00:18+00:00",
+      "text": "",
+      "summary": "Codex 负责人 Tibo 在 GPT-6.3 Astra 发布当晚发帖称将进行一次用量重置，北京时间 12 月 12 日中午 12:00（8pm PST）前落地；同日官方宣布付费套餐使用 GPT-6.3 Astra 的用量额度为此前 Astra 模型的 3 倍。适合已订阅 ChatGPT/Codex 付费套餐、想在周末多用新模型跑编程任务的用户，可在用量页查看是否已重置。",
+      "archive_claim": "Fun fact, 3X usage for GPT-6.3 Astra means that the resets hit 3X harder. Another fun fact, today is OpenAI's 11th birthday. It's December 11. Tweet went out at 11:11. Two reasons to celebrate. Reset lands by 8pm PST. Enjoy."
+    },
+    {
+      "id": "2130707563381694577",
+      "handle": "sundarpichai",
+      "published_at": "2026-12-09T16:54:04+00:00",
+      "text": "",
+      "summary": "Sundar Pichai 宣布 Gemini agent for business 于当日开始全球推出。其引用帖介绍：该工作通用智能体可回答问题、处理知识工作、生成图像媒体并编写运行代码，可在 Web、移动端、CLI、Google Workspace 等入口调用，将推出个人与团队两种形式的 minis，开始接入 Gmail、Docs、Sheets 等 Workspace 应用，支持 Gemini 4 Neon 并动态路由 Gemini 4 Argon 和 Gemini 4 Hydrogen，管理员可选用 Claude Opus 5.5 与 Claude Sonnet 5.5，OpenAI 模型下周起陆续开放，并配有管理控制台、微 VM 沙箱、Agent Gateway 与 Model Armor 等治理与安全机制。"
+    },
+    {
+      "id": "2130142830475788675",
+      "handle": "rohanpaul_ai",
+      "published_at": "2026-12-08T03:30:01+00:00",
+      "text": "",
+      "summary": "引用数学家 @__alpoge__ 的帖子：其与一位暂匿名的同事在 grh 证明数日后，大量借助 Claude 得到 abc 猜想（数域上、一致、一阶最优、Szpiro 等）等多项结果，还包括有效 Roth、有效 Mordell、Vojta、全混合 Shimura 簇的有效 Zilber-Pink 等清单。关键是找到了正确的定义；正文指出 abc 猜想由 Joseph Oesterlé 和 David Masser 于 1985 年提出，41 年未解，位于数论中心。作者称已放出仅含陈述的 alpo.ge/statements_only.tar.gz，正式材料即将发布，并坦言部分成果 Scholze 及合作者可能早已先做到。"
+    },
+    {
+      "id": "2130046873268334977",
+      "handle": "poteto",
+      "published_at": "2026-12-07T21:08:43+00:00",
+      "text": "",
+      "summary": "Lauren Tan 表示 software factory 一词语义已被稀释成空洞行话，呼吁工程师更具体地讨论能真正改善 Agent 效果的技术。"
+    },
+    {
+      "id": "2129653467438624817",
+      "handle": "adocomplete",
+      "published_at": "2026-12-06T19:05:28+00:00",
+      "text": "",
+      "summary": "Ado Kukic 演示 Claude Code 的 /goal 底层是会话级 Stop prompt hook，检查器读取目标和对话，每次拒绝继续都附带引导下一轮的理由。"
+    },
+    {
+      "id": "2129365260142551501",
+      "handle": "adocomplete",
+      "published_at": "2026-12-06T00:00:14+00:00",
+      "text": "",
+      "summary": "Anthropic 开发者关系员工 Ado Kukic 在 Advent of Claude 2026 第5天的视频中演示，一个 Artifact 可以直接调用 Claude 本身。用户只要要求一个游戏、导师或教练，生成的页面就能回应用户输入并动态调整，全程无需接触 API key，也不需要任何托管。"
+    },
+    {
+      "id": "2129285542634570186",
+      "handle": "fchollet",
+      "published_at": "2026-12-05T18:43:28+00:00",
+      "text": "",
+      "summary": "François Chollet 转引 Anthropic 与 OpenAI 关于密码学近期进展的联合声明，称 ECC 已被破解或削弱。他表示 256 bit 及以下强度应视为不安全，用相当有限的算力即可破解，攻击不仅理论可行而且具备现实操作性。"
+    },
+    {
+      "id": "2128186713512267863",
+      "handle": "rohanpaul_ai",
+      "published_at": "2026-12-02T17:57:06+00:00",
+      "text": "",
+      "summary": "Princeton 与 Anthropic 的论文提出记忆陷阱问题，发现无害会话中记下的偏好会泛化到不该适用的高风险任务。"
+    },
+    {
+      "id": "2127863965296595330",
+      "handle": "rohanpaul_ai",
+      "published_at": "2026-12-01T20:34:37+00:00",
+      "text": "",
+      "summary": "据 The Information 报道，OpenAI 现预计今年现金消耗 450 亿美元，比 2 月预测的 250 亿美元高出 80%。主要驱动是到 2030 年约 7500 亿美元的计算支出计划，以及 Jalapeno 定制芯片和一款消费设备；营收也在增长，2026 年预测 350 亿美元，2027 年约 1050 亿美元。"
+    },
+    {
+      "id": "2127574901578207365",
+      "handle": "rohanpaul_ai",
+      "published_at": "2026-12-01T01:25:59+00:00",
+      "text": "",
+      "summary": "Google Research 宣布 3D Hadwiger 覆盖猜想被解决：8 个更小副本总能覆盖任意 3D 凸体，此前的最优上界为 14，该问题自 1957 年开放至今。"
+    },
+    {
+      "id": "2124213113583174076",
+      "handle": "rohanpaul_ai",
+      "published_at": "2026-11-21T18:47:26+00:00",
+      "text": "",
+      "summary": "Columbia 和 MIT 的论文展示 Claude 发现的算法在 3SUM 和全对最短路径（APSP）上取得多项式改进，3SUM 达到 O(n^1.9992)、APSP 达到 O(n^2.9995)，推翻了 3SUM 和 APSP 假设。"
+    }
+  ]
+}

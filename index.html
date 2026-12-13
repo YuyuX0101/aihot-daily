@@ -3,60 +3,74 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>AI 日报 · 每日新知</title>
-<link rel="stylesheet" href="assets/editorial.css?v=ai-daily-22">
-<link rel="icon" type="image/png" href="assets/favicon.png?v=1">
+<title>AI 日报 · 今日 AI 速览</title>
+<link rel="stylesheet" href="assets/editorial.css?v=signal-2">
+<link rel="icon" type="image/svg+xml" href="assets/mark.svg">
 <link rel="alternate" type="application/json" href="data/home_snapshot.json">
 </head>
-<body>
+<body data-root="">
+<script src="assets/site.js?v=2" defer></script>
+<script src="assets/orbit.js?v=1" defer></script>
 <a class="skip-link" href="#main">跳到正文</a>
 <header class="site-header">
   <div class="site-header-inner">
-    <a class="brand" href="index.html" aria-label="AI 日报首页"><span class="brand-name">AI 日报</span><span class="brand-en">AI DAILY</span></a>
+    <a class="brand" href="index.html" aria-label="AI 日报首页"><img src="assets/mark.svg" alt="" width="36" height="36">AI 日报</a>
     <nav class="nav-links" id="site-nav" aria-label="主导航">
-      <a class="active" aria-current="page" href="index.html">首页</a><a href="daily/index.html">日报</a><a href="builder/index.html">AI Builder</a><a href="deals/index.html">羊毛</a><a href="e/index.html">期次</a>
+      <a class="active" aria-current="page" href="index.html">首页</a><a href="daily/index.html"><span class="full-label">热点日报</span><span class="short-label">日报</span></a><a href="builder/index.html">AI Builder</a><a href="deals/index.html"><span class="full-label">羊毛雷达</span><span class="short-label">羊毛</span></a><a href="voices/index.html">X 动态</a><a href="e/index.html"><span class="full-label">期次归档</span><span class="short-label">归档</span></a>
     </nav>
+    <div class="tools">
+      <button class="search-launch" data-icon="search" aria-label="搜索全站">搜索<kbd>⌘ K</kbd></button>
+      <button class="saved-launch" data-icon="bookmark" aria-label="我的收藏" title="我的收藏"></button>
+    </div>
   </div>
 </header>
+<dialog id="library" aria-labelledby="library-title">
+  <header><h2 id="library-title">站内搜索</h2><button data-icon="close" aria-label="关闭"></button></header>
+  <input type="search" aria-label="搜索内容" placeholder="搜索标题、摘要或作者…" autocomplete="off">
+  <div class="matches" aria-live="polite"></div>
+</dialog>
 
 <main class="home" id="main">
 
 
 <section class="cover" aria-labelledby="cover-title">
-  <img id="cover-image" class="cover-image" src="assets/covers/2026-11-28.webp" alt="" width="2048" height="896" fetchpriority="high">
   <div class="cover-copy">
-    <time id="business-day" class="issue-date">北京时间</time>
-    <h1 id="cover-title">AI 日报</h1>
-    <p class="cover-deck">今天值得关注的 AI 新知、作品与优惠。</p>
+    <time id="business-day" class="issue-date" data-icon="calendar">北京时间</time>
+    <h1 id="cover-title">今日 <span>AI</span> 速览</h1>
+    <div class="stats"></div>
   </div>
 </section>
 <div id="today" class="reading-flow" aria-label="今日统一期次">
-<div class="left-column">
-<section id="daily" class="news-section desk-daily" tabindex="-1" aria-labelledby="daily-title">
-  <header class="section-heading">
-    <div><p class="section-index">01 / DAILY</p><h2 id="daily-title">AIHOT</h2></div>
-    <div class="section-aside"><small class="item-total"></small><a class="archive-link" href="daily/index.html">全部日报</a></div>
-  </header>
+  <div class="left-column">
+    <nav class="section-dock" aria-label="切换本期栏目"><button data-channel="daily" data-icon="flame" aria-controls="daily" aria-pressed="true"><span class="tab-label">今日热点</span><small></small></button><button data-channel="builder" data-icon="box" aria-controls="builder" aria-pressed="false"><span class="tab-label">AI Builder</span><small></small></button><button data-channel="deals" data-icon="gift" aria-controls="deals" aria-pressed="false"><span class="tab-label">羊毛雷达</span><small></small></button>
+      <button id="density" data-icon="list" title="切换为紧凑视图" aria-label="切换为紧凑视图" aria-pressed="false"></button>
+    </nav>
+
+<section id="daily" class="news-section desk-daily" aria-label="今日热点">
   <div class="channel-content" aria-live="polite"><p>正在读取当日内容…</p></div>
+  <a class="archive-link" href="daily/index.html" data-icon="right">全部日报</a>
 </section>
-<section id="deals" class="news-section desk-deals" tabindex="-1" aria-labelledby="deals-title">
-  <header class="section-heading">
-    <div><p class="section-index">03 / DEALS</p><h2 id="deals-title">羊毛雷达</h2></div>
-    <div class="section-aside"><small class="item-total"></small><a class="archive-link" href="deals/index.html">全部优惠</a></div>
-  </header>
+<section id="builder" class="news-section desk-builder" aria-label="AI Builder" hidden>
   <div class="channel-content" aria-live="polite"><p>正在读取当日内容…</p></div>
-</section></div>
-<section id="builder" class="news-section desk-builder" tabindex="-1" aria-labelledby="builder-title">
-  <header class="section-heading">
-    <div><p class="section-index">02 / MAKERS</p><h2 id="builder-title">AI Builder</h2></div>
-    <div class="section-aside"><small class="item-total"></small><a class="archive-link" href="builder/index.html">全部作品</a></div>
-  </header>
+  <a class="archive-link" href="builder/index.html" data-icon="right">全部作品</a>
+</section>
+<section id="deals" class="news-section desk-deals" aria-label="羊毛雷达" hidden>
   <div class="channel-content" aria-live="polite"><p>正在读取当日内容…</p></div>
-</section></div>
-<nav class="section-dock" aria-label="跳至本期栏目"><a href="#daily">AIHOT</a><a href="#builder">作品</a><a href="#deals">羊毛</a></nav>
-<noscript>请启用 JavaScript 查看北京时间当天的内容，或使用各栏目归档入口。</noscript>
-<script src="assets/today.js?v=11" defer></script>
+  <a class="archive-link" href="deals/index.html" data-icon="right">全部优惠</a>
+</section>
+  </div>
+
+<section id="voices" class="rail" aria-labelledby="voice-title">
+  <header><h2 id="voice-title" data-icon="x">人物动态</h2><button id="refresh" title="检查更新" aria-label="检查更新" data-icon="refresh"></button><a class="more" href="voices/index.html" data-icon="right">查看全部</a></header>
+  <small id="sync-state" role="status"></small>
+  <div id="people" aria-label="按人物筛选"></div>
+  <div id="posts">正在读取动态…</div>
+</section>
+<script src="assets/voices.js?v=1" defer></script>
+</div>
+<noscript>请启用 JavaScript 查看首页，或从导航进入各栏目归档。</noscript>
+<script src="assets/today.js?v=13" defer></script>
 </main>
-<script src="assets/date-picker.js?v=3" defer></script>
+<script src="assets/date-picker.js?v=4" defer></script>
 </body>
 </html>

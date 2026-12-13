@@ -41,3 +41,7 @@ GrokBot 每期必须为作品单独编辑名称和简介，不机械照抄速报
 bash scripts/demo_pipeline.sh
 python3 -m unittest discover -s tests -v
 ```
+
+## X 人物动态
+
+见 [Grok Bot 导入、X API 轮询和静态发布说明](X_VOICES.md)。

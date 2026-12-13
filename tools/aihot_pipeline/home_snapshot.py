@@ -54,7 +54,7 @@ def build_home_snapshot(dates: list[str]) -> dict[str, Any]:
             "builder_items": builder_items,
             "deals_empty_message": deals_meta.get(
                 "empty_message",
-                "本期暂无同时满足新鲜度与可核验要求的优惠。",
+                "本期暂无同时满足新鲜度与可核验要求的优惠，不等于全网无优惠。",
             ),
             "daily_empty_message": daily_meta.get(
                 "empty_message",

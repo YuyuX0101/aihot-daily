@@ -8,7 +8,7 @@ from pathlib import Path
 from typing import Any
 
 from .demo_guard import DemoGuardError, assert_edition_has_no_demo_urls
-from .home import build_home, daily_archive
+from .home import build_home, build_voices, daily_archive
 from .ingest import load_edition, refresh_editions_index
 from .paths import (
     BUILDER_DIR,
@@ -18,8 +18,9 @@ from .paths import (
     EDITIONS_DIR,
     REPO_ROOT,
 )
-from .render import date_select, page_shell, project_grid, render_item
+from .render import daily_headline, date_select, page_shell, project_grid, render_item
 from .sanitize import escape_text, validate_url
+from .voices import from_edition, merge as merge_voices
 
 
 def _counts(edition: dict[str, Any]) -> dict[str, int]:
@@ -69,6 +70,7 @@ def _compact_entry(item: dict[str, Any], channel: str) -> str:
         meta = item.get("author") or "独立开发者作品"
     elif channel == "daily":
         source_label = "原始来源" if item.get("playable_url") else "AIHOT 条目"
+        title = daily_headline(item)
         meta = item.get("author") or "AIHOT"
         summary = ""
     else:
@@ -139,7 +141,7 @@ def build_edition_page(
     daily_empty = ((channels.get("daily") or {}).get("meta") or {}).get("empty_message") or "本期暂无 AI 动态。"
     builder_empty = "本期暂无作品记录。"
     deals_empty = ((channels.get("deals") or {}).get("meta") or {}).get("empty_message") or "本期暂无优惠记录。"
-    daily = _compact_section("daily", "01", "DAILY", "AIHOT", daily_items, daily_empty)
+    daily = _compact_section("daily", "01", "DAILY", "热点日报", daily_items, daily_empty)
     builder = _compact_section("builder", "02", "MAKERS", "AI Builder", builder_items, builder_empty)
     deals = _compact_section("deals", "03", "DEALS", "羊毛雷达", deals_items, deals_empty)
     daily_heavy = " daily-heavy" if counts["daily"] >= 7 and counts["daily"] > counts["builder"] else ""
@@ -251,10 +253,10 @@ def update_legacy_ui() -> None:
             '<div class="nav-brand"><em>AI</em> <span>HOT</span></div>',
             '<div class="nav-brand">AI 日报</div>',
         )
-        html = re.sub(r'assets/date-picker\.js(?:\?v=\d+)?', 'assets/date-picker.js?v=3', html)
+        html = re.sub(r'assets/date-picker\.js(?:\?v=\d+)?', 'assets/date-picker.js?v=4', html)
         if "assets/date-picker.js" not in html:
             html = html.replace(
-                "</head>", '<script src="assets/date-picker.js?v=3" defer></script>\n</head>', 1
+                "</head>", '<script src="assets/date-picker.js?v=4" defer></script>\n</head>', 1
             )
         if html != original:
             path.write_text(html, encoding="utf-8")
@@ -277,6 +279,7 @@ def build_site() -> dict[str, Any]:
     errors: list[str] = []
 
     edition_days = []
+    voices = []
     for date in dates:
         edition = load_edition(date)
         try:
@@ -284,6 +287,7 @@ def build_site() -> dict[str, Any]:
         except DemoGuardError as exc:
             errors.append(f"{date}: {exc}")
             continue
+        voices.extend(from_edition(edition))
         if _counts(edition)["daily"]:
             edition_days.append(date)
         out = EDITION_HTML_DIR / f"{date}.html"
@@ -311,7 +315,11 @@ def build_site() -> dict[str, Any]:
         archive_dir.mkdir(exist_ok=True)
         (archive_dir / "index.html").write_text(daily_archive(legacy_days, edition_days), encoding="utf-8")
         (REPO_ROOT / "index.html").write_text(build_home(), encoding="utf-8")
-        written.extend(["daily/index.html", "index.html"])
+        merge_voices(REPO_ROOT / "data/voices.json", voices)
+        written.append("data/voices.json")
+        (REPO_ROOT / "voices").mkdir(exist_ok=True)
+        (REPO_ROOT / "voices/index.html").write_text(build_voices(), encoding="utf-8")
+        written.extend(["daily/index.html", "index.html", "voices/index.html"])
     return {
         "ok": len(errors) == 0,
         "edition_dates": dates,

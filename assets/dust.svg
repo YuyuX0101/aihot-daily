@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="451" height="321" viewBox="0 0 451 321">
+<defs>
+  <radialGradient id="star"><stop stop-color="#f2f5ff"/><stop offset=".14" stop-color="#c4d9ff"/><stop offset=".24" stop-color="#b3c7ff" stop-opacity=".42"/><stop offset="1" stop-color="#759aff" stop-opacity="0"/></radialGradient>
+</defs>
+<g fill="url(#star)" opacity=".65"><circle cx="395" cy="76" r="4"/><circle cx="144" cy="124" r="3.9"/><circle cx="203" cy="287" r="2.5"/></g>
+<path stroke="#c6d1ff" stroke-width="1.55" opacity=".64" stroke-linecap="round" d="M32 19h.1M287 39h.1M196 66h.1M311 7h.1M66 217h.1M88 186h.1M379 244h.1M290 204h.1M107 305h.1M119 124h.1M423 217h.1M227 148h.1M160 47h.1M250 129h.1M406 143h.1M374 300h.1M328 188h.1M155 277h.1"/>
+<path stroke="#859aff" stroke-linecap="round" d="M32 180h.1M7 30h.1M79 53h.1M44 255h.1M175 118h.1M185 215h.1M189 299h.1M357 172h.1M386 85h.1M103 108h.1M201 83h.1M98 154h.1M320 109h.1M433 194h.1M250 129h.1M411 161h.1M266 314h.1M305 218h.1M349 148h.1M33 45h.1M88 2h.1M347 282h.1M100 266h.1M121 17h.1M325 56h.1M87 237h.1M162 40h.1M224 214h.1M135 191h.1M163 177h.1M16 103h.1M217 189h.1M230 38h.1M189 78h.1M343 139h.1M18 234h.1M289 216h.1M432 100h.1M240 253h.1M71 179h.1M335 302h.1M377 268h.1M74 207h.1"/>
+</svg>

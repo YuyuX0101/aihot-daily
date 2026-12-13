@@ -13,6 +13,18 @@
       ]
     },
     {
+      "source": "/voices/*",
+      "headers": [
+        { "key": "Cache-Control", "value": "no-store" }
+      ]
+    },
+    {
+      "source": "/daily/*",
+      "headers": [
+        { "key": "Cache-Control", "value": "no-store" }
+      ]
+    },
+    {
       "source": "/e/*",
       "headers": [
         { "key": "Cache-Control", "value": "no-store" }
