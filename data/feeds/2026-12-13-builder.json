@@ -1,0 +1,160 @@
+{
+  "schema_version": "1.0",
+  "edition_date": "2026-12-13",
+  "channel": "builder",
+  "source": "bot-x-web",
+  "generated_at": "2026-12-13T10:08:42+08:00",
+  "source_meta": {
+    "window_start": "2026-12-12T22:06:53+08:00",
+    "window_end": "2026-12-13T10:08:42+08:00",
+    "ingest_note": "Morning 2026-12-13: new builder items for today's edition; official daily fetched separately.",
+    "research_note": "窗口 2026-12-12T22:06:53+08:00 至 2026-12-13T10:08:42+08:00。本地 grok CLI 不可用；使用免费公开 X 读取（MCP x.search_posts_all / get_posts_by_ids），未使用用户 X 插件，未动用付费 X API。"
+  },
+  "items": [
+    {
+      "id": "builder:2131924022531133711",
+      "title": "Kyoto Focus Room：午夜京都的互动 lo-fi 专注房间",
+      "summary": "作者用 GPT-6.3 Astra 做的互动 lo-fi 网站：在午夜京都的小房间里点唱机放歌、切换雨雪等天气、逗一逗猫，还能开 5/25/50 分钟专注计时、记下小笔记。浏览器直接打开，适合想要背景音陪伴学习或工作的人。",
+      "source_url": "https://x.com/Web3Niels/status/2131924022531133711",
+      "author": "@Web3Niels",
+      "published_at": "2026-12-13T01:27:50.000Z",
+      "playable_url": "https://midnight-kyoto.web3niels.chatgpt.site/",
+      "author_claim": "I was bored so I built an interactive lo-fi website with GPT-6.3 Astra. You can change the weather, change songs, set a focus timer, and more.",
+      "verified_evidence": "本轮于北京时间 2026-12-13 上午打开 https://midnight-kyoto.web3niels.chatgpt.site/ ，HTTP 200，标题“Kyoto Focus Room”，页面含 Lo-fi radio、Focus timer（5/25/50 min）、Weather（Clear/Rain/Snow）、Light、Night notes 等控件，说明文字提到点唱片播放、点窗户调雨声、点猫打招呼。未实际操作。",
+      "score": 3,
+      "notes": "帖子 UTC 01:27 = 北京时间 12-13 09:27，在窗口内。作者一手发布，约 38 赞。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "verified_at": "2026-12-13T10:08:42+08:00"
+    },
+    {
+      "id": "builder:2131779194548056286",
+      "title": "Vesper · The Sunken Oracle：近千万三角面的实时程序化 3D 艺术场景",
+      "summary": "作者用 GPT-6.3 Astra、Three.js 和 Metal 做的实时程序化 3D 艺术页面，连人物面部都由代码生成，作者称整个场景接近 1000 万个三角面。可点击开声音、拖动环绕观看，按 T 看三角网格、按 W 切换水面，适合喜欢 3D 视觉的人欣赏。",
+      "source_url": "https://x.com/samarabalb/status/2131779194548056286",
+      "author": "@samarabalb",
+      "published_at": "2026-12-12T15:52:21.000Z",
+      "playable_url": "https://samaraalbadri.github.io/vesper/",
+      "author_claim": "I built this with GPT-6.3 Astra, @threejs, and Metal. Even the face is code. The full scene has nearly 10 million triangles.",
+      "verified_evidence": "本轮于北京时间 2026-12-13 上午打开 https://samaraalbadri.github.io/vesper/ ，HTTP 200，标题“Vesper · The Sunken Oracle”，描述为“Live procedural Three.js art. Tap for sound, drag to orbit, T for triangle edges, W for water and Esc to reset.”。未实际操作。",
+      "score": 3,
+      "notes": "帖子 UTC 15:52 = 北京时间 12-12 23:52，在窗口内。三角面数量为作者自述。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "verified_at": "2026-12-13T10:08:42+08:00"
+    },
+    {
+      "id": "builder:2131843124456521898",
+      "title": "Threadline：藏在墙缝之间的 Three.js 微缩铁路小世界",
+      "summary": "作者第一次测试 GPT-6.3 Astra 时用纯 Three.js 做的微缩城市：一条小铁路穿过墙与墙之间的世界，可以拖动环绕、平移、缩放，也能切换漫步、俯瞰视角。浏览器即开，适合喜欢微缩景观和建筑小场景的人慢慢逛。",
+      "source_url": "https://x.com/zavrenn/status/2131843124456521898",
+      "author": "@zavrenn",
+      "published_at": "2026-12-12T20:06:23.000Z",
+      "playable_url": "https://threadline-7re.pages.dev/",
+      "author_claim": "For my first test with GPT-6.3 Astra, I built this tiny city using pure @threejs. Enjoy the short flight.",
+      "verified_evidence": "本轮于北京时间 2026-12-13 上午打开 https://threadline-7re.pages.dev/ ，HTTP 200，标题“Threadline — A world between the walls”，描述为“A little railway. A world between the walls. An architectural miniature, made with Three.js.”，页面标注“BUILT IN THREE.JS BY @ZAVRENN”，有 Pause / Walk / Overview 等视角。未实际操作。",
+      "score": 3,
+      "notes": "帖子 UTC 20:06 = 北京时间 12-13 04:06，在窗口内。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "verified_at": "2026-12-13T10:08:42+08:00"
+    },
+    {
+      "id": "builder:2131933078549660125",
+      "title": "らくがきライド：随手画的一笔，立刻变成能坐上去跑的立体过山车",
+      "summary": "日本作者用 Codex 做的浏览器小游戏：用手指或鼠标随手画一条线，画完立刻变成立体的过山车轨道，然后坐上去绕圈。可以选跑 2 圈或一直跑，免费、不用安装，手机和电脑都能玩，适合亲子或随手涂鸦。",
+      "source_url": "https://x.com/yarai1114/status/2131933078549660125",
+      "author": "@yarai1114",
+      "published_at": "2026-12-13T02:03:49.000Z",
+      "playable_url": "https://rakugaki-ride.pages.dev/",
+      "author_claim": "自分で描いた絵がジェットコースターになるゲームを作ってみました。どんな絵でも、描いた瞬間に立体化！『らくがきライド』無料・インストール不要。スマホでもPCでも遊べます。",
+      "verified_evidence": "本轮于北京时间 2026-12-13 上午打开 https://rakugaki-ride.pages.dev/ ，HTTP 200，标题“らくがきライド｜この線、乗れます。”，描述为“指やマウスで描いた一筆が、立体ジェットコースターに。自分だけのコースを走ってみよう。無料・インストール不要。”，页面有“おためし”“かきなおす”“のる”按钮及 2 周/无限圈选项。未实际试玩。",
+      "score": 2,
+      "notes": "帖子 UTC 02:03 = 北京时间 12-13 10:03，在窗口内。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "verified_at": "2026-12-13T10:08:42+08:00"
+    },
+    {
+      "id": "builder:2131767245223473572",
+      "title": "Letterwake：像素风送信小鼠开船闯湖的 Three.js 冒险",
+      "summary": "作者用 GPT-6.3 Astra High 做的 Three.js 像素风航海游戏，扮演送信的小鼠开船送信，途中有风暴模式和 Boss 战。作者用一个智能体写代码、一个审阅、一个试玩，发现试玩智能体会绕圈打败所有 Boss，下一版就让 Boss 专门克制这种打法。浏览器可玩。",
+      "source_url": "https://x.com/bestbg_an/status/2131767245223473572",
+      "author": "@bestbg_an",
+      "published_at": "2026-12-12T15:04:52.000Z",
+      "playable_url": "https://letterwake.vercel.app",
+      "author_claim": "I built Letterwake, a Three.js pixel sailing game, with GPT-6.3 Astra High. One agent coded, one reviewed, one played. The playtester beat every boss by sailing in circles.",
+      "verified_evidence": "本轮于北京时间 2026-12-13 上午打开 https://letterwake.vercel.app ，HTTP 200，标题“Letterwake · A postmouse adventure”，页面有 Set sail、Storm run、Lake chart，以及驾船、加速、攻击、难度（Easy/Normal/Hard）等说明。未实际试玩。",
+      "score": 2,
+      "notes": "帖子 UTC 15:04 = 北京时间 12-12 23:04，在窗口内。多智能体分工做法对 AI 做游戏的人有参考价值。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "verified_at": "2026-12-13T10:08:42+08:00"
+    },
+    {
+      "id": "builder:2131767529282376074",
+      "title": "RIFTFALL — The Last Beacon：浏览器里的四波外星入侵防守射击",
+      "summary": "作者用 GPT-6.3 Astra 做的浏览器射击游戏：在 2149 年的港口守住阵地，抵挡四波外星入侵，中途有黑洞，最后迎战最终 Boss，作者称配乐也会进入第二阶段。支持 WASD 移动、瞄准射击和新星技能，浏览器直接开玩。",
+      "source_url": "https://x.com/Lummox_eth/status/2131767529282376074",
+      "author": "@Lummox_eth",
+      "published_at": "2026-12-12T15:05:59.000Z",
+      "playable_url": "https://riftfall-pi.vercel.app/",
+      "author_claim": "I built a full-blown alien invasion in a browser tab. Four waves. A black hole. One final boss. Even the soundtrack has a second phase.",
+      "verified_evidence": "本轮于北京时间 2026-12-13 上午打开 https://riftfall-pi.vercel.app/ ，HTTP 200，标题“RIFTFALL — The Last Beacon”，页面显示“Hold the harbor”“WAVE 01 / 04”“THE WARDEN”，以及 WASD、Nova、Aim、Fire 操作说明和音乐/音效设置。未实际试玩。",
+      "score": 2,
+      "notes": "帖子 UTC 15:05 = 北京时间 12-12 23:05，在窗口内。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "verified_at": "2026-12-13T10:08:42+08:00"
+    },
+    {
+      "id": "builder:2131924566218006818",
+      "title": "渔光群岛：2 小时做出的 3D 海岛钓鱼游戏，可潜水、追鲸鲨、看极光",
+      "summary": "作者用 GPT-6.3 Astra 配合 Codex、Blender 程序化建模和 Three.js 着色器，2 小时从零做出的 3D 海岛钓鱼游戏，作者称有 6 大海域、60 种鱼类、8 艘船，还能潜水、追鲸鲨、看极光，并用 Playwright 自动试玩排查 Bug。部署在 Cloudflare Pages，浏览器可玩。",
+      "source_url": "https://x.com/Jason23818126/status/2131924566218006818",
+      "author": "@Jason23818126",
+      "published_at": "2026-12-13T01:30:00.000Z",
+      "playable_url": "https://yuguang-islands.pages.dev",
+      "author_claim": "用 GPT-6.3 Astra，2 小时从零做出了一款 3D 海岛钓鱼游戏……6 大海域、60 种鱼类、8 艘船，还能潜水、追鲸鲨、看极光",
+      "verified_evidence": "本轮于北京时间 2026-12-13 上午打开 https://yuguang-islands.pages.dev ，HTTP 200，标题“渔光群岛 · 翡翠浅湾”，页面有全景、海图、手账，以及驾船、环视、跟游、快门、导航前往等操作。未实际试玩。",
+      "score": 2,
+      "notes": "帖子 UTC 01:30 = 北京时间 12-13 09:30，在窗口内。海域、鱼类数量为作者自述。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "verified_at": "2026-12-13T10:08:42+08:00"
+    },
+    {
+      "id": "builder:2131922793638089142",
+      "title": "TreeGen Studio 更新：重做松树针叶，并加入 17 个供 AI 智能体调用的浏览器工具",
+      "summary": "独立开发者 @SamGCoder 用 GPT-6.3 Astra 持续迭代的开源（MIT）程序化植被工具，浏览器里就能生成树木、灌木、草地和森林。本次更新重做了 49 个松树和 10 个云杉预设的针叶，并新增 WebMCP 支持，让 AI 智能体能直接在浏览器里生成、编辑和导出 GLB/OBJ 等模型。",
+      "source_url": "https://x.com/SamGCoder/status/2131922793638089142",
+      "author": "@SamGCoder",
+      "published_at": "2026-12-13T01:22:57.000Z",
+      "playable_url": "https://samg-coder.github.io/ProcThreeTree/",
+      "author_claim": "TreeGen Studio Update! ... Reworked 49 pine and 10 spruce presets ... WebMCP Support: Added 17 tools allowing AI agents to generate, edit and export assets directly through your browser.",
+      "verified_evidence": "本轮于北京时间 2026-12-13 上午打开 https://samg-coder.github.io/ProcThreeTree/ ，HTTP 200，标题“TreeGen Studio · Procedural nature for Three.js”，页面有 Asset library、Inspector、WebMCP tools、Forest、Path trace 及 GLB/OBJ/Roblox 等导出选项；GitHub 仓库 https://github.com/SamG-Coder/ProcThreeTree 为 MIT 许可，最近推送 2026-12-13 08:42 北京时间。未实际操作。",
+      "score": 2,
+      "notes": "作者更新帖 UTC 01:22 = 北京时间 12-13 09:22，在窗口内；仓库创建于北京时间 12-12 04:35，本条按窗口内的显著更新收录。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "verified_at": "2026-12-13T10:08:42+08:00",
+      "repo_url": "https://github.com/SamG-Coder/ProcThreeTree"
+    }
+  ]
+}

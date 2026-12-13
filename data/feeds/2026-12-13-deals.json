@@ -1,0 +1,14 @@
+{
+  "schema_version": "1.0",
+  "edition_date": "2026-12-13",
+  "channel": "deals",
+  "source": "bot-x-web",
+  "generated_at": "2026-12-13T10:08:42+08:00",
+  "source_meta": {
+    "window_start": "2026-12-12T22:06:53+08:00",
+    "window_end": "2026-12-13T10:08:42+08:00",
+    "ingest_note": "Morning 2026-12-13: no new in-window deals found; empty list keeps the honest empty state.",
+    "research_note": "官方/创始人账号检索（Cognition/Devin、Factory、Cursor、Replit、Lovable、Bolt/StackBlitz、v0/Vercel、Warp、Augment、Amp、Kilo、Cline、Zed、OpenRouter、Modal 及创始人）窗口内无新优惠；Amp 创始人 @sqs 的 credits 为其 UI 故障的补偿，非公开可领活动。关键词组 free credits/usage reset/羊毛/白嫖/学生折扣/giveaway/hackathon credits。Archil Holiday Hackathon 报名送 $100（12-03 开始，非窗口内新增）；Apart 黑客松额度、Docker Sandboxes $250、GPT-6.3 Astra 3 倍用量均为此前已有；Higgsfield 短片赛为奖金竞赛非额度；邀请码/中转/代充不收。另查 V2EX latest 与 promotions、HN 最新；linux.do 403。"
+  },
+  "items": []
+}

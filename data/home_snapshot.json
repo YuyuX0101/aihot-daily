@@ -1,200 +1,122 @@
 {
-  "edition_date": "2026-12-12",
-  "edition_url": "e/2026-12-12.html",
+  "edition_date": "2026-12-13",
+  "edition_url": "e/2026-12-13.html",
   "counts": {
-    "daily": 12,
-    "builder": 14,
-    "deals": 1
+    "daily": 5,
+    "builder": 8,
+    "deals": 0
   },
   "builder_items": [
     {
-      "id": "builder:2131472985521607127",
-      "title": "Slopwater：驾驶小潜艇潜入外星海洋，循声呐找到沉没遗迹",
-      "author": "@theo",
-      "source_url": "https://x.com/theo/status/2131472985521607127",
-      "playable_url": "https://games.tslop.org/slopwater/",
+      "id": "builder:2131779194548056286",
+      "title": "Vesper · The Sunken Oracle：近千万三角面的实时程序化 3D 艺术场景",
+      "author": "@samarabalb",
+      "source_url": "https://x.com/samarabalb/status/2131779194548056286",
+      "playable_url": "https://samaraalbadri.github.io/vesper/",
       "repo_url": null,
-      "published_beijing": "2026-12-12 03:35 北京时间",
+      "published_beijing": "2026-12-12 23:52 北京时间",
       "verification_tags": [
         "author_claim",
         "untested"
       ]
     },
     {
-      "id": "builder:2131611968926527722",
-      "title": "Oakhaven: Cozy Delve：白天种田钓鱼、夜里提灯下地牢的在线小 RPG",
-      "author": "@calm_stressing",
-      "source_url": "https://x.com/calm_stressing/status/2131611968926527722",
-      "playable_url": "https://playoakhaven.com",
+      "id": "builder:2131843124456521898",
+      "title": "Threadline：藏在墙缝之间的 Three.js 微缩铁路小世界",
+      "author": "@zavrenn",
+      "source_url": "https://x.com/zavrenn/status/2131843124456521898",
+      "playable_url": "https://threadline-7re.pages.dev/",
       "repo_url": null,
-      "published_beijing": "2026-12-12 12:47 北京时间",
+      "published_beijing": "2026-12-13 04:06 北京时间",
       "verification_tags": [
         "author_claim",
         "untested"
       ]
     },
     {
-      "id": "builder:2131703986080399698",
-      "title": "Dead Crossing：把手游广告里那种闯关玩法做成丧尸末日版",
-      "author": "@swhan0329",
-      "source_url": "https://x.com/swhan0329/status/2131703986080399698",
-      "playable_url": "https://dead-crossing.swhan0329.chatgpt.site/?lang=en",
+      "id": "builder:2131924022531133711",
+      "title": "Kyoto Focus Room：午夜京都的互动 lo-fi 专注房间",
+      "author": "@Web3Niels",
+      "source_url": "https://x.com/Web3Niels/status/2131924022531133711",
+      "playable_url": "https://midnight-kyoto.web3niels.chatgpt.site/",
       "repo_url": null,
-      "published_beijing": "2026-12-12 18:53 北京时间",
+      "published_beijing": "2026-12-13 09:27 北京时间",
       "verification_tags": [
         "author_claim",
         "untested"
       ]
     },
     {
-      "id": "builder:2131736749676110102",
-      "title": "Starmonitor：实时 3D 追踪所有在轨星链卫星的开源网站",
-      "author": "@asyntes",
-      "source_url": "https://x.com/asyntes/status/2131736749676110102",
-      "playable_url": "https://starmonitor.vercel.app",
-      "repo_url": "https://github.com/asyntes/starmonitor",
-      "published_beijing": "2026-12-12 21:03 北京时间",
-      "verification_tags": [
-        "author_claim",
-        "untested"
-      ]
-    },
-    {
-      "id": "builder:2131745326801498354",
-      "title": "Jeep Pass：在 20 美元套餐上 44 分钟做出的可驾驶雪山山口",
-      "author": "@prasenx",
-      "source_url": "https://x.com/prasenx/status/2131745326801498354",
-      "playable_url": "https://starknightt.github.io/jeep-pass/",
+      "id": "builder:2131767245223473572",
+      "title": "Letterwake：像素风送信小鼠开船闯湖的 Three.js 冒险",
+      "author": "@bestbg_an",
+      "source_url": "https://x.com/bestbg_an/status/2131767245223473572",
+      "playable_url": "https://letterwake.vercel.app",
       "repo_url": null,
-      "published_beijing": "2026-12-12 21:37 北京时间",
+      "published_beijing": "2026-12-12 23:04 北京时间",
       "verification_tags": [
         "author_claim",
         "untested"
       ]
     },
     {
-      "id": "builder:2131403836845867351",
-      "title": "CYBER TANK ASSAULT：致敬南梦宫 Assault 的浏览器坦克射击游戏",
-      "author": "@amantter",
-      "source_url": "https://x.com/amantter/status/2131403836845867351",
-      "playable_url": "https://aman-itch.itch.io/cyber-tank-assault",
+      "id": "builder:2131767529282376074",
+      "title": "RIFTFALL — The Last Beacon：浏览器里的四波外星入侵防守射击",
+      "author": "@Lummox_eth",
+      "source_url": "https://x.com/Lummox_eth/status/2131767529282376074",
+      "playable_url": "https://riftfall-pi.vercel.app/",
       "repo_url": null,
-      "published_beijing": "2026-12-11 23:00 北京时间",
+      "published_beijing": "2026-12-12 23:05 北京时间",
       "verification_tags": [
         "author_claim",
         "untested"
       ]
     },
     {
-      "id": "builder:2131409615891906942",
-      "title": "小年桌面：用 Claude Code 做的 Windows 桌面分区整理工具，已开源",
-      "author": "@xxuln1",
-      "source_url": "https://x.com/xxuln1/status/2131409615891906942",
-      "playable_url": "https://github.com/HHLTGITHUB/xn_desktop",
-      "repo_url": "https://github.com/HHLTGITHUB/xn_desktop",
-      "published_beijing": "2026-12-11 23:23 北京时间",
+      "id": "builder:2131922793638089142",
+      "title": "TreeGen Studio 更新：重做松树针叶，并加入 17 个供 AI 智能体调用的浏览器工具",
+      "author": "@SamGCoder",
+      "source_url": "https://x.com/SamGCoder/status/2131922793638089142",
+      "playable_url": "https://samg-coder.github.io/ProcThreeTree/",
+      "repo_url": "https://github.com/SamG-Coder/ProcThreeTree",
+      "published_beijing": "2026-12-13 09:22 北京时间",
       "verification_tags": [
         "author_claim",
         "untested"
       ]
     },
     {
-      "id": "builder:2131434979708092881",
-      "title": "Elderbrook：手绘风浏览器 JRPG，在小村里度过最后一个午后",
-      "author": "@nicreid3d",
-      "source_url": "https://x.com/nicreid3d/status/2131434979708092881",
-      "playable_url": "https://elderbrook.pages.dev/",
+      "id": "builder:2131924566218006818",
+      "title": "渔光群岛：2 小时做出的 3D 海岛钓鱼游戏，可潜水、追鲸鲨、看极光",
+      "author": "@Jason23818126",
+      "source_url": "https://x.com/Jason23818126/status/2131924566218006818",
+      "playable_url": "https://yuguang-islands.pages.dev",
       "repo_url": null,
-      "published_beijing": "2026-12-12 01:04 北京时间",
+      "published_beijing": "2026-12-13 09:30 北京时间",
       "verification_tags": [
         "author_claim",
         "untested"
       ]
     },
     {
-      "id": "builder:2131507943489310998",
-      "title": "India — Follow the Sun：点一点，让金色曼陀罗在六个印度风景里荡开",
-      "author": "@JayDevSG",
-      "source_url": "https://x.com/JayDevSG/status/2131507943489310998",
-      "playable_url": "https://jaydev-27.github.io/india-follow-the-sun/",
+      "id": "builder:2131933078549660125",
+      "title": "らくがきライド：随手画的一笔，立刻变成能坐上去跑的立体过山车",
+      "author": "@yarai1114",
+      "source_url": "https://x.com/yarai1114/status/2131933078549660125",
+      "playable_url": "https://rakugaki-ride.pages.dev/",
       "repo_url": null,
-      "published_beijing": "2026-12-12 05:54 北京时间",
-      "verification_tags": [
-        "author_claim",
-        "untested"
-      ]
-    },
-    {
-      "id": "builder:2131531978856189965",
-      "title": "Glass Pong：在碎玻璃球场上打球，看激光球被玻璃折射改变路线",
-      "author": "@metalturtle297",
-      "source_url": "https://x.com/metalturtle297/status/2131531978856189965",
-      "playable_url": "https://mazepong.metalturtle.net/glasspong/",
-      "repo_url": null,
-      "published_beijing": "2026-12-12 07:30 北京时间",
-      "verification_tags": [
-        "author_claim",
-        "untested"
-      ]
-    },
-    {
-      "id": "builder:2131692127083999562",
-      "title": "LaFerrari Web：在 Blender 里从零建模，再做成可开上赛道的 3D 展厅",
-      "author": "@LeMiMind",
-      "source_url": "https://x.com/LeMiMind/status/2131692127083999562",
-      "playable_url": "https://laferrari.lemiverse.com",
-      "repo_url": null,
-      "published_beijing": "2026-12-12 18:06 北京时间",
-      "verification_tags": [
-        "author_claim",
-        "untested"
-      ]
-    },
-    {
-      "id": "builder:2131730902019678614",
-      "title": "同一份提示词三代模型做 3D 博美犬：GPT-6、6.2、6.3 Astra 实时对比",
-      "author": "@VibeDevarf",
-      "source_url": "https://x.com/VibeDevarf/status/2131730902019678614",
-      "playable_url": "https://devarf.dev/3d/#pomeranian/astra,astra62,astra63",
-      "repo_url": "https://devarf.dev/briefs/dog/",
-      "published_beijing": "2026-12-12 20:40 北京时间",
-      "verification_tags": [
-        "author_claim",
-        "untested"
-      ]
-    },
-    {
-      "id": "builder:2131739918305210422",
-      "title": "Galaxer：在浏览器里搭建并撞碎你自己的宇宙",
-      "author": "@Sosens99",
-      "source_url": "https://x.com/Sosens99/status/2131739918305210422",
-      "playable_url": "https://galaxer.pages.dev/",
-      "repo_url": null,
-      "published_beijing": "2026-12-12 21:16 北京时间",
-      "verification_tags": [
-        "author_claim",
-        "untested"
-      ]
-    },
-    {
-      "id": "builder:2131529203673895312",
-      "title": "AIウケする短歌を作ろう：投稿一首短歌，让 AI 歌人打分讲评",
-      "author": "@ntigravity_Q",
-      "source_url": "https://x.com/ntigravity_Q/status/2131529203673895312",
-      "playable_url": "https://mini.worldq.app/apps/ai-tanka",
-      "repo_url": null,
-      "published_beijing": "2026-12-12 07:18 北京时间",
+      "published_beijing": "2026-12-13 10:03 北京时间",
       "verification_tags": [
         "author_claim",
         "untested"
       ]
     }
   ],
-  "deals_empty_message": "本期暂无同时满足新鲜度与可核验要求的优惠。",
+  "deals_empty_message": "本次未找到同时满足最近12小时新鲜度与可核验要求的新优惠（不等于全网无优惠）。",
   "daily_empty_message": "当日暂无 AI 动态生成结果。",
-  "legacy_daily_url": "2026-12-12.html",
-  "daily_source_date": "2026-12-12",
+  "legacy_daily_url": "2026-12-13.html",
+  "daily_source_date": "2026-12-13",
   "daily_ingest_source": "aihot-news-api-v1-dailies",
-  "daily_official_page": "https://aihot.news/daily/2026-12-12",
-  "note": "网站预览：完整结果在期次页。日报栏目日期=2026-12-12（AIHOT 第三方汇总转载，未独立核验）；官方页=https://aihot.news/daily/2026-12-12。统一飞书摘要发送与生产切流尚未启用。"
+  "daily_official_page": "https://aihot.news/daily/2026-12-13",
+  "note": "网站预览：完整结果在期次页。日报栏目日期=2026-12-13（AIHOT 第三方汇总转载，未独立核验）；官方页=https://aihot.news/daily/2026-12-13。统一飞书摘要发送与生产切流尚未启用。"
 }
