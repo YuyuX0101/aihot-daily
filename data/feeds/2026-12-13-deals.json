@@ -3,12 +3,41 @@
   "edition_date": "2026-12-13",
   "channel": "deals",
   "source": "bot-x-web",
-  "generated_at": "2026-12-13T10:08:42+08:00",
+  "generated_at": "2026-12-13T22:20:00+08:00",
   "source_meta": {
     "window_start": "2026-12-12T22:06:53+08:00",
-    "window_end": "2026-12-13T10:08:42+08:00",
+    "window_end": "2026-12-13T22:09:54+08:00",
     "ingest_note": "Morning 2026-12-13: no new in-window deals found; empty list keeps the honest empty state.",
-    "research_note": "官方/创始人账号检索（Cognition/Devin、Factory、Cursor、Replit、Lovable、Bolt/StackBlitz、v0/Vercel、Warp、Augment、Amp、Kilo、Cline、Zed、OpenRouter、Modal 及创始人）窗口内无新优惠；Amp 创始人 @sqs 的 credits 为其 UI 故障的补偿，非公开可领活动。关键词组 free credits/usage reset/羊毛/白嫖/学生折扣/giveaway/hackathon credits。Archil Holiday Hackathon 报名送 $100（12-03 开始，非窗口内新增）；Apart 黑客松额度、Docker Sandboxes $250、GPT-6.3 Astra 3 倍用量均为此前已有；Higgsfield 短片赛为奖金竞赛非额度；邀请码/中转/代充不收。另查 V2EX latest 与 promotions、HN 最新；linux.do 403。"
+    "research_note": "官方/创始人账号检索（Cognition/Devin、Factory、Cursor、Replit、Lovable、Bolt/StackBlitz、v0/Vercel、Warp、Augment、Amp、Kilo、Cline、Zed、OpenRouter、Modal 及创始人）窗口内无新优惠；Amp 创始人 @sqs 的 credits 为其 UI 故障的补偿，非公开可领活动。关键词组 free credits/usage reset/羊毛/白嫖/学生折扣/giveaway/hackathon credits。Archil Holiday Hackathon 报名送 $100（12-03 开始，非窗口内新增）；Apart 黑客松额度、Docker Sandboxes $250、GPT-6.3 Astra 3 倍用量均为此前已有；Higgsfield 短片赛为奖金竞赛非额度；邀请码/中转/代充不收。另查 V2EX latest 与 promotions、HN 最新；linux.do 403。",
+    "evening_window_start": "2026-12-13T10:08:42+08:00",
+    "morning_item_count": 0,
+    "evening_added": 1,
+    "evening_ingest_note": "Evening append 2026-12-13: added 1 deals items after morning 0; official daily and morning items left untouched.",
+    "evening_research_note": "窗口 2026-12-13T10:08:42+08:00 至 2026-12-13T22:09:54+08:00。本机无 grok CLI；使用免费公开 X 读取（x.search_posts_all），未用用户 X 插件或付费 X API。"
   },
-  "items": []
+  "items": [
+    {
+      "id": "deal:openai-tibo-pro100-free-month-500-codes-2026-12-13",
+      "title": "Codex 负责人 Tibo 送 500 个 ChatGPT Pro 100 免费月卡，私信申请",
+      "summary": "OpenAI 的 Codex 与 ChatGPT 负责人 Tibo 发帖称，觉得自己订错档位、想试 GPT-6.3 Astra 的人可以私信他，他会送一个月 Pro 100，共 500 个兑换码。名额有限、由本人发放，不是公开抽奖；发放规则和截止时间原帖都没写。适合想先试高档位再决定是否升级的用户。",
+      "source_url": "https://x.com/thsottiaux/status/2131982894872789205",
+      "author": "@thsottiaux",
+      "published_at": "2026-12-13T05:21:47.000Z",
+      "author_claim": "If you have FOMO and feel that you are on the wrong subscription, then DM me and will gift you a free month of Pro 100 to try out GPT-6.3 Astra. I have 500 codes to hand out.",
+      "verified_evidence": "本轮于北京时间 2026-12-13 晚间通过公共 X 读取 @thsottiaux 的帖子 2131982894872789205（UTC 2026-12-13T05:21:47Z = 北京时间 12-13 13:21），原文写明私信即可获赠一个月 Pro 100、共 500 个码，约 1.9 万赞。中文社区多个羊毛汇总帖同日转述。未私信、未核实到账与发放进度。",
+      "score": 14,
+      "verified_at": "2026-12-13T22:20:00+08:00",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "notes": "属于活动白送付费额度（限量赠码，非抽奖）。帖子已大量转发，500 个码可能很快发完，剩余名额待核验。此前各期未收录。",
+      "deal": {
+        "threshold": "在 X 上私信 @thsottiaux 申请；原帖未写资格要求，是否要求已有付费订阅待核验。",
+        "deadline": "原帖未写截止时间，送完即止（待核验）",
+        "regions": [],
+        "restrictions": "共 500 个码，由本人决定发给谁；Pro 100 到期后是否自动续费、能否叠加现有订阅官方未说明，待核验。只认 @thsottiaux 本人账号，不要相信其他账号私信要码。未替用户申请。"
+      }
+    }
+  ]
 }

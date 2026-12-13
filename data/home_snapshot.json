@@ -3,8 +3,8 @@
   "edition_url": "e/2026-12-13.html",
   "counts": {
     "daily": 5,
-    "builder": 8,
-    "deals": 0
+    "builder": 13,
+    "deals": 1
   },
   "builder_items": [
     {
@@ -41,6 +41,45 @@
       "playable_url": "https://midnight-kyoto.web3niels.chatgpt.site/",
       "repo_url": null,
       "published_beijing": "2026-12-13 09:27 北京时间",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ]
+    },
+    {
+      "id": "builder:2131986026944163879",
+      "title": "Wildfold：十回合搭一座山谷的浏览器桌游",
+      "author": "@larsencc",
+      "source_url": "https://x.com/larsencc/status/2131986026944163879",
+      "playable_url": "https://wildfold.l-cundric.chatgpt.site",
+      "repo_url": null,
+      "published_beijing": "2026-12-13 13:34 北京时间",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ]
+    },
+    {
+      "id": "builder:2132043491853336805",
+      "title": "Vigil of Ash：浏览器里的开源魂系动作 RPG",
+      "author": "@JayDevSG",
+      "source_url": "https://x.com/JayDevSG/status/2132043491853336805",
+      "playable_url": "https://vigil-of-ash.brawlverse-rooms.workers.dev/",
+      "repo_url": "https://github.com/JayDev-27/vigil-of-ash",
+      "published_beijing": "2026-12-13 17:22 北京时间",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ]
+    },
+    {
+      "id": "builder:2132072661690073559",
+      "title": "Final Call：95 秒冲到登机口的 LAX 赶飞机小游戏",
+      "author": "@hirodotyamada",
+      "source_url": "https://x.com/hirodotyamada/status/2132072661690073559",
+      "playable_url": "https://hiroyamada.github.io/final-call/",
+      "repo_url": null,
+      "published_beijing": "2026-12-13 19:18 北京时间",
       "verification_tags": [
         "author_claim",
         "untested"
@@ -110,9 +149,35 @@
         "author_claim",
         "untested"
       ]
+    },
+    {
+      "id": "builder:2131936928857538980",
+      "title": "CyberData：让 AI 代理只读检索你本机文档的开源工具",
+      "author": "@Matthewrogers",
+      "source_url": "https://x.com/Matthewrogers/status/2131936928857538980",
+      "playable_url": null,
+      "repo_url": "https://github.com/RamboRogers/CyberData",
+      "published_beijing": "2026-12-13 10:19 北京时间",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ]
+    },
+    {
+      "id": "builder:2132087612055683138",
+      "title": "SKYBREAK 3D：浏览器里的 3D 空战小游戏",
+      "author": "@MilesChouX",
+      "source_url": "https://x.com/MilesChouX/status/2132087612055683138",
+      "playable_url": "https://skybreak-v4-3.netlify.app",
+      "repo_url": null,
+      "published_beijing": "2026-12-13 20:17 北京时间",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ]
     }
   ],
-  "deals_empty_message": "本次未找到同时满足最近12小时新鲜度与可核验要求的新优惠（不等于全网无优惠）。",
+  "deals_empty_message": "本期暂无同时满足新鲜度与可核验要求的优惠。",
   "daily_empty_message": "当日暂无 AI 动态生成结果。",
   "legacy_daily_url": "2026-12-13.html",
   "daily_source_date": "2026-12-13",

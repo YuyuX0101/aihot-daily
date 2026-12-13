@@ -3,12 +3,17 @@
   "edition_date": "2026-12-13",
   "channel": "builder",
   "source": "bot-x-web",
-  "generated_at": "2026-12-13T10:08:42+08:00",
+  "generated_at": "2026-12-13T22:20:00+08:00",
   "source_meta": {
     "window_start": "2026-12-12T22:06:53+08:00",
-    "window_end": "2026-12-13T10:08:42+08:00",
+    "window_end": "2026-12-13T22:09:54+08:00",
     "ingest_note": "Morning 2026-12-13: new builder items for today's edition; official daily fetched separately.",
-    "research_note": "窗口 2026-12-12T22:06:53+08:00 至 2026-12-13T10:08:42+08:00。本地 grok CLI 不可用；使用免费公开 X 读取（MCP x.search_posts_all / get_posts_by_ids），未使用用户 X 插件，未动用付费 X API。"
+    "research_note": "窗口 2026-12-12T22:06:53+08:00 至 2026-12-13T10:08:42+08:00。本地 grok CLI 不可用；使用免费公开 X 读取（MCP x.search_posts_all / get_posts_by_ids），未使用用户 X 插件，未动用付费 X API。",
+    "evening_window_start": "2026-12-13T10:08:42+08:00",
+    "morning_item_count": 8,
+    "evening_added": 5,
+    "evening_ingest_note": "Evening append 2026-12-13: added 5 builder items after morning 8; official daily and morning items left untouched.",
+    "evening_research_note": "窗口 2026-12-13T10:08:42+08:00 至 2026-12-13T22:09:54+08:00。本机无 grok CLI；使用免费公开 X 读取（x.search_posts_all），未用用户 X 插件或付费 X API。"
   },
   "items": [
     {
@@ -155,6 +160,97 @@
       ],
       "verified_at": "2026-12-13T10:08:42+08:00",
       "repo_url": "https://github.com/SamG-Coder/ProcThreeTree"
+    },
+    {
+      "id": "builder:2131986026944163879",
+      "title": "Wildfold：十回合搭一座山谷的浏览器桌游",
+      "summary": "作者用 GPT-6.3 Astra 持久模式一次生成的网页桌游，灵感来自桌游 Harmonies：十个回合里堆叠地形、引来狐狸、苍鹭、麋鹿等野生动物得分，可单人或最多四人同玩。作者抛出挑战：不点提示能否超过 116 分。浏览器直接开玩，适合喜欢轻策略拼图的人。",
+      "source_url": "https://x.com/larsencc/status/2131986026944163879",
+      "author": "@larsencc",
+      "published_at": "2026-12-13T05:34:13.000Z",
+      "playable_url": "https://wildfold.l-cundric.chatgpt.site",
+      "author_claim": "Just tested GPT Astra 6.3 persistent today. I made it build a browser game inspired by one of my favorite boardgames called Harmonies. It came up with Wildfold (oneshot ofc). Can you beat 116 without touching Hint?",
+      "verified_evidence": "本轮于北京时间 2026-12-13 晚间打开 https://wildfold.l-cundric.chatgpt.site/ ，HTTP 200，标题“Wildfold · A game of living landscapes”，页面描述为十回合建山谷、可单人或与最多三位朋友在浏览器中游玩，页面含 Round 1 / 10、Wildlife（Red fox、Blue heron、Elk）等元素。未实际游玩，“一次生成”为作者说法。",
+      "score": 3,
+      "notes": "帖子 UTC 05:34 = 北京时间 12-13 13:34，在窗口内。作者一手发布，约 17 赞。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "verified_at": "2026-12-13T22:20:00+08:00"
+    },
+    {
+      "id": "builder:2132043491853336805",
+      "title": "Vigil of Ash：浏览器里的开源魂系动作 RPG",
+      "summary": "作者用 GPT-6.3 Astra 做的 Three.js 黑暗奇幻动作 RPG，作者称有 92 个室内场景、95 个首领，可驾船探索、翻滚格挡、潜行，还藏了一扇暗门让玩家找。浏览器直接玩，代码在 GitHub 开源，适合想看大体量 AI 网页游戏能做到什么程度的人。",
+      "source_url": "https://x.com/JayDevSG/status/2132043491853336805",
+      "author": "@JayDevSG",
+      "published_at": "2026-12-13T09:22:34.000Z",
+      "playable_url": "https://vigil-of-ash.brawlverse-rooms.workers.dev/",
+      "repo_url": "https://github.com/JayDev-27/vigil-of-ash",
+      "author_claim": "I built an Elden Ring-style game using GPT 6.3 Astra. It runs ENTIRELY in your browser. Vigil of Ash has 92 interiors and 95 bosses. I hid one below deck.",
+      "verified_evidence": "本轮于北京时间 2026-12-13 晚间打开游戏页，HTTP 200，标题“Vigil of Ash”，页面含 Ember Flask、Guard、Roll、Sneak、World map 等控件；GitHub 仓库 JayDev-27/vigil-of-ash 可访问，简介写明 Three.js 黑暗奇幻动作 RPG、92 个室内场景、95 个首领、可在浏览器或离线游玩。场景与首领数量为作者说法，未实际游玩。",
+      "score": 3,
+      "notes": "帖子 UTC 09:22 = 北京时间 12-13 17:22，在窗口内。作者账号很新、互动少（约 3 赞），但附可玩链接和开源仓库。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "verified_at": "2026-12-13T22:20:00+08:00"
+    },
+    {
+      "id": "builder:2132072661690073559",
+      "title": "Final Call：95 秒冲到登机口的 LAX 赶飞机小游戏",
+      "summary": "作者在 20 美元套餐上用 GPT-6.3 Astra 加 Three.js 和 Blender 做的 3D 小游戏：你在洛杉矶机场只有 95 秒，要穿过光圈一路冲到 48 号登机口。作者说上午用到 5 小时额度上限，下午回来接着做完，还用了 Opus 打磨逻辑，可作为平价套餐实测参考。",
+      "source_url": "https://x.com/hirodotyamada/status/2132072661690073559",
+      "author": "@hirodotyamada",
+      "published_at": "2026-12-13T11:18:29.000Z",
+      "playable_url": "https://hiroyamada.github.io/final-call/",
+      "author_claim": "Built with GPT 6.3 Astra on the $20 plan! Started in the morning, hit the 5h limit, came back in the afternoon to finish. Three.js + Blender (+ Opus to polish the game logic) You have 95 seconds to catch your flight at LAX. Can you make it to Gate 48?",
+      "verified_evidence": "本轮于北京时间 2026-12-13 晚间打开 https://hiroyamada.github.io/final-call/ ，HTTP 200，标题“Final Call · Pickup Rush — LAX to JFK”，页面含 Gate 48、WASD 移动、Run through rings、Sprint to Gate 48 等文字。套餐与额度经历为作者说法，未实际游玩。",
+      "score": 3,
+      "notes": "帖子 UTC 11:18 = 北京时间 12-13 19:18，在窗口内。作者一手发布。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "verified_at": "2026-12-13T22:20:00+08:00"
+    },
+    {
+      "id": "builder:2132087612055683138",
+      "title": "SKYBREAK 3D：浏览器里的 3D 空战小游戏",
+      "summary": "作者用 GPT-6.3 Astra 做的 3D 空战网页游戏，发布在 Netlify 上，打开即可游玩，作者在帖子里征求试玩反馈。适合想看看新模型做飞行射击类网页游戏效果的人，可以和今天其他几款 Astra 作品对比着玩。",
+      "source_url": "https://x.com/MilesChouX/status/2132087612055683138",
+      "author": "@MilesChouX",
+      "published_at": "2026-12-13T12:17:53.000Z",
+      "playable_url": "https://skybreak-v4-3.netlify.app",
+      "author_claim": "I built a 3D air combat game with GPT-6.3 Astra. Introducing SKYBREAK 3D. Give it a try and let me know what you think.",
+      "verified_evidence": "本轮于北京时间 2026-12-13 晚间打开 https://skybreak-v4-3.netlify.app/ ，HTTP 200，标题“Skybreak 3D”，页面约 83 万字节、主要由脚本渲染，静态抓取看不到玩法文字。玩法未核验，未实际游玩。",
+      "score": 2,
+      "notes": "帖子 UTC 12:17 = 北京时间 12-13 20:17，在窗口内。作者一手发布，互动少。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "verified_at": "2026-12-13T22:20:00+08:00"
+    },
+    {
+      "id": "builder:2131936928857538980",
+      "title": "CyberData：让 AI 代理只读检索你本机文档的开源工具",
+      "summary": "作者开源的本地文件检索工具：你选定的文件夹会建一份本地索引，AI 代理可以只读搜索并附上原文出处，比如问“屋顶花了多少钱、还在保修期吗”。提供 MCP 服务和 Mac 菜单栏应用，支持 macOS，作者称 Linux 即将支持，适合想让编程代理读私人资料又不想上传的人。",
+      "source_url": "https://x.com/Matthewrogers/status/2131936928857538980",
+      "author": "@Matthewrogers",
+      "published_at": "2026-12-13T02:19:07.000Z",
+      "repo_url": "https://github.com/RamboRogers/CyberData",
+      "author_claim": "I just open-sourced CyberData to unlock your Documents folder for AI agents. Mac App signed and ready, linux coming. CyberData gives your AI local, read-only search across your files, with citations to the original documents.",
+      "verified_evidence": "本轮于北京时间 2026-12-13 晚间打开 https://github.com/RamboRogers/CyberData ，HTTP 200，仓库简介写明为 AI 代理提供对所选私人文件的只读搜索、macOS 与 Linux 共用本地索引、带 MCP 服务和 Mac 菜单栏应用，许可证 Apache-2.0。未安装试用。",
+      "score": 2,
+      "notes": "帖子 UTC 02:19 = 北京时间 12-13 10:19，在窗口内（窗口起点 10:08）。作者一手发布。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "verified_at": "2026-12-13T22:20:00+08:00"
     }
   ]
 }
