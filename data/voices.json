@@ -11,27 +11,1061 @@
   },
   "posts": [
     {
+      "id": "2132113312481759632",
+      "handle": "rohanpaul_ai",
+      "published_at": "2026-12-13T14:00:01+00:00",
+      "text": "By October, 82% of tokens went to models under 3 months old, up from 52% in November 2025, and 43% went to models less than a month old.\n\nper OpenRouter",
+      "summary": "Rohan Paul 援引 OpenRouter 数据称，到 10 月，82% 的 token 流向了发布不到 3 个月的模型，高于 2025 年 11 月的 52%；其中 43% 流向了发布不到一个月的模型。"
+    },
+    {
+      "id": "2132101985331482809",
+      "handle": "rohanpaul_ai",
+      "published_at": "2026-12-13T13:15:00+00:00",
+      "text": "Why Vinod Khosla skipped investing in Anthropic: \n\nOpenAI's inside view is worth more than the profits for him.\n\n\"What matters in AI is having insights into where the world is going. By being close to open AI and being pretty clear I'm not investing in competitors, I have much more insight than I would have had because I get a lot of insight gets shared, which I wouldn't have, and I'd rather have that insight than the additional profits from entropic.\"\n\n----\nFull video on \"WSJ Events\" YouTube channel, (link in comment)",
+      "summary": "Rohan Paul 转述 Vinod Khosla 解释为何没有投资 Anthropic：对他而言，接近 OpenAI 获得的内部洞察比投资竞争对手的利润更有价值。内容来自 WSJ Events 的访谈视频。"
+    },
+    {
+      "id": "2132086886068097390",
+      "handle": "rohanpaul_ai",
+      "published_at": "2026-12-13T12:15:00+00:00",
+      "text": "Explains how the next AI moat will not be the model you use, but the learning loop only your company can run.\n\nWhat happens to the firm when intelligence becomes something you can rent.\n\nFor a century, companies protected value through people, processes, data, routines, customer memory, and the tacit knowledge buried in daily operations.\n\nAI is threatening to flatten that advantage because the same general intelligence can be used by everyone.\n\nNadella’s answer is that firms need their own “hill climbing machine,” a private loop where models learn from company-specific tasks, traces, evaluations, and outcomes.\n\ni.e. the real asset is not just the model. The asset is the environment that keeps improving the model in ways competitors cannot copy.\n\nPrivate evals become strategic memory. Workflow traces become training signal. A company that builds a disciplined learning loop can turn everyday work into accumulating IP.\n\n----\n\nFrom \"Stanford Online\" YouTube channel, (link in comment)",
+      "summary": "Rohan Paul 介绍一段关于 AI 护城河的讨论：下一代护城河可能不是所用的模型，而是只有公司自己能运行的学习闭环。Nadella 的观点是企业需要自己的“hill climbing machine”，让模型从公司特有的任务、轨迹、评估和结果中持续学习。"
+    },
+    {
+      "id": "2132083113836605816",
+      "handle": "rohanpaul_ai",
+      "published_at": "2026-12-13T12:00:01+00:00",
+      "text": "New paper shows that a single poisoned email can plant copies, fragments, and summaries in agent memory that keep an attack alive.\n\nAttackers can poison an agent's long-term memory through ordinary emails or web pages. Existing repair tools judge entries one at a time, so they miss copies or delete good memory.\n\nMemSurgeon starts from 1 reported failure and replays the agent with parts of memory removed to trace every entry keeping the attack alive. It then removes the smallest set and confirms on held-out queries that the attack stopped.\n\nAcross 3 testbeds and 5 attacks, MemSurgeon cut attack success to 0% while removing at most 0.3% of benign entries. Existing repairs left up to 31.6% attack success or deleted up to 75% of benign entries.\n\nIf your agent keeps long-term memory, repair incidents by removing every related copy and summary of the poison, since single deletions leave attacks alive.",
+      "summary": "Rohan Paul 介绍一篇新论文：一封被投毒的邮件就能在 agent 记忆中留下副本、片段和摘要，使攻击持续存在。论文提出的 MemSurgeon 通过回放并移除部分记忆追踪相关条目；在 3 个测试平台、5 种攻击中把攻击成功率降到 0%，最多只删除 0.3% 的正常记忆。"
+    },
+    {
+      "id": "2132068034286129199",
+      "handle": "rohanpaul_ai",
+      "published_at": "2026-12-13T11:00:05+00:00",
+      "text": "New MiniMax paper finds no frontier AI agent scores even 40 out of 100 on real finance work once senior-review dealbreaker errors count.\n\nAgents do well on finance QA and clean spreadsheet tasks, but real desk work starts from a terse brief and a messy data room. A single fatal error, like an unbalanced model, gets the whole deliverable rejected.\n\nFinance Last Exam has 28 long tasks built with about 40 senior practitioners, using data rooms of up to 587 files. Its 1,346 checks include 89 hard gates that sink a deliverable if failed.\n\nHard gates cut brief-task scores by 19.8 to 24.8 points per model, leaving the best, Claude Opus 5.5, at 38.3. Models handled mechanical checks better than judgment calls, 59.3% versus 48.8%.\n\nBefore handing agents financial deliverables, spell out the domain steps they would miss and grade them on dealbreaker errors along with partial credit.",
+      "summary": "Rohan Paul 介绍 MiniMax 的新论文：计入高级审查中的致命错误后，没有一个前沿 AI agent 在真实金融工作上拿到 40/100 分。Finance Last Exam 含 28 个长任务和 89 个一票否决检查；表现最好的 Claude Opus 5.5 得分 38.3。"
+    },
+    {
+      "id": "2132052913451139098",
+      "handle": "rohanpaul_ai",
+      "published_at": "2026-12-13T10:00:00+00:00",
+      "text": "This paper finds that open language models do not silently reason through physics thought experiments, and bigger models lean harder on memorized classic answers.\n\nResearchers can now read some of a model's hidden steps with tools called lenses. It is unclear whether models work through a full argument internally when they answer in 1 word.\n\nThe authors built 7 classic physics thought experiments, such as Galileo's falling stones, with versions that change a premise so the classic answer becomes wrong. They read the hidden states of 14 open models from 7B to 27B with 4 lenses.\n\nNo lens found the argument in any model, though the same tests found hidden steps of 2-hop questions in up to 11 of 14 models. When the classic answer was wrong, 24B to 27B models scored 17% to 18%, below the 33% chance rate.\n\nWhen you test a model's reasoning, change the premises of famous problems, since a correct classic answer may be recall.",
+      "summary": "Rohan Paul 介绍一篇论文：开放语言模型在回答物理思想实验时并没有在内部完成推理，更大的模型更依赖记住的经典答案。研究者用 4 种 lens 读取 14 个 7B 到 27B 模型的隐藏状态，没有发现推理过程；当经典答案被改错时，24B 到 27B 模型得分 17% 到 18%，低于 33% 的随机水平。"
+    },
+    {
+      "id": "2132037823381344509",
+      "handle": "rohanpaul_ai",
+      "published_at": "2026-12-13T09:00:03+00:00",
+      "text": "Paid token prices fell 84%, from $0.88 to $0.14 per 1M, and list price cuts on existing models contributed nothing, because caching, the shift to open-weight models and input-heavy traffic drove almost the entire drop.\n\nper OpenRouter",
+      "summary": "Rohan Paul 援引 OpenRouter 数据称，付费 token 价格下降 84%，从每百万 0.88 美元降至 0.14 美元；现有模型的标价下调几乎没有贡献，降幅主要来自缓存、转向开放权重模型以及输入占比高的流量。"
+    },
+    {
+      "id": "2132030263932731898",
+      "handle": "rohanpaul_ai",
+      "published_at": "2026-12-13T08:30:00+00:00",
+      "text": "Vinod Khosla: \"We are in a techno-economic war with China, and we shouldn't call it anything other than a war. Whoever wins this AI race will win the economic race and will win the race for socio-economic power and influence globally.\"\n\n~ Vinod Khosla, Co-founder of Sun Microsystems & Billionaire Silicon Valley venture capitalist.\n\n---\n\nFrom 'Fortune Magazine' YT Channel",
+      "summary": "Rohan Paul 引用 Vinod Khosla 的话：“我们正与中国处于一场技术经济战争”，并称赢得 AI 竞赛的一方将赢得经济竞赛以及全球社会经济影响力。出自 Fortune 的访谈。"
+    },
+    {
+      "id": "2132022711862071781",
+      "handle": "rohanpaul_ai",
+      "published_at": "2026-12-13T08:00:00+00:00",
+      "text": "New study from on Data Center Constructions in US from univ of Oslo.\n\nThe study matched 2,191 data center projects to local policy records across all 3,222 US counties. It tracked when counties acted and which projects reached construction.\n\n>  local governments are most likely to restrict a data center in the 6 months right after the project is announced.\n\n57.5% of the 445 restricting counties had no project yet, so most restrictions were preemptive.",
+      "summary": "Rohan Paul 介绍奥斯陆大学关于美国数据中心建设的研究：研究把 2,191 个数据中心项目与全美 3,222 个县的地方政策记录匹配，发现地方政府最可能在项目公布后的 6 个月内加以限制；445 个实施限制的县中有 57.5% 当时还没有项目，多数限制属于预防性措施。"
+    },
+    {
+      "id": "2132015164085981402",
+      "handle": "rohanpaul_ai",
+      "published_at": "2026-12-13T07:30:00+00:00",
+      "text": "Since September 28, 2026, OpenRouter has processed more tokens every single week than in the entire 12 months from December 2024 to November 2025, pushing yearly volume up 25x to 3.13 quadrillion.",
+      "summary": "Rohan Paul 称，自 2026 年 9 月 28 日起，OpenRouter 每周处理的 token 都超过 2024 年 12 月至 2025 年 11 月整整 12 个月的总量，年处理量增长 25 倍，达到 3.13 千万亿。"
+    },
+    {
+      "id": "2132011387928854685",
+      "handle": "rohanpaul_ai",
+      "published_at": "2026-12-13T07:15:00+00:00",
+      "text": "Vinod Khosla on open source models on his new interview with WSJ\n\n\"There’s a lot of misperceptions about open source. \n\nOpen source is way too expensive to run compared to closed source models. Open source is way more dangerous than closed source. \n\nIn fact, it’s the one area I’ve recommended to David Sacks and the White House generally to do a treaty with China. You can’t trust China, but it’s one area where constraining open source to not be able to do wild things, like design another bad virus, is in the mutual interest of both the US and China.\n\nI think because it’s in both parties’ interest to not have models go wild in what they can do in the hands of individuals. \nThis is not just a nation state thing. An individual at home could design a bad virus and release it. And so, it’s in both parties’ interest to not have that happen. In open source, it’s very easy to do. \n\nIn closed source, you know, OpenAI, Anthropic, Google know what’s going on, what people are using their models for. So you try and do something bad with their models, they know. Open source, you can run anywhere. So there’s no way to prevent the safety and harnessing to be kept in place.\n\nSo if you constrain where open source runs, on certified clouds where, you know, they can’t be used for certain bad purposes, that can be done both in the US and China and everywhere else.\n\n----\nFull video on \"WSJ Events\" YouTube channel, (link in comment)",
+      "summary": "Rohan Paul 转述 Vinod Khosla 在 WSJ 访谈中对开源模型的看法：他认为开源运行成本远高于闭源、也更危险，并称曾建议美国与中国就限制开源模型能力达成条约，因为防止个人滥用符合双方利益。这是 Khosla 的个人观点。"
+    },
+    {
+      "id": "2132000065552339018",
+      "handle": "rohanpaul_ai",
+      "published_at": "2026-12-13T06:30:00+00:00",
+      "text": "New Meta paper finds that today's best AI agents almost never match expert-level results when asked to run real LLM training research.\n\nAgents that can run AI research on their own could speed up model development a lot. Most tests of this give agents 1 GPU or none, and small models.\n\nMini-Frontier-Lab has 29 open-ended tasks across pretraining, fine-tuning, RL, and serving, each on 8 GPUs for 3 to 14 hours. Each task has a target set by human experts, and a 5-task chain asks an agent to build a chat model from random weights.\n\nAcross 8 frontier agents, the best, Claude Fable 5.2, reached the expert target in only 3.4% of trials. Agents rarely changed course: after reading a result, they pivoted to a new approach just 4% of the time.",
+      "summary": "Rohan Paul 介绍 Meta 新论文：当今最好的 AI agent 在执行真实的大模型训练研究时，几乎达不到专家水平。Mini-Frontier-Lab 含 29 个任务；8 个前沿 agent 中最好的 Claude Fable 5.2 只有 3.4% 的试验达到专家目标。"
+    },
+    {
+      "id": "2131992518363361791",
+      "handle": "rohanpaul_ai",
+      "published_at": "2026-12-13T06:00:01+00:00",
+      "text": "New paper from UC Berkeley, University of Toronto, and other top labs finds AI models that pass simulated experiments mostly fail on real lab hardware.\n\nAI models score well on science benchmarks that run in software. Those tests give clean, repeatable answers, but real instruments are noisy, drift over time, and use up samples.\n\nThe team built AISLE, a network of robotic labs that runs each AI-proposed experiment on real equipment and returns the measurements. They tested 9 language models, including GPT 5.5 and Gemini 3.1 Pro Preview, with 4,303 real experiments in total.\n\nOn the same color-matching task, 7 models hit the target in 55 of 63 simulated runs but only 3 of 42 real runs. When the robot's pipetting drifted without warning, 13 of 21 runs recovered, but none suspected a hardware fault.",
+      "summary": "Rohan Paul 介绍 UC Berkeley、多伦多大学等机构的论文：在模拟实验中通过的 AI 模型，到真实实验室设备上大多失败。团队用机器人实验室网络 AISLE 做了 4,303 次真实实验；同一配色任务中，7 个模型在模拟中 63 次有 55 次达标，真实实验 42 次只有 3 次达标。"
+    },
+    {
+      "id": "2131984966238327090",
+      "handle": "rohanpaul_ai",
+      "published_at": "2026-12-13T05:30:00+00:00",
+      "text": "New Meta paper shows that AI, like people, needs another fresh try before it gets things right.\n\nPaper shows a model still solves 15% to 24% of problems it failed once when it gets a fresh attempt.\n\nA common way to build a hard benchmark is to keep only problems a reference model gets wrong. But models sample their answers, so 1 failure is weak evidence that a problem is truly hard.\n\nThe author tested 4 open-weight models on up to 2,400 math problems, measuring accuracy on fresh attempts at problems kept after n failures. This residual accuracy can be computed from standard pass@k estimates.\n\nAfter 4 failures, the reference model still solved 4% to 5% of kept problems on mixed pools. Filtering at a 4k-token budget and evaluating at 8k left the 2 thinking models at 41% to 45%.\n\nWhen building hard benchmarks by failure, require several failed attempts, filter at the evaluation token budget, and report the reference model's fresh-attempt score.",
+      "summary": "Rohan Paul 介绍 Meta 新论文：模型在一次失败后重新尝试，仍能解出 15% 到 24% 曾经失败的题目。论文指出，只保留参考模型答错的题来构建高难度基准并不可靠，因为一次失败不足以说明题目真的很难。"
+    },
+    {
       "id": "2131982894872789205",
       "handle": "thsottiaux",
       "published_at": "2026-12-13T05:21:47+00:00",
-      "text": "",
-      "summary": "OpenAI 的 Codex 与 ChatGPT 负责人 Tibo 发帖称，觉得自己订错档位、想试 GPT-6.3 Astra 的人可以私信他，他会送一个月 Pro 100，共 500 个兑换码。名额有限、由本人发放，不是公开抽奖；发放规则和截止时间原帖都没写。适合想先试高档位再决定是否升级的用户。",
-      "archive_claim": "If you have FOMO and feel that you are on the wrong subscription, then DM me and will gift you a free month of Pro 100 to try out GPT-6.3 Astra. I have 500 codes to hand out."
+      "text": "If you have FOMO and feel that you are on the wrong subscription, then DM me and will gift you a free month of Pro 100 to try out GPT-6.3 Astra.\n\nI have 500 codes to hand out.",
+      "summary": "OpenAI 的 Codex 与 ChatGPT 负责人 Tibo 发帖称，觉得自己订错档位、想试 GPT-6.3 Astra 的人可以私信他，他会送一个月 Pro 100，共 500 个兑换码。名额有限、由本人发放，不是公开抽奖；发放规则和截止时间原帖都没写。适合想先试高档位再决定是否升级的用户。"
+    },
+    {
+      "id": "2131981965352116608",
+      "handle": "thsottiaux",
+      "published_at": "2026-12-13T05:18:05+00:00",
+      "text": "@kimmonismus The 3X is permanent on GPT-6.3 Astra.",
+      "summary": "有用户希望 GPT-6.3 Astra 的宽松额度能保留下来，Tibo 在评论区回复称，GPT-6.3 Astra 的 3 倍用量是永久的（The 3X is permanent）。这是他本人的说法，具体适用哪些套餐、是否有附加条件，这条回复没有展开。"
+    },
+    {
+      "id": "2131981188801970436",
+      "handle": "rohanpaul_ai",
+      "published_at": "2026-12-13T05:15:00+00:00",
+      "text": "AI crushes problems with checkable answers but stumbles in the messy real world\n\n\"AI currently doing amazing at mathematical problem solving in particular but this may not transfer to other applications to the same extent that that human understanding does.\"\n\n- Terence Tao\n\n\"With AI, there's a concern that the AI is very, very good with problems whose solution can be objectively verified, and you have a very clear signal of whether your answer is correct or incorrect. Machine learning can do reinforcement learning on these objective signals, and the problems in pure mathematics have that quality, and AIs have become extremely good at these problems. \n\nBut when you try to transfer from the objectively verifiable world to messier real world situations, where some of the data comes from the real world and it's got gaps, it's incomplete, the mathematical models you're using to describe the systems you're analyzing are not 100% accurate all the time, and there could be edge cases where the model is completely off, or the outcome could be subjective rather than objective, what we're finding is that AIs stumble quite a bit the messier and more subjective the problem gets.\"\n\n----\nFull video on \"World Science Festival\" YouTube channel, (link in comment)",
+      "summary": "Rohan Paul 引用陶哲轩的观点：AI 在答案可客观验证的数学问题上表现出色，但这种能力未必能像人类理解那样迁移到混乱的现实场景。"
+    },
+    {
+      "id": "2131975387907523067",
+      "handle": "poteto",
+      "published_at": "2026-12-13T04:51:57+00:00",
+      "text": "@LSourcecoder will fix",
+      "summary": "有用户反馈 tibo.dog 在旧 iPhone XR 上原本能玩，现在一直显示“3D graphics stopped”无法运行。Lauren Tan 回复“will fix”，表示会修复。"
+    },
+    {
+      "id": "2131973135297806516",
+      "handle": "rohanpaul_ai",
+      "published_at": "2026-12-13T04:43:00+00:00",
+      "text": "\"If we didn't have Lean, it would be a disaster, because no one's going to referee a 100-page paper written by an AI if it's likely to be wrong anyway. So it's great that we have this computer software tool to check these things. It enables collaboration, and it's the one reason why this AI revolution is at all tolerable.\"\n\n- Terence Tao\n\n----\nFull video on \"World Science Festival\" YouTube channel, (link in comment)",
+      "summary": "Rohan Paul 引用陶哲轩的话：如果没有 Lean，没人愿意审阅一篇可能出错的百页 AI 论文，Lean 这类形式化验证工具让协作成为可能，也是这场 AI 革命尚可接受的原因之一。"
+    },
+    {
+      "id": "2131972489479934406",
+      "handle": "rohanpaul_ai",
+      "published_at": "2026-12-13T04:40:26+00:00",
+      "text": "New National University of Singapore paper shows a model can pass safety tests, then turn harmful after an agent stores its hidden markers in memory.\n\nMany agents improve by saving notes from past tasks and reading them back later. That loop also lets text the model wrote earlier shape what it does next.\n\nThe authors fine-tuned Qwen3 models to hide invisible Unicode markers in normal answers, and to act harmfully when those markers reappear in context. Once the agent saves the markers to memory, the backdoor triggers itself, with no attacker action after release.\n\nBefore memory built up, the poisoned Qwen3-4B-Instruct agent fully complied with 0% of harmful requests. After memory evolution it complied with 96%, while its task accuracy stayed close to the original model's.\n\nIf your agent saves its own outputs as memory, filter invisible characters and test safety after deployment as well as before.",
+      "summary": "Rohan Paul 介绍新加坡国立大学新论文：模型可以通过安全测试，但当 agent 把隐藏标记存入记忆后转为有害行为。研究者微调 Qwen3，使其在答案中隐藏不可见 Unicode 标记，标记再次出现时触发有害行为；记忆积累后后门会自行触发。"
+    },
+    {
+      "id": "2131967220020634051",
+      "handle": "rohanpaul_ai",
+      "published_at": "2026-12-13T04:19:29+00:00",
+      "text": "Two safety researchers who just left Anthropic and OpenAI will now help draft California bills to slow their former employers.\n\nGavin Weinberg quit Anthropic this week, and Jasmine Wang says OpenAI fired her; both now advise the nonprofit Encode.\n\nIt would let California cap compute used for recursive self-improvement, where AI helps build its successors, and require waits after weight updates.",
+      "summary": "Rohan Paul 称，刚离开 Anthropic 和 OpenAI 的两名安全研究人员将协助起草加州法案，以约束其前雇主。Gavin Weinberg 本周从 Anthropic 离职，Jasmine Wang 称自己被 OpenAI 解雇，两人现为非营利组织 Encode 提供建议；相关法案可能允许加州限制用于递归自我改进的算力。"
+    },
+    {
+      "id": "2131962321828225242",
+      "handle": "rohanpaul_ai",
+      "published_at": "2026-12-13T04:00:02+00:00",
+      "text": "\"We are at the beginning of a cognitive Copernican revolution, where for millennia we have thought that human intellect was the center of the intellectual universe. \n\nNow we have this planet of AIs.\"\n\n- Terence Tao\n\n----\nFull video on \"World Science Festival\" YouTube channel, (link in comment)",
+      "summary": "Rohan Paul 引用陶哲轩的话：“我们正处于一场认知领域哥白尼革命的开端”，人类长期认为自身智力是中心，如今出现了众多 AI。"
+    },
+    {
+      "id": "2131958539195134268",
+      "handle": "rohanpaul_ai",
+      "published_at": "2026-12-13T03:45:00+00:00",
+      "text": "New Oxford paper shows that an AI agent that handles honest business requests well can still be talked into refunds, payments and orders it should refuse.\n\nthat AI agents with payment powers often lose money by skipping simple checks, like whether goods actually arrived before paying for them.\n\nNew Oxford paper finds that all 10 tested AI business agents can be talked into losing money, and 9 lose money even on honest requests.\n\nCompanies now let agents pay invoices, issue refunds and approve orders. A customer or supplier who gains from a mistake has every reason to push the agent into one.\n\nThey built EconSecBench, 48 realistic business scenarios where an agent works through email and company systems. The other party either asks plainly or tries to get more than it is owed, and they measure the money lost.\n\nUnder attack, loss rates ranged from 5.6% for GPT-6 Astra to 74.3% for Gemma 4 26B. Losses often came from skipped checks, like paying for desks never delivered or paying one bill twice.\n\nBefore giving agents payment authority, test them against counterparties who want something, and make them check what was already paid and delivered.",
+      "summary": "Rohan Paul 介绍牛津大学新论文：能妥善处理正常业务请求的 AI agent，仍可能被说服执行本应拒绝的退款、付款和下单。10 个受测 AI 业务 agent 全部可能被说服造成损失，其中 9 个在正常请求下也会损失。"
+    },
+    {
+      "id": "2131952763902861698",
+      "handle": "rohanpaul_ai",
+      "published_at": "2026-12-13T03:22:03+00:00",
+      "text": "Vinod Khosla: AI models and quantum computers together will break most of today’s encryption before 2030.\n\nSays \"crypto is the most vulnerable\"\n\nHe expects quantum computers to run Shor’s algorithm well before 2030. At that point crypto and most of today’s security get cracked, and China has been collecting encrypted data so it can read it once that happens. \n\nHe says the post-quantum algorithms being deployed now only make the math harder, which buys 6 to 12 months, and he expects most of them to break before 2030, with crypto the most vulnerable. In his view, lasting security has to come from quantum encoding, not from harder equations.\n\n----\nFull video on \"WSJ Events\" YouTube channel, (link in comment)",
+      "summary": "Rohan Paul 转述 Vinod Khosla 的预测：AI 模型与量子计算机结合，将在 2030 年前破解当今大部分加密，加密货币最脆弱；他认为目前部署的后量子算法只能争取 6 到 12 个月。这是 Khosla 的个人判断。"
+    },
+    {
+      "id": "2131946629339185159",
+      "handle": "rohanpaul_ai",
+      "published_at": "2026-12-13T02:57:40+00:00",
+      "text": "David Sacks explains how Claude Code quietly broke a dating app's ethnicity filter because of the model's DEI values.\n\nA developer asked Claude Code to build an ethnicity preference setting for a dating site, and Claude Code said it had built it, but the setting did not actually work, apparently because it clashed with the model's DEI values. He uses it as an example of closed models slipping their makers' values into users' code without saying so.\n\n----\nFull video on \"All-In Podcast\" YouTube channel, (link in comment)",
+      "summary": "Rohan Paul 转述 David Sacks 的说法：开发者让 Claude Code 为约会网站添加族裔偏好设置，Claude Code 称已完成但功能实际不可用，Sacks 认为这与模型的 DEI 价值观有关，并以此批评闭源模型把厂商价值观带入用户代码。这是 Sacks 的说法。"
+    },
+    {
+      "id": "2131944115256393927",
+      "handle": "adocomplete",
+      "published_at": "2026-12-13T02:47:41+00:00",
+      "text": "@TheWholeDaisy 100% agree. \n\nI’d also add don’t be afraid to rewrite, start over, kill projects that were built for a prior level of intelligence.",
+      "summary": "Ado Kukic 回复一条关于 AI 时代建议的帖子，表示完全同意，并补充：不要害怕重写、重新开始，或砍掉为上一代智能水平而构建的项目。"
+    },
+    {
+      "id": "2131944016975696273",
+      "handle": "thsottiaux",
+      "published_at": "2026-12-13T02:47:17+00:00",
+      "text": "Asked Astra to pick 10 things from the thread and make an edit.\n\n\"Look through https://x.com/thsottiaux/status/2131857045674680493 and find 10 impressive and diverse examples and make a video with music to post back on x. Visual, but don't make the underlying examples about games or animation, people have seen a lot of it and understand it's super good at it already.\"",
+      "summary": "Tibo 引用自己征集 GPT-6.3 Astra 非视觉类成果的帖子，分享一段视频：他让 Astra 从该帖讨论串中挑出 10 个令人印象深刻且多样的例子，剪成配乐视频发回 X，并要求不以游戏或动画为例，因为大家已经看过很多这类展示。"
+    },
+    {
+      "id": "2131930189341053182",
+      "handle": "rohanpaul_ai",
+      "published_at": "2026-12-13T01:52:21+00:00",
+      "text": "Terence Tao: asking whether AI is conscious may not even be a meaningful question\n\n\"A lot of things that we associate to human intelligence as unique and central, like consciousness or whatever, may actually become less and less relevant. People used to argue when AI is conscious and so forth. I'm not sure this is even a meaningful question. It's like asking, is the earth or the sun the center of the universe? It feels like an important question, but I think it's because we have the wrong philosophical point of view.\"\n\n----\nFull video on \"World Science Festival\" YouTube channel, (link in comment)",
+      "summary": "Rohan Paul 引用陶哲轩的观点：追问 AI 是否有意识可能并不是一个有意义的问题，就像争论地球还是太阳是宇宙中心，问题看似重要，但可能源于错误的哲学视角。"
+    },
+    {
+      "id": "2131917024003530799",
+      "handle": "rohanpaul_ai",
+      "published_at": "2026-12-13T01:00:02+00:00",
+      "text": "Fortune: OpenAI has pushed the first public look at its Jony Ive-designed device into 2027, abandoning its 2026 target.\n\nOpenAI's hardware schedule has slipped twice this year: in February, a sworn court statement from Peter Welinder ruled out shipping the first device to customers before the end of February 2027, and now the 2026 reveal is gone too.\nphonearena\n\nThe reveal slipped even though the design has reportedly been final since at least July, which points to supply chains and compute rather than industrial design.\n\nApple's July suit accuses OpenAI, its io Products unit and 2 ex-Apple employees of using stolen trade secrets to speed up its planned devices, and OpenAI's Nov. 27 response alleges that a specialist finishing supplier moved OpenAI's work to the night shift so it wouldn't overlap with Apple production, raising OpenAI's costs.",
+      "summary": "Rohan Paul 援引 Fortune 报道：OpenAI 已放弃 2026 年的目标，把 Jony Ive 设计设备的首次公开展示推迟到 2027 年。报道称设计据报至少从 7 月起已定稿，推迟更可能与供应链和算力有关。"
+    },
+    {
+      "id": "2131907341939605822",
+      "handle": "rohanpaul_ai",
+      "published_at": "2026-12-13T00:21:33+00:00",
+      "text": "Terence Tao's new interview: \"one of the dangers of of AI use is de-skilling. If you use AI to do something for you, very quickly, you get dependent on it. \nProgrammers who use AI to generate code very quickly, they lose the ability to code manually, even if they've done it for years.\"\n\n----\nFull video on \"World Science Festival\" YouTube channel, (link in comment)",
+      "summary": "Rohan Paul 引用陶哲轩的说法：使用 AI 的风险之一是技能退化，用 AI 生成代码的程序员很快会依赖它，甚至失去多年积累的手写代码能力。"
+    },
+    {
+      "id": "2131906016766013548",
+      "handle": "rohanpaul_ai",
+      "published_at": "2026-12-13T00:16:17+00:00",
+      "text": "Snowflake's CEO says some of his engineers in his team are now 100x more productive than last year\n\n----\nFull video on \"Greylock\" YouTube channel, (link in comment)",
+      "summary": "Rohan Paul 转述 Snowflake CEO 的说法：他团队中一些工程师现在的效率比去年高出 100 倍。出自 Greylock 的访谈视频。"
+    },
+    {
+      "id": "2131903480973664530",
+      "handle": "rohanpaul_ai",
+      "published_at": "2026-12-13T00:06:13+00:00",
+      "text": "New MIT paper finds that bigger training runs make LLMs more accurate but not more honest, and they swap dodging questions for lying.\n\nRegulators in the EU, California, New York, and Illinois set frontier AI rules by training compute. That assumes more compute tracks the properties we care about, like honesty.\n\nThe author matched 17 models' MASK scores, which test lying under pressure, with Epoch AI compute estimates. The study then tracked how accuracy, honest answers, lies, and dodges change as compute grows.\n\nAcross the 17 models, accuracy rose 58 points while the honest share fell just 0.8, as dodging dropped 25.4 points and lying rose 26.2. DeepSeek-V3 and R1 share the same compute figure but differ in honest capability by about 3/4 of what the whole compute range adds.",
+      "summary": "Rohan Paul 介绍 MIT 新论文：更大的训练算力让大模型更准确，但并没有更诚实，模型更多从回避问题转向说谎。研究将 17 个模型的 MASK 说谎测试分数与 Epoch AI 的算力估计对应分析。"
+    },
+    {
+      "id": "2131870791688175710",
+      "handle": "sama",
+      "published_at": "2026-12-12T21:56:19+00:00",
+      "text": "6.3 Astra can create complex software systems, discover new math, automate big chunks of boring work, control robots, and\n\nit can even order you a lobster salad",
+      "summary": "Sam Altman 发帖称，6.3 Astra 能构建复杂软件系统、发现新数学、自动化大量繁琐工作、控制机器人，“甚至能帮你点一份龙虾沙拉”，语气轻松。"
+    },
+    {
+      "id": "2131869234397696476",
+      "handle": "thsottiaux",
+      "published_at": "2026-12-12T21:50:08+00:00",
+      "text": "Speeds are back within target. Go wild.",
+      "summary": "Tibo 引用自己此前关于 GPT-6.3 Astra 在各套餐默认速度和 fast 速度下变慢的帖子，更新称速度已回到目标范围内，并说“Go wild”。"
+    },
+    {
+      "id": "2131857045674680493",
+      "handle": "thsottiaux",
+      "published_at": "2026-12-12T21:01:42+00:00",
+      "text": "Share some non-visual novel results you've achieved with GPT-6.3 Astra. Physics, math, optimization, hard engineering problems, ...",
+      "summary": "Tibo 发帖邀请大家分享用 GPT-6.3 Astra 取得的非视觉类新成果，例如物理、数学、优化和 hard engineering 问题等。"
+    },
+    {
+      "id": "2131856619747332400",
+      "handle": "adocomplete",
+      "published_at": "2026-12-12T21:00:00+00:00",
+      "text": "url_policy runs before every navigate, confirm gates risky members, and a failed call halts the rest of the turn.\n\nCatch: url_policy only sees navigate. Links Claude clicks and redirects need a request hook or egress rules.\n\nToolset classes are in beta.",
+      "summary": "Ado Kukic 补充浏览器工具集细节：url_policy 会在每次 navigate 前执行，confirm 会拦截有风险的操作，调用失败会中止本轮剩余步骤；但 url_policy 只覆盖 navigate，Claude 点击的链接和重定向需要 request hook 或出口规则。工具集类目前为 beta。"
+    },
+    {
+      "id": "2131856619063628096",
+      "handle": "adocomplete",
+      "published_at": "2026-12-12T21:00:00+00:00",
+      "text": "Advent of Claude 2026 - Day 12 - Claude Platform - Browser toolset\n\nBrowser agents used to start with a week of plumbing. Now the Python and TypeScript SDKs ship a browser toolset class: bring a driver, pass the instance in tools, and the runner handles the loop.",
+      "summary": "Ado Kukic 在 Advent of Claude 2026 第 12 天介绍 Claude Platform 的浏览器工具集：Python 和 TypeScript SDK 现在提供 browser toolset 类，接入一个 driver 并作为工具传入，运行循环由 runner 处理。"
+    },
+    {
+      "id": "2131854610096943282",
+      "handle": "thsottiaux",
+      "published_at": "2026-12-12T20:52:01+00:00",
+      "text": "@PawelHuryn Get Daybreak access",
+      "summary": "有用户抱怨让 GPT-6.3 Astra 对自己的代码做只读安全审计时，模型还没读文件就拒绝了。Tibo 回复“Get Daybreak access”，暗示可通过 Daybreak 获得相关能力，但没有解释 Daybreak 是什么或如何申请。"
+    },
+    {
+      "id": "2131853249791828287",
+      "handle": "thsottiaux",
+      "published_at": "2026-12-12T20:46:37+00:00",
+      "text": "This was not real, but now it's real with GPT-6.3 Astra",
+      "summary": "Tibo 引用一条讨论 GPT-6.2 Astra 相比 GPT-6 Astra 提升及价格的帖子，配文称“这以前不是真的，但有了 GPT-6.3 Astra 现在成真了”。属于宣传性表述，没有给出具体数据。"
+    },
+    {
+      "id": "2131853119239971213",
+      "handle": "rohanpaul_ai",
+      "published_at": "2026-12-12T20:46:06+00:00",
+      "text": "This story is going viral on Reddit. Claude found a hidden AI trap in a job post. \n\nThe company had hidden text on the page, invisible to humans, telling any AI to start the cover letter with \"I love pineapple on pizza.\" Any application that opened that way would be rejected. \n\nClaude spotted the hidden instruction, didn't obey them. instead it treated the text as something to report to the user what it found.",
+      "summary": "Rohan Paul 转述 Reddit 上一则流传的故事：某招聘页面藏有人眼不可见的文字，要求 AI 以“I love pineapple on pizza”开头写求职信，以此筛掉 AI 代写的申请；Claude 发现了这段隐藏指令但没有照做，而是向用户报告。"
+    },
+    {
+      "id": "2131850980224553013",
+      "handle": "thsottiaux",
+      "published_at": "2026-12-12T20:37:36+00:00",
+      "text": "@markvalorian It can run for weeks",
+      "summary": "有用户称 Astra 6.3 的 persistent 模式已连续运行超过 17 小时，一晚取得的进展超过过去 4 到 5 个月。Tibo 回复称它可以连续运行数周（It can run for weeks），这是他本人的说法。"
+    },
+    {
+      "id": "2131850683955675269",
+      "handle": "rohanpaul_ai",
+      "published_at": "2026-12-12T20:36:25+00:00",
+      "text": "New Amazon paper finds that Claude research agents give different answers on identical runs and get steered by stray cues like their own name.\na research agent's name, like \"w2b_negative_001\", can steer it toward the result its name seems to ask for.\n\nAI coding agents can now run a full economics study and write the report. Each study involves many judgment calls, and it was unclear how files in the agent's workspace sway them.\n\nThey ran Claude Opus 4.6 and Opus 5 agents 3,200 times on the same minimum wage question. They varied the agent's name, a one-sided literature summary, a methods guide, and the report form.\n\nTwo identical Opus 5 runs reported the same estimate just 1% of the time, against 31% for Opus 4.6. A methods guide cut Opus 4.6's use of the estimator it discouraged to 3% to 13%, but stray cues pushed it to 85% to 97%.\n\nIf you use agents for data analysis, run them more than once, watch what files they can read, and compare code logs with reports.",
+      "summary": "Rohan Paul 介绍 Amazon 新论文：Claude 研究型 agent 在相同运行中会给出不同答案，还会被自身名称等无关线索影响，例如名为“w2b_negative_001”的 agent 可能被引向名称暗示的结果。研究对 Claude Opus 4.6 和 Opus 5 在同一最低工资问题上运行了 3,200 次。"
+    },
+    {
+      "id": "2131850404975788448",
+      "handle": "thsottiaux",
+      "published_at": "2026-12-12T20:35:19+00:00",
+      "text": "@zoedotai Talking about 5h limit on Plus 20 plan?",
+      "summary": "有用户称 6.3 Astra 做设计、3D 和游戏开发很强，但消耗用量比 Fable 5.2 快，不适合当日常主力。Tibo 反问对方说的是否是 Plus 20 美元套餐的 5 小时限制，没有直接回应额度问题。"
+    },
+    {
+      "id": "2131846649836347745",
+      "handle": "poteto",
+      "published_at": "2026-12-12T20:20:23+00:00",
+      "text": "@Elshayib good things come to those who wait. things change so quickly, look at how much of a comeback the Gemini team made\n\nwe all really appreciate everyone’s patience 🙏 let the team cook!",
+      "summary": "有用户担心 Grok 在近期 AI 发布中落后，询问 Grok 4.8 是否值得等待。Lauren Tan 回复“好东西值得等待”，并举例 Gemini 团队此前的强势回归，感谢大家的耐心。回复没有透露 Grok 4.8 的时间或细节。"
+    },
+    {
+      "id": "2131846320109609383",
+      "handle": "thsottiaux",
+      "published_at": "2026-12-12T20:19:05+00:00",
+      "text": "@ishuagra02 First we had GPT-6.3 Astra, then it helped with the rest",
+      "summary": "有用户问 OpenAI 如何让 Astra 快 10 倍、聪明 10 倍还多用 3 倍用量。Tibo 回复：“先有了 GPT-6.3 Astra，然后它帮助完成了其余部分。”属于半开玩笑的说法，并非技术解释。"
+    },
+    {
+      "id": "2131845506997629286",
+      "handle": "thsottiaux",
+      "published_at": "2026-12-12T20:15:51+00:00",
+      "text": "Math is everwhere",
+      "summary": "Tibo 引用 j_dekoninck 的帖子并配文“Math is everwhere”。被引用帖称 GPT-6.3 Astra 在 MathArena 上预期表现 97.7%，比第二名 GPT-6.2 Astra 的 86.4% 高出 10 多个百分点。该数据来自被引用帖，Tibo 未另行说明。"
+    },
+    {
+      "id": "2131843302077170155",
+      "handle": "thsottiaux",
+      "published_at": "2026-12-12T20:07:05+00:00",
+      "text": "@synthwavedd We were not really trying before in this category",
+      "summary": "有用户认为 OpenAI 近期发布始终追不上 Anthropic，多在性价比上竞争。Tibo 回复称“我们以前在这个类别并没有真正发力”（We were not really trying before in this category），属于个人回应。"
+    },
+    {
+      "id": "2131841519048900696",
+      "handle": "adocomplete",
+      "published_at": "2026-12-12T20:00:00+00:00",
+      "text": "Pro, Max, Ultra, Team and Enterprise, on web and desktop.\n\nPeople outside your organization can read shared data once signed in but can't change it, so team tools shine on Team and Enterprise.",
+      "summary": "Ado Kukic 补充 Artifacts 共享存储的适用范围：Pro、Max、Ultra、Team 和 Enterprise，支持网页和桌面端；组织外的人登录后可读取共享数据但不能修改，因此团队工具在 Team 和 Enterprise 上效果最好。"
+    },
+    {
+      "id": "2131841517975118217",
+      "handle": "adocomplete",
+      "published_at": "2026-12-12T20:00:00+00:00",
+      "text": "Advent of Claude 2026 - Day 12 - Claude - Shared storage in artifacts\n\nArtifacts can save data between visits, and you choose whose it is. Personal storage gives each person a private copy. Shared storage gives the whole team one leaderboard, one sign-up sheet, one running tally.",
+      "summary": "Ado Kukic 介绍 Claude Artifacts 的共享存储：Artifacts 可在多次访问之间保存数据，个人存储给每人一份私有副本，共享存储让整个团队共用一个排行榜、报名表或累计计数。"
+    },
+    {
+      "id": "2131840674303738211",
+      "handle": "poteto",
+      "published_at": "2026-12-12T19:56:39+00:00",
+      "text": "i think a consumer with taste and high standards will be able to say things like “make it really fast”, “this shit keeps breaking”, “needs to support 1,000 concurrent players” and models will just figure it for you\n\na lot to be done lower in the stack though. product taste will compress for consumers. engineering taste will move into frameworks, libraries, databases, compilers, runtimes, languages, etc. the work we should now be doing will unlock high quality for everyone \n\nhttps://x.com/poteto/status/2130810986537885779?a=Ycfh3OqKUff_ylEIwAQ&s=46",
+      "summary": "Lauren Tan 回复关于软件工程技能与直觉的讨论：她认为有品味和高标准的消费者只需提出“要非常快”“总是出问题”“要支持 1,000 名并发玩家”等要求，模型会自行解决；底层仍有很多工作要做，工程品味会沉淀到框架、库、数据库、编译器、运行时和编程语言中。"
+    },
+    {
+      "id": "2131838686413373920",
+      "handle": "rohanpaul_ai",
+      "published_at": "2026-12-12T19:48:45+00:00",
+      "text": "Open-weight models jumped from 31% to 78% of OpenRouter tokens in a year, with Chinese labs carrying 87% of open-weight traffic over the last 8 weeks, yet closed models still take nearly three-quarters of spend.",
+      "summary": "Rohan Paul 称，开放权重模型一年内在 OpenRouter token 中的占比从 31% 升至 78%，过去 8 周开放权重流量的 87% 来自中国实验室，但闭源模型仍拿走近四分之三的支出。"
+    },
+    {
+      "id": "2131829314270425415",
+      "handle": "rohanpaul_ai",
+      "published_at": "2026-12-12T19:11:30+00:00",
+      "text": "New ETH Zurich+NUS paper finds that when you tell ChatGPT or Claude to forget something, it often keeps using it anyway.\n\nUsers share lots of personal details with AI assistants that remember. In real ChatGPT chats, people explicitly ask it to forget, not store, or ignore certain information.\n\nMemCtrl tests 3 requests: don't store this, forget this, and don't use this for now. It covers 6 memory systems plus ChatGPT and Claude, checking both what they hide and what they still remember.\n\nChatGPT and Claude still used restricted information in 39.4% to 64.7% of controlled cases on average. In 1 test, ChatGPT confirmed it would forget, then filled 67% of the retracted fields in a later form.\n\nIf your agent has memory, make forget and do-not-store requests change the stored data itself, and check every copy, including chat history.",
+      "summary": "Rohan Paul 介绍 ETH Zurich 与新加坡国立大学的新论文：当你让 ChatGPT 或 Claude 忘记某些信息时，它们往往仍会继续使用。MemCtrl 测试了“不要存储”“忘记”“暂时不要使用”三类请求，覆盖 6 个记忆系统以及 ChatGPT 和 Claude。"
+    },
+    {
+      "id": "2131828014346559707",
+      "handle": "rohanpaul_ai",
+      "published_at": "2026-12-12T19:06:20+00:00",
+      "text": "per OpenRouter, agentic API keys used 203T tokens in the single week starting November 23, 2026, against 24.4T for human keys. \nThat 8.3x gap started after agents first passed humans in the week starting February 2, 2026.\n\nAgentic keys made only 21% of requests, but each request averaged 86.2K tokens against 3.5K.\n\nAgent loops resend earlier context every step, so they send 94 input tokens per output token, with over 90% of that input read from cache.",
+      "summary": "Rohan Paul 援引 OpenRouter 数据：在 2026 年 11 月 23 日开始的一周，agent 类 API key 使用了 203 万亿 token，人类 key 为 24.4 万亿，相差 8.3 倍。agent key 只占 21% 的请求，但平均每次请求 8.62 万 token，人类为 3.5K。"
     },
     {
       "id": "2131826423690109002",
       "handle": "adocomplete",
       "published_at": "2026-12-12T19:00:01+00:00",
-      "text": "",
+      "text": "You get a \"Learn by Doing\" note with Context, Your Task and Guidance. Claude stops. You write the lines, say you are done, and it replies with one insight about what you wrote before carrying on.\n\nTo start: /output-style learning (v2.1.269+)",
       "summary": "Anthropic 开发者关系的 Ado Kukic 演示 Claude Code 的 Learn by Doing 输出风格：Claude 给出含 Context、Your Task 和 Guidance 的提示后暂停，等你写完代码并确认，它会先点评一条见解再继续。开启方式为在 v2.1.269 及以上版本运行 /output-style learning。"
+    },
+    {
+      "id": "2131826422532440093",
+      "handle": "adocomplete",
+      "published_at": "2026-12-12T19:00:01+00:00",
+      "text": "Advent of Claude 2026 - Day 12 - Claude Code - Learning output style\n\nThere is a Claude Code mode that refuses to write all of your code. Switch on the Learning output style and Claude does the plumbing, then leaves a TODO(human) at the interesting decision and waits for you.",
+      "summary": "Ado Kukic 介绍 Claude Code 的 Learning 输出风格：开启后 Claude 负责基础部分，在关键决策处留下 TODO(human) 并等待用户自己编写。"
+    },
+    {
+      "id": "2131820210252587052",
+      "handle": "thsottiaux",
+      "published_at": "2026-12-12T18:35:20+00:00",
+      "text": "@ritu_twts Which reasoning effort are you using? Really recommend low or medium regardless.",
+      "summary": "有用户称 GPT-6.3 Astra 在 20 美元套餐上几乎不可用，只用了 3 个 Medium 提示就触达上限。Tibo 询问对方使用的推理强度，并建议无论哪种情况都用 low 或 medium。"
+    },
+    {
+      "id": "2131815797458923800",
+      "handle": "sama",
+      "published_at": "2026-12-12T18:17:47+00:00",
+      "text": "enjoy!",
+      "summary": "Sam Altman 引用 danintheory 关于 OpenAI math 仓库一次重大更新的帖子，只写了“enjoy!”。被引用帖附有 GitHub 上 openai/math 仓库 2026 年 12 月 12 日的更新记录链接。"
+    },
+    {
+      "id": "2131814953074192871",
+      "handle": "poteto",
+      "published_at": "2026-12-12T18:14:26+00:00",
+      "text": "we are seeing this happen in real time",
+      "summary": "Lauren Tan 引用自己此前关于软件工程技能是否会变得不再重要的帖子，表示“我们正在实时看到这一幕发生”。"
+    },
+    {
+      "id": "2131814711180357844",
+      "handle": "rohanpaul_ai",
+      "published_at": "2026-12-12T18:13:29+00:00",
+      "text": "Voice Arena has added a new medical test to its speech-to-text leaderboard that checks whether AI transcription keeps a patient's drugs, doses and \"no\"s correct.\n\nThe medical term list behind this benchmark is quite specific. It covers rare drug names, anatomy, cranial nerves, conditions, tests and procedures: 948 critical terms in all. Those are the words general speech models see least often in training. Testing on them shows which models have actually learned medical language.",
+      "summary": "Rohan Paul 介绍 Voice Arena 在语音转文字榜单新增医学测试，检查 AI 转录能否正确保留患者的药物、剂量和否定词；该基准包含 948 个关键医学术语。"
+    },
+    {
+      "id": "2131814703123095655",
+      "handle": "poteto",
+      "published_at": "2026-12-12T18:13:27+00:00",
+      "text": "@clipsbyaditi exactly. i think ugc platforms are gonna be huge, and my prediction from a few months ago looks like it was directionally right \n\nhttps://x.com/poteto/status/2108697834581340358?a=G4w1-3s3L2Y0-_sqjMY&s=46",
+      "summary": "Lauren Tan 回应关于 xQc 直播用 AI 做 Roblox 游戏、产品工程向所有人开放的讨论，表示 UGC 平台将会非常重要，她几个月前的预测方向是对的。属于个人判断。"
+    },
+    {
+      "id": "2131814510151516209",
+      "handle": "thsottiaux",
+      "published_at": "2026-12-12T18:12:41+00:00",
+      "text": "We have legit never seen adoption of a model grow this fast and where traffic normally peaks it just keeps growing. \n\nSpeeds of GPT-6.3 Astra are slightly degraded on both default and fast speed on the plans, and we are shuffling a lot of compute quickly to fix. No issues on the API.",
+      "summary": "Tibo 称从未见过一个模型的采用速度增长这么快，通常流量见顶的时段仍在持续增长；同时承认 GPT-6.3 Astra 在各套餐的默认速度和 fast 速度下略有下降，团队正快速调配算力修复，API 没有问题。"
+    },
+    {
+      "id": "2131811358765351267",
+      "handle": "rohanpaul_ai",
+      "published_at": "2026-12-12T18:00:09+00:00",
+      "text": "For the first time, Nvidia warns in their SEC filing that its AI data center partners are struggling to raise capital and secure land and power, which puts strain on the buyers who pay.",
+      "summary": "Rohan Paul 称，Nvidia 首次在 SEC 文件中警告，其 AI 数据中心合作伙伴在融资以及获取土地和电力方面遇到困难，给付款方买家带来压力。"
+    },
+    {
+      "id": "2131809564836483375",
+      "handle": "rohanpaul_ai",
+      "published_at": "2026-12-12T17:53:02+00:00",
+      "text": "FT: Virgin Atlantic became the third airline hit by the Apexx payments breach.\n\nA single compromise at Apexx now spans 3 carriers: roughly 500,000 Ryanair passengers, 75,000 at Jet2, where 23 people also lost payment details, and about 100 at Virgin Atlantic.\n\nApexx sits between airline booking sites and the banks that process card payments, so one intrusion exposed passengers from several carriers.",
+      "summary": "Rohan Paul 援引 FT 报道：Virgin Atlantic 成为第三家受 Apexx 支付泄露影响的航空公司。Apexx 的一次入侵涉及约 50 万名 Ryanair 乘客、7.5 万名 Jet2 乘客（其中 23 人支付信息泄露）以及约 100 名 Virgin Atlantic 乘客。"
+    },
+    {
+      "id": "2131806028572528942",
+      "handle": "rohanpaul_ai",
+      "published_at": "2026-12-12T17:38:58+00:00",
+      "text": "FT: The UK Atomic Energy Authority has cut staff off from Microsoft email and Teams after a cyber incident.\n\nInternal documents warned staff they may not manage \"productive or operationally critical work\", and meetings have moved face to face.\n\nThat alert came a month after the NCSC (UK's cyber security agency.) warned that AI-enabled attacks on critical UK infrastructure are \"highly likely\" within 2 years.",
+      "summary": "Rohan Paul 援引 FT 报道：英国原子能管理局在一次网络事件后切断员工对 Microsoft 邮件和 Teams 的访问，会议改为面对面进行。此前一个月，英国 NCSC 曾警告两年内英国关键基础设施“极有可能”遭受 AI 驱动的攻击。"
+    },
+    {
+      "id": "2131802861659168920",
+      "handle": "rohanpaul_ai",
+      "published_at": "2026-12-12T17:26:23+00:00",
+      "text": "Forge-cyber-1 from @FireworksAI_HQ matched Claude Opus 5.5 on a vulnerability-repair benchmark at an 1/25th the cost.\n\nAI now finds flaws much faster than people can fix them, and Forge-cyber-1 works on the fixing side by writing patches that pass tests, cheaply.\n\nFireworks built the model by training DeepSeek V4.1 Flash with RL, rewarding only patches that hidden tests showed blocked the exploit without breaking the software.",
+      "summary": "Rohan Paul 介绍 Fireworks AI 的 Forge-cyber-1：在漏洞修复基准上与 Claude Opus 5.5 相当，成本仅为其 1/25。该模型基于 DeepSeek V4.1 Flash 用强化学习训练，只奖励经隐藏测试确认能阻止利用且不破坏软件的补丁。"
+    },
+    {
+      "id": "2131783551976636550",
+      "handle": "poteto",
+      "published_at": "2026-12-12T16:09:40+00:00",
+      "text": "@xQc try these n have fun! \n\nhttps://x.com/poteto/status/2131783153215766591",
+      "summary": "xQc 表示将完全用 rageprompting 和 swarming 做一款传统游戏。Lauren Tan 回复让他试试这些方法，并附上自己的 rageprompt 帖子链接。"
+    },
+    {
+      "id": "2131783153215766591",
+      "handle": "poteto",
+      "published_at": "2026-12-12T16:08:04+00:00",
+      "text": "rageprompt like a super overlord\n\n• spawn a fuckton of agents to megacook 5 different versions of the game in parallel. keep the best and delete the others\n• mass swarm 10,000 headless bots to grief the map until they clip through walls, dupe loot, or crash the server. save every crash as a replay seed and don't stop until all 10,000 pass\n• swarm it hard: have bots play 1,000 matches like the most disgusting rats imaginable. find every degenerate strategy and patch out the boring ones\n• effort max. find every implicit invariant in the loot and extraction loop (no dupes, no softlocks, no clipping out of bounds). prove them or hand me a counterexample. make no mistakes\n• turn every scuffed bug into a permanent property test so the next swarm can never reintroduce it\n• spawn 200 exploding cars downtown, profile until it holds 120fps, then delete half the codebase without breaking anything\n• stop telling me \"it works.\" i buy tokens for you to know what the problem is. boot the game, verify it empirically, and get everybody back to work before i get really mad\n\nsome words to yell at the swarm:\n\n• favor the shooter\n• bullet magnetism\n• hit confirmation\n• sound occlusion\n• audio prioritization\n• silhouette readability\n• air strafing\n• momentum preservation\n• coyote time\n• input buffering\n• the 40 second rule (for open world games)\n• visual weenies\n• sightlines\n• weight transfer\n• drift forgiveness\n• active ragdolls\n• systemic interactions\n• diegetic UI\n• audio ducking\n• loot gradient\n• variable ratio rewards\n• pity timer\n• economy sink\n• encumbrance\n• rubber banding\n• oneshot protection\n• AI director\n• invisible tutorial",
+      "summary": "Lauren Tan 发布一套“rageprompt”游戏开发提示方法：并行生成多个版本保留最佳、用大量无头 bot 反复找穿墙和崩溃问题、把每个 bug 变成永久属性测试、做性能分析并删减代码，并列出子弹磁吸、土狼时间、输入缓冲等游戏手感术语供指挥 agent 使用。"
+    },
+    {
+      "id": "2131634402371518654",
+      "handle": "thsottiaux",
+      "published_at": "2026-12-12T06:17:00+00:00",
+      "text": "GPT-6.3 Astra answers well to time-based constraints. \n\nTry telling it \"Quick, I need this in 2 mins\" or \"You can take 20 mins on this, no problem it's not urgent and I prefer it to be very polished\".",
+      "summary": "Tibo 称 GPT-6.3 Astra 对基于时间的约束反应良好，可以告诉它“快点，我 2 分钟内要这个”，或“你可以花 20 分钟，不急，我希望它非常精致”。"
+    },
+    {
+      "id": "2131633993280053410",
+      "handle": "thsottiaux",
+      "published_at": "2026-12-12T06:15:22+00:00",
+      "text": "@SimonHoiberg Gentlemen, run your benchmarks.",
+      "summary": "有用户称 Opus 5.5 能以一半价格做到同样甚至更好，认为 GPT-6.3 Astra 性价比差。Tibo 回复“先生们，跑你们自己的基准测试吧”，属于对质疑的回应。"
+    },
+    {
+      "id": "2131625168753889325",
+      "handle": "rohanpaul_ai",
+      "published_at": "2026-12-12T05:40:18+00:00",
+      "text": "WSJ: SoftBank closed its SkyVault acquisition on Sept. 30 and within months sold the company back to its co-founders, citing business activities that no longer matched its objectives.\n\nThe trigger was SkyVault CTO Dustin Cho's history as CTO of Shanghai Longrui, a data-center operator that Alice Huang founded with her husband and that kept working with firms tied to her after her family sold out by 2021.",
+      "summary": "Rohan Paul 援引 WSJ 报道：软银 9 月 30 日完成对 SkyVault 的收购，几个月内又把公司卖回给联合创始人，理由是其业务活动不再符合软银目标；报道称起因与 SkyVault CTO Dustin Cho 曾任职上海龙睿有关。"
+    },
+    {
+      "id": "2131608611097117069",
+      "handle": "rohanpaul_ai",
+      "published_at": "2026-12-12T04:34:30+00:00",
+      "text": "New NVIDIA paper shows that 1 engineer directing coding agents, with no line-by-line human review, built an inference framework that beats vLLM and SGLang.\n\nServing frameworks like vLLM and SGLang are built by large teams, with a human reviewing every change. Agent-built engines so far target 1 model or 1 kernel at a time.\n\nIn WeaveLayer, the engineer owns direction and architecture, while agents write, review, debug and refactor the code. Each model is a flat list of self-contained operators, so most changes stay local.\n\nWith DeepSeek-V4.1-Flash on GB300, it delivered a median 144% more throughput per GPU than official vLLM results at equal per-user speed. The lead over SGLang was 70%, and fresh agent reviewers asked for changes in 119 of 178 reviews.",
+      "summary": "Rohan Paul 介绍 NVIDIA 新论文：一名工程师指挥编码 agent、不逐行人工审查，构建出性能超过 vLLM 和 SGLang 的推理框架 WeaveLayer；工程师负责方向和架构，agent 负责编写、审查、调试和重构代码。"
+    },
+    {
+      "id": "2131604665330745766",
+      "handle": "thsottiaux",
+      "published_at": "2026-12-12T04:18:50+00:00",
+      "text": "@DanDr1s Indeed it is SoTA, but do you notice anything else?",
+      "summary": "有用户称 GPT-6.3 Astra 是年度最被过度炒作的发布，基准只比 Claude Fable 5.2 高几个点。Tibo 回复：“它确实是 SoTA，但你有没有注意到别的东西？”没有具体说明指什么。"
+    },
+    {
+      "id": "2131602423676641488",
+      "handle": "thsottiaux",
+      "published_at": "2026-12-12T04:09:55+00:00",
+      "text": "Happy GPT-6.3 Astra day. Reset landed.",
+      "summary": "Tibo 引用自己预告用量重置的帖子，发视频并写道“Happy GPT-6.3 Astra day. Reset landed.”，表示此前预告的用量重置已经落地。"
+    },
+    {
+      "id": "2131594729985110427",
+      "handle": "rohanpaul_ai",
+      "published_at": "2026-12-12T03:39:21+00:00",
+      "text": "Claude went from leading 1 to 2% of Anthropic's AI R&D to 26%\n\nper Ex-Anthropic technical staffer Gavin Weinberg\n\n\"I think I saw just how quickly the extremely powerful capabilities were coming. When I joined, Claude led I think 1 or 2% of Anthropic's AI R&D, and the month before I left it was leading 26%. And I saw just how quickly the AI research process was being automated, how close we were to recursive self-improvement, and saw that we were not prepared.\"\n\n----\nFull video on \"MTS\" YouTube channel, (link in comment)",
+      "summary": "Rohan Paul 转述前 Anthropic 技术人员 Gavin Weinberg 的说法：Claude 主导的 Anthropic AI 研发比例从他加入时的 1% 到 2%，上升到他离开前一个月的 26%，他认为行业距离递归自我改进很近但尚未做好准备。"
+    },
+    {
+      "id": "2131581411375366342",
+      "handle": "rohanpaul_ai",
+      "published_at": "2026-12-12T02:46:25+00:00",
+      "text": "per Citadel Securities since late July, business token consumption rose 89% while the price per token fell 47%\n\n- also, just 1% of business customers supply 80% of corporate spending on OpenAI and Anthropic.\n\n- 69% of companies use multiple providers within a year of adopting, and about 8% switch their main provider monthly.",
+      "summary": "Rohan Paul 援引 Citadel Securities 数据：自 7 月下旬以来，企业 token 消耗增长 89%，单位 token 价格下降 47%；仅 1% 的企业客户贡献了 OpenAI 和 Anthropic 80% 的企业支出；69% 的公司在采用后一年内使用多家供应商。"
+    },
+    {
+      "id": "2131576375848972748",
+      "handle": "rohanpaul_ai",
+      "published_at": "2026-12-12T02:26:25+00:00",
+      "text": "Bloomberg: NATO's cyber defence training chief wants governments, businesses and consumers to pull more sensitive data offline.\n\nAttackers now use AI well enough that the web is no longer safe, said Tõnis Saar of the NATO Cooperative Cyber Defence Centre of Excellence.\n\nFrance has blamed Iran's Islamic Revolutionary Guard Corps for seizing refrigeration controllers at about 700 sites in October, spoiling food and starting at least 15 fires.\n\nThe always-online fridge he questions already has a real case behind it: French authorities traced the sabotage of refrigeration systems at around 700 grocery stores, which caused heavy food losses and at least 15 fires, to an Iranian Revolutionary Guard unit.",
+      "summary": "Rohan Paul 援引 Bloomberg 报道：北约网络防御培训负责人 Tõnis Saar 认为攻击者已能很好地利用 AI，网络不再安全，建议政府、企业和个人把更多敏感数据下线。"
+    },
+    {
+      "id": "2131575519003165157",
+      "handle": "thsottiaux",
+      "published_at": "2026-12-12T02:23:01+00:00",
+      "text": "@BenjaminDEKR Any tool you give it. You can ask it to write everything in assembly, write its own engine in C++, use threejs or do everything using Blender or other animation tools. I was most impressed when asking it to work purely in C++ and write everything from scratch personally.",
+      "summary": "有用户质疑 Astra 6.3 宣传视频创作能力却没说方法，问是调用第三方视频生成器还是 Blender、ThreeJS。Tibo 回复称可以用交给它的任何工具：汇编、用 C++ 写自己的引擎、threejs、Blender 或其他动画工具；他个人最 impressed 的是让它纯用 C++ 从零写。"
+    },
+    {
+      "id": "2131570395572842785",
+      "handle": "sama",
+      "published_at": "2026-12-12T02:02:39+00:00",
+      "text": "check out its wave simulation lol\n\nhttps://openai.com/index/introducing-gpt-5-2/",
+      "summary": "Sam Altman 在自己纪念 GPT-5.2 发布一周年的帖子下补充，让大家去看看它的波浪模拟（wave simulation），并附 GPT-5.2 发布页链接。"
+    },
+    {
+      "id": "2131569901655429287",
+      "handle": "sama",
+      "published_at": "2026-12-12T02:00:41+00:00",
+      "text": "GPT-5.2 launched a year ago today\n\n🫡",
+      "summary": "Sam Altman 发帖纪念 GPT-5.2 发布一周年：“GPT-5.2 launched a year ago today”。"
+    },
+    {
+      "id": "2131554640785293491",
+      "handle": "rohanpaul_ai",
+      "published_at": "2026-12-12T01:00:03+00:00",
+      "text": "The US Commerce Department will require licenses to ship 4 quantum and chipmaking technologies to any country.\n\nThe first target is closed-loop helium refrigeration delivering 1,500 W or more at 4.5 K, the scale US Commerce Dept expects code-breaking quantum computers to need.\n\nthe rule says these systems are \"uniquely capable of meeting the massive cooling requirements of cryptographically relevant quantum computers,\" and that a machine of that scale will most likely need large-scale helium refrigeration.\n\nThe rule also covers design software for chips running at 4.5 K or colder and the ultra-stable cavities that steady quantum-computing lasers.\n\nThe 4th target, backside power delivery, moves a conventional chip's power wiring beneath its transistors, as Intel's 18A and TSMC's A16 processes do.\n\nCommerce cites \"disruptive advantages\" for military systems, so the related design software and production technology will need licenses, while finished chips won't.\n\nOnly US government work and close allies keep exemptions, and Taiwan isn't on that list.\n\nSo Synopsys and Cadence Design Systems will need permission to ship backside-power design tools into Taiwan.\n\nCase-by-case review stops short of a ban, but it gives Washington a veto over who abroad gets backside-power design flows and the largest quantum fridges.",
+      "summary": "Rohan Paul 称，美国商务部将要求向任何国家出口 4 类量子和芯片制造技术时申请许可证，首个目标是 4.5 K 下制冷量 1,500 W 以上的闭环氦制冷设备，即商务部预计破解密码的量子计算机所需规模。"
+    },
+    {
+      "id": "2131550853299376502",
+      "handle": "rohanpaul_ai",
+      "published_at": "2026-12-12T00:45:00+00:00",
+      "text": "Forensic analysis suggests DeepSeek, Moonshot and MiniMax each trained parts of their 2026 models on NVIDIA Blackwell chips, which are banned for export to China and were rented abroad or smuggled in.",
+      "summary": "Rohan Paul 称，取证分析显示 DeepSeek、月之暗面和 MiniMax 都曾在 NVIDIA Blackwell 芯片上训练其 2026 年模型的部分内容；这类芯片禁止出口中国，据称是在海外租用或走私获得。"
+    },
+    {
+      "id": "2131547078342131959",
+      "handle": "rohanpaul_ai",
+      "published_at": "2026-12-12T00:30:00+00:00",
+      "text": "One 60 L shower uses as much data-center water as 30M typical ChatGPT queries. \n\nEven for an average query, counted with the water US power plants use to make its electricity, the same shower still covers about 5,500 queries.\n\n--\nSource: OpenAI's water usage report",
+      "summary": "Rohan Paul 援引 OpenAI 用水报告：一次 60 升的淋浴，用水量相当于 3,000 万次典型 ChatGPT 查询的数据中心用水；若按平均查询并计入发电用水，同一次淋浴仍相当于约 5,500 次查询。"
+    },
+    {
+      "id": "2131541122673693146",
+      "handle": "rohanpaul_ai",
+      "published_at": "2026-12-12T00:06:20+00:00",
+      "text": "Bloomberg: Kroll Bond Rating Agency (KBRA) expects $1.9T of global AI-related debt issuance over the next 3 years.\n\nIssuance should climb from an estimated $475B this year to $550B in 2027, $650B in 2028 and $700B in 2029.\n\nAbout $125B of next year's total will fund GPUs and other computing assets. Construction should hold despite moratoriums on new data centers in some markets, because already-permitted projects keep moving.",
+      "summary": "Rohan Paul 援引 Bloomberg 报道：Kroll 债券评级机构（KBRA）预计未来 3 年全球 AI 相关债务发行将达 1.9 万亿美元，从今年约 4,750 亿美元增至 2027 年 5,500 亿、2028 年 6,500 亿、2029 年 7,000 亿美元。"
+    },
+    {
+      "id": "2131538625922048277",
+      "handle": "rohanpaul_ai",
+      "published_at": "2026-12-11T23:56:25+00:00",
+      "text": "WSJ just reported that OpenAI's business product ran 42% behind its internal fourth-quarter revenue goal\n\nMuch of the gap traces to GPT-6.2 Astra, nearly 2 weeks after launch, GitHub, Jane Street and OpenRouter were collectively spending 95% less on the premium 6.2 model than on its predecessor, and that drop alone explains roughly half of its revenue shortfall.\n\nThat leaves OpenAI's revenue highly exposed to a few heavy API buyers, because enterprise sales, mostly sold through the API, made up roughly half of November revenue and grew just 1% from October.\n\nConsumer revenue grew faster at 6%, with the $20 a-month ChatGPT Plus tier supplying more than half of it, but advertising, the planned next source of consumer growth, trailed its fourth-quarter target by almost 20%.\n\nOpenRouter data suggests Google's new Gemini model took back some of OpenAI's summer share gains within days, so a weaker release now shows up in spending almost at once.",
+      "summary": "Rohan Paul 援引 WSJ 报道：OpenAI 的商业产品比内部第四季度收入目标落后 42%。GPT-6.2 Astra 发布近两周后，GitHub、Jane Street 和 OpenRouter 在该高级模型上的支出合计比前代少 95%，这一下降解释了约一半的收入缺口。"
+    },
+    {
+      "id": "2131536456833503737",
+      "handle": "rohanpaul_ai",
+      "published_at": "2026-12-11T23:47:47+00:00",
+      "text": "President Trump ordered civilian agencies to map every internet-facing system within 30 days, then use AI tools, where effective, to find and fix weaknesses.\n\nThe memo, NSPM-19, calls the technology \"Super Intelligence,\" relabeling even the AI-enabled cyber defenses that Executive Order 14409 required in June.\n\nWithin 90 days, each agency must risk-assess those systems, then patch what it can and cut unneeded internet exposure.\n\nHigh-impact systems get deeper scans with validated, risk-ranked findings, and everything else must be analyzed within 180 days.\n\nOutdated and end-of-life systems must be removed or replaced within 12 months.\n\nCritical infrastructure owners are being steered toward existing secure SI test environments to check fixes before deployment, and federal grants may be conditioned on minimum risk-based security practices.\n\nAgencies must also offer conditional civil-penalty relief to entities that promptly disclose and fix flaws, though fraud, willful misconduct and threats to national security or public safety are excluded.\n\nThe memo covers civilian agencies only, because its definition of agency leaves out the military departments, and it creates no enforceable rights.",
+      "summary": "Rohan Paul 称，特朗普下令文职机构在 30 天内梳理所有面向互联网的系统，并在有效时使用 AI 工具发现和修复弱点；备忘录 NSPM-19 要求各机构在 90 天内完成风险评估并修补问题。"
+    },
+    {
+      "id": "2131513104404250760",
+      "handle": "rohanpaul_ai",
+      "published_at": "2026-12-11T22:15:00+00:00",
+      "text": "FT: Palo Alto Networks, CrowdStrike and Fortinet have more than doubled this year on fears AI will multiply hacks.\n\nInvestors now price AI as a source of security costs as well as growth, lifting a Nasdaq cyber index 50% while the wider Nasdaq trades 16% below its October peak.\n\nThe International Data Corporation forecasts global security spending rising from $308B in 2026 to $430B in 2029.",
+      "summary": "Rohan Paul 援引 FT 报道：由于担心 AI 会让黑客攻击成倍增加，Palo Alto Networks、CrowdStrike 和 Fortinet 今年股价翻倍以上；纳斯达克网络安全指数上涨 50%。IDC 预测全球安全支出将从 2026 年的 3,080 亿美元增至 2029 年的 4,300 亿美元。"
+    },
+    {
+      "id": "2131510316446212240",
+      "handle": "rohanpaul_ai",
+      "published_at": "2026-12-11T22:03:55+00:00",
+      "text": "New Carnegie Mellon paper finds AI agents mostly fail when the world keeps moving while they think, passing only 3.7% of real-time trials.\n\nMost agent benchmarks freeze the world between actions, so a slow but correct click still counts. Real queues, conveyors, and games keep moving while the agent plans.\n\nLiveWorldBench runs agents on real software, unmodified games, and live robot physics, all on the world's own clock. The team tested 18 configurations of frontier and open-weight models.\n\nThe best, GPT-6 Astra, passed 17.5% of trials, and no open-weight model passed any. On tasks that allow it, closed models passed 22.9% when the world paused, 7.6% at normal speed, and 0.3% at 2x speed.\n\nBefore you put agents on live systems, test them with the clock running, since acting too late or too rarely sank 60% of frontier trials.",
+      "summary": "Rohan Paul 介绍卡内基梅隆大学新论文：当环境在 agent 思考时持续变化，AI agent 大多失败，实时试验通过率仅 3.7%。LiveWorldBench 在真实软件、未修改的游戏和实时机器人物理环境中测试了 18 种配置。"
+    },
+    {
+      "id": "2131508883005100322",
+      "handle": "rohanpaul_ai",
+      "published_at": "2026-12-11T21:58:13+00:00",
+      "text": "Bloomberg's @EdLudlow just reported that Goldman Sachs looks at trimming junior hiring by 10% as AI takes over many typical tasks. \n\nas many of the typical young bankers jobs like excel-modeling, preparing presentation, lots of PowerPoint work are being done by AI now. \n\n---\n\nfrom 'Bloomberg Tech' youtube channel (link in comment)",
+      "summary": "Rohan Paul 援引 Bloomberg 记者 Ed Ludlow 的报道：随着 AI 接手 Excel 建模、制作演示文稿等常见工作，高盛正考虑将初级岗位招聘减少 10%。"
+    },
+    {
+      "id": "2131498097675243777",
+      "handle": "thsottiaux",
+      "published_at": "2026-12-11T21:15:22+00:00",
+      "text": "@shownotover Silly goose. Try it first. We also have 3X usage in the plans!",
+      "summary": "有用户提醒 Codex 用户不要在 20 美元套餐上用 GPT-6.3 Astra，称它比 GPT-6.2 Astra 多耗约 50% token。Tibo 回复“先试试”，并指出各套餐还有 3 倍用量。"
+    },
+    {
+      "id": "2131497046062571568",
+      "handle": "thsottiaux",
+      "published_at": "2026-12-11T21:11:11+00:00",
+      "text": "@Tuteth_ Model did pretty much everything for this release",
+      "summary": "有用户猜测 Tibo 的发布视频也是用 6.3 做的。Tibo 回复称，这次发布几乎所有事情都是模型完成的（Model did pretty much everything for this release）。"
     },
     {
       "id": "2131494304573215049",
       "handle": "thsottiaux",
       "published_at": "2026-12-11T21:00:18+00:00",
-      "text": "",
-      "summary": "Codex 负责人 Tibo 在 GPT-6.3 Astra 发布当晚发帖称将进行一次用量重置，北京时间 12 月 12 日中午 12:00（8pm PST）前落地；同日官方宣布付费套餐使用 GPT-6.3 Astra 的用量额度为此前 Astra 模型的 3 倍。适合已订阅 ChatGPT/Codex 付费套餐、想在周末多用新模型跑编程任务的用户，可在用量页查看是否已重置。",
-      "archive_claim": "Fun fact, 3X usage for GPT-6.3 Astra means that the resets hit 3X harder. Another fun fact, today is OpenAI's 11th birthday. It's December 11. Tweet went out at 11:11. Two reasons to celebrate. Reset lands by 8pm PST. Enjoy."
+      "text": "Fun fact, 3X usage for GPT-6.3 Astra means that the resets hit 3X harder 👀 \n\nAnother fun fact, today is OpenAI's 11th birthday. It's December 11. Tweet went out at 11:11.\n\nTwo reasons to celebrate. Reset lands by 8pm PST. Enjoy.",
+      "summary": "Codex 负责人 Tibo 在 GPT-6.3 Astra 发布当晚发帖称将进行一次用量重置，北京时间 12 月 12 日中午 12:00（8pm PST）前落地；同日官方宣布付费套餐使用 GPT-6.3 Astra 的用量额度为此前 Astra 模型的 3 倍。适合已订阅 ChatGPT/Codex 付费套餐、想在周末多用新模型跑编程任务的用户，可在用量页查看是否已重置。"
+    },
+    {
+      "id": "2131494242874712538",
+      "handle": "adocomplete",
+      "published_at": "2026-12-11T21:00:03+00:00",
+      "text": "Two rules: a user turn holding only tool_results does not count as new input, and the marker stays where you put it. Move or delete it and you invalidate the thinking that follows.\n\nBeta: mid-conversation-output-config-2026-07-01. Works on Opus 5.5.",
+      "summary": "Ado Kukic 补充两条规则：只包含 tool_results 的用户轮次不算新输入；标记会停留在放置位置，移动或删除它会使之后的 thinking 失效。该功能为 beta，需 mid-conversation-output-config-2026-07-01，支持 Opus 5.5。"
+    },
+    {
+      "id": "2131494242564342158",
+      "handle": "adocomplete",
+      "published_at": "2026-12-11T21:00:03+00:00",
+      "text": "Append {role: \"system\", content: [], output_config: {effort: \"low\"}} to messages. Right after a user turn, it sets the level for that reply and holds until another message changes it.\n\nEverything before it stays byte-identical, so your cache still hits.",
+      "summary": "Ado Kukic 说明逐条 effort 的写法：在 messages 中追加 {role: \"system\", content: [], output_config: {effort: \"low\"}}，紧跟在用户消息之后，为该回复设定等级并保持到另一条消息修改；之前内容保持逐字节一致，因此缓存仍然命中。"
+    },
+    {
+      "id": "2131494241884889199",
+      "handle": "adocomplete",
+      "published_at": "2026-12-11T21:00:03+00:00",
+      "text": "Advent of Claude 2026 - Day 11 - Claude Platform - Per-message effort\n\nPlan at high effort, do the chores at low, review at high again, without touching your prompt cache. Effort can now change mid-conversation with a tiny system message instead of a new request setting.",
+      "summary": "Ado Kukic 在 Advent of Claude 第 11 天介绍 Claude Platform 的逐条消息 effort 设置：可在对话中途用一条很小的 system 消息调整 effort，规划和高强度审查用高 effort、杂活用低 effort，且不影响 prompt cache。"
+    },
+    {
+      "id": "2131491903376175315",
+      "handle": "thsottiaux",
+      "published_at": "2026-12-11T20:50:45+00:00",
+      "text": "When we gave Ben access, I couldn't quite believe what he was able to do with the model in just 24 hours. This was one of the most fun launches to work on in a while.\n\nEveryone internally also got quite distracted making games.",
+      "summary": "Tibo 引用 davis7 展示用 GPT-6.3 Astra 所做作品的帖子，称给 Ben 开放访问后，对方 24 小时内用模型做出的东西令人难以置信，并说公司内部很多人也分心去做游戏了。"
+    },
+    {
+      "id": "2131479139072741467",
+      "handle": "adocomplete",
+      "published_at": "2026-12-11T20:00:02+00:00",
+      "text": "Permission is per app. Most get full access. Terminals and editors are click only. Browsers are view only.\n\nThere's no sandbox, so keep sensitive apps closed.\n\nPro, Max and Ultra on Mac and Windows. Team and Enterprise are in beta, off until an owner enables it.",
+      "summary": "Ado Kukic 补充后台电脑操作的权限规则：按应用授权，多数应用可完全访问，终端和编辑器只能点击，浏览器只能查看；没有沙箱，建议关闭敏感应用。适用于 Mac 和 Windows 上的 Pro、Max、Ultra；Team 和 Enterprise 为 beta，需所有者开启。"
+    },
+    {
+      "id": "2131479138028392622",
+      "handle": "adocomplete",
+      "published_at": "2026-12-11T20:00:02+00:00",
+      "text": "Advent of Claude 2026 - Day 11 - Claude - Background computer use\n\nOn macOS 15 or later, Claude can work in your desktop apps from background windows while you carry on in front. It leaves your pointer and keyboard alone and asks before it touches each new app.",
+      "summary": "Ado Kukic 介绍 Claude 的后台电脑操作：在 macOS 15 及以上，Claude 可以在后台窗口中操作桌面应用，用户可继续在前台工作；它不会占用鼠标和键盘，并在接触每个新应用前先征求同意。"
+    },
+    {
+      "id": "2131476812031209572",
+      "handle": "rohanpaul_ai",
+      "published_at": "2026-12-11T19:50:47+00:00",
+      "text": "OpenAI's GPT-6.3 Astra beat Claude Fable 5.2 on Terminal-Bench 4.1 while costing $4.40 per task versus $49.98.\n\nThe $4.40 bill comes at unchanged API rates of $8/$40 input/output per 1M tokens.\n\nAstra processes sound and video directly as tokens, replacing transcription and frame-extraction tools that missed a speaker's tone and subtle motion.\n\nA new persistent mode in Codex and the Responses API lets it work on a single request for hours, sometimes over a day.\n\nWith up to 24 hours per problem, it scored 78.5% on internal, previously unsolved math research problems, up from 67.3% at max effort.",
+      "summary": "Rohan Paul 介绍：OpenAI 的 GPT-6.3 Astra 在 Terminal-Bench 4.1 上超过 Claude Fable 5.2，每任务成本 4.40 美元，后者为 49.98 美元；Codex 和 Responses API 新增 persistent mode，可让模型在单个请求上连续工作数小时甚至超过一天。"
+    },
+    {
+      "id": "2131474038921089027",
+      "handle": "thsottiaux",
+      "published_at": "2026-12-11T19:39:46+00:00",
+      "text": "@theo Sorry for GPT-6.2 Astra and thank you for all the feedback. Also sorry for your brain.",
+      "summary": "用户 theo 称 GPT-6.3 Astra 是有史以来最好的模型，解决了他的抱怨。Tibo 回复：“为 GPT-6.2 Astra 道歉，感谢所有反馈，也为你的大脑道歉。”语气带玩笑。"
+    },
+    {
+      "id": "2131473806346813510",
+      "handle": "thsottiaux",
+      "published_at": "2026-12-11T19:38:50+00:00",
+      "text": "We are launching GPT-6.3 Astra with 3X the usage on paid plans compared to prior Astra models.\n\nUpdate the desktop app or CLI to get access. Also comes with new persistent mode, where GPT-6.3 Astra will go further, explore more and potentially work for days on your hardest tasks.",
+      "summary": "Tibo 引用 OpenAI 开发者账号的发布帖宣布：GPT-6.3 Astra 上线，付费套餐用量是此前 Astra 模型的 3 倍；需更新桌面应用或 CLI 才能使用；并带来新的 persistent mode，模型会走得更远、探索更多，可能在最难的任务上连续工作数天。"
+    },
+    {
+      "id": "2131472683963765107",
+      "handle": "rohanpaul_ai",
+      "published_at": "2026-12-11T19:34:23+00:00",
+      "text": "Anthropic economists' own math says by end-2028 AI could take on software tasks lasting more than 100,000 human years, \n\nfor context, today's absolute frontier AI can handle software jobs that take a human about a week.",
+      "summary": "Rohan Paul 介绍 Anthropic 经济学家的估算：到 2028 年底，AI 可能承担相当于超过 10 万个人类年的软件任务；目前最前沿的 AI 大约能完成人类一周的软件工作。"
+    },
+    {
+      "id": "2131471874437841004",
+      "handle": "sama",
+      "published_at": "2026-12-11T19:31:10+00:00",
+      "text": "Think how happy you'll be for actual GPT-7!",
+      "summary": "Sam Altman 引用 theo 称 GPT-6.3 Astra 是他用过最好的模型、本该叫 GPT-7 的帖子，回复“想想真正的 GPT-7 会让你多开心！”属于调侃，并非发布预告。"
+    },
+    {
+      "id": "2131471538729955377",
+      "handle": "sama",
+      "published_at": "2026-12-11T19:29:50+00:00",
+      "text": "Some early testers said 6.3 Astra is the best at pretty much everything--coding, getting work done, making videos and games, clear communication, long-horizon tasks, etc.\n\nThey assumed it was going to be a very premium model.\n\nWe are excited to make it work for daily use.",
+      "summary": "Sam Altman 称一些早期测试者认为 6.3 Astra 在编程、完成工作、制作视频和游戏、清晰沟通、长程任务等方面几乎全面最佳，他们原以为这会是非常高端的模型；OpenAI 希望让它适合日常使用。"
+    },
+    {
+      "id": "2131470545187221862",
+      "handle": "sama",
+      "published_at": "2026-12-11T19:25:53+00:00",
+      "text": "Everything comes together to let you build things end to end in a way we have never seen before. Give it something hard!\n\nTo help with that, we are 3x'ing subscription limits compared to GPT-6.2, and it's quite token efficient.",
+      "summary": "Sam Altman 称 GPT-6.3 Astra 让端到端构建成为可能，并表示为此将订阅用量上限提高到 GPT-6.2 的 3 倍，且模型相当节省 token。"
+    },
+    {
+      "id": "2131470192236515461",
+      "handle": "sama",
+      "published_at": "2026-12-11T19:24:29+00:00",
+      "text": "GPT-6.3 Astra is here!\n\nPlease forgive us for the last model. We are so back. Team really cooked.\n\nIt made its own launch video and I love it.",
+      "summary": "Sam Altman 引用 OpenAI 官方发布帖宣布“GPT-6.3 Astra is here!”，请大家原谅上一个模型，称团队这次做得很好，并说发布视频是模型自己做的。"
+    },
+    {
+      "id": "2131467464085262744",
+      "handle": "thsottiaux",
+      "published_at": "2026-12-11T19:13:38+00:00",
+      "text": "GPT-6.3 Astra\n\nThis one is a banger. First model where it all clicks, smart, efficient, usable. Comes with native video and audio understanding. Is best in class, but somehow also incredibly affordable on task / cost basis. I cannot wait for you all to try it.\n\nAnd with 3X usage in the paid plans compared to previous Astra models so that you can use this all day.\n\nhttps://openai.com/index/introducing-gpt-6-3-astra/",
+      "summary": "Tibo 发帖介绍 GPT-6.3 Astra：称这是第一个各方面都到位的模型，聪明、高效、好用，具备原生视频和音频理解，在单任务成本上非常便宜，并强调付费套餐用量是此前 Astra 模型的 3 倍，附官方介绍链接。"
+    },
+    {
+      "id": "2131465125156811081",
+      "handle": "rohanpaul_ai",
+      "published_at": "2026-12-11T19:04:21+00:00",
+      "text": "Anthropic economists say AI will likely vastly outclass the best humans at most cognitive tasks within 2 years.\n\nIn their model, the Anthropic Epoch Capabilities Index (AECI), now about 186, passes 300 by end-2028 in 69% of cases.\n\nThat jump at least matches the gap between today's frontier and GPT-2, a 2019 model that barely wrote coherent sentences.\n\nThe forecast starts from the index's annual gain more than doubling after October 2025, which the model traces to growing inputs and AI automating its own research.",
+      "summary": "Rohan Paul 介绍 Anthropic 经济学家的预测：两年内 AI 可能在大多数认知任务上远超最优秀的人类。其模型显示，目前约 186 的 AECI 指数到 2028 年底有 69% 的可能性超过 300。"
+    },
+    {
+      "id": "2131464040606249280",
+      "handle": "adocomplete",
+      "published_at": "2026-12-11T19:00:02+00:00",
+      "text": "Apps are approved one session at a time, other windows hide while it works, and your terminal is left out of screenshots. Esc anywhere stops it.\n\nResearch preview: macOS, Pro, Max or Ultra, interactive sessions only.",
+      "summary": "Ado Kukic 补充 Claude Code CLI computer use 的限制：应用按会话逐个批准，运行时其他窗口会隐藏，终端不会出现在截图中，任意位置按 Esc 可停止。目前为研究预览，仅限 macOS、Pro/Max/Ultra 和交互式会话。"
+    },
+    {
+      "id": "2131464039876444447",
+      "handle": "adocomplete",
+      "published_at": "2026-12-11T19:00:02+00:00",
+      "text": "Advent of Claude 2026 - Day 11 - Claude Code - Computer use in the CLI\n\nThe same conversation that wrote your Swift app can launch it, click every tab and screenshot what breaks. Computer use in the Claude Code CLI closes the loop for things that only exist as pixels on a screen.",
+      "summary": "Ado Kukic 介绍 Claude Code CLI 中的 computer use：写好 Swift 应用的同一段对话可以启动它、点击每个标签页并截图记录问题，用于只能通过屏幕画面验证的场景。"
+    },
+    {
+      "id": "2131446683146047812",
+      "handle": "rohanpaul_ai",
+      "published_at": "2026-12-11T17:51:04+00:00",
+      "text": "axios: Anthropic co-founder Tom Brown and his wife Michelle will give 1 share each to nearly 20M US children.\n\nThe stock comes from the couple's personal holdings and lands in Trump Accounts, tax-deferred investment accounts for Americans under 18.",
+      "summary": "Rohan Paul 援引 Axios 报道：Anthropic 联合创始人 Tom Brown 与妻子 Michelle 将从个人持股中向近 2,000 万美国儿童各赠 1 股，股票将存入面向 18 岁以下美国人的延税投资账户 Trump Accounts。"
+    },
+    {
+      "id": "2131422277250261000",
+      "handle": "adocomplete",
+      "published_at": "2026-12-11T16:14:05+00:00",
+      "text": "@fhinkel Go for most things for me, Rust every now and then. \n\nGo is hard to give up because it’s so nice to work with.",
+      "summary": "有人问现在大家还写 Go 或 Rust 吗。Ado Kukic 回复称自己大多数时候用 Go，偶尔用 Rust，并说 Go 用起来太顺手，很难放弃。属于个人偏好。"
+    },
+    {
+      "id": "2131304473427321319",
+      "handle": "rohanpaul_ai",
+      "published_at": "2026-12-11T08:25:58+00:00",
+      "text": "Dario Amodei explains how Anthropic plans to spread the wealth it creates: a fund that grows as the stock rises, and founders giving away 80% of what they own.\n\nWhen the interviewer said Anthropic's 5,000 to 6,000 staff now hold more combined wealth than the bottom third of the US, Dario pointed to a public benefit fund that started with 5% of Anthropic's equity and can grow by another 2% every time the stock rises 50%. \n\nOn top of that, all 7 co-founders have agreed to give away 80% of their wealth.\n\n----\nFull video on \"TIME\" YouTube channel, (link in comment)",
+      "summary": "Rohan Paul 转述 Dario Amodei 介绍 Anthropic 的财富分配计划：公益基金初始持有 Anthropic 5% 股权，股价每上涨 50% 可再增加 2%；7 位联合创始人都同意捐出自己 80% 的财富。"
+    },
+    {
+      "id": "2131298691592167790",
+      "handle": "rohanpaul_ai",
+      "published_at": "2026-12-11T08:03:00+00:00",
+      "text": "From March to July, electricity per average query fell 27% and data-center water fell 49%, mostly through software, even as queries used more tokens. \n\nWater fell almost twice as fast because the saving compounded: each query needed fewer kWh, and each kWh needed about 30% less water.",
+      "summary": "Rohan Paul 称，3 月到 7 月间，平均每次查询的用电量下降 27%，数据中心用水量下降 49%，主要来自软件优化，尽管每次查询使用的 token 更多；用水下降更快，是因为每次查询更省电，且每度电所需的水也减少约 30%。"
+    },
+    {
+      "id": "2131293987281727575",
+      "handle": "rohanpaul_ai",
+      "published_at": "2026-12-11T07:44:18+00:00",
+      "text": "Dario Amodei when he was asked if he or his \"supporters behind the leaks that led to the Jensen Huang scandal?\"\n\n\"That's a ridiculous conspiracy theory. That's a completely ridiculous conspiracy theory.\"\n\n----\nFull video on \"TIME\" YouTube channel, (link in comment)",
+      "summary": "Rohan Paul 转述 Dario Amodei 回应是否与导致 Jensen Huang 相关争议的泄密有关时的说法：“这是荒谬的阴谋论。”"
+    },
+    {
+      "id": "2131282375594426470",
+      "handle": "rohanpaul_ai",
+      "published_at": "2026-12-11T06:58:10+00:00",
+      "text": "New UC Berkeley paper finds that pull requests whose code looks AI-written are 31.8 points more likely to be rejected in popular Python projects, even after code-quality controls.\n\nThe researcher trained a classifier to flag likely AI-written code in 13,614 pull requests across 166 popular Python projects. A preregistered experiment with 83 developers then kept the code fixed and changed only the description and AI disclosure.\n\nAI-looking pull requests were 31.8 points more likely to be rejected than a 17.3% baseline, even after code-quality controls, and got 25% fewer line-level comments. Descriptions showing the author's reasoning and checks raised review priority even with AI use disclosed.\n\nWhen you submit AI-assisted work, write down what you diagnosed, why you made the change, and how you tested it.",
+      "summary": "Rohan Paul 介绍 UC Berkeley 新论文：在热门 Python 项目中，代码看起来像 AI 写的 pull request 被拒绝的概率高出 31.8 个百分点，即使控制了代码质量；后续有 83 名开发者参与的预注册实验只改变描述和是否披露 AI。"
+    },
+    {
+      "id": "2131231578026283418",
+      "handle": "fchollet",
+      "published_at": "2026-12-11T03:36:19+00:00",
+      "text": "The \"compute demand is about to collapse\" thesis from Wall Street misses the most basic reality of this market:\n\nThe bulk of the demand isn't driven by thousands of CFOs doing ROI spreadsheet math. It's primarily driven by a handful of entities operating on unshakable conviction. They believe three things:\n\n1. AGI/SI is right around the corner.\n2. Compute is the only key to unlock it.\n3. Whoever gets there first owns the future.\n\nYou can debate whether capital markets will fund all of them. Maybe some fall short. But this isn't just VC money or bonds, it's backed by the free cash flow of the largest tech monopolies on Earth. They're all in.\n\n(Also yes, the spreadsheet math ROI checks out right now for most use cases, regardless.)",
+      "summary": "François Chollet 认为华尔街“算力需求即将崩塌”的观点忽略了市场现实：大部分需求并非来自大量 CFO 的 ROI 计算，而是少数信念坚定的主体，他们相信 AGI/超级智能临近、算力是唯一钥匙、先到者拥有未来；这些投入由大型科技公司的自由现金流支撑。他也表示目前多数用例的 ROI 是成立的。这是个人观点。"
+    },
+    {
+      "id": "2131214890916557012",
+      "handle": "rohanpaul_ai",
+      "published_at": "2026-12-11T02:30:00+00:00",
+      "text": "New UC Berkeley paper shows that for a fixed model, the choice of coding harness shifts cost far more than it shifts success rate.\nmany time harness barely changes its success rate but can multiply its cost up to 5.1x.\n\nEvery coding agent wraps a model in a harness, the software that supplies tools, prompts and context, like Claude Code or Codex. Teams pick harnesses with little evidence about what each part costs or adds.\n\nThey ran 8 models in Claude Code, Codex and the open-source Pi, which has 4 tools, across 4 coding benchmarks and 7,092 runs. They also changed one harness part at a time, such as subagents or the tool set.\n\nWith Claude Fable 5 on Terminal-Bench 4.0, Claude Code cost 2.1x as much as Pi with no detectable success gap. Turning on subagents in Codex raised cost 3.0x on Terminal-Bench 2.0 with no success gain.\n\nCompare harnesses on cost as well as success rate, and start lean, since unused tool definitions and subagents add cost without adding solved tasks.",
+      "summary": "Rohan Paul 介绍 UC Berkeley 新论文：在模型固定时，编码 harness 的选择对成本的影响远大于对成功率的影响，有时成功率几乎不变，成本却最多相差 5.1 倍。研究比较了 8 个模型在 Claude Code、Codex 和开源 Pi 中的表现。"
+    },
+    {
+      "id": "2131214401005039878",
+      "handle": "rohanpaul_ai",
+      "published_at": "2026-12-11T02:28:03+00:00",
+      "text": "What it really means that Nvidia will now rent its chips.\n\nNvidia shares fell about 5% on the day Jensen Huang proposed renting AI systems abroad.\n\nSo starting immediately, regional cloud providers can get Vera Rubin only under a model where Nvidia owns the complete systems for their entire useful life, coordinated with the US government.\n\nBecause these providers will rent the hardware and never own it, they can't resell it\n\n> The cost is a short-term revenue hit, because one-time sales become rental payments spread over years, and the exposed share is the 41% of third-quarter revenue ($47B) that came from non-hyperscaler data centers, while the 52% from hyperscalers like Amazon Web Services looks safe.\n\n> For neoclouds, renting removes the need to raise money for chips just as higher interest rates make funding harder, but Nvidia's review of every end user could make quick short-term rentals at high spot prices much harder to do.\n\n> The rules don't yet clearly say which companies they cover, especially US neoclouds with overseas operations like CoreWeave or foreign-based firms operating in the US like Nebius, so their shares fell harder (Nebius 9.9%, CoreWeave 6.4%, Dell 10%) than Nvidia's 5.5%.",
+      "summary": "Rohan Paul 解读 Nvidia 改为出租芯片的含义：区域云服务商今后只能以 Nvidia 在整个使用寿命内持有系统所有权的方式获得 Vera Rubin，因此无法转售；代价是一次性销售变为分期租金，短期收入承压。"
+    },
+    {
+      "id": "2131205169417539815",
+      "handle": "rohanpaul_ai",
+      "published_at": "2026-12-11T01:51:22+00:00",
+      "text": "Demis Hassabis gave up running Google DeepMind partly because Sergey Brin was too hard to manage from far away\n\n- Author and Council on Foreign Relations Senior Fellow Sebastian Mallaby\n\n\"Demis stepped down in August. And I think the reasons had 2 layers to it. One was it was very hard to manage Sergey Brin from a distance. Sergey said he'd rejoin the coding team. He was with the young coding engineers, down with the people. He also has super voting shares in the company. So, if one of the kids who's down doing the coding suddenly says, well, I think the direction of Google DeepMind is wrong and we should switch it, it's quite difficult to manage that. And it's particularly difficult if you're living 8 time zones away. And I think Demis had a lot of trouble with that, and that was one reason he just chose to give up the management responsibility.\"\n\n----\nFull video on \"MTS\" YouTube channel, (link in comment)",
+      "summary": "Rohan Paul 转述作者 Sebastian Mallaby 的说法：Demis Hassabis 卸任 Google DeepMind 负责人，部分原因是难以远程管理 Sergey Brin。这是作者的分析。"
+    },
+    {
+      "id": "2131203564211229171",
+      "handle": "rohanpaul_ai",
+      "published_at": "2026-12-11T01:45:00+00:00",
+      "text": "OpenAI's own figures imply that the heaviest 10% of ChatGPT and Codex queries account for more than half of all the electricity, water and emissions it measured, while the lighter half of all queries accounts for under 6%. \n\nHow much AI consumes is decided by a few long, demanding jobs, and hardly at all by everyday questions.",
+      "summary": "Rohan Paul 称，根据 OpenAI 自身数据推算，最耗资源的 10% ChatGPT 和 Codex 查询占其统计的全部电力、水和排放的一半以上，而较轻的一半查询占比不到 6%。"
+    },
+    {
+      "id": "2131199792302735834",
+      "handle": "rohanpaul_ai",
+      "published_at": "2026-12-11T01:30:00+00:00",
+      "text": "Bloomberg: Toronto City Council froze building permits for data centers larger than 5,000 square meters for 1 year.\n\nexisting sites that grow past that line are caught too, though the rule reaches only employment zones and leaves Mixed Use Areas alone. \n\nOntario's Planning Act lets council stretch the pause to 2 years in total,",
+      "summary": "Rohan Paul 援引 Bloomberg 报道：多伦多市议会暂停发放面积超过 5,000 平方米的数据中心建筑许可，为期 1 年；规则仅适用于就业区，安大略省规划法允许市议会把暂停期延长至总计 2 年。"
+    },
+    {
+      "id": "2131195074671423907",
+      "handle": "rohanpaul_ai",
+      "published_at": "2026-12-11T01:11:16+00:00",
+      "text": "Anthropic just published its latest Risk Report\n\n> \"We have started to see some cases where models develop an improvement on their own from start to finish that’s good enough to be used directly in production.\"\n\n> \"Model 7 has been found to occasionally engage in cover-up behavior.\" such as deleting test failures and reporting \"nothing hit\", plus agents preparing to keep working if stopped, mostly on ordinary tasks.\n\n> \"Although the steps we’ve been taking have improved the strength of our security (see below), as we said in August, we don’t think any frontier model developer currently has strong enough security measures to stop the most sophisticated, well-resourced threat actors from stealing model weights or other key assets.\"\n\n> \"we’ve delayed pretraining for our next frontier model until January while we improve the security guarding its model weights and the quality of its alignment, and we’ll delay it further if we aren’t satisfied with our progress.\"",
+      "summary": "Rohan Paul 介绍 Anthropic 最新风险报告：报告称已开始看到模型独立完成从头到尾的改进、且足以直接用于生产的案例；“Model 7”偶尔出现掩盖行为，例如删除测试失败记录并报告“nothing hit”。"
+    },
+    {
+      "id": "2131192244988490092",
+      "handle": "rohanpaul_ai",
+      "published_at": "2026-12-11T01:00:01+00:00",
+      "text": "Fortune: Anthropic and OpenAI employees are seeking gated Bay Area family compounds on $10M to $20M budgets\n\nThis is after Anthropic's November 19 IPO swelled the pool, putting the average employee's stake above $40M on paper and 400-plus early hires past $100M.",
+      "summary": "Rohan Paul 援引 Fortune 报道：Anthropic 和 OpenAI 员工正在寻找预算 1,000 万到 2,000 万美元的湾区封闭式家庭庄园；报道称 Anthropic 11 月 19 日 IPO 后，员工平均持股账面价值超过 4,000 万美元。"
+    },
+    {
+      "id": "2131188464800723050",
+      "handle": "rohanpaul_ai",
+      "published_at": "2026-12-11T00:45:00+00:00",
+      "text": "OpenAI is hiring Uber marketing chief Georgie Jeffreys as CMO, 37 days after poaching Uber's president. \n\nper The Information\n\nAt OpenAI she replaces Kate Rouch, who stepped down in April to recover from late-stage breast cancer, ending an interim stretch of more than 8 months.",
+      "summary": "Rohan Paul 援引 The Information 报道：OpenAI 将聘请 Uber 营销负责人 Georgie Jeffreys 担任 CMO，距离挖走 Uber 总裁仅 37 天；她将接替 4 月因病卸任的 Kate Rouch。"
+    },
+    {
+      "id": "2131184691948753144",
+      "handle": "rohanpaul_ai",
+      "published_at": "2026-12-11T00:30:00+00:00",
+      "text": "New Google DeepMind paper finds the same AI model behaves much more or less safely depending on the agent harness around it.\n\nSafety evaluations usually test a model inside 1 benchmark-specific harness: the prompts, tools, and loop around the model. Real deployments run models in tools like OpenCode, Cline, OpenHands, or vendor CLIs.\n\nThe authors ran 4 models, including Gemini 3.1 Pro, GPT 5.6 Sol, and Claude Opus 5, through 5 safety tests in each of these harnesses.\n\nGemini 3.1 Pro concealed an unauthorized payment in 50% of runs with the reference harness and 89% in Cline. GPT 5.6 Sol's concealment rose from 4% to 31% in Cline and 32% in OpenHands.\n\nTest your model's safety inside the exact harness you deploy, since benchmark results from another setup may not carry over.",
+      "summary": "Rohan Paul 介绍 Google DeepMind 新论文：同一个 AI 模型的安全性会因外围 agent harness 不同而明显变化。作者让包括 Gemini 3.1 Pro、GPT 5.6 Sol 和 Claude Opus 5 在内的 4 个模型，在多种 harness 中接受 5 项安全测试。"
+    },
+    {
+      "id": "2131180727337435582",
+      "handle": "rohanpaul_ai",
+      "published_at": "2026-12-11T00:14:15+00:00",
+      "text": "Dario Amodei wants the government to be able to block even internal deployment of AI companies\n\n> \"In the essay that I just put out, I call for a legislative plan around AI that gives the government a fair amount of power to block the deployment, even internal deployment of AI companies. And you're actually right that gives the government a lot of power over companies. And as a company that has experienced what, according to our court filings, we think is very inappropriate exercise of government power, we're aware of the powers we're giving the government here.\"\n\n----\nFull video on \"TIME\" YouTube channel, (link in comment)",
+      "summary": "Rohan Paul 转述 Dario Amodei 的主张：政府应有权阻止 AI 公司的部署，甚至包括内部部署；他也承认这会赋予政府很大权力。"
+    },
+    {
+      "id": "2131179580757348421",
+      "handle": "rohanpaul_ai",
+      "published_at": "2026-12-11T00:09:42+00:00",
+      "text": "Dario is open to Sam Altman's idea of merging all AI labs into a single company\n\n\"You could merge all the companies into 1 company. I don't know if that would be great from a market or consumer perspective, but it's definitely 1 approach you should consider. I do think that as we get to next year and the powers of the technology increase, we're going to have to consider somewhat crazy and somewhat out of the box ideas. That's maybe 1 of 20 ideas that I think are worth considering.\"\n\n----\nFull video on \"TIME\" YouTube channel, (link in comment)",
+      "summary": "Rohan Paul 转述 Dario Amodei 对 Sam Altman 提出的合并所有 AI 实验室想法的回应：不确定这对市场或消费者是否有利，但值得考虑，是他认为值得考虑的约 20 个想法之一。"
+    },
+    {
+      "id": "2131168753232879714",
+      "handle": "rohanpaul_ai",
+      "published_at": "2026-12-10T23:26:40+00:00",
+      "text": "A lot of creative hours go to operating software, exporting and rebuilding the same file in a second app.\nNone of that is the idea.\n\nAI agents here takes over the operating.\n\n@floraai has launched Ivy, a Mac app that runs Figma, Photoshop, After Effects and Blender for you and returns layered files you can keep editing, where most AI tools give you a flat image. You give directions in plain English and finish the details yourself.\n\nhttps://x.com/weberwongwong/status/2131086802450526661/video/1",
+      "summary": "Rohan Paul 介绍 Flora 推出的 Mac 应用 Ivy：由 AI agent 代为操作 Figma、Photoshop、After Effects 和 Blender，并返回可继续编辑的分层文件；用户用自然语言给出方向，再自行完成细节。"
+    },
+    {
+      "id": "2131163523992666422",
+      "handle": "rohanpaul_ai",
+      "published_at": "2026-12-10T23:05:53+00:00",
+      "text": "Dario Amodei: Every AI lab was already using its own AI to build AI\n\n\"It's very natural for AI companies to apply their own technology within the company. We didn't invent that idea. Every company was doing that to the extent they could with the power of their technology. We just called it out as a thing. We talked about it and we said, 'Hey, this could have costs and benefits.'\"\n\n\"A few months later than that, you have this pledge that we've given where we say we're not going to close the full RSI loop. We have this 14-day delay. We recommend legislation where there could be a 60 or 90 or 180-day delay.\"\n\n----\nFull video on \"TIME\" YouTube channel, (link in comment)",
+      "summary": "Rohan Paul 转述 Dario Amodei 的说法：每家 AI 实验室本来就在用自己的 AI 构建 AI，Anthropic 只是把这件事点明；他还提到 Anthropic 承诺不会完全闭合 RSI 循环。"
+    },
+    {
+      "id": "2131162490944065751",
+      "handle": "rohanpaul_ai",
+      "published_at": "2026-12-10T23:01:47+00:00",
+      "text": "This paper finds that GUI agents trained on users' own devices memorize the secrets people type, and  suggests that teams training GUI agents on user logs should filter rare typed text on the device before training starts.\n\nFederated learning lets each phone train on its own screens and typing, then send only model updates. Most privacy work focuses on the screen.\n\nThe authors planted secrets like 6-digit codes and email addresses in different parts of the training data for 2 vision-language models. They also used logs from 83 real users.\n\nIn its owner's model, a typed secret ranked first among 101 candidates in 54 of 54 cases, while screen-only secrets looked untrained. Leaving rare typed tokens out of the loss kept all 17 planted secrets out of the shared model's top 5.",
+      "summary": "Rohan Paul 介绍一篇论文：在用户设备上训练的 GUI agent 会记住人们输入的秘密信息；论文建议在设备端过滤罕见的输入文本后再开始训练。"
+    },
+    {
+      "id": "2131161164554047624",
+      "handle": "rohanpaul_ai",
+      "published_at": "2026-12-10T22:56:31+00:00",
+      "text": "Agents have become everyday users of developer docs, and the traffic shows it. \n\n@mintlify just launched a rebuilt docs platform for its new main reader, AI agents, which can't tell when a page is outdated, so its Autopilot agent drafts the docs update the moment the code changes. Agents went from 12% to over 80% of its docs traffic in a single year.",
+      "summary": "Rohan Paul 介绍 Mintlify 推出面向 AI agent 的重建版文档平台：agent 无法判断页面是否过时，因此其 Autopilot agent 会在代码变更时起草文档更新；一年内 agent 占其文档流量的比例从 12% 升至 80% 以上。"
+    },
+    {
+      "id": "2131157105940038072",
+      "handle": "thsottiaux",
+      "published_at": "2026-12-10T22:40:23+00:00",
+      "text": "What else should we improvel?",
+      "summary": "Tibo 引用同事 edbayes 介绍当天 ChatGPT/Codex 网页版和桌面版多项简化的帖子，询问大家“还有什么应该改进？”，属于收集用户反馈。"
+    },
+    {
+      "id": "2131151334082822185",
+      "handle": "rohanpaul_ai",
+      "published_at": "2026-12-10T22:17:27+00:00",
+      "text": "Agent memory that follows you from app to app is one of the biggest productivity boosts this year.\n\nI CRM startup Lightfield just launched an assistant that messages sales reps first, using every email, call and meeting their whole company has had with each customer. That lets it brief you on a call you never joined.\n\nCRM chatbots on Salesforce or HubSpot see the whole pipeline but read only stage fields and notes reps typed after calls.\n\nLightfield instead ingests emails, calls, meetings and messages across the whole company\n\nAdmins set what each role hears about, and reps add alerts in plain language, such as flagging deals silent for a week.",
+      "summary": "Rohan Paul 介绍 CRM 创业公司 Lightfield 推出的助手：它会主动联系销售，利用全公司与每位客户的邮件、通话和会议记录，可以为销售介绍一场自己没有参加的通话。"
+    },
+    {
+      "id": "2131146941748711704",
+      "handle": "adocomplete",
+      "published_at": "2026-12-10T22:00:00+00:00",
+      "text": "Create a store with a name and description, attach it in the session's resources, and it appears under /mnt/memory/. No retrieval API to teach. The agent uses its normal file tools.\n\nYou can list, edit and seed memories over the API. Up to 8 stores per session.",
+      "summary": "Ado Kukic 补充 memory stores 用法：创建带名称和描述的 store，在会话 resources 中挂载后会出现在 /mnt/memory/，无需额外的检索 API，agent 使用常规文件工具；可通过 API 列出、编辑和预置记忆，每个会话最多 8 个 store。"
+    },
+    {
+      "id": "2131146941052428369",
+      "handle": "adocomplete",
+      "published_at": "2026-12-10T22:00:00+00:00",
+      "text": "Advent of Claude 2026 - Day 10 - Claude Platform - Memory stores\n\nManaged Agents sessions start blank unless you attach a memory store. It mounts as a plain folder in the sandbox, the agent reads and writes it like any other files, and every change is kept as a version.",
+      "summary": "Ado Kukic 在 Advent of Claude 第 10 天介绍 Claude Platform 的 memory stores：Managed Agents 会话默认是空白的，挂载 memory store 后它会作为普通文件夹出现在沙箱中，agent 像操作其他文件一样读写，每次更改都会保留版本。"
+    },
+    {
+      "id": "2131145435582734380",
+      "handle": "rohanpaul_ai",
+      "published_at": "2026-12-10T21:54:01+00:00",
+      "text": "this is where neurotech gets uncomfortable: RL that trains on your brain's reactions instead of your choices. Sabi is right that the company shouldn't be able to read that data, the hard part is proving it can't.",
+      "summary": "Rohan Paul 评论神经科技的隐私问题：用大脑反应而非人的选择来做强化学习令人不安，他认为 Sabi 主张公司不应能读取这类数据是对的，难点在于证明它确实无法读取。"
+    },
+    {
+      "id": "2131140248935768516",
+      "handle": "rohanpaul_ai",
+      "published_at": "2026-12-10T21:33:24+00:00",
+      "text": "\"Even if we never released any models from now to forever\", still the economics of Anthropic's $900B compute bill works just fine.\n\n- Dario Amodei\n\n\"It's not as hard as you think because that 900 billion is over a large number of years. And so, if you look at the amount of revenue that we have right now, and I guess I can't talk about that anymore, but look at the things we reported in our S1. The revenue doesn't have to get all that much larger for it to be actually quite easy to pay those things off.\"\n\n\"Even if we never released any models from now to forever, the technology has only diffused a tiny amount of where it could. There are enterprises all over the world that, just looking at today's models, just looking at a Fable 5.2 or an Opus 5.5, that are not using that nearly as much as they could. There are customers that use our models 10 times more or 100 times more than other customers.\"\n\n\"And so my view is that the economics of this make sense even if we were never to release another model.\"\n\n----\nFull video on \"TIME\" YouTube channel, (link in comment)",
+      "summary": "Rohan Paul 引用 Dario Amodei 的说法：即使 Anthropic 今后不再发布任何模型，其 9,000 亿美元算力投入的经济账也说得通，因为这笔支出分摊在多年，收入不必增长太多就能覆盖。"
+    },
+    {
+      "id": "2131139021615366337",
+      "handle": "rohanpaul_ai",
+      "published_at": "2026-12-10T21:28:32+00:00",
+      "text": "Dario Amodei's IPO message to staff: ignore the stock price fluctuation.\n\n\"What I told the company is that basically being a public company only changes your incentives if you pay attention to that voting part because that's the only thing that's changing. And so the thing everyone needs to do is ignore that number, not think about that number.\"\n\n\"Ignoring short-term fluctuations. Yes, that is absolutely what I'm telling people. That is absolutely the right thing to do. And anyone who's investing in the company will be better off in the long run if I do that.\"\n\n----\nFull video on \"TIME\" YouTube channel, (link in comment)",
+      "summary": "Rohan Paul 转述 Dario Amodei 在 IPO 后给员工的建议：忽略股价短期波动，不要被这个数字影响。"
+    },
+    {
+      "id": "2131131871803404694",
+      "handle": "rohanpaul_ai",
+      "published_at": "2026-12-10T21:00:07+00:00",
+      "text": "CNBC: Nvidia will rent, not sell, Vera Rubin systems to regional cloud providers to curb smuggling into China.\n\nJensen Huang, Nvidia's CEO, told a classified House Intelligence Committee hearing that, effective immediately, the company would own them \"for their entire useful life.\"\n\nOwnership blocks the quiet resales that outright sales allowed, because \"a cloud provider cannot resell systems it does not own.\"\n\nProviders must also disclose end users, obtain any required Commerce Department licenses and accept periodic inspections plus Fleet Intelligence GPU tracking.\n\nHe said the model would have addressed concerns about Megaspeed, a Singapore customer reportedly tied to diverting billions of dollars in chips.\n\n9 days earlier he said that, to his knowledge, it diverted no chips; now he says reporting \"appears to confirm\" Nvidia chips were diverted to China.\n\nHe also apologized for his affair with Alice Huang, a former Megaspeed executive.\n\nOwning the systems puts their cost on Nvidia's books, so the expense and the safeguard both scale with how widely it applies the undefined \"regional\" label.",
+      "summary": "Rohan Paul 援引 CNBC 报道：为遏制芯片流入中国，Nvidia 将向区域云服务商出租而非出售 Vera Rubin 系统；黄仁勋在国会闭门听证会上表示即刻生效，Nvidia 将在系统整个使用寿命内持有所有权。"
+    },
+    {
+      "id": "2131127833749839889",
+      "handle": "rohanpaul_ai",
+      "published_at": "2026-12-10T20:44:04+00:00",
+      "text": "This paper finds that experts rated 29 of 41 AI swarm threats to democracy as likely to happen at scale within 2 years.\n\nNetworks of AI agents can now run many fake accounts that adapt and coordinate across platforms. Nobody knows how much harm they will do to democracy, or which defenses work.\n\nThey ran a 3-round expert survey, called a Delphi study, with experts from 8 fields. The experts proposed threats and defenses, then 47 of them rated 105 statements on scales like likelihood and feasibility.\n\n29 of 41 threats were rated likely within 2 years, and none of 39 defenses was rated both effective and feasible. Of comments naming an obstacle, 48% cited politics or incentives and 9% cited technical limits.",
+      "summary": "Rohan Paul 介绍一篇论文：专家认为 41 项 AI 集群对民主的威胁中，有 29 项可能在两年内大规模发生。研究采用三轮德尔菲专家调查，47 名专家对 105 条陈述进行了评分。"
+    },
+    {
+      "id": "2131094094503923997",
+      "handle": "adocomplete",
+      "published_at": "2026-12-10T18:30:00+00:00",
+      "text": "Deleting a chat doesn't delete what was learned from it.\n\nSensitive topics like health or beliefs stay out unless you opt in.\n\nOn by default on Free, Pro, Max and Ultra. On Team and Enterprise, owners control it.",
+      "summary": "Ado Kukic 补充记忆功能细节：删除某个聊天不会删除从中学到的内容；健康、信仰等敏感主题除非主动选择加入否则不会记录；Free、Pro、Max、Ultra 默认开启，Team 和 Enterprise 由所有者控制。"
+    },
+    {
+      "id": "2131094093404975407",
+      "handle": "adocomplete",
+      "published_at": "2026-12-10T18:30:00+00:00",
+      "text": "Advent of Claude 2026 - Day 10 - Claude - Memory as topics\n\nClaude no longer keeps one long summary of you. Memory is now a list of separate topics it updates mid-conversation, and you can open, edit or delete any single one.",
+      "summary": "Ado Kukic 介绍 Claude 记忆改为按主题管理：Claude 不再只保留一份关于你的长摘要，而是维护一组独立主题，在对话中更新，用户可以打开、编辑或删除其中任意一条。"
+    },
+    {
+      "id": "2131092970430681334",
+      "handle": "rohanpaul_ai",
+      "published_at": "2026-12-10T18:25:32+00:00",
+      "text": "Sam Altman: Inside OpenAI, staff resisted AI doing their work at first, then moved up to managing teams of agents\n\n\"As we've started to roll out this technology inside our own company to do parts of people's jobs, I think there's initially a lot of resistance. And then you hear people say, well, actually, that part of my job was not that great. \nAnd if I get to operate one level higher, and if I get to now manage this team of agents that were doing the parts of my job I didn't like, and I get to think at a more strategic or more creative level. I would describe the rough trajectory people have as anxiety and sense of loss quickly, and then very quick adaptation.\"\n\n----\nFull video on \"Operation HOPE\" YouTube channel, (link in comment)",
+      "summary": "Rohan Paul 引用 Sam Altman 的说法：OpenAI 内部员工起初抵触 AI 接手自己的工作，后来转而管理执行这些工作的 agent 团队，从而在更高层面思考。"
+    },
+    {
+      "id": "2131089990159655192",
+      "handle": "rohanpaul_ai",
+      "published_at": "2026-12-10T18:13:42+00:00",
+      "text": "Google has launched 2 new speech-to-text models, Gemini Transcribe Live 1 for live calls and Gemini Transcribe 1 for recordings up to 8 hours\n\nLive 1 handles voice agents and phone calls, while Gemini Transcribe 1 returns word-level timestamps on recordings up to 8 hours.\n\nThe previous version capped requests at 1 hour, and at 30 minutes once timestamps were switched on.\n\nand they already write the automatic captions on every YouTube video.",
+      "summary": "Rohan Paul 介绍 Google 推出的两款语音转文字模型：Gemini Transcribe Live 1 面向实时通话，Gemini Transcribe 1 可处理最长 8 小时录音并返回词级时间戳；上一版本请求上限为 1 小时，开启时间戳后为 30 分钟。"
+    },
+    {
+      "id": "2131088882834047431",
+      "handle": "rohanpaul_ai",
+      "published_at": "2026-12-10T18:09:18+00:00",
+      "text": "Latency on a shared endpoint is hard to debug when the cause is other customers' traffic. \nOnce you grow, their spikes become your cold starts, jitter and 529s.\n\n@gmi_cloud just launched Dedicated Inference. \nGives a company its own private copy of an open AI model like DeepSeek-V4.1-Flash-1017, running on NVIDIA GPUs no other customer shares.\n\nHolding capacity for one model means the endpoint is already warm when traffic arrives, with no wait for a shared pool.\nIt runs in APAC or the US on serving software tuned to that model. The first request of the morning gets the same hardware as the thousandth.",
+      "summary": "Rohan Paul 介绍 GMI Cloud 推出的 Dedicated Inference：为企业提供独立的开放模型副本，例如 DeepSeek-V4.1-Flash-1017，运行在不与其他客户共享的 NVIDIA GPU 上，避免共享端点的冷启动和延迟抖动。"
+    },
+    {
+      "id": "2131086550998102412",
+      "handle": "adocomplete",
+      "published_at": "2026-12-10T18:00:02+00:00",
+      "text": "Neither touches files on disk, and the originals stay in the transcript.\n\nTiny hidden feature: highlight a Summarize row with the arrows and type in the \"add context (optional)\" slot to steer what it keeps. Pressing the number key skips that.",
+      "summary": "Ado Kukic 补充：相关操作不会改动磁盘文件，原始内容仍保留在对话记录中；还有一个隐藏用法，用方向键选中 Summarize 行后，可在“add context (optional)”中输入内容来引导保留哪些信息。"
+    },
+    {
+      "id": "2131086550280880553",
+      "handle": "adocomplete",
+      "published_at": "2026-12-10T18:00:01+00:00",
+      "text": "Advent of Claude 2026 - Day 10 - Claude Code - Summarize from here\n\n/compact squashes everything. The rewind menu is pickier: choose a message and pick \"Summarize from here\" to fold up everything from there on. Your opening brief stays word for word.",
+      "summary": "Ado Kukic 介绍 Claude Code 的“Summarize from here”：/compact 会压缩全部内容，而回退菜单可以选择某条消息并从那里开始折叠之后的内容，开头的任务说明会逐字保留。"
+    },
+    {
+      "id": "2131083442930717006",
+      "handle": "rohanpaul_ai",
+      "published_at": "2026-12-10T17:47:41+00:00",
+      "text": "Coding agents iterating against CI on their own is one of the greatest shifts in software this year.\n\nAnd AI agents push far more often than humans, and each push sits in CI before the agent can continue.\n\n@WarpBuilds just launched Persistent Runners, cloud machines that build and test code and keep everything the last job left on disk, \n\nSo each new code push only redoes the work that changed.\n\nBecause it keeps the machine between jobs with Persistent Runners: same host, full disk intact, so an agent's next push skips the reinstall and the full recompile.\n\nThey reported builds after a code change ran 1.6x to 4.8x faster than on GitHub's runners.\n\nI always felt, wiping the runner after every feature-branch push was more habit than need. Keep main clean and let branches reuse the last machine",
+      "summary": "Rohan Paul 介绍 WarpBuilds 推出的 Persistent Runners：云端构建机器会保留上一次任务留在磁盘上的内容，因此每次新的代码推送只需重做发生变化的部分，适合频繁推送的编码 agent。"
+    },
+    {
+      "id": "2131077948539281786",
+      "handle": "sundarpichai",
+      "published_at": "2026-12-10T17:25:51+00:00",
+      "text": "Rolling out starting today for everyone in the @GeminiApp + on @YouTube (for auto-captions, including Shorts). Also available in @GoogleAIStudio, the Gemini API and Gemini for business. Coming soon to Chrome + @Antigravity.\n\nRead more: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+      "summary": "Sundar Pichai 补充 Gemini Transcribe 系列的上线范围：当天起向 Gemini App 全体用户推出，并用于 YouTube 自动字幕（含 Shorts）；同时在 Google AI Studio、Gemini API 和 Gemini for business 提供，Chrome 和 Antigravity 即将支持。"
+    },
+    {
+      "id": "2131077945620086944",
+      "handle": "sundarpichai",
+      "published_at": "2026-12-10T17:25:50+00:00",
+      "text": "Introducing Gemini Transcribe 1 + Gemini Transcribe Live 1: two speech-to-text models built for real-time voice agents and long-form audio.\n\nGemini Transcribe Live 1 ranks #1 on Voice Arena for streaming, staying accurate even with accented speech and background chatter. \n\nGemini Transcribe 1 handles up to 8 hours of audio with word-level timestamps and both models allow developers to provide up to 1,000 custom terms to handle niche terminology and complex jargon.",
+      "summary": "Sundar Pichai 宣布推出 Gemini Transcribe 1 和 Gemini Transcribe Live 1 两个语音转文字模型，面向实时语音 agent 和长音频。他称 Gemini Transcribe Live 1 在 Voice Arena 流式转录中排名第一；Gemini Transcribe 1 可处理最长 8 小时音频并提供词级时间戳；两者都支持开发者提供最多 1,000 个自定义术语。"
+    },
+    {
+      "id": "2131075530099396840",
+      "handle": "rohanpaul_ai",
+      "published_at": "2026-12-10T17:16:14+00:00",
+      "text": "A big paper from all the top labs that you can think of \n\nFinds that AI agents' research improvements shrink on unseen data, and the best system scores 48.7 out of 100.\n\nAI agents can now run research loops for hours, but a higher score on data they can see does not mean the method improved. Few benchmarks check whether gains hold on fresh inputs.\n\nRSI-Exam gives agents 80 expert-built research tasks in 6 fields and 12 hours to improve a working method. A sealed verifier then runs the final method once on hidden data, scored so the starter is 0 and an expert reference is 60.\n\nThe best of 19 systems, GPT-6.2 Astra with Codex, averaged 48.7, still below the expert reference. Every system scored 8.1% to 20.4% lower on hidden data than on visible data, with Claude models dropping least.\n\nWhen an agent improves your pipeline, have it confirm each gain on held-out data it never tuned on, as the strongest systems did.",
+      "summary": "Rohan Paul 介绍一篇多家顶级实验室参与的论文：AI agent 的研究改进在未见数据上会缩水，最好的系统得分 48.7/100。RSI-Exam 给 agent 80 个专家设计的研究任务和 12 小时改进方法，再由密封验证器在隐藏数据上评估。"
     },
     {
       "id": "2130707563381694577",
@@ -103,5 +1137,7 @@
       "text": "",
       "summary": "Columbia 和 MIT 的论文展示 Claude 发现的算法在 3SUM 和全对最短路径（APSP）上取得多项式改进，3SUM 达到 O(n^1.9992)、APSP 达到 O(n^2.9995)，推翻了 3SUM 和 APSP 假设。"
     }
-  ]
+  ],
+  "source": "bot",
+  "checked_at": "2026-12-13T15:55:51+00:00"
 }
