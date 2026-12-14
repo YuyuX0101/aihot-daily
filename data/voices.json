@@ -11,6 +11,13 @@
   },
   "posts": [
     {
+      "id": "2132219006992142626",
+      "handle": "adocomplete",
+      "published_at": "2026-12-13T21:00:00+00:00",
+      "text": "",
+      "summary": "Anthropic 的 Ado Kukic 在 Advent of Claude 2026 第 13 天演示 Claude Platform API 中的 Agent Skills 用法：向 Messages 请求中加入 Skills 并索要幻灯片，可直接返回真实的 .pptx 文件。官方预置的 pptx、xlsx、docx、pdf Skills 以及用户自行上传的 Skills 都能在请求中加载。"
+    },
+    {
       "id": "2132152808589971697",
       "handle": "rohanpaul_ai",
       "published_at": "2026-12-13T16:36:57+00:00",

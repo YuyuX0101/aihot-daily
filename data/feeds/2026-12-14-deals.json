@@ -1,0 +1,17 @@
+{
+  "schema_version": "1.0",
+  "edition_date": "2026-12-14",
+  "channel": "deals",
+  "source": "bot-x-web",
+  "generated_at": "2026-12-14T10:08:56+08:00",
+  "source_meta": {
+    "window_start": "2026-12-13T22:09:54+08:00",
+    "window_end": "2026-12-14T10:08:56+08:00",
+    "ingest_note": "Morning 2026-12-14: no new in-window deals found; empty list keeps the honest empty state.",
+    "research_note": "官方账号组（Cognition/Devin、Factory、Cursor、Replit、Lovable、Bolt/StackBlitz、v0/Vercel、Warp、Augment、Amp、Kilo、Cline、Zed、OpenRouter、Modal）窗口内无优惠帖，仅 Kilo 两条模型评测回复；创始人组（rauchg、amasad、sqs、zachtratar、mattyp 等）窗口内无优惠帖。关键词组 free credits/giveaway/usage reset/羊毛/白嫖/学生/hackathon credits/折扣。Codex for Open Source 6 个月 Pro 为既有计划（12-08 已记录）；Tibo 500 个 Pro 100 免费月已于 12-13 发布；GPT-6.3 Astra 3 倍用量既有；七牛 Conatus 免费模型活动 10-24 开始；GLM Coding Plan 体验卡此前已评估为旧活动；Claude Duet 每周额度已发布；Everstack 10 队各 $250 credits 为回复抽取、非目标厂商；Merry Shipmas 黑客松以奖金为主；V2EX promotions 只有中转/代充/推广；HN 无相关优惠；linux.do、Reddit 403。"
+  },
+  "channel_meta": {
+    "empty_message": "本时段暂未找到同时满足新鲜度与可核验要求的新羊毛，不等于全网无优惠。"
+  },
+  "items": []
+}

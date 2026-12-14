@@ -1,0 +1,160 @@
+{
+  "schema_version": "1.0",
+  "edition_date": "2026-12-14",
+  "channel": "builder",
+  "source": "bot-x-web",
+  "generated_at": "2026-12-14T10:08:56+08:00",
+  "source_meta": {
+    "window_start": "2026-12-13T22:09:54+08:00",
+    "window_end": "2026-12-14T10:08:56+08:00",
+    "ingest_note": "Morning 2026-12-14: new builder items for today's edition; official daily fetched separately.",
+    "research_note": "窗口 2026-12-13T22:09:54+08:00 至 2026-12-14T10:08:56+08:00。本地 grok CLI 不可用；使用免费公开 X 读取（MCP x.search_posts_all / get_posts_by_ids），未使用用户 X 插件，未动用付费 X API。另查 HN Show HN、V2EX create。"
+  },
+  "items": [
+    {
+      "id": "builder:2132279413462974506",
+      "title": "STRADA — Passo Sera：从高山湖开到意大利海岸的 24 公里驾驶游戏",
+      "summary": "作者称用 GPT-6.3 Astra 持久模式连续做了 48 小时的浏览器驾驶游戏，从高山湖一路开往海边小镇。页面写明有三辆跑车、六个阶段，支持计时赛和竞速，WASD 驾驶、C 切换视角。浏览器直接打开就能玩，适合喜欢飙车和风景驾驶的人。",
+      "source_url": "https://x.com/LexnLin/status/2132279413462974506",
+      "author": "@LexnLin",
+      "published_at": "2026-12-14T01:00:02.000Z",
+      "playable_url": "https://strada-passo-sera.lexn8.chatgpt.site/",
+      "author_claim": "48 hours of GPT-Astra 6.3 Persistent. this is probably the best driving game I've ever seen running in a browser",
+      "verified_evidence": "本轮于北京时间 2026-12-14 上午打开 https://strada-passo-sera.lexn8.chatgpt.site/ ，HTTP 200，标题“STRADA — Passo Sera”，描述为从高山湖到意大利海岸的 24 公里驾驶，三辆跑车、六个阶段、计时赛和竞速；页面含 W Drive、A D Steer、S Brake、C Camera。未实际游玩；“48 小时”为作者说法，帖文未明说作者本人制作。",
+      "score": 3,
+      "notes": "帖子 UTC 01:00 = 北京时间 12-14 09:00，在窗口内。约 135 赞。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "verified_at": "2026-12-14T10:08:56+08:00"
+    },
+    {
+      "id": "builder:2132199833381564776",
+      "title": "APEX — San Francisco 2086：在旧金山街头跑一场未来 F1",
+      "summary": "作者一直想看 F1 在旧金山比赛，于是用 GPT-6.3 Astra 做了这款 WebGL 赛车游戏：驾驶 APX-07 参加 2086 年旧金山大奖赛，从金门大桥一路冲向金融区。支持键盘、手柄和拍照模式，浏览器直接开玩，适合喜欢赛车游戏的人。",
+      "source_url": "https://x.com/handotdev/status/2132199833381564776",
+      "author": "@handotdev",
+      "published_at": "2026-12-13T19:43:49.000Z",
+      "playable_url": "https://sf-f1.vercel.app/",
+      "author_claim": "always wanted an f1 race in san francisco. built with with 6.3 astra",
+      "verified_evidence": "本轮于北京时间 2026-12-14 上午打开 https://sf-f1.vercel.app/ ，HTTP 200，标题“APEX — San Francisco 2086”，描述为 2086 年旧金山大奖赛的实时 WebGL 竞速；页面含 Start race、Boost、Photo mode、手柄按键说明等。未实际游玩。",
+      "score": 3,
+      "notes": "帖子 UTC 19:43 = 北京时间 12-14 03:43，在窗口内。作者简介为 Mintlify 联合创始人，约 122 赞。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "verified_at": "2026-12-14T10:08:56+08:00"
+    },
+    {
+      "id": "builder:2132238794372141340",
+      "title": "Cyberforge：多人变形机甲对战，还能用 AI 设计自己的机甲",
+      "summary": "作者用 GPT-6.3 Astra 做的多人变形机甲游戏：可以单人或联机，在城市里变形、瞄准、跳跃攀爬。作者还让玩家自己造机甲，把提示词交给 Astra、描述想要的机甲，再把生成的 .mech 文件上传进游戏。浏览器直接玩，适合喜欢机甲和多人对抗的人。",
+      "source_url": "https://x.com/hrygao/status/2132238794372141340",
+      "author": "@hrygao",
+      "published_at": "2026-12-13T22:18:38.000Z",
+      "playable_url": "https://cyberforge-six.vercel.app/",
+      "author_claim": "i built the multiplayer Transformers game I've always wanted with 6.3 Astra ... just tell Astra to run npm install cyberforge-kit and describe your dream Transformer.",
+      "verified_evidence": "本轮于北京时间 2026-12-14 上午打开 https://cyberforge-six.vercel.app/ ，HTTP 200，标题“Cyberforge”，页面含 Solo / Multiplayer、Transform、Boost、Build your own（Copy prompt、Upload .mech）等元素。未实际游玩。",
+      "score": 3,
+      "notes": "帖子 UTC 22:18 = 北京时间 12-14 06:18，在窗口内。约 22 赞。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "verified_at": "2026-12-14T10:08:56+08:00"
+    },
+    {
+      "id": "builder:2132254748590092781",
+      "title": "STARBASE 模拟：在浏览器里看火箭转运、发射和助推器回收",
+      "summary": "作者做的非官方实时 3D 星舰基地模拟，展示火箭转运、堆叠、加注、点火、发射、助推器回收和周转全过程，页面说明所有视觉素材都由代码程序化生成。浏览器打开即可自由探索，适合关注航天发射流程的人。",
+      "source_url": "https://x.com/M1chaelS0ppA/status/2132254748590092781",
+      "author": "@M1chaelS0ppA",
+      "published_at": "2026-12-13T23:22:02.000Z",
+      "playable_url": "https://michaels1011.github.io/starbase-sim/",
+      "author_claim": "I built an unofficial, real-time 3D Starbase simulation. Explore rollout, stacking, fueling, ignition, launch, booster catch and turnaround.",
+      "verified_evidence": "本轮于北京时间 2026-12-14 上午打开 https://michaels1011.github.io/starbase-sim/ ，HTTP 200，标题“STARBASE — Orbital Facility Simulation”，描述为未来轨道火箭研发、制造与发射基地的实时 3D 模拟，视觉素材全部程序化生成。未实际操作。",
+      "score": 2,
+      "notes": "帖子 UTC 23:22 = 北京时间 12-14 07:22，在窗口内。互动较少（约 2 赞）。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "verified_at": "2026-12-14T10:08:56+08:00"
+    },
+    {
+      "id": "builder:2132232577683472831",
+      "title": "Whiskey 7：坐进诺曼底登陆前夜的 C-47 运输机",
+      "summary": "作者称全部用 AI 和 Three.js 制作的约五分钟手机浏览器体验：你坐在一架 C-47 的机舱里，和一队伞兵一起度过诺曼底登陆前夜，从飞越英吉利海峡一直到绿灯亮起跳伞。建议戴耳机，手机上用左右两侧触控走动和转头，适合喜欢沉浸式历史场景的人。",
+      "source_url": "https://x.com/JADMHGame/status/2132232577683472831",
+      "author": "@JADMHGame",
+      "published_at": "2026-12-13T21:53:56.000Z",
+      "playable_url": "https://dakotamaverick01.github.io/whiskey-7/",
+      "author_claim": "Whiskey 7: ride in the cabin of a C-47 with a stick of paratroopers on the night of D-Day, from the Channel crossing to the green light. Lasts about five minutes, built for a phone browser. All made using AI in @threejs",
+      "verified_evidence": "本轮于北京时间 2026-12-14 上午打开 https://dakotamaverick01.github.io/whiskey-7/ ，HTTP 200，标题“Whiskey 7”，页面写明诺曼底 1944 年 6 月 5–6 日、约五分钟、建议戴耳机、Tap to board、左右拇指走动与转头。未实际体验。",
+      "score": 2,
+      "notes": "帖子 UTC 21:53 = 北京时间 12-14 05:53，在窗口内。作者简介为用 Claude 做游戏的独立开发者。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "verified_at": "2026-12-14T10:08:56+08:00"
+    },
+    {
+      "id": "builder:2132289287249141907",
+      "title": "Game Feel：把两场经典游戏手感演讲做成可玩的分屏演示",
+      "summary": "作者把两场经典游戏设计演讲《Screen Shake》和《Juice it or Lose it》改成浏览器里可玩的版本：先从不加效果的原始状态开始，再逐项加入音效、打击感和屏幕震动，可以边看演讲边在分屏里亲手试每种效果，适合想理解游戏手感到底怎么做出来的开发者。",
+      "source_url": "https://x.com/klausbrave/status/2132289287249141907",
+      "author": "@klausbrave",
+      "published_at": "2026-12-14T01:39:16.000Z",
+      "playable_url": "https://game-feel.klausbrave.chatgpt.site/",
+      "author_claim": "There are 2 classic talks on it: Screen Shake and Juice it or Lose it. I made the two classic talks playable. Try each effect as you watch in split screen",
+      "verified_evidence": "本轮于北京时间 2026-12-14 上午打开 https://game-feel.klausbrave.chatgpt.site/ ，HTTP 200，标题“Game Feel”，页面列出 Screen Shake（Jan Willem Nijman · 2013）与 Juice It or Lose It（2012），提供 Play、Watch + play、Game/Split/Video 视图切换。未实际操作。",
+      "score": 3,
+      "notes": "帖子 UTC 01:39 = 北京时间 12-14 09:39，在窗口内。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "verified_at": "2026-12-14T10:08:56+08:00"
+    },
+    {
+      "id": "builder:2132249624249237660",
+      "title": "Loupe：把大模型结构变成可运行、可编辑的 3D 地图",
+      "summary": "作者做的浏览器端大模型在线编辑器：填入 Hugging Face 上的模型，就能看到它逐块展开的 3D 结构；小模型可以直接在你自己的 GPU 上运行，观察每个注意力头和 MLP 的响应，还能关掉某些部件看结果如何变化。代码在 GitHub 开源，适合想直观理解模型内部的人。",
+      "source_url": "https://x.com/d3xvn/status/2132249624249237660",
+      "author": "@d3xvn",
+      "published_at": "2026-12-13T23:01:40.000Z",
+      "playable_url": "https://d3xvn.com/loupe",
+      "author_claim": "I built an online editor for LLMs where you can see the LLM structure, run, AND EDIT IT, all in your browser. Just link your favourite model from HF and you're good to go. Runs on GPU, models upto 2.5GB work.",
+      "verified_evidence": "本轮于北京时间 2026-12-14 上午打开 https://d3xvn.com/loupe ，HTTP 200，标题“Loupe | Deven Joshi”，默认加载 SmolLM2-135M-Instruct，页面写明点击任一部件查看作用、按 Run 观察模型读提示词、可关闭部件；GitHub 仓库 d3xvn/loupe 可访问。未实际运行模型。",
+      "score": 3,
+      "notes": "帖子 UTC 23:01 = 北京时间 12-14 07:01，在窗口内。约 13 赞。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "verified_at": "2026-12-14T10:08:56+08:00",
+      "repo_url": "https://github.com/d3xvn/loupe"
+    },
+    {
+      "id": "builder:2132286428247933072",
+      "title": "La Paz Viva：乘缆车俯瞰安第斯山中的拉巴斯",
+      "summary": "作者用 GPT-6.3 Astra 把一次山地飞越发展成玻利维亚拉巴斯的互动 3D 城市：页面列出全部 10 条缆车线路，可以乘缆车、跟随小巴下山、做街区漫游或俯瞰，还能导出 4K 截图。浏览器打开即可体验，适合喜欢城市景观和旅行的人。",
+      "source_url": "https://x.com/ikhanesq/status/2132286428247933072",
+      "author": "@ikhanesq",
+      "published_at": "2026-12-14T01:27:55.000Z",
+      "playable_url": "https://withered-mountain-ea5b.ibnulkhan92.workers.dev/",
+      "author_claim": "Astra 6.3 is absolutely incredible. What started as a mountain flyover became an interactive recreation of La Paz, Bolivia. All 10 gondola lines, detailed architecture, and breathtaking mountain scenery.",
+      "verified_evidence": "本轮于北京时间 2026-12-14 上午打开页面，HTTP 200，标题“La Paz Viva · A gondola ride through the Andes”，页面含 Routes 10、各缆车线路、Minibus、Street tour、4K still 等控件。未实际操作。",
+      "score": 2,
+      "notes": "帖子 UTC 01:27 = 北京时间 12-14 09:27，在窗口内。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "verified_at": "2026-12-14T10:08:56+08:00"
+    }
+  ]
+}
