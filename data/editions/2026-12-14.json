@@ -1,6 +1,6 @@
 {
   "edition_date": "2026-12-14",
-  "updated_at": "2026-12-14T02:09:03Z",
+  "updated_at": "2026-12-14T14:12:54Z",
   "channels": {
     "daily": {
       "items": [
@@ -188,6 +188,97 @@
           "verified_at": "2026-12-14T10:08:56+08:00"
         },
         {
+          "id": "builder:2132344624039805006",
+          "title": "Orphée：在被水淹没的 1920 年代歌剧院里行走和潜水",
+          "summary": "作者称用 GPT-6.3 Astra 做的浏览器 3D 探索 demo：一座被水淹没的 1920 年代歌剧院，可以沿镀金包厢走动，潜到吊灯旁边，或按 7 看钢琴键自己弹动，还有一架看不见演奏者的钢琴一直在响。WASD 移动、鼠标环视，作者建议戴耳机体验。适合喜欢氛围场景和沉浸式漫游的人。",
+          "source_url": "https://x.com/nicksdurbin/status/2132344624039805006",
+          "author": "@nicksdurbin",
+          "published_at": "2026-12-14T05:19:10.000Z",
+          "playable_url": "https://orphee-flooded-opera.nicksdurbin.chatgpt.site/",
+          "author_claim": "The opera house flooded. The piano kept playing. I built Orphée with OpenAI GPT-6.3 Astra. It’s a playable 3D demo in your browser. Walk the gilded balconies, swim past the chandelier, or press 7 to watch the keys move. Try it with headphones",
+          "verified_evidence": "本轮于北京时间 2026-12-14 晚间打开 https://orphee-flooded-opera.nicksdurbin.chatgpt.site/ ，HTTP 200，标题“Orphée • The submerged opera”，描述为探索被淹没的 1920 年代歌剧院、在吊灯下游泳、跟随看不见的钢琴师；页面列出 WASD 移动、按住 C 下潜、1–6 跳到视点、7/P 钢琴视角等操作。未实际游玩。",
+          "score": 3,
+          "notes": "帖子 UTC 05:19 = 北京时间 12-14 13:19，在晚间窗口内。",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "verified_at": "2026-12-14T22:12:51+08:00"
+        },
+        {
+          "id": "builder:2132347844656820519",
+          "title": "Patang：在手绘风的印度马尔瓦村庄里骑车、放风筝",
+          "summary": "作者用 Three.js 和 GPT-6.3 Astra 做的 3D 村庄探索：背景设在印度中央邦的马尔瓦地区，可以骑车、步行或跑步，走访 9 个地点，切换黄昏、薄雾、雨季等天气，还能放风筝、和别人比试风筝对决。浏览器直接打开，适合喜欢慢节奏探索和印度乡村风情的人。",
+          "source_url": "https://x.com/palaaassh/status/2132347844656820519",
+          "author": "@palaaassh",
+          "published_at": "2026-12-14T05:31:57.000Z",
+          "playable_url": "https://patang-malwa.palash-sharma.chatgpt.site/",
+          "author_claim": "I built Patang, a painted 3D village you can explore in the browser 🪁 - Built using @threejs and Astra6.3 🚲 Ride, walk, run 🗺️ 9 places to visit 🌦️ Golden hour, haze, monsoon 🪁 Fly kites and win kite duels. Set in Malwa, Madhya Pradesh.",
+          "verified_evidence": "本轮于北京时间 2026-12-14 晚间打开 https://patang-malwa.palash-sharma.chatgpt.site/ ，HTTP 200，标题“Patang · A Malwa Afternoon”，页面含 Start riding、天气选项 Golden hour / Haze / Monsoon / Clearing、K 放风筝、J 风筝对决、F 与村民交谈等说明。未实际游玩。",
+          "score": 3,
+          "notes": "帖子 UTC 05:31 = 北京时间 12-14 13:31，在晚间窗口内。",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "verified_at": "2026-12-14T22:12:51+08:00"
+        },
+        {
+          "id": "builder:2132382352219496900",
+          "title": "Winter Days：四个可以动手玩的冬季像素小场景",
+          "summary": "作者用 GPT-6.3 Astra、原生 JavaScript 和 HTML5 Canvas 做的互动像素画：一共四个冬季场景，可以把圣诞树搬回家、坐缆车、在雪地里躺出雪天使、在雪中奔跑，点一点画面就会有反应。打开网页就能玩，画面小巧可爱，适合喜欢像素风和轻松互动的人。",
+          "source_url": "https://x.com/ann_nnng/status/2132382352219496900",
+          "author": "@ann_nnng",
+          "published_at": "2026-12-14T07:49:05.000Z",
+          "playable_url": "https://bubbbly.com/winter-days",
+          "author_claim": "some interactive winter day pixels i made with GPT 6.3 astra  just vanilla javascript and html5 canvas",
+          "verified_evidence": "本轮于北京时间 2026-12-14 晚间打开 https://bubbbly.com/winter-days ，HTTP 200，标题“Winter Days”，描述为四个互动像素场景：把圣诞树带回家、坐缆车、做雪天使、在雪中奔跑；页面标注作者 Ann Nguyen。未实际操作。",
+          "score": 3,
+          "notes": "帖子 UTC 07:49 = 北京时间 12-14 15:49，在晚间窗口内。约 38 赞。",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "verified_at": "2026-12-14T22:12:51+08:00"
+        },
+        {
+          "id": "builder:2132402046191939882",
+          "title": "超能网球 Power Rally：带三种超能力的漫画风网球对战",
+          "summary": "作者称用 GPT-6.3 Astra 花约 1 小时做的网球游戏，可玩地址放在评论区。页面显示有海港、樱山和天台三个场地，休闲、标准、大师三档难度，以及闯关、快速对战和自由练习；能量满后可按 F 打出陨火球、风龙球或雷光球。浏览器直接玩，适合想和电脑来几局网球的人。",
+          "source_url": "https://x.com/YFeng2022/status/2132402046191939882",
+          "author": "@YFeng2022",
+          "published_at": "2026-12-14T09:07:20.000Z",
+          "playable_url": "https://splendid-rabanadas-a7c50d.netlify.app/",
+          "author_claim": "GPT-6.3 Astra 做了一款网球游戏，这手感爽爆了，大师赛太难了！制作的大概花了1小时左右。大概消耗了 $200 Pro 套餐额度的 3%。可玩地址在评论区。",
+          "verified_evidence": "本轮于北京时间 2026-12-14 晚间打开作者在评论区回复 2132402396378943585 给出的 https://splendid-rabanadas-a7c50d.netlify.app/ ，HTTP 200，标题“超能网球 · Power Rally”，描述为海港、樱山与天台，带三种超能力，挑战六场漫画网球对决；页面含休闲/标准/大师、闯关模式、快速对战、自由练习及 WASD、空格、F 必杀等按键说明。未实际游玩。",
+          "score": 3,
+          "notes": "帖子 UTC 09:07 = 北京时间 12-14 17:07，在晚间窗口内。约 13 赞。作者简介为 AI 独立开发者。",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "verified_at": "2026-12-14T22:12:51+08:00"
+        },
+        {
+          "id": "builder:2132442018785935697",
+          "title": "哈尔的移动城堡：走进风车草原，跟着会走路的城堡探索或起飞",
+          "summary": "作者称用 GPT-6.3 Astra 做的可玩 3D 场景，还原《哈尔的移动城堡》里的风车草原：可以在草地上行走、穿过花田看日落，也能展开翅膀起飞。支持键鼠和触屏，页面附有操作指南和世界地图，代码在 GitHub 公开。浏览器直接打开，适合喜欢吉卜力动画和 3D 漫游的人。",
+          "source_url": "https://x.com/WFwms/status/2132442018785935697",
+          "author": "@WFwms",
+          "published_at": "2026-12-14T11:46:10.000Z",
+          "playable_url": "https://howls-castle.aicoding101.app/",
+          "repo_url": "https://github.com/XunMengWinter/HowlsCastle",
+          "author_claim": "I built a playable Howl’s Moving Castle with Astra 6.3. 🏰 The first version took just one 5-hour Plus usage window. Walk through flower fields, watch the sunset, or spread your wings and fly.",
+          "verified_evidence": "本轮于北京时间 2026-12-14 晚间打开 https://howls-castle.aicoding101.app/ ，HTTP 200，标题“哈尔的移动城堡 · Howl’s Moving Castle”，页面有“开始探索”、风车草原、旅途指南，列出 WASD 前进、E/Q 升降、起飞与自动降落、世界地图 M 等操作；GitHub 仓库 XunMengWinter/HowlsCastle 可访问。未实际游玩。",
+          "score": 3,
+          "notes": "帖子 UTC 11:46 = 北京时间 12-14 19:46，在晚间窗口内。粉丝向同人作品。",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "verified_at": "2026-12-14T22:12:51+08:00"
+        },
+        {
           "id": "builder:2132232577683472831",
           "title": "Whiskey 7：坐进诺曼底登陆前夜的 C-47 运输机",
           "summary": "作者称全部用 AI 和 Three.js 制作的约五分钟手机浏览器体验：你坐在一架 C-47 的机舱里，和一队伞兵一起度过诺曼底登陆前夜，从飞越英吉利海峡一直到绿灯亮起跳伞。建议戴耳机，手机上用左右两侧触控走动和转头，适合喜欢沉浸式历史场景的人。",
@@ -240,6 +331,61 @@
             "untested"
           ],
           "verified_at": "2026-12-14T10:08:56+08:00"
+        },
+        {
+          "id": "builder:2132356302739476786",
+          "title": "数字贺卡 Digital Greeting Card：能翻页的 3D 立体书贺卡，可改字改图后导出",
+          "summary": "作者把自己早先送给朋友的 3D 立体书网页去掉个人信息后以 MIT 协议开源。电脑和手机浏览器都能翻看，翻页时纸张会弯曲、纸艺机关会立起来，音效和八音盒旋律由 Web Audio 实时合成。内置纪念日和生日两套模板、6 种主题，改好文字和照片后可导出成单个 HTML 文件发给对方。",
+          "source_url": "https://x.com/zhkepq/status/2132356302739476786",
+          "author": "@zhkepq",
+          "published_at": "2026-12-14T06:05:34.000Z",
+          "playable_url": "https://writeze.github.io/digital-greeting-card/start.html",
+          "repo_url": "https://github.com/writeze/digital-greeting-card",
+          "author_claim": "A while back I made a 3D pop-up book webpage as a gift for a friend. I stripped out all personal info, replaced the characters with original storybook placeholders, and open-sourced it under MIT as Digital Greeting Card.",
+          "verified_evidence": "本轮于北京时间 2026-12-14 晚间打开 https://writeze.github.io/digital-greeting-card/start.html ，HTTP 200，标题“数字贺卡 · Digital Greeting Card”，页面介绍为一本可在电脑和手机浏览器翻开的 3D 立体书，含纸艺机关、折叠屏日历、音效和八音盒音乐，可改字和照片并打包成独立 HTML；列出 Happy Anniversary、Happy Birthday 两个模板及实时定制工坊入口。GitHub 仓库 writeze/digital-greeting-card 可访问。未实际操作。",
+          "score": 2,
+          "notes": "帖子 UTC 06:05 = 北京时间 12-14 14:05，在晚间窗口内。作品本身早先做好，本窗口内开源发布。",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "verified_at": "2026-12-14T22:12:51+08:00"
+        },
+        {
+          "id": "builder:2132357785044341084",
+          "title": "汪汪散步记：选一只小狗，逛遍湾区 38 个真实狗公园",
+          "summary": "作者称用 GPT-6.3 Astra 做的 3D 小狗散步游戏，面向湾区爱狗的人：先选一只小狗，再去旧金山、帕洛阿尔托、山景城、桑尼维尔和圣何塞的 38 个真实开放式狗公园散步、接球，收集 114 枚爪印。手机点开就能玩，适合喜欢治愈系小游戏的人。",
+          "source_url": "https://x.com/Yudh9662/status/2132357785044341084",
+          "author": "@Yudh9662",
+          "published_at": "2026-12-14T06:11:27.000Z",
+          "playable_url": "https://neon-peony-fcb731.netlify.app/",
+          "author_claim": "Built a little 3D game for Bay Area dog lovers 🐶 with GPT-6.3 Astra. Pick a pup and walk it through 38 real off-leash dog parks across SF, Palo Alto, Mountain View, Sunnyvale and San Jose.",
+          "verified_evidence": "本轮于北京时间 2026-12-14 晚间打开 https://neon-peony-fcb731.netlify.app/ ，HTTP 200，标题“汪汪散步记 · 湾区小狗之旅”，描述为选一只小狗，去湾区五城的 38 个狗区散步、接球，收集 114 枚爪印，手机点开就能玩；页面含跳跃、抛球、自动散步、爪印册等操作。未实际游玩。",
+          "score": 2,
+          "notes": "帖子 UTC 06:11 = 北京时间 12-14 14:11，在晚间窗口内。",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "verified_at": "2026-12-14T22:12:51+08:00"
+        },
+        {
+          "id": "builder:2132475464094822423",
+          "title": "林间晴日：在 3D 森林里漫游，看金翅雀筑巢和蚂蚁搬家",
+          "summary": "作者称完全用 GPT-6.3 Astra 做的浏览器 3D 森林：沿林间小径走到睡莲池，可以观察溪蟹、蝴蝶和鱼群，切到第 14 个机位看金翅雀筑巢、第 16 个机位跟随蚂蚁，还能按住 L 拖动改变太阳的方位和高度，或直接观看短片。戴耳机可听自然声，适合喜欢自然景观和放松漫游的人。",
+          "source_url": "https://x.com/XingHuoFxZg/status/2132475464094822423",
+          "author": "@XingHuoFxZg",
+          "published_at": "2026-12-14T13:59:04.000Z",
+          "playable_url": "https://ai-zwx.github.io/forest/",
+          "author_claim": "A Sunny Day in the Woods · Made entirely with GPT-6.3-Astra. I built a forest you can explore in your browser. Try view 14 to watch a goldfinch build its nest, or 16 to follow the ants. You can even move the sun.",
+          "verified_evidence": "本轮于北京时间 2026-12-14 晚间打开 https://ai-zwx.github.io/forest/ ，HTTP 200，标题“林间晴日 · 森林漫游”，描述为沿林间小径走到睡莲池、看溪蟹、蝴蝶和鱼群，可自由漫游或观看短片；页面含自由漫游/观看短片、春晨/晴昼/暖夕日光、筑巢、蚂蚁等机位和按住 L 调整日照的说明。未实际游玩。",
+          "score": 2,
+          "notes": "帖子 UTC 13:59 = 北京时间 12-14 21:59，在晚间窗口内。",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "verified_at": "2026-12-14T22:12:51+08:00"
         }
       ],
       "sources": [
@@ -247,14 +393,24 @@
           "source": "bot-x-web",
           "generated_at": "2026-12-14T10:08:56+08:00",
           "item_count": 8
+        },
+        {
+          "source": "bot-x-web",
+          "generated_at": "2026-12-14T22:12:51+08:00",
+          "item_count": 16
         }
       ],
       "meta": {
         "source_meta": {
           "window_start": "2026-12-13T22:09:54+08:00",
-          "window_end": "2026-12-14T10:08:56+08:00",
+          "window_end": "2026-12-14T22:12:45+08:00",
           "ingest_note": "Morning 2026-12-14: new builder items for today's edition; official daily fetched separately.",
-          "research_note": "窗口 2026-12-13T22:09:54+08:00 至 2026-12-14T10:08:56+08:00。本地 grok CLI 不可用；使用免费公开 X 读取（MCP x.search_posts_all / get_posts_by_ids），未使用用户 X 插件，未动用付费 X API。另查 HN Show HN、V2EX create。"
+          "research_note": "窗口 2026-12-13T22:09:54+08:00 至 2026-12-14T10:08:56+08:00。本地 grok CLI 不可用；使用免费公开 X 读取（MCP x.search_posts_all / get_posts_by_ids），未使用用户 X 插件，未动用付费 X API。另查 HN Show HN、V2EX create。",
+          "evening_window_start": "2026-12-14T10:08:56+08:00",
+          "morning_item_count": 8,
+          "evening_added": 8,
+          "evening_ingest_note": "Evening append 2026-12-14: added 8 builder items after morning 8; official daily and morning items left untouched.",
+          "evening_research_note": "窗口 2026-12-14T10:08:56+08:00 至 2026-12-14T22:12:45+08:00。本机无 grok CLI；使用免费公开 X 读取（x.search_posts_all / get_posts_by_ids），未用用户 X 插件或付费 X API。另查 HN Show HN、V2EX latest/promotions；linux.do、Reddit 403。"
         },
         "ingest_source": "bot-x-web"
       }

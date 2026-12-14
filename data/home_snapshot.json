@@ -3,7 +3,7 @@
   "edition_url": "e/2026-12-14.html",
   "counts": {
     "daily": 2,
-    "builder": 8,
+    "builder": 16,
     "deals": 0
   },
   "builder_items": [
@@ -73,6 +73,71 @@
       ]
     },
     {
+      "id": "builder:2132344624039805006",
+      "title": "Orphée：在被水淹没的 1920 年代歌剧院里行走和潜水",
+      "author": "@nicksdurbin",
+      "source_url": "https://x.com/nicksdurbin/status/2132344624039805006",
+      "playable_url": "https://orphee-flooded-opera.nicksdurbin.chatgpt.site/",
+      "repo_url": null,
+      "published_beijing": "2026-12-14 13:19 北京时间",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ]
+    },
+    {
+      "id": "builder:2132347844656820519",
+      "title": "Patang：在手绘风的印度马尔瓦村庄里骑车、放风筝",
+      "author": "@palaaassh",
+      "source_url": "https://x.com/palaaassh/status/2132347844656820519",
+      "playable_url": "https://patang-malwa.palash-sharma.chatgpt.site/",
+      "repo_url": null,
+      "published_beijing": "2026-12-14 13:31 北京时间",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ]
+    },
+    {
+      "id": "builder:2132382352219496900",
+      "title": "Winter Days：四个可以动手玩的冬季像素小场景",
+      "author": "@ann_nnng",
+      "source_url": "https://x.com/ann_nnng/status/2132382352219496900",
+      "playable_url": "https://bubbbly.com/winter-days",
+      "repo_url": null,
+      "published_beijing": "2026-12-14 15:49 北京时间",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ]
+    },
+    {
+      "id": "builder:2132402046191939882",
+      "title": "超能网球 Power Rally：带三种超能力的漫画风网球对战",
+      "author": "@YFeng2022",
+      "source_url": "https://x.com/YFeng2022/status/2132402046191939882",
+      "playable_url": "https://splendid-rabanadas-a7c50d.netlify.app/",
+      "repo_url": null,
+      "published_beijing": "2026-12-14 17:07 北京时间",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ]
+    },
+    {
+      "id": "builder:2132442018785935697",
+      "title": "哈尔的移动城堡：走进风车草原，跟着会走路的城堡探索或起飞",
+      "author": "@WFwms",
+      "source_url": "https://x.com/WFwms/status/2132442018785935697",
+      "playable_url": "https://howls-castle.aicoding101.app/",
+      "repo_url": "https://github.com/XunMengWinter/HowlsCastle",
+      "published_beijing": "2026-12-14 19:46 北京时间",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ]
+    },
+    {
       "id": "builder:2132232577683472831",
       "title": "Whiskey 7：坐进诺曼底登陆前夜的 C-47 运输机",
       "author": "@JADMHGame",
@@ -106,6 +171,45 @@
       "playable_url": "https://withered-mountain-ea5b.ibnulkhan92.workers.dev/",
       "repo_url": null,
       "published_beijing": "2026-12-14 09:27 北京时间",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ]
+    },
+    {
+      "id": "builder:2132356302739476786",
+      "title": "数字贺卡 Digital Greeting Card：能翻页的 3D 立体书贺卡，可改字改图后导出",
+      "author": "@zhkepq",
+      "source_url": "https://x.com/zhkepq/status/2132356302739476786",
+      "playable_url": "https://writeze.github.io/digital-greeting-card/start.html",
+      "repo_url": "https://github.com/writeze/digital-greeting-card",
+      "published_beijing": "2026-12-14 14:05 北京时间",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ]
+    },
+    {
+      "id": "builder:2132357785044341084",
+      "title": "汪汪散步记：选一只小狗，逛遍湾区 38 个真实狗公园",
+      "author": "@Yudh9662",
+      "source_url": "https://x.com/Yudh9662/status/2132357785044341084",
+      "playable_url": "https://neon-peony-fcb731.netlify.app/",
+      "repo_url": null,
+      "published_beijing": "2026-12-14 14:11 北京时间",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ]
+    },
+    {
+      "id": "builder:2132475464094822423",
+      "title": "林间晴日：在 3D 森林里漫游，看金翅雀筑巢和蚂蚁搬家",
+      "author": "@XingHuoFxZg",
+      "source_url": "https://x.com/XingHuoFxZg/status/2132475464094822423",
+      "playable_url": "https://ai-zwx.github.io/forest/",
+      "repo_url": null,
+      "published_beijing": "2026-12-14 21:59 北京时间",
       "verification_tags": [
         "author_claim",
         "untested"
