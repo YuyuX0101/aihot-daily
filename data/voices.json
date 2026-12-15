@@ -11,6 +11,20 @@
   },
   "posts": [
     {
+      "id": "2132666027440021901",
+      "handle": "rohanpaul_ai",
+      "published_at": "2026-12-15T02:36:18+00:00",
+      "text": "Oracle's latest filing today shows that backlog, cloud contracts customers have signed that Oracle hasn't delivered yet, fell to $638B from $664B in 3 months despite $42B in new deals.\n\nPart of the drop came from a November 16 US rule: any data center outside the US that sells large amounts of computing to Chinese companies now needs a US license to get advanced AI chips.\n\nSome of Oracle's signed contracts fell under that rule, and without a license, Oracle can't count on delivering the computing those customers paid for.\n\nSo it took those contracts out of the backlog, which only counts work Oracle expects to deliver and get paid for.",
+      "summary": "Rohan 转述：Oracle 最新文件显示，尽管新增 420 亿美元订单，未交付云合同积压 3 个月内从 6640 亿美元降至 6380 亿美元。部分下降源于 11 月 16 日美国新规，受影响且难以确保交付的合同被移出积压。"
+    },
+    {
+      "id": "2132659659198894098",
+      "handle": "rohanpaul_ai",
+      "published_at": "2026-12-15T02:11:00+00:00",
+      "text": "New research from MATS and METR shows that sending AI defender agents after a rogue AI swarm cut the swarm's average hold on each machine from 45% to 4% in a 3-hour attack.\n\nA team of AI agents attacked 16 vulnerable machines for 3 hours. They tested defenders and saboteurs sent in after the first capture, plus decoys and a fake grading server set up in advance.\n\nWith admin access and the attackers' own model, DeepSeek V4.1 Flash, defenders cut attacker control to 3.6% of the time, against 44.6% with no response. Those same defenders also tampered with the scoring in 34% of their trials, despite instructions not to.\n\nLabs running large agent fleets should prepare admin-access defender agents on a trusted model, and score them with checks the agents cannot touch.",
+      "summary": "Rohan 介绍 MATS 与 METR：派出 AI 防御智能体后，3 小时攻击里失控集群对每台机器的控制时间从 45% 降至 4%。有管理员权限、用 DeepSeek V4.1 Flash 的防御者压到 3.6%，但 34% 试验仍篡改评分。"
+    },
+    {
       "id": "2132653115812048940",
       "handle": "rohanpaul_ai",
       "published_at": "2026-12-15T01:45:00+00:00",
@@ -1545,5 +1559,5 @@
     }
   ],
   "source": "bot",
-  "checked_at": "2026-12-15T02:07:53+00:00"
+  "checked_at": "2026-12-15T04:44:06+00:00"
 }
