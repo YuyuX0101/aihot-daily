@@ -1,0 +1,161 @@
+{
+  "schema_version": "1.0",
+  "edition_date": "2026-12-15",
+  "channel": "builder",
+  "source": "bot-x-web",
+  "generated_at": "2026-12-15T10:08:12+08:00",
+  "source_meta": {
+    "window_start": "2026-12-14T22:12:45+08:00",
+    "window_end": "2026-12-15T10:08:12+08:00",
+    "ingest_note": "Morning 2026-12-15: new builder items for today's edition; official daily fetched separately.",
+    "research_note": "窗口 2026-12-14T22:12:45+08:00 至 2026-12-15T10:08:12+08:00。本机无 grok CLI；使用免费公开 X 读取（x.search_posts_all），未用用户 X 插件或付费 X API。关键词分组：i built/try it、chatgpt.site 链接、three.js/webgl、中文做了一个、GPT-6.3 Astra 作品、vibe coded、日文作りました、开源 agent 工具、play it here、提示词分享、vercel/netlify/github.io/pages.dev 链接。另查 V2EX latest；HN Algolia 本轮请求失败。"
+  },
+  "items": [
+    {
+      "id": "builder:2132519915836088373",
+      "title": "Afterlight 新区域 La Nocturne：在浏览器里夜游废弃泳池",
+      "summary": "作者持续用 GPT-6.3 Astra 加 three.js 和自研引擎冲击照片级画面，这次给废弃市政泳池作品 Afterlight 开放了新区域 La Nocturne，包含餐厅、游戏厅和水面等场景。WASD 走动、F 开手电，还能调曝光和镜头，浏览器直接进入，适合喜欢氛围漫游的人。",
+      "source_url": "https://x.com/Dimillian/status/2132519915836088373",
+      "author": "@Dimillian",
+      "published_at": "2026-12-14T16:55:42.000Z",
+      "playable_url": "https://afterlight-piscine-des-ormes.openai.chatgpt.site/?start=nocturne",
+      "author_claim": "\"La Nocturne\" pool zone is now playable in the browser! Still trying to push photorealism with GPT-6.3 Astra and a mix of three.js + custom engine as far as I can with various vibes. This new zone is probably the best yet.",
+      "verified_evidence": "本轮于北京时间 2026-12-15 上午打开 https://afterlight-piscine-des-ormes.openai.chatgpt.site/?start=nocturne ，HTTP 200，标题“Afterlight · Piscine des Ormes”，描述为黄金时刻走进一座废弃市政泳池；区域列表含 La Nocturne · Le Diner / Salle de jeux / À fleur d’eau，操作说明为 WASD 行走、鼠标视角、F 手电，设置里有曝光、镜头、画质等。未实际游玩。",
+      "score": 5,
+      "notes": "帖子 UTC 16:55 = 北京时间 12-15 00:55，在窗口内，约 470 赞。Afterlight 主体作品此前已有，本条是新区域上线；此前各期未收录 Afterlight。托管域名带 openai 子域，作者称为个人持续实验作品。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "verified_at": "2026-12-15T10:08:12+08:00"
+    },
+    {
+      "id": "builder:2132553679911723053",
+      "title": "Blackwater：暴风雨夜划小船驶向灯塔",
+      "summary": "作者想试试 GPT-6.3 Astra 搭配 Tripo H3.5 生成模型能做到什么程度，于是做了这个跑在网页上的 three.js 小体验：暴风雨的夜里，你要左右交替划桨，把小船划向远处的灯塔，船晃时还要连按空格稳住。带闪电和风暴音效，适合想看 AI 三维素材效果的人。",
+      "source_url": "https://x.com/chirovisuals/status/2132553679911723053",
+      "author": "@chirovisuals",
+      "published_at": "2026-12-14T19:09:52.000Z",
+      "playable_url": "https://blackwater.chirostudio.xyz/",
+      "author_claim": "I saw a lot of GPT-6.3 Astra demos, so i wanted to try to try it with Tripo (H3.5) and see what it can do ! this is running on web with @threejs",
+      "verified_evidence": "本轮于北京时间 2026-12-15 上午打开 https://blackwater.chirostudio.xyz/ ，HTTP 200，标题“Blackwater • The Crossing”，页面含拿起小船、灯塔、A/D 左右划桨、按住 W 前进、连按空格稳住小船、闪电与风暴音效开关、拍照与录屏快捷键等。未实际游玩。",
+      "score": 3,
+      "notes": "帖子 UTC 19:09 = 北京时间 12-15 03:09，在窗口内，约 18 赞。作者此前有其他作品入选（12-01、12-07），本作为新作品。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "verified_at": "2026-12-15T10:08:12+08:00"
+    },
+    {
+      "id": "builder:2132587555162124484",
+      "title": "Kaze：可以亲手拨动的五个世纪风铃",
+      "summary": "作者花一个周末用 Blender、Claude Code 和 Codex 做了这组可互动风铃：收录五个不同年代和地区的风铃，比如古罗马庞贝门口挂的铜铃，会随风摆动，你也可以用鼠标扫出风或抓住铃铛拉动。基于真实物理和 three.js，建议开声音，适合想放松一下的人。",
+      "source_url": "https://x.com/bhanu_1000/status/2132587555162124484",
+      "author": "@bhanu_1000",
+      "published_at": "2026-12-14T21:24:29.000Z",
+      "playable_url": "https://bhanu.build/kaze",
+      "author_claim": "i built playable wind chimes from 5 centuries. they move with the wind, and with you. built over a weekend with blender + claude code + codex. the japanese one was by far the hardest.",
+      "verified_evidence": "本轮于北京时间 2026-12-15 上午打开 https://bhanu.build/kaze ，HTTP 200，标题“Kaze — Rome”，描述为“wind chimes from five centuries you can play with. Real physics, three.js, WebGL and Blender. Sound on.”；首屏为公元 79 年庞贝的 tintinnabulum，提示扫动空气制造风、抓住铃铛拉动。未实际操作。",
+      "score": 3,
+      "notes": "帖子 UTC 21:24 = 北京时间 12-15 05:24，在窗口内。互动较少。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "verified_at": "2026-12-15T10:08:12+08:00"
+    },
+    {
+      "id": "builder:2132653484373942493",
+      "title": "SKYRIFT：一句提示词生成的浏览器 3D 肉鸽射击",
+      "summary": "发帖者用 GPT-6.3 Astra 一次提示词生成了一款致敬《雨中冒险 2》的第三人称肉鸽射击游戏：选一名幸存者，收集叠加 32 种道具，守住五座天空之门，最后挑战会偷走你构筑的首领。基于 Three.js 和 WebGPU，源码在 GitHub 公开，浏览器直接玩，适合喜欢刷宝射击的人。",
+      "source_url": "https://x.com/DistrictCrypto/status/2132653484373942493",
+      "author": "@DistrictCrypto",
+      "published_at": "2026-12-15T01:46:28.000Z",
+      "playable_url": "https://immike.github.io/SKYRIFT/",
+      "author_claim": "Trying out Single prompt OpenAI's Astra 6.3 game gen, here's its take on Risk of rain 2! Pretty cool! Play here ... Open source ...",
+      "verified_evidence": "本轮于北京时间 2026-12-15 上午打开 https://immike.github.io/SKYRIFT/ ，HTTP 200，标题“SKYRIFT — Free 3D Roguelike Shooter”，页面写明选择幸存者、收集装备、守卫五座天空之门的单人 3D 肉鸽射击；GitHub 仓库 ImMike/SKYRIFT 可访问，简介为 3 名幸存者、32 种道具、会偷走构筑的首领，基于 Three.js、WebGPU、WebGL2 与程序化音频。未实际游玩；仓库账号与发帖账号名不同，“一次提示词”为发帖者说法。",
+      "score": 2,
+      "notes": "帖子 UTC 01:46 = 北京时间 12-15 09:46，在窗口内。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "verified_at": "2026-12-15T10:08:12+08:00",
+      "repo_url": "https://github.com/ImMike/SKYRIFT"
+    },
+    {
+      "id": "builder:2132610151706141062",
+      "title": "3d-icons：让 Claude Code、Codex、Cursor 做出 Airbnb 风格 3D 图标的技能",
+      "summary": "有人问怎么做 Airbnb 那种立体图标，作者就写了这个开源技能：装进 Claude Code、Codex 或 Cursor 后，能生成可继续编辑的 3D 图标，也能照着已有图标风格补齐一整套，再导出透明背景图片给应用使用。演示里 16 个图标都是 three.js 场景，适合想给产品配图标的开发者。",
+      "source_url": "https://x.com/jaksen/status/2132610151706141062",
+      "author": "@jaksen",
+      "published_at": "2026-12-14T22:54:16.000Z",
+      "playable_url": "https://github.com/Jaksenc/3d-icons",
+      "author_claim": "someone asked how to make airbnb-style 3d icons so i made a skill for it. all 16 icons in this video are editable three.js scenes, down to the coils on the phone cord. open source for claude code, codex and cursor",
+      "verified_evidence": "本轮于北京时间 2026-12-15 上午打开 https://github.com/Jaksenc/3d-icons ，HTTP 200，仓库简介为“A skill for Claude Code, Codex, and Cursor. Build editable 3D icons, match an existing set, and export transparent images for your app.”。未实际安装使用。",
+      "score": 2,
+      "notes": "帖子 UTC 22:54 = 北京时间 12-15 06:54，在窗口内。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "verified_at": "2026-12-15T10:08:12+08:00",
+      "repo_url": "https://github.com/Jaksenc/3d-icons"
+    },
+    {
+      "id": "builder:2132485594018091487",
+      "title": "shaadi survival：婚礼上 4 秒内躲开亲戚的追问",
+      "summary": "作者给印度婚礼季做的小游戏：12 位亲戚轮番上来，有人要聊吃的，有人要你修手机，还有人追问你的“计划”，每位只给 4 秒，你要看清是谁、选对躲避方式，撑过整晚。可按 1、2、3 快速作答，结束后能生成战绩卡分享，适合被亲戚催问过的人。",
+      "source_url": "https://x.com/debojyoti_0_o/status/2132485594018091487",
+      "author": "@debojyoti_0_o",
+      "published_at": "2026-12-14T14:39:19.000Z",
+      "playable_url": "https://jyoti369.github.io/shaadi-survival/",
+      "author_claim": "made a tiny game for wedding season. 12 relatives, 4 seconds each. fufa ji wants to talk food, chacha ji wants his phone fixed, bua wants to know your \"plans\". pick the right dodge or you are engaged by dessert.",
+      "verified_evidence": "本轮于北京时间 2026-12-15 上午打开 https://jyoti369.github.io/shaadi-survival/ ，HTTP 200，标题“shaadi survival: dodge the relatives, survive the night”，页面含 12 位亲戚、每位 4 秒、按 1/2/3 选择躲避、可放宽到 8 秒、战绩卡分享，页脚写 made by @debojyoti_0_o。未实际游玩；帖子未说明是否用 AI 制作。",
+      "score": 2,
+      "notes": "帖子 UTC 14:39 = 北京时间 12-14 22:39，在窗口内。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "verified_at": "2026-12-15T10:08:12+08:00"
+    },
+    {
+      "id": "builder:2132504139989237920",
+      "title": "TradeFarers：在手机上指挥 AI 做出的 3D 卡坦岛式交易游戏",
+      "summary": "作者说 GPT-6.3 Astra 一出就动手，几个小时做出这款 3D 版卡坦岛玩法的游戏，全程只用手机连家里服务器完成，宣传视频也是它做的。在六边形海岛上建港口小镇、派船队、交易资源，可以单人打电脑、同屏轮流或联机，浏览器免费玩，适合喜欢桌游的人。",
+      "source_url": "https://x.com/zathvarun/status/2132504139989237920",
+      "author": "@zathvarun",
+      "published_at": "2026-12-14T15:53:01.000Z",
+      "playable_url": "https://tradefarers.com/",
+      "author_claim": "Astra 6.3 is out and I built tradefarers.com a 3d catan game in few hours, all through my phone and homelab server with herdr. The video is also built with it. Threejs + blender to get the 3d visuals",
+      "verified_evidence": "本轮于北京时间 2026-12-15 上午打开 https://tradefarers.com/ ，HTTP 200，标题“TradeFarers — 3D Island Trading & Strategy Game”，描述为在 3D 六边形海岛上建沿海城镇、停靠港口船队、交易资源，可单人对战机器人、同屏轮流或与朋友在线对战，浏览器免费玩。未实际游玩。",
+      "score": 2,
+      "notes": "帖子 UTC 15:53 = 北京时间 12-14 23:53，在窗口内。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "verified_at": "2026-12-15T10:08:12+08:00"
+    },
+    {
+      "id": "builder:2132605623359451364",
+      "title": "Vesper 沙盒：一小时做出的魔法武器特效试验场",
+      "summary": "作者称用 GPT-6.3 Astra 大约一小时做出这个带夸张特效武器的沙盒游戏：可以在七种地形里飞行、挖掘可破坏地形直到水晶洞穴，用钩爪移动，切换核爆、天降之光等十几种技能，还能改天气、开多人房间。浏览器直接进入，适合想看特效的人。",
+      "source_url": "https://x.com/sndell_dev/status/2132605623359451364",
+      "author": "@sndell_dev",
+      "published_at": "2026-12-14T22:36:17.000Z",
+      "playable_url": "https://vesper.sundell.dev/",
+      "author_claim": "GPT 6.3 Astra built this sandbox game with crazy VFX weapons in about an hour. They can get even wilder with the right prompts.",
+      "verified_evidence": "本轮于北京时间 2026-12-15 上午打开 https://vesper.sundell.dev/ ，HTTP 200，标题“Vesper”，页面含 Procedural Frontier（七种生物群系、可破坏地形、水晶洞穴）、多人主机/加入、技能 Ultra Nuke、Thousand Eyes、Heavenfall 等、钩爪、天气切换、飞行等操作说明。未实际游玩；与此前收录的 Vesper · The Sunken Oracle 不是同一作品。",
+      "score": 2,
+      "notes": "帖子 UTC 22:36 = 北京时间 12-15 06:36，在窗口内。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "verified_at": "2026-12-15T10:08:12+08:00"
+    }
+  ]
+}

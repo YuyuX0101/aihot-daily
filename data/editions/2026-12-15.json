@@ -1,0 +1,544 @@
+{
+  "edition_date": "2026-12-15",
+  "updated_at": "2026-12-15T02:08:22Z",
+  "channels": {
+    "daily": {
+      "items": [
+        {
+          "id": "daily:bmyeqhrjzv7kug05nh2vpkmmo",
+          "title": "OpenAI 发布 Skydive：macOS 端 ChatGPT 语音操控电脑的新界面",
+          "summary": "【上游报道 · AIHOT 转载 · 未独立核验】OpenAI 推出 Skydive，一个内置于 macOS ChatGPT 桌面应用的电脑操作界面，用户通过语音或文字指挥它实时点击、输入和导航，速度比现有 ChatGPT computer use 快 10 倍以上。",
+          "author": "OpenAI 官网动态",
+          "published_at": null,
+          "verified_at": "2026-12-15T10:08:22+08:00",
+          "verification_tags": [
+            "aihot_repost",
+            "unverified_upstream",
+            "untested",
+            "hearsay"
+          ],
+          "notes": "AIHOT 转载 / 未独立核验；上游来源名：OpenAI 官网动态；上游栏目：产品发布/更新；分类候选：模型发布/更新；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+          "score": 0,
+          "author_claim": "OpenAI 发布 Skydive：macOS 端 ChatGPT 语音操控电脑的新界面\n\n上游摘要：OpenAI 推出 Skydive，一个内置于 macOS ChatGPT 桌面应用的电脑操作界面，用户通过语音或文字指挥它实时点击、输入和导航，速度比现有 ChatGPT computer use 快 10 倍以上。",
+          "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+          "source_url": "https://aihot.news/items/bmyeqhrjzv7kug05nh2vpkmmo",
+          "playable_url": "https://openai.com/index/meet-skydive"
+        },
+        {
+          "id": "daily:c0fwbn35w4nkyphcrn93g7c5l",
+          "title": "ChatGPT 合并 Chat 与 Work 为统一体验，Instant 支持自动启用更高推理",
+          "summary": "【上游报道 · AIHOT 转载 · 未独立核验】ChatGPT 官方宣布 Chat 与 Work 合并为一个简化体验，用户可在同一对话中从快速提问到建站、做幻灯片或完成网页任务。Instant 模式会对复杂任务自动使用更高推理，可用滑块调整思考深度；更高推理下任意模型可使用内置浏览器并在云端创建或编辑文件。今日起向 Pro 用户推出，本周稍后覆盖 Plus 和 Business 用户，支持移动端、网页和桌面端。",
+          "author": "X：ChatGPT (@ChatGPT)",
+          "published_at": null,
+          "verified_at": "2026-12-15T10:08:22+08:00",
+          "verification_tags": [
+            "aihot_repost",
+            "unverified_upstream",
+            "untested",
+            "hearsay"
+          ],
+          "notes": "AIHOT 转载 / 未独立核验；上游来源名：X：ChatGPT (@ChatGPT)；上游栏目：产品发布/更新；分类候选：模型发布/更新；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+          "score": 0,
+          "author_claim": "ChatGPT 合并 Chat 与 Work 为统一体验，Instant 支持自动启用更高推理\n\n上游摘要：ChatGPT 官方宣布 Chat 与 Work 合并为一个简化体验，用户可在同一对话中从快速提问到建站、做幻灯片或完成网页任务。Instant 模式会对复杂任务自动使用更高推理，可用滑块调整思考深度；更高推理下任意模型可使用内置浏览器并在云端创建或编辑文件。今日起向 Pro 用户推出，本周稍后覆盖 Plus 和 Business 用户，支持移动端、网页和桌面端。",
+          "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+          "source_url": "https://aihot.news/items/c0fwbn35w4nkyphcrn93g7c5l",
+          "playable_url": "https://x.com/ChatGPT/status/2132537083780825269"
+        },
+        {
+          "id": "daily:c3q0k2k4aux7z1zp2mtot3kmq",
+          "title": "微软 IIS 漏洞曝出后美国约 80 个政府机构遭 AI 黑客攻击",
+          "summary": "【上游报道 · AIHOT 转载 · 未独立核验】路透社报道称，黑客利用微软 IIS 软件近期曝光的漏洞并借助 AI 工具，攻击了 NASA、能源部、专利商标局等约 80 个美国联邦、州和地方机构。",
+          "author": "IT之家·人工智能",
+          "published_at": null,
+          "verified_at": "2026-12-15T10:08:22+08:00",
+          "verification_tags": [
+            "aihot_repost",
+            "unverified_upstream",
+            "untested",
+            "hearsay"
+          ],
+          "notes": "AIHOT 转载 / 未独立核验；上游来源名：IT之家·人工智能；上游栏目：行业动态；分类候选：行业动态；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+          "score": 0,
+          "author_claim": "微软 IIS 漏洞曝出后美国约 80 个政府机构遭 AI 黑客攻击\n\n上游摘要：路透社报道称，黑客利用微软 IIS 软件近期曝光的漏洞并借助 AI 工具，攻击了 NASA、能源部、专利商标局等约 80 个美国联邦、州和地方机构。",
+          "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+          "source_url": "https://aihot.news/items/c3q0k2k4aux7z1zp2mtot3kmq",
+          "playable_url": "https://www.ithome.com/1/041/828.htm"
+        },
+        {
+          "id": "daily:jzgpu4ylpv71667cqkn2damj2",
+          "title": "Claude 推出手机主屏小组件功能，可用自然语言自建桌面组件",
+          "summary": "【上游报道 · AIHOT 转载 · 未独立核验】Claude 推出 beta 版主屏小组件功能，用户用自然语言描述即可生成会议准备、发布倒计时、店铺订单、复古记分牌等组件，可连接一个已授权应用或网站并按需调用 Claude 提炼信息。",
+          "author": "Claude：Blog（网页）",
+          "published_at": null,
+          "verified_at": "2026-12-15T10:08:22+08:00",
+          "verification_tags": [
+            "aihot_repost",
+            "unverified_upstream",
+            "untested",
+            "hearsay"
+          ],
+          "notes": "AIHOT 转载 / 未独立核验；上游来源名：Claude：Blog（网页）；上游栏目：产品发布/更新；分类候选：模型发布/更新；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+          "score": 0,
+          "author_claim": "Claude 推出手机主屏小组件功能，可用自然语言自建桌面组件\n\n上游摘要：Claude 推出 beta 版主屏小组件功能，用户用自然语言描述即可生成会议准备、发布倒计时、店铺订单、复古记分牌等组件，可连接一个已授权应用或网站并按需调用 Claude 提炼信息。",
+          "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+          "source_url": "https://aihot.news/items/jzgpu4ylpv71667cqkn2damj2",
+          "playable_url": "https://claude.com/blog/make-widgets"
+        },
+        {
+          "id": "daily:l9iqjr2b24van64fqxwfdbu8o",
+          "title": "Gemini 应用上线 Agent 优先的新体验",
+          "summary": "【上游报道 · AIHOT 转载 · 未独立核验】Logan Kilpatrick 宣布 Gemini 应用上线全新的 Agent 优先体验。新体验支持在单一连续会话线程中使用 Gemini、通过 iMessage 集成访问，以及基于个人上下文主动推送提醒。作者称已使用数周，感觉像魔法。",
+          "author": "X：Logan Kilpatrick (@OfficialLoganK)",
+          "published_at": null,
+          "verified_at": "2026-12-15T10:08:22+08:00",
+          "verification_tags": [
+            "aihot_repost",
+            "unverified_upstream",
+            "untested",
+            "hearsay"
+          ],
+          "notes": "AIHOT 转载 / 未独立核验；上游来源名：X：Logan Kilpatrick (@OfficialLoganK)；上游栏目：产品发布/更新；分类候选：产品发布/更新；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+          "score": 0,
+          "author_claim": "Gemini 应用上线 Agent 优先的新体验\n\n上游摘要：Logan Kilpatrick 宣布 Gemini 应用上线全新的 Agent 优先体验。新体验支持在单一连续会话线程中使用 Gemini、通过 iMessage 集成访问，以及基于个人上下文主动推送提醒。作者称已使用数周，感觉像魔法。",
+          "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+          "source_url": "https://aihot.news/items/l9iqjr2b24van64fqxwfdbu8o",
+          "playable_url": "https://x.com/OfficialLoganK/status/2132529795909259707"
+        },
+        {
+          "id": "daily:o0itqrdje1lwwdp6gwlrs6g8h",
+          "title": "Checkpoint Forensics 更新：估算中国运营方可获取约 12.6 万块 Blackwell GPU",
+          "summary": "【上游报道 · AIHOT 转载 · 未独立核验】Rohan Paul 转发 @willdepue 的 Checkpoint Forensics 更新，新增两家中国 AI 实验室至六家，并给出中国境内存在 Blackwell 集群的直接证据。估算中国运营方可访问约 12.6 万块数据中心版 Blackwell GPU（B200、B300、GB200、GB300），其中约 2.7 万至 4 万块在中国境内，其余约 8.5 万块位于亚洲离岸集群；16 个带指纹的开源模型训练案例如共享 GPU 池约需 1.1 万块，独立池中位数为 19,576 块。分析还发现伪装硬件、仓促清理的仓库及潜在网络瓶颈的迹象。",
+          "author": "X：Rohan Paul (@rohanpaul_ai)",
+          "published_at": null,
+          "verified_at": "2026-12-15T10:08:22+08:00",
+          "verification_tags": [
+            "aihot_repost",
+            "unverified_upstream",
+            "untested",
+            "hearsay"
+          ],
+          "notes": "AIHOT 转载 / 未独立核验；上游来源名：X：Rohan Paul (@rohanpaul_ai)；上游栏目：行业动态；分类候选：行业动态；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+          "score": 0,
+          "author_claim": "Checkpoint Forensics 更新：估算中国运营方可获取约 12.6 万块 Blackwell GPU\n\n上游摘要：Rohan Paul 转发 @willdepue 的 Checkpoint Forensics 更新，新增两家中国 AI 实验室至六家，并给出中国境内存在 Blackwell 集群的直接证据。估算中国运营方可访问约 12.6 万块数据中心版 Blackwell GPU（B200、B300、GB200、GB300），其中约 2.7 万至 4 万块在中国境内，其余约 8.5 万块位于亚洲离岸集群；16 个带指纹的开源模型训练案例如共享 GPU 池约需 1.1 万块，独立池中位数为 19,576 块。分析还发现伪装硬件、仓促清理的仓库及潜在网络瓶颈的迹象。",
+          "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+          "source_url": "https://aihot.news/items/o0itqrdje1lwwdp6gwlrs6g8h",
+          "playable_url": "https://x.com/rohanpaul_ai/status/2132268402618343702"
+        },
+        {
+          "id": "daily:oa9pxaczgofbue8lw0a2xropy",
+          "title": "Apple 27.3 软件更新带来 Siri AI 10 项实用技巧，新增四种语言支持",
+          "summary": "【上游报道 · AIHOT 转载 · 未独立核验】Apple 发布 27.3 软件更新，Siri AI 新增邮件批量整理（单次最多 1000 封）、照片整理、日历冲突改期、Safari 标签页管理与网页内容问答、健康数据查询、语音留言问答、历史对话回溯、Mac 桌面清理、iPad 相机批量添加日历事件和 Apple Pencil 圈选 Visual Intelligence 等 10 项用法。",
+          "author": "Apple：Newsroom（RSS）",
+          "published_at": null,
+          "verified_at": "2026-12-15T10:08:22+08:00",
+          "verification_tags": [
+            "aihot_repost",
+            "unverified_upstream",
+            "untested",
+            "hearsay"
+          ],
+          "notes": "AIHOT 转载 / 未独立核验；上游来源名：Apple：Newsroom（RSS）；上游栏目：技巧与观点；分类候选：产品发布/更新；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+          "score": 0,
+          "author_claim": "Apple 27.3 软件更新带来 Siri AI 10 项实用技巧，新增四种语言支持\n\n上游摘要：Apple 发布 27.3 软件更新，Siri AI 新增邮件批量整理（单次最多 1000 封）、照片整理、日历冲突改期、Safari 标签页管理与网页内容问答、健康数据查询、语音留言问答、历史对话回溯、Mac 桌面清理、iPad 相机批量添加日历事件和 Apple Pencil 圈选 Visual Intelligence 等 10 项用法。",
+          "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+          "source_url": "https://aihot.news/items/oa9pxaczgofbue8lw0a2xropy",
+          "playable_url": "https://www.apple.com/newsroom/2026/12/things-to-try-with-siri-ai/"
+        },
+        {
+          "id": "daily:plh9wc09o6hvzwp09jqr0ga9h",
+          "title": "Google 在 Gemini Live 推出免费智能体能力，覆盖 70+ 语言",
+          "summary": "【上游报道 · AIHOT 转载 · 未独立核验】Google 宣布在 Android 和 iOS 的 Gemini Live 中推出新的智能体能力，面向 70+ 语言免费开放。用户可指向摄像头或共享屏幕将所见内容转为 Docs、Sheets 或愿望清单，用自然语音交办多项事务、中途停顿或改变方向，并可在挂断电话后由 Gemini 继续代办。",
+          "author": "X：Google (@Google)",
+          "published_at": null,
+          "verified_at": "2026-12-15T10:08:22+08:00",
+          "verification_tags": [
+            "aihot_repost",
+            "unverified_upstream",
+            "untested",
+            "hearsay"
+          ],
+          "notes": "AIHOT 转载 / 未独立核验；上游来源名：X：Google (@Google)；上游栏目：产品发布/更新；分类候选：模型发布/更新；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+          "score": 0,
+          "author_claim": "Google 在 Gemini Live 推出免费智能体能力，覆盖 70+ 语言\n\n上游摘要：Google 宣布在 Android 和 iOS 的 Gemini Live 中推出新的智能体能力，面向 70+ 语言免费开放。用户可指向摄像头或共享屏幕将所见内容转为 Docs、Sheets 或愿望清单，用自然语音交办多项事务、中途停顿或改变方向，并可在挂断电话后由 Gemini 继续代办。",
+          "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+          "source_url": "https://aihot.news/items/plh9wc09o6hvzwp09jqr0ga9h",
+          "playable_url": "https://x.com/Google/status/2132523568323870951"
+        },
+        {
+          "id": "daily:pxpttlfermmst3y8p0twysdi8",
+          "title": "解封文件披露 Meta 曾计划购买并销毁数百万本书用于 AI 训练",
+          "summary": "【上游报道 · AIHOT 转载 · 未独立核验】newly unsealed 法庭文件显示，Meta 在 Anthropic 版权案判决认定盗版书籍训练可能违法、但购买扫描合法后，从 torrented 书籍转向购书扫描。",
+          "author": "404 Media（RSS）",
+          "published_at": null,
+          "verified_at": "2026-12-15T10:08:22+08:00",
+          "verification_tags": [
+            "aihot_repost",
+            "unverified_upstream",
+            "untested",
+            "hearsay"
+          ],
+          "notes": "AIHOT 转载 / 未独立核验；上游来源名：404 Media（RSS）；上游栏目：行业动态；分类候选：行业动态；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+          "score": 0,
+          "author_claim": "解封文件披露 Meta 曾计划购买并销毁数百万本书用于 AI 训练\n\n上游摘要：newly unsealed 法庭文件显示，Meta 在 Anthropic 版权案判决认定盗版书籍训练可能违法、但购买扫描合法后，从 torrented 书籍转向购书扫描。",
+          "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+          "source_url": "https://aihot.news/items/pxpttlfermmst3y8p0twysdi8",
+          "playable_url": "https://www.404media.co/this-is-how-meta-planned-to-buy-and-destroy-millions-of-books-to-train-ai/"
+        },
+        {
+          "id": "daily:q9n0abof5x8p52jx77ixuaccb",
+          "title": "Gemini 智能体功能上线：持续会话、多任务委派与免费 Gemini Live 更新",
+          "summary": "【上游报道 · AIHOT 转载 · 未独立核验】Google Gemini 宣布新的智能体功能开始推出：支持单一持续会话、晨间简报与紧急事项提醒，并可同时委派多个任务（如查找优惠、致电本地商家、用 Google Pay 结账），实时查看进度并随时接手。",
+          "author": "X：Gemini (@GeminiApp)",
+          "published_at": null,
+          "verified_at": "2026-12-15T10:08:22+08:00",
+          "verification_tags": [
+            "aihot_repost",
+            "unverified_upstream",
+            "untested",
+            "hearsay"
+          ],
+          "notes": "AIHOT 转载 / 未独立核验；上游来源名：X：Gemini (@GeminiApp)；上游栏目：产品发布/更新；分类候选：模型发布/更新；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+          "score": 0,
+          "author_claim": "Gemini 智能体功能上线：持续会话、多任务委派与免费 Gemini Live 更新\n\n上游摘要：Google Gemini 宣布新的智能体功能开始推出：支持单一持续会话、晨间简报与紧急事项提醒，并可同时委派多个任务（如查找优惠、致电本地商家、用 Google Pay 结账），实时查看进度并随时接手。",
+          "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+          "source_url": "https://aihot.news/items/q9n0abof5x8p52jx77ixuaccb",
+          "playable_url": "https://x.com/GeminiApp/status/2132522045238051174"
+        },
+        {
+          "id": "daily:u6hvs5td40v3gdd4s3frj82pj",
+          "title": "DeepSeek-V4.1-Flash-1214 发布，强化 Computer Use 与并行工具调用",
+          "summary": "【上游报道 · AIHOT 转载 · 未独立核验】DeepSeek 发布 DeepSeek-V4.1-Flash-1214，网页端、APP 与 API 已同步更新，API 调用方式与价格不变，仍用 deepseek-flash 访问。",
+          "author": "DeepSeek：API 更新日志",
+          "published_at": null,
+          "verified_at": "2026-12-15T10:08:22+08:00",
+          "verification_tags": [
+            "aihot_repost",
+            "unverified_upstream",
+            "untested",
+            "hearsay"
+          ],
+          "notes": "AIHOT 转载 / 未独立核验；上游来源名：DeepSeek：API 更新日志；上游栏目：模型发布/更新；分类候选：模型发布/更新；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+          "score": 0,
+          "author_claim": "DeepSeek-V4.1-Flash-1214 发布，强化 Computer Use 与并行工具调用\n\n上游摘要：DeepSeek 发布 DeepSeek-V4.1-Flash-1214，网页端、APP 与 API 已同步更新，API 调用方式与价格不变，仍用 deepseek-flash 访问。",
+          "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+          "source_url": "https://aihot.news/items/u6hvs5td40v3gdd4s3frj82pj",
+          "playable_url": "https://api-docs.deepseek.com/zh-cn/updates/#deepseek-v41-flash-1214-更新"
+        },
+        {
+          "id": "daily:znqcu4aylkpngn8lw72topfp6",
+          "title": "可灵发布 Kling 4.5 Preview：单次生成最长 45 秒视频",
+          "summary": "【上游报道 · AIHOT 转载 · 未独立核验】可灵（Kling）发布 Kling 4.5 Preview，向订阅者开放，并为部分企业客户和开发者提供 API 访问及 MCP、CLI 支持。模型单次可生成最长 45 秒视频，提示词最多支持 16,000 token，并新增 480p 低成本草稿模式、18 种新语言的对话支持，以及随剧情演进的立体声音乐生成。",
+          "author": "X：可灵 Kling AI (@Kling_ai)",
+          "published_at": null,
+          "verified_at": "2026-12-15T10:08:22+08:00",
+          "verification_tags": [
+            "aihot_repost",
+            "unverified_upstream",
+            "untested",
+            "hearsay"
+          ],
+          "notes": "AIHOT 转载 / 未独立核验；上游来源名：X：可灵 Kling AI (@Kling_ai)；上游栏目：模型发布/更新；分类候选：模型发布/更新；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+          "score": 0,
+          "author_claim": "可灵发布 Kling 4.5 Preview：单次生成最长 45 秒视频\n\n上游摘要：可灵（Kling）发布 Kling 4.5 Preview，向订阅者开放，并为部分企业客户和开发者提供 API 访问及 MCP、CLI 支持。模型单次可生成最长 45 秒视频，提示词最多支持 16,000 token，并新增 480p 低成本草稿模式、18 种新语言的对话支持，以及随剧情演进的立体声音乐生成。",
+          "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+          "source_url": "https://aihot.news/items/znqcu4aylkpngn8lw72topfp6",
+          "playable_url": "https://x.com/Kling_ai/status/2132491106470564172"
+        }
+      ],
+      "sources": [
+        {
+          "source": "aihot-news-api-v1-dailies",
+          "generated_at": "2026-12-15T10:08:22+08:00",
+          "item_count": 12
+        }
+      ],
+      "meta": {
+        "honesty": "aihot_repost_unverified",
+        "section_disclaimer": "本栏目条目来自 AIHOT 第三方公开汇总（API 刊期 date=业务日）。API 刊期不等于原文发布时间；未提供 published_at 时不编造时间。标题与摘要均为上游报道转载，本站未独立核验其中的科学/安全等事实断言。",
+        "source_meta": {
+          "aihot_daily_date": "2026-12-15",
+          "aihot_generated_at": "2026-12-15T00:00:00.419Z",
+          "window_start": "2026-12-14T00:00:00.000Z",
+          "window_end": "2026-12-15T00:00:00.000Z",
+          "lead_title": "OpenAI 发布 Skydive：macOS 端 ChatGPT 语音操控电脑的新界面",
+          "official_page": "https://aihot.news/daily/2026-12-15",
+          "ingest_mode": "public_http_api",
+          "attribution": "AIHOT",
+          "honesty": "third_party_aggregate_unverified",
+          "fetch_evidence": {
+            "ok": true,
+            "base_url": "https://aihot.news",
+            "request_url": "https://aihot.news/api/v1/dailies/2026-12-15",
+            "http_status": 200,
+            "etag": null,
+            "bytes": 16427,
+            "daily_date": "2026-12-15",
+            "item_count": 12,
+            "highlight_count": 3,
+            "section_labels": [
+              "模型发布/更新",
+              "产品发布/更新",
+              "行业动态",
+              "技巧与观点"
+            ],
+            "source_urls": [
+              "https://aihot.news/items/u6hvs5td40v3gdd4s3frj82pj",
+              "https://aihot.news/items/znqcu4aylkpngn8lw72topfp6",
+              "https://aihot.news/items/bmyeqhrjzv7kug05nh2vpkmmo",
+              "https://aihot.news/items/q9n0abof5x8p52jx77ixuaccb",
+              "https://aihot.news/items/c0fwbn35w4nkyphcrn93g7c5l",
+              "https://aihot.news/items/plh9wc09o6hvzwp09jqr0ga9h",
+              "https://aihot.news/items/jzgpu4ylpv71667cqkn2damj2",
+              "https://aihot.news/items/l9iqjr2b24van64fqxwfdbu8o",
+              "https://aihot.news/items/pxpttlfermmst3y8p0twysdi8",
+              "https://aihot.news/items/c3q0k2k4aux7z1zp2mtot3kmq",
+              "https://aihot.news/items/o0itqrdje1lwwdp6gwlrs6g8h",
+              "https://aihot.news/items/oa9pxaczgofbue8lw0a2xropy"
+            ],
+            "generated_at": "2026-12-15T00:00:00.419Z",
+            "window_start": "2026-12-14T00:00:00.000Z",
+            "window_end": "2026-12-15T00:00:00.000Z",
+            "error": null,
+            "fetched_at_beijing": "2026-12-15 10:08:21 北京时间",
+            "note": "Public REST /api/v1/dailies — anonymous read-only. Not CDP/browser. Not a publish/push/notify action."
+          }
+        },
+        "ingest_source": "aihot-news-api-v1-dailies"
+      }
+    },
+    "builder": {
+      "items": [
+        {
+          "id": "builder:2132519915836088373",
+          "title": "Afterlight 新区域 La Nocturne：在浏览器里夜游废弃泳池",
+          "summary": "作者持续用 GPT-6.3 Astra 加 three.js 和自研引擎冲击照片级画面，这次给废弃市政泳池作品 Afterlight 开放了新区域 La Nocturne，包含餐厅、游戏厅和水面等场景。WASD 走动、F 开手电，还能调曝光和镜头，浏览器直接进入，适合喜欢氛围漫游的人。",
+          "source_url": "https://x.com/Dimillian/status/2132519915836088373",
+          "author": "@Dimillian",
+          "published_at": "2026-12-14T16:55:42.000Z",
+          "playable_url": "https://afterlight-piscine-des-ormes.openai.chatgpt.site/?start=nocturne",
+          "author_claim": "\"La Nocturne\" pool zone is now playable in the browser! Still trying to push photorealism with GPT-6.3 Astra and a mix of three.js + custom engine as far as I can with various vibes. This new zone is probably the best yet.",
+          "verified_evidence": "本轮于北京时间 2026-12-15 上午打开 https://afterlight-piscine-des-ormes.openai.chatgpt.site/?start=nocturne ，HTTP 200，标题“Afterlight · Piscine des Ormes”，描述为黄金时刻走进一座废弃市政泳池；区域列表含 La Nocturne · Le Diner / Salle de jeux / À fleur d’eau，操作说明为 WASD 行走、鼠标视角、F 手电，设置里有曝光、镜头、画质等。未实际游玩。",
+          "score": 5,
+          "notes": "帖子 UTC 16:55 = 北京时间 12-15 00:55，在窗口内，约 470 赞。Afterlight 主体作品此前已有，本条是新区域上线；此前各期未收录 Afterlight。托管域名带 openai 子域，作者称为个人持续实验作品。",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "verified_at": "2026-12-15T10:08:12+08:00"
+        },
+        {
+          "id": "builder:2132553679911723053",
+          "title": "Blackwater：暴风雨夜划小船驶向灯塔",
+          "summary": "作者想试试 GPT-6.3 Astra 搭配 Tripo H3.5 生成模型能做到什么程度，于是做了这个跑在网页上的 three.js 小体验：暴风雨的夜里，你要左右交替划桨，把小船划向远处的灯塔，船晃时还要连按空格稳住。带闪电和风暴音效，适合想看 AI 三维素材效果的人。",
+          "source_url": "https://x.com/chirovisuals/status/2132553679911723053",
+          "author": "@chirovisuals",
+          "published_at": "2026-12-14T19:09:52.000Z",
+          "playable_url": "https://blackwater.chirostudio.xyz/",
+          "author_claim": "I saw a lot of GPT-6.3 Astra demos, so i wanted to try to try it with Tripo (H3.5) and see what it can do ! this is running on web with @threejs",
+          "verified_evidence": "本轮于北京时间 2026-12-15 上午打开 https://blackwater.chirostudio.xyz/ ，HTTP 200，标题“Blackwater • The Crossing”，页面含拿起小船、灯塔、A/D 左右划桨、按住 W 前进、连按空格稳住小船、闪电与风暴音效开关、拍照与录屏快捷键等。未实际游玩。",
+          "score": 3,
+          "notes": "帖子 UTC 19:09 = 北京时间 12-15 03:09，在窗口内，约 18 赞。作者此前有其他作品入选（12-01、12-07），本作为新作品。",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "verified_at": "2026-12-15T10:08:12+08:00"
+        },
+        {
+          "id": "builder:2132587555162124484",
+          "title": "Kaze：可以亲手拨动的五个世纪风铃",
+          "summary": "作者花一个周末用 Blender、Claude Code 和 Codex 做了这组可互动风铃：收录五个不同年代和地区的风铃，比如古罗马庞贝门口挂的铜铃，会随风摆动，你也可以用鼠标扫出风或抓住铃铛拉动。基于真实物理和 three.js，建议开声音，适合想放松一下的人。",
+          "source_url": "https://x.com/bhanu_1000/status/2132587555162124484",
+          "author": "@bhanu_1000",
+          "published_at": "2026-12-14T21:24:29.000Z",
+          "playable_url": "https://bhanu.build/kaze",
+          "author_claim": "i built playable wind chimes from 5 centuries. they move with the wind, and with you. built over a weekend with blender + claude code + codex. the japanese one was by far the hardest.",
+          "verified_evidence": "本轮于北京时间 2026-12-15 上午打开 https://bhanu.build/kaze ，HTTP 200，标题“Kaze — Rome”，描述为“wind chimes from five centuries you can play with. Real physics, three.js, WebGL and Blender. Sound on.”；首屏为公元 79 年庞贝的 tintinnabulum，提示扫动空气制造风、抓住铃铛拉动。未实际操作。",
+          "score": 3,
+          "notes": "帖子 UTC 21:24 = 北京时间 12-15 05:24，在窗口内。互动较少。",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "verified_at": "2026-12-15T10:08:12+08:00"
+        },
+        {
+          "id": "builder:2132485594018091487",
+          "title": "shaadi survival：婚礼上 4 秒内躲开亲戚的追问",
+          "summary": "作者给印度婚礼季做的小游戏：12 位亲戚轮番上来，有人要聊吃的，有人要你修手机，还有人追问你的“计划”，每位只给 4 秒，你要看清是谁、选对躲避方式，撑过整晚。可按 1、2、3 快速作答，结束后能生成战绩卡分享，适合被亲戚催问过的人。",
+          "source_url": "https://x.com/debojyoti_0_o/status/2132485594018091487",
+          "author": "@debojyoti_0_o",
+          "published_at": "2026-12-14T14:39:19.000Z",
+          "playable_url": "https://jyoti369.github.io/shaadi-survival/",
+          "author_claim": "made a tiny game for wedding season. 12 relatives, 4 seconds each. fufa ji wants to talk food, chacha ji wants his phone fixed, bua wants to know your \"plans\". pick the right dodge or you are engaged by dessert.",
+          "verified_evidence": "本轮于北京时间 2026-12-15 上午打开 https://jyoti369.github.io/shaadi-survival/ ，HTTP 200，标题“shaadi survival: dodge the relatives, survive the night”，页面含 12 位亲戚、每位 4 秒、按 1/2/3 选择躲避、可放宽到 8 秒、战绩卡分享，页脚写 made by @debojyoti_0_o。未实际游玩；帖子未说明是否用 AI 制作。",
+          "score": 2,
+          "notes": "帖子 UTC 14:39 = 北京时间 12-14 22:39，在窗口内。",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "verified_at": "2026-12-15T10:08:12+08:00"
+        },
+        {
+          "id": "builder:2132504139989237920",
+          "title": "TradeFarers：在手机上指挥 AI 做出的 3D 卡坦岛式交易游戏",
+          "summary": "作者说 GPT-6.3 Astra 一出就动手，几个小时做出这款 3D 版卡坦岛玩法的游戏，全程只用手机连家里服务器完成，宣传视频也是它做的。在六边形海岛上建港口小镇、派船队、交易资源，可以单人打电脑、同屏轮流或联机，浏览器免费玩，适合喜欢桌游的人。",
+          "source_url": "https://x.com/zathvarun/status/2132504139989237920",
+          "author": "@zathvarun",
+          "published_at": "2026-12-14T15:53:01.000Z",
+          "playable_url": "https://tradefarers.com/",
+          "author_claim": "Astra 6.3 is out and I built tradefarers.com a 3d catan game in few hours, all through my phone and homelab server with herdr. The video is also built with it. Threejs + blender to get the 3d visuals",
+          "verified_evidence": "本轮于北京时间 2026-12-15 上午打开 https://tradefarers.com/ ，HTTP 200，标题“TradeFarers — 3D Island Trading & Strategy Game”，描述为在 3D 六边形海岛上建沿海城镇、停靠港口船队、交易资源，可单人对战机器人、同屏轮流或与朋友在线对战，浏览器免费玩。未实际游玩。",
+          "score": 2,
+          "notes": "帖子 UTC 15:53 = 北京时间 12-14 23:53，在窗口内。",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "verified_at": "2026-12-15T10:08:12+08:00"
+        },
+        {
+          "id": "builder:2132605623359451364",
+          "title": "Vesper 沙盒：一小时做出的魔法武器特效试验场",
+          "summary": "作者称用 GPT-6.3 Astra 大约一小时做出这个带夸张特效武器的沙盒游戏：可以在七种地形里飞行、挖掘可破坏地形直到水晶洞穴，用钩爪移动，切换核爆、天降之光等十几种技能，还能改天气、开多人房间。浏览器直接进入，适合想看特效的人。",
+          "source_url": "https://x.com/sndell_dev/status/2132605623359451364",
+          "author": "@sndell_dev",
+          "published_at": "2026-12-14T22:36:17.000Z",
+          "playable_url": "https://vesper.sundell.dev/",
+          "author_claim": "GPT 6.3 Astra built this sandbox game with crazy VFX weapons in about an hour. They can get even wilder with the right prompts.",
+          "verified_evidence": "本轮于北京时间 2026-12-15 上午打开 https://vesper.sundell.dev/ ，HTTP 200，标题“Vesper”，页面含 Procedural Frontier（七种生物群系、可破坏地形、水晶洞穴）、多人主机/加入、技能 Ultra Nuke、Thousand Eyes、Heavenfall 等、钩爪、天气切换、飞行等操作说明。未实际游玩；与此前收录的 Vesper · The Sunken Oracle 不是同一作品。",
+          "score": 2,
+          "notes": "帖子 UTC 22:36 = 北京时间 12-15 06:36，在窗口内。",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "verified_at": "2026-12-15T10:08:12+08:00"
+        },
+        {
+          "id": "builder:2132610151706141062",
+          "title": "3d-icons：让 Claude Code、Codex、Cursor 做出 Airbnb 风格 3D 图标的技能",
+          "summary": "有人问怎么做 Airbnb 那种立体图标，作者就写了这个开源技能：装进 Claude Code、Codex 或 Cursor 后，能生成可继续编辑的 3D 图标，也能照着已有图标风格补齐一整套，再导出透明背景图片给应用使用。演示里 16 个图标都是 three.js 场景，适合想给产品配图标的开发者。",
+          "source_url": "https://x.com/jaksen/status/2132610151706141062",
+          "author": "@jaksen",
+          "published_at": "2026-12-14T22:54:16.000Z",
+          "playable_url": "https://github.com/Jaksenc/3d-icons",
+          "author_claim": "someone asked how to make airbnb-style 3d icons so i made a skill for it. all 16 icons in this video are editable three.js scenes, down to the coils on the phone cord. open source for claude code, codex and cursor",
+          "verified_evidence": "本轮于北京时间 2026-12-15 上午打开 https://github.com/Jaksenc/3d-icons ，HTTP 200，仓库简介为“A skill for Claude Code, Codex, and Cursor. Build editable 3D icons, match an existing set, and export transparent images for your app.”。未实际安装使用。",
+          "score": 2,
+          "notes": "帖子 UTC 22:54 = 北京时间 12-15 06:54，在窗口内。",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "verified_at": "2026-12-15T10:08:12+08:00",
+          "repo_url": "https://github.com/Jaksenc/3d-icons"
+        },
+        {
+          "id": "builder:2132653484373942493",
+          "title": "SKYRIFT：一句提示词生成的浏览器 3D 肉鸽射击",
+          "summary": "发帖者用 GPT-6.3 Astra 一次提示词生成了一款致敬《雨中冒险 2》的第三人称肉鸽射击游戏：选一名幸存者，收集叠加 32 种道具，守住五座天空之门，最后挑战会偷走你构筑的首领。基于 Three.js 和 WebGPU，源码在 GitHub 公开，浏览器直接玩，适合喜欢刷宝射击的人。",
+          "source_url": "https://x.com/DistrictCrypto/status/2132653484373942493",
+          "author": "@DistrictCrypto",
+          "published_at": "2026-12-15T01:46:28.000Z",
+          "playable_url": "https://immike.github.io/SKYRIFT/",
+          "author_claim": "Trying out Single prompt OpenAI's Astra 6.3 game gen, here's its take on Risk of rain 2! Pretty cool! Play here ... Open source ...",
+          "verified_evidence": "本轮于北京时间 2026-12-15 上午打开 https://immike.github.io/SKYRIFT/ ，HTTP 200，标题“SKYRIFT — Free 3D Roguelike Shooter”，页面写明选择幸存者、收集装备、守卫五座天空之门的单人 3D 肉鸽射击；GitHub 仓库 ImMike/SKYRIFT 可访问，简介为 3 名幸存者、32 种道具、会偷走构筑的首领，基于 Three.js、WebGPU、WebGL2 与程序化音频。未实际游玩；仓库账号与发帖账号名不同，“一次提示词”为发帖者说法。",
+          "score": 2,
+          "notes": "帖子 UTC 01:46 = 北京时间 12-15 09:46，在窗口内。",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "verified_at": "2026-12-15T10:08:12+08:00",
+          "repo_url": "https://github.com/ImMike/SKYRIFT"
+        }
+      ],
+      "sources": [
+        {
+          "source": "bot-x-web",
+          "generated_at": "2026-12-15T10:08:12+08:00",
+          "item_count": 8
+        }
+      ],
+      "meta": {
+        "source_meta": {
+          "window_start": "2026-12-14T22:12:45+08:00",
+          "window_end": "2026-12-15T10:08:12+08:00",
+          "ingest_note": "Morning 2026-12-15: new builder items for today's edition; official daily fetched separately.",
+          "research_note": "窗口 2026-12-14T22:12:45+08:00 至 2026-12-15T10:08:12+08:00。本机无 grok CLI；使用免费公开 X 读取（x.search_posts_all），未用用户 X 插件或付费 X API。关键词分组：i built/try it、chatgpt.site 链接、three.js/webgl、中文做了一个、GPT-6.3 Astra 作品、vibe coded、日文作りました、开源 agent 工具、play it here、提示词分享、vercel/netlify/github.io/pages.dev 链接。另查 V2EX latest；HN Algolia 本轮请求失败。"
+        },
+        "ingest_source": "bot-x-web"
+      }
+    },
+    "deals": {
+      "items": [
+        {
+          "id": "deal:2132522024891289742",
+          "title": "Kilo 限时免费开放 Solar Mini 4.5，12 月 21 日前调用不收费",
+          "summary": "Kilo 官方宣布 Upstage 的 Solar Mini 4.5 已上线 Kilo Gateway，免费用到 12 月 21 日。官方博客介绍它是 34B 总参数、每个 token 只激活 3B 的混合专家模型，支持 512K 上下文和原生工具调用，适合并行子代理这类耗 token 的活。免费周结束后按每百万输入 0.10 美元、输出 0.40 美元计费。",
+          "source_url": "https://x.com/kilocode/status/2132522024891289742",
+          "playable_url": "https://blog.kilo.ai/p/solar-mini-45-is-free-in-kilo-for",
+          "author": "@kilocode",
+          "published_at": "2026-12-14T17:04:05.000Z",
+          "author_claim": "Solar Mini 4.5 from @upstageai is live in @kilocode, free through Dec 21. 34B MoE with 3B active per token, 512K context, native tool calling. Pick upstage/solar-mini-4-5 in Kilo Gateway.",
+          "verified_evidence": "本轮于北京时间 2026-12-15 上午打开官方博客 https://blog.kilo.ai/p/solar-mini-45-is-free-in-kilo-for （HTTP 200，Dec 14, 2026），文中写明 Solar Mini 4.5 今天起在 Kilo 上线、未来一周完全免费，免费周于 December 21 结束，之后价格 $0.10 / 1M 输入、$0.40 / 1M 输出、$0.01 / 1M 缓存输入；34B 总参数 / 3B 激活、512K 上下文（最多输出 128K）。未替用户调用。",
+          "verified_at": "2026-12-15T10:08:12+08:00",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "notes": "A 类：限时免费模型额度。官方账号 @kilocode 北京时间 12-15 01:04 发布，在窗口内，此前各期未收录。免费期间是否有速率或用量上限、截止具体时区官方未写明，待核验。",
+          "score": 20,
+          "deal": {
+            "threshold": "使用 Kilo（Kilo Gateway / Kilo 编辑器插件）时选择 upstage/solar-mini-4-5 模型；是否需要登录或绑卡官方未写明，待核验。",
+            "deadline": "官方写明免费到 2026-12-21（时区未写明，待核验）",
+            "regions": [],
+            "restrictions": "限时免费只针对该模型；免费期内速率和用量限制未写明。Solar Mini 4.5 为闭源 API 模型，代码会发往 Upstage/Kilo 处理，需自行评估数据风险。到期后自动按量计费。未替用户开通或调用。"
+          }
+        },
+        {
+          "id": "deal:2132605655840399558",
+          "title": "Devin 支持绑定 ChatGPT Business：GPT 模型用量改从 ChatGPT 套餐扣",
+          "summary": "Cognition 宣布 Devin 从 12 月 14 日起支持 ChatGPT Business：把 Devin 席位和自己的 ChatGPT 账号连起来后，Devin 调用 GPT 模型的部分改从 ChatGPT 套餐的额度里扣，不再消耗 Devin 配额。此前已支持个人 Go、Plus、Pro。前提是 Devin 为付费的 Pro、Max 或 Teams，且 Business 管理员先在 OpenAI 后台允许共享。",
+          "source_url": "https://x.com/cognition/status/2132605655840399558",
+          "playable_url": "https://docs.devin.ai/admin/billing/chatgpt",
+          "author": "@cognition",
+          "published_at": "2026-12-14T22:36:24.000Z",
+          "author_claim": "Over 2.5M businesses pay for ChatGPT. Starting today, if your team is on ChatGPT Business, your quota now works in Devin. Teams on Devin report up to 75% savings by connecting their ChatGPT plan.",
+          "verified_evidence": "本轮于北京时间 2026-12-15 上午打开官方文档 https://docs.devin.ai/admin/billing/chatgpt （HTTP 200），页面写明“New 12/14: Devin now supports ChatGPT Business plans”，需工作区管理员在 OpenAI 管理后台允许共享，每位用户各自连接；支持 ChatGPT Go/Plus/Pro/Business，不支持 Free 和 Enterprise；Devin 侧仅自助的 Pro、Max、Teams 可用，Free 和 Enterprise 不可用；GPT 模型请求只扣 ChatGPT 套餐，其余照常扣 Devin 配额。未替用户连接。",
+          "verified_at": "2026-12-15T10:08:12+08:00",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "notes": "C 类：已有订阅新增的权益（ChatGPT Business 额度可用于 Devin）。官方账号 @cognition 北京时间 12-15 06:36 发布，在窗口内，此前各期未收录。“最高省 75%”为官方说法，未核实。",
+          "score": 15,
+          "deal": {
+            "threshold": "同时拥有 ChatGPT Business 席位和 Devin 自助付费套餐（Pro / Max / Teams）；Business 管理员需先开启套餐共享，再由每个人在 Devin 设置 > Connections 连接自己的 ChatGPT 账号。",
+            "deadline": "长期功能，官方未写截止日期",
+            "regions": [],
+            "restrictions": "只覆盖 GPT 模型的调用，其他模型和部分功能仍扣 Devin 配额；ChatGPT 额度用完时 Devin Cloud 会暂停会话，Desktop/CLI 会回落到 Devin 配额。Devin Free、Enterprise 和 ChatGPT Free、Enterprise 不支持。会共用 ChatGPT 套餐的用量上限。未替用户连接。"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "source": "bot-x-web",
+          "generated_at": "2026-12-15T10:08:12+08:00",
+          "item_count": 2
+        }
+      ],
+      "meta": {
+        "source_meta": {
+          "window_start": "2026-12-14T22:12:45+08:00",
+          "window_end": "2026-12-15T10:08:12+08:00",
+          "ingest_note": "Morning 2026-12-15: new deals items for today's edition; official daily fetched separately.",
+          "research_note": "官方账号组（Cognition/Devin、Factory、Cursor、Windsurf、Replit、Lovable、Bolt、v0、Warp、Augment、Amp、Kilo、Cline、Zed、OpenRouter、Modal）与创始人组（rauchg、amasad、sqs、antonosika、ericsimons40、zachlloydtweets、ScottWu46、mntruell、saoudrizwan、nathansobo、matanSF、thsottiaux、jaredpalmer、jxnlco 等）分别检索。收录 Kilo Solar Mini 4.5 限时免费、Devin 支持 ChatGPT Business 额度两条。未收：Codex/ChatGPT 随 Chat 与 Work 合并“又重置额度”只见于羊毛汇总与 V2EX 讨论，官方未见明确公告（hearsay）；Google AI Plus/Pro 一年、学生优惠、Claude Duet 每周额度、Tibo 赠码、Codex for Open Source 为既有；Google AI Pro 4.99 美元锁一年脚本存在退款争议且涉及非官方脚本；Docker $250 沙箱此前已评估为既有；TOK、Dahl 等中转与代充类、LinkModel 折扣不收。"
+        },
+        "ingest_source": "bot-x-web"
+      }
+    }
+  }
+}

@@ -1,226 +1,122 @@
 {
-  "edition_date": "2026-12-14",
-  "edition_url": "e/2026-12-14.html",
+  "edition_date": "2026-12-15",
+  "edition_url": "e/2026-12-15.html",
   "counts": {
-    "daily": 2,
-    "builder": 16,
-    "deals": 0
+    "daily": 12,
+    "builder": 8,
+    "deals": 2
   },
   "builder_items": [
     {
-      "id": "builder:2132199833381564776",
-      "title": "APEX — San Francisco 2086：在旧金山街头跑一场未来 F1",
-      "author": "@handotdev",
-      "source_url": "https://x.com/handotdev/status/2132199833381564776",
-      "playable_url": "https://sf-f1.vercel.app/",
+      "id": "builder:2132519915836088373",
+      "title": "Afterlight 新区域 La Nocturne：在浏览器里夜游废弃泳池",
+      "author": "@Dimillian",
+      "source_url": "https://x.com/Dimillian/status/2132519915836088373",
+      "playable_url": "https://afterlight-piscine-des-ormes.openai.chatgpt.site/?start=nocturne",
       "repo_url": null,
-      "published_beijing": "2026-12-14 03:43 北京时间",
+      "published_beijing": "2026-12-15 00:55 北京时间",
       "verification_tags": [
         "author_claim",
         "untested"
       ]
     },
     {
-      "id": "builder:2132238794372141340",
-      "title": "Cyberforge：多人变形机甲对战，还能用 AI 设计自己的机甲",
-      "author": "@hrygao",
-      "source_url": "https://x.com/hrygao/status/2132238794372141340",
-      "playable_url": "https://cyberforge-six.vercel.app/",
+      "id": "builder:2132553679911723053",
+      "title": "Blackwater：暴风雨夜划小船驶向灯塔",
+      "author": "@chirovisuals",
+      "source_url": "https://x.com/chirovisuals/status/2132553679911723053",
+      "playable_url": "https://blackwater.chirostudio.xyz/",
       "repo_url": null,
-      "published_beijing": "2026-12-14 06:18 北京时间",
+      "published_beijing": "2026-12-15 03:09 北京时间",
       "verification_tags": [
         "author_claim",
         "untested"
       ]
     },
     {
-      "id": "builder:2132249624249237660",
-      "title": "Loupe：把大模型结构变成可运行、可编辑的 3D 地图",
-      "author": "@d3xvn",
-      "source_url": "https://x.com/d3xvn/status/2132249624249237660",
-      "playable_url": "https://d3xvn.com/loupe",
-      "repo_url": "https://github.com/d3xvn/loupe",
-      "published_beijing": "2026-12-14 07:01 北京时间",
-      "verification_tags": [
-        "author_claim",
-        "untested"
-      ]
-    },
-    {
-      "id": "builder:2132279413462974506",
-      "title": "STRADA — Passo Sera：从高山湖开到意大利海岸的 24 公里驾驶游戏",
-      "author": "@LexnLin",
-      "source_url": "https://x.com/LexnLin/status/2132279413462974506",
-      "playable_url": "https://strada-passo-sera.lexn8.chatgpt.site/",
+      "id": "builder:2132587555162124484",
+      "title": "Kaze：可以亲手拨动的五个世纪风铃",
+      "author": "@bhanu_1000",
+      "source_url": "https://x.com/bhanu_1000/status/2132587555162124484",
+      "playable_url": "https://bhanu.build/kaze",
       "repo_url": null,
-      "published_beijing": "2026-12-14 09:00 北京时间",
+      "published_beijing": "2026-12-15 05:24 北京时间",
       "verification_tags": [
         "author_claim",
         "untested"
       ]
     },
     {
-      "id": "builder:2132289287249141907",
-      "title": "Game Feel：把两场经典游戏手感演讲做成可玩的分屏演示",
-      "author": "@klausbrave",
-      "source_url": "https://x.com/klausbrave/status/2132289287249141907",
-      "playable_url": "https://game-feel.klausbrave.chatgpt.site/",
+      "id": "builder:2132485594018091487",
+      "title": "shaadi survival：婚礼上 4 秒内躲开亲戚的追问",
+      "author": "@debojyoti_0_o",
+      "source_url": "https://x.com/debojyoti_0_o/status/2132485594018091487",
+      "playable_url": "https://jyoti369.github.io/shaadi-survival/",
       "repo_url": null,
-      "published_beijing": "2026-12-14 09:39 北京时间",
+      "published_beijing": "2026-12-14 22:39 北京时间",
       "verification_tags": [
         "author_claim",
         "untested"
       ]
     },
     {
-      "id": "builder:2132344624039805006",
-      "title": "Orphée：在被水淹没的 1920 年代歌剧院里行走和潜水",
-      "author": "@nicksdurbin",
-      "source_url": "https://x.com/nicksdurbin/status/2132344624039805006",
-      "playable_url": "https://orphee-flooded-opera.nicksdurbin.chatgpt.site/",
+      "id": "builder:2132504139989237920",
+      "title": "TradeFarers：在手机上指挥 AI 做出的 3D 卡坦岛式交易游戏",
+      "author": "@zathvarun",
+      "source_url": "https://x.com/zathvarun/status/2132504139989237920",
+      "playable_url": "https://tradefarers.com/",
       "repo_url": null,
-      "published_beijing": "2026-12-14 13:19 北京时间",
+      "published_beijing": "2026-12-14 23:53 北京时间",
       "verification_tags": [
         "author_claim",
         "untested"
       ]
     },
     {
-      "id": "builder:2132347844656820519",
-      "title": "Patang：在手绘风的印度马尔瓦村庄里骑车、放风筝",
-      "author": "@palaaassh",
-      "source_url": "https://x.com/palaaassh/status/2132347844656820519",
-      "playable_url": "https://patang-malwa.palash-sharma.chatgpt.site/",
+      "id": "builder:2132605623359451364",
+      "title": "Vesper 沙盒：一小时做出的魔法武器特效试验场",
+      "author": "@sndell_dev",
+      "source_url": "https://x.com/sndell_dev/status/2132605623359451364",
+      "playable_url": "https://vesper.sundell.dev/",
       "repo_url": null,
-      "published_beijing": "2026-12-14 13:31 北京时间",
+      "published_beijing": "2026-12-15 06:36 北京时间",
       "verification_tags": [
         "author_claim",
         "untested"
       ]
     },
     {
-      "id": "builder:2132382352219496900",
-      "title": "Winter Days：四个可以动手玩的冬季像素小场景",
-      "author": "@ann_nnng",
-      "source_url": "https://x.com/ann_nnng/status/2132382352219496900",
-      "playable_url": "https://bubbbly.com/winter-days",
-      "repo_url": null,
-      "published_beijing": "2026-12-14 15:49 北京时间",
+      "id": "builder:2132610151706141062",
+      "title": "3d-icons：让 Claude Code、Codex、Cursor 做出 Airbnb 风格 3D 图标的技能",
+      "author": "@jaksen",
+      "source_url": "https://x.com/jaksen/status/2132610151706141062",
+      "playable_url": "https://github.com/Jaksenc/3d-icons",
+      "repo_url": "https://github.com/Jaksenc/3d-icons",
+      "published_beijing": "2026-12-15 06:54 北京时间",
       "verification_tags": [
         "author_claim",
         "untested"
       ]
     },
     {
-      "id": "builder:2132402046191939882",
-      "title": "超能网球 Power Rally：带三种超能力的漫画风网球对战",
-      "author": "@YFeng2022",
-      "source_url": "https://x.com/YFeng2022/status/2132402046191939882",
-      "playable_url": "https://splendid-rabanadas-a7c50d.netlify.app/",
-      "repo_url": null,
-      "published_beijing": "2026-12-14 17:07 北京时间",
-      "verification_tags": [
-        "author_claim",
-        "untested"
-      ]
-    },
-    {
-      "id": "builder:2132442018785935697",
-      "title": "哈尔的移动城堡：走进风车草原，跟着会走路的城堡探索或起飞",
-      "author": "@WFwms",
-      "source_url": "https://x.com/WFwms/status/2132442018785935697",
-      "playable_url": "https://howls-castle.aicoding101.app/",
-      "repo_url": "https://github.com/XunMengWinter/HowlsCastle",
-      "published_beijing": "2026-12-14 19:46 北京时间",
-      "verification_tags": [
-        "author_claim",
-        "untested"
-      ]
-    },
-    {
-      "id": "builder:2132232577683472831",
-      "title": "Whiskey 7：坐进诺曼底登陆前夜的 C-47 运输机",
-      "author": "@JADMHGame",
-      "source_url": "https://x.com/JADMHGame/status/2132232577683472831",
-      "playable_url": "https://dakotamaverick01.github.io/whiskey-7/",
-      "repo_url": null,
-      "published_beijing": "2026-12-14 05:53 北京时间",
-      "verification_tags": [
-        "author_claim",
-        "untested"
-      ]
-    },
-    {
-      "id": "builder:2132254748590092781",
-      "title": "STARBASE 模拟：在浏览器里看火箭转运、发射和助推器回收",
-      "author": "@M1chaelS0ppA",
-      "source_url": "https://x.com/M1chaelS0ppA/status/2132254748590092781",
-      "playable_url": "https://michaels1011.github.io/starbase-sim/",
-      "repo_url": null,
-      "published_beijing": "2026-12-14 07:22 北京时间",
-      "verification_tags": [
-        "author_claim",
-        "untested"
-      ]
-    },
-    {
-      "id": "builder:2132286428247933072",
-      "title": "La Paz Viva：乘缆车俯瞰安第斯山中的拉巴斯",
-      "author": "@ikhanesq",
-      "source_url": "https://x.com/ikhanesq/status/2132286428247933072",
-      "playable_url": "https://withered-mountain-ea5b.ibnulkhan92.workers.dev/",
-      "repo_url": null,
-      "published_beijing": "2026-12-14 09:27 北京时间",
-      "verification_tags": [
-        "author_claim",
-        "untested"
-      ]
-    },
-    {
-      "id": "builder:2132356302739476786",
-      "title": "数字贺卡 Digital Greeting Card：能翻页的 3D 立体书贺卡，可改字改图后导出",
-      "author": "@zhkepq",
-      "source_url": "https://x.com/zhkepq/status/2132356302739476786",
-      "playable_url": "https://writeze.github.io/digital-greeting-card/start.html",
-      "repo_url": "https://github.com/writeze/digital-greeting-card",
-      "published_beijing": "2026-12-14 14:05 北京时间",
-      "verification_tags": [
-        "author_claim",
-        "untested"
-      ]
-    },
-    {
-      "id": "builder:2132357785044341084",
-      "title": "汪汪散步记：选一只小狗，逛遍湾区 38 个真实狗公园",
-      "author": "@Yudh9662",
-      "source_url": "https://x.com/Yudh9662/status/2132357785044341084",
-      "playable_url": "https://neon-peony-fcb731.netlify.app/",
-      "repo_url": null,
-      "published_beijing": "2026-12-14 14:11 北京时间",
-      "verification_tags": [
-        "author_claim",
-        "untested"
-      ]
-    },
-    {
-      "id": "builder:2132475464094822423",
-      "title": "林间晴日：在 3D 森林里漫游，看金翅雀筑巢和蚂蚁搬家",
-      "author": "@XingHuoFxZg",
-      "source_url": "https://x.com/XingHuoFxZg/status/2132475464094822423",
-      "playable_url": "https://ai-zwx.github.io/forest/",
-      "repo_url": null,
-      "published_beijing": "2026-12-14 21:59 北京时间",
+      "id": "builder:2132653484373942493",
+      "title": "SKYRIFT：一句提示词生成的浏览器 3D 肉鸽射击",
+      "author": "@DistrictCrypto",
+      "source_url": "https://x.com/DistrictCrypto/status/2132653484373942493",
+      "playable_url": "https://immike.github.io/SKYRIFT/",
+      "repo_url": "https://github.com/ImMike/SKYRIFT",
+      "published_beijing": "2026-12-15 09:46 北京时间",
       "verification_tags": [
         "author_claim",
         "untested"
       ]
     }
   ],
-  "deals_empty_message": "本时段暂未找到同时满足新鲜度与可核验要求的新羊毛，不等于全网无优惠。",
+  "deals_empty_message": "本期暂无同时满足新鲜度与可核验要求的优惠，不等于全网无优惠。",
   "daily_empty_message": "当日暂无 AI 动态生成结果。",
-  "legacy_daily_url": "2026-12-14.html",
-  "daily_source_date": "2026-12-14",
+  "legacy_daily_url": "2026-12-15.html",
+  "daily_source_date": "2026-12-15",
   "daily_ingest_source": "aihot-news-api-v1-dailies",
-  "daily_official_page": "https://aihot.news/daily/2026-12-14",
-  "note": "网站预览：完整结果在期次页。日报栏目日期=2026-12-14（AIHOT 第三方汇总转载，未独立核验）；官方页=https://aihot.news/daily/2026-12-14。统一飞书摘要发送与生产切流尚未启用。"
+  "daily_official_page": "https://aihot.news/daily/2026-12-15",
+  "note": "网站预览：完整结果在期次页。日报栏目日期=2026-12-15（AIHOT 第三方汇总转载，未独立核验）；官方页=https://aihot.news/daily/2026-12-15。统一飞书摘要发送与生产切流尚未启用。"
 }
