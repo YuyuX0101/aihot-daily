@@ -11,11 +11,340 @@
   },
   "posts": [
     {
+      "id": "2132622478656905391",
+      "handle": "rohanpaul_ai",
+      "published_at": "2026-12-14T23:43:15+00:00",
+      "text": "New paper from University of Washington, Harvard, and other top labs argues AI agents should not copy human agency law blindly, since providers control much of their behavior.\n\nIn law, a principal hires an agent, like a broker, who owes them loyalty, but the principal also answers for the agent's deals. Many proposals now cast the user as the principal of their AI agent.\n\nThe authors reviewed 62 legal, policy, and technical sources on loyal AI agents and compared them with US agency law. They lay out 7 research tasks for lawyers and computer scientists to work on together.\n\n44 of the 62 sources cast the user or deployer as principal, but 19 name nobody liable for harm. Meanwhile, providers still shape the agent through training, system prompts, and tool permissions.\n\nIf you build agents for users, log what each user approved and what the agent did, and disclose the rules you set.",
+      "summary": "Rohan 介绍华盛顿大学、哈佛等机构的新论文：AI agent 不应照搬人类代理法，因为提供方控制了 agent 的大部分行为。论文回顾了 62 项相关内容。"
+    },
+    {
+      "id": "2132587691053396348",
+      "handle": "rohanpaul_ai",
+      "published_at": "2026-12-14T21:25:01+00:00",
+      "text": "emotional indeed. AI made his hands unnecessary. \n\nA filmmaker who can no longer use a mouse or keyboard is directing every scrub, cut, and parameter change in his video timeline solely by voice with ChatGPT's Skydive",
+      "summary": "Rohan 转述：一位无法使用鼠标键盘的电影人，借助 ChatGPT 的 Skydive 仅靠语音操控视频时间线的剪辑、拖动和参数调整。"
+    },
+    {
+      "id": "2132583314724889037",
+      "handle": "rohanpaul_ai",
+      "published_at": "2026-12-14T21:07:38+00:00",
+      "text": "FT: Anthropic's quiet period, a ban on IPO banks' research, has ended, and 46 of 50 Wall Street firms now recommend buying its stock.\n\nGoldman Sachs and Morgan Stanley, which each took $113M for leading the listing, set targets of $164 and $175, with Citi at $185.\n\nWith shares near $127, the average $147.12 target implies 16% upside for a $1.6T company.\n\nFor revenue forecast number, Goldman sees about $52B in 2026 and $442B in 2029.\n\nGoldman doesn't expect positive free cash flow until 2030, the year it puts revenue above $600B.",
+      "summary": "Rohan 引 FT：Anthropic 的 IPO 静默期结束，50 家华尔街机构中 46 家建议买入。高盛、摩根士丹利目标价分别为 164、175 美元，花旗 185 美元；股价约 127 美元，平均目标价 147.12 美元，对应约 16% 上行空间，市值约 1.6 万亿美元。"
+    },
+    {
+      "id": "2132581406807376124",
+      "handle": "adocomplete",
+      "published_at": "2026-12-14T21:00:03+00:00",
+      "text": "Send the same system and tools on the summary request, and swap on the very next request, so thinking from the turns you kept stays valid.\n\nStart around 60 percent of your budget. Any other stop_reason: keep the full history and retry.\n\nBeta: compact-2026-09-04.",
+      "summary": "Ado 补充后台压缩要点：摘要请求要带相同的 system 与 tools，下一次请求就替换；建议在用到约 60% 预算时开始；其他 stop_reason 则保留完整历史并重试。Beta 标识 compact-2026-09-04。"
+    },
+    {
+      "id": "2132581406031388906",
+      "handle": "adocomplete",
+      "published_at": "2026-12-14T21:00:03+00:00",
+      "text": "Advent of Claude 2026 - Day 14 - Claude Platform - Background compaction\n\nLong agents often pause while they compact. Not this one: ask for the summary in a second request, keep working on the full history, then swap the old messages for a signed summary when it arrives.",
+      "summary": "Anthropic 的 Ado 发布 Advent of Claude 第 14 天（Claude Platform）：后台压缩。让摘要在第二次请求里生成，同时继续用完整历史工作，摘要返回后用带签名的摘要替换旧消息。"
+    },
+    {
+      "id": "2132581393284596074",
+      "handle": "rohanpaul_ai",
+      "published_at": "2026-12-14T21:00:00+00:00",
+      "text": "New Microsoft paper finds that in AI-assisted writing, the AI proposes far more of the stylistic choices than the human does.\n\nCopilot made 1,002,877 style suggestions against 237,874 style requests from users across 355,844 writing chats. Also finds that work emails make up 34.2% of everything people write with Copilot\n\nOnly 28.1% of editing tasks and 26.7% of drafting tasks had any user style request, yet Copilot made 1,002,877 style suggestions against 237,874 requests. Yes-or-no style questions drew style replies 18.1% of the time, against 9.9% with no suggestion.\n\nIf you build a writing assistant, treat its default tone and follow-up questions as design choices, because they steer how users write.",
+      "summary": "Rohan 引微软论文：AI 辅助写作中 AI 提出的风格选择远多于人。355,844 次 Copilot 写作对话里，Copilot 给出 1,002,877 条风格建议，用户只提出 237,874 次风格要求；工作邮件占 34.2%。"
+    },
+    {
+      "id": "2132579380165849579",
+      "handle": "thsottiaux",
+      "published_at": "2026-12-14T20:52:00+00:00",
+      "text": "48 days later\n\nNarrator: It turns out, they indeed had locked in.",
+      "summary": "Tibo（Codex 负责人）转发 48 天前自己那条“我们要专注”的帖子并调侃：事实证明他们确实做到了。对应的原帖承诺只做简化、更高效的用量、突破性功能或新模型。属个人感慨，非正式发布。"
+    },
+    {
+      "id": "2132577982422335702",
+      "handle": "rohanpaul_ai",
+      "published_at": "2026-12-14T20:46:27+00:00",
+      "text": "CNN: More than 47,200 acres of federal land are now identified by the Trump administration as suitable or already selected for AI data centers, an area larger than Washington, DC.\n\nCNN's tally spans former Department of Energy nuclear weapons sites, Interior Department public land and military bases.\n\nFederal ownership could let cloud giants sidestep local opposition.\n\nSoftBank's SB Energy leads, building what it bills as the world's largest AI data center at a former uranium plant in Piketon, Ohio.\n\nEnergy officials say it will add 10 gigawatts to southern Ohio's grid at no cost to families.\n\nUtility hookups and water rights still run through states, where governors-elect in Ohio, Texas and Nevada can set the pace.",
+      "summary": "Rohan 引 CNN：特朗普政府已认定或选定超过 47,200 英亩联邦土地用于 AI 数据中心，包括前能源部核武器场址、内政部公共土地和军事基地，SoftBank 旗下 SB Energy 居首。"
+    },
+    {
+      "id": "2132574519969951756",
+      "handle": "rohanpaul_ai",
+      "published_at": "2026-12-14T20:32:41+00:00",
+      "text": "A bipartisan Senate bill would let the Commerce Department halt risky frontier AI work for up to 30 days.\n\nThe Frontier Model Visibility Act, from Sens. Jim Banks (R-Ind.) and Andy Kim (D-N.J.), would also require at least quarterly reports on lab security and internal model evaluations.\n\nA lab that learns of an acute national security incident would have 72 hours to tell Commerce, which would have 48 hours to warn congressional committees.\n\nEach halt order would need written findings and a narrow scope, and courts could review it.\n\nThose mandates go well beyond the voluntary testing Commerce already runs through its Center for Advancing Innovation and Standards for Super Intelligence.\n\nThe rules would cover only closed models from developers earning at least $500M a year or spending $1B annually on frontier development, exempting open-weight models entirely.\n\nBecause those limits spare smaller closed labs and every open-weight release, compliance costs would fall mostly on incumbents like OpenAI and Anthropic.",
+      "summary": "Rohan 介绍两党参议员 Banks 与 Kim 的《前沿模型可见性法案》：商务部可叫停风险较高的前沿 AI 工作最长 30 天，实验室至少按季度报告安全与内部评测，发生重大国安事件需在 72 小时内通报。"
+    },
+    {
+      "id": "2132570430586376613",
+      "handle": "sama",
+      "published_at": "2026-12-14T20:16:26+00:00",
+      "text": "Skydive is very fast and when it works well you feel like a superhero.\n\nIt is a small reminder of how much better technology can get.",
+      "summary": "Sam Altman 评价 Skydive：非常快，顺利时让人有超人的感觉，也让人看到技术还能进步多少。属个人评价，Skydive 是 ChatGPT 当天发布的语音电脑操控功能。"
+    },
+    {
+      "id": "2132566300480438687",
+      "handle": "adocomplete",
+      "published_at": "2026-12-14T20:00:01+00:00",
+      "text": "It saves a transcript, a summary and screen descriptions. Audio isn't kept.\n\nAsk the room first. Beta, rolling out on Team and Enterprise, Google Meet only for now. Not for ZDR, HIPAA-ready or CMEK organizations.",
+      "summary": "Claude Meetings 补充：会保存转录、摘要和屏幕描述，不保留音频；需先征得会议室同意。Beta，面向 Team 和 Enterprise，目前仅支持 Google Meet，ZDR、HIPAA-ready、CMEK 组织不可用。"
+    },
+    {
+      "id": "2132566299725451375",
+      "handle": "adocomplete",
+      "published_at": "2026-12-14T20:00:01+00:00",
+      "text": "Advent of Claude 2026 - Day 14 - Claude - Claude Meetings\n\nAdd Claude to a Google Meet call and it joins as a visible participant. Say \"Claude, make a doc\" and one starts filling in while you talk. It answers in the Meet chat and writes up notes and action items.",
+      "summary": "Advent of Claude 第 14 天（Claude）：Claude Meetings。可把 Claude 加进 Google Meet 作为可见参会者，说“Claude，做一份文档”就会边聊边写，并在会议聊天里回答、整理纪要和待办。"
+    },
+    {
+      "id": "2132562198539231444",
+      "handle": "rohanpaul_ai",
+      "published_at": "2026-12-14T19:43:43+00:00",
+      "text": "OpenAI just launched Skydive, it lets ChatGPT run a Computer by voice, up to 17x faster than its old computer-use tool.\n\n- They launched it with 2 speed modes, fastest and default. \n\nIn the fastest setting, Skydive can click over 300 times per minute. And that's about 26 times faster than Terra and ChatGPT. And even on the \"default\" setting, that's still 17 times faster than we can see in ChatGPT.\n\n- Its predecessor reasoned over a loop of screenshots, whereas Skydive streams live desktop video and spoken audio into one model, GPT-6.1 Terra.\n\n- Pro subscribers outside the UK and most of Europe get Normal mode first, with Plus access planned later this month.\n\n- OpenAI credits that new streaming architecture for the speed gain. Because the model watches the screen continuously, it can resolve spoken references such as \"circle that\" or \"help me set this up\".\n\n- That constant attention has a price: idle listening still counts against usage limits, and OpenAI's estimate that 5 hours a week exhausts a Pro 100 plan\n\n- To contain fast mistakes, the agent waits a few seconds before sending a message or deleting a file, while a probe and a reasoning model check actions in parallel for cyber, bio and unintended-action risks, slowing or rejecting moves like mass deletion. macstories\n\n- OpenAI says it neither stores nor trains on the captured audio and video, though it may briefly keep summary data when a safety issue is flagged.",
+      "summary": "Rohan 转述 OpenAI 发布 Skydive：ChatGPT 可语音操控电脑，称最高比旧版电脑操控快 17 倍；设最快与默认两档，最快档每分钟可点击 300 多次。具体对比数字以官方为准。"
+    },
+    {
+      "id": "2132558743703331044",
+      "handle": "rohanpaul_ai",
+      "published_at": "2026-12-14T19:30:00+00:00",
+      "text": "Maturing firms upgrade their AI spend instead of economizing, raising frontier models' share of their AI spend from 25.2% after the first $100 month to 64% by month 21.\n\nRamp report on business AI spend",
+      "summary": "Rohan 引 Ramp 报告：成熟企业不是压缩 AI 支出而是升级，前沿模型占 AI 支出的比例从首个 100 美元月份后的 25.2% 升至第 21 个月的 64%。"
+    },
+    {
+      "id": "2132558049995010532",
+      "handle": "thsottiaux",
+      "published_at": "2026-12-14T19:27:14+00:00",
+      "text": "Available on all Pro & Business 100 plans. Will give some access to plus plans over holidays. It's quite compute intensive!\n\nStarting on MacOS, with Windows to follow.",
+      "summary": "Tibo 补充 Skydive 的上线范围：面向所有 Pro 与 Business 100 档套餐，假期期间会给 Plus 套餐一部分额度；算力消耗很大。先上 macOS，Windows 随后跟进。"
+    },
+    {
+      "id": "2132553032869253190",
+      "handle": "rohanpaul_ai",
+      "published_at": "2026-12-14T19:07:18+00:00",
+      "text": "wow. Perplexity's latest round valued it at $35B.\n\nThats a 75% rise from Perplexity's 2025 valuation of $20B.\n\nAgent tasks in Perplexity's Computer and Teammates products consumed 74% of the more than 1 quadrillion tokens it processed this year.\n\nrevenue up 4.5x in a year, burn down 47% and gross margin up 19 points.\n\n@AravSrinivas  has been saying it for years: how the world is shifting  from answer engine to work agent, and said Perplexity is now post-training work agents for enterprises.",
+      "summary": "Rohan 转述 Perplexity 年终更新：最新一轮估值 350 亿美元，较 2025 年的 200 亿美元上涨 75%；营收同比 4.5 倍，烧钱下降 47%，毛利率提高 19 个百分点，超过一半营收按用量计费。"
+    },
+    {
+      "id": "2132551199648010579",
+      "handle": "adocomplete",
+      "published_at": "2026-12-14T19:00:01+00:00",
+      "text": "My favourite bit is the idle notice. \"Tell me when the migration session finishes\" subscribes without starting a turn or spending tokens over there.\n\nOn by default since v2.1.224 on macOS and Linux. Other machines need https://claude.ai sign-in and Remote Control.",
+      "summary": "Ado 称跨会话消息里最喜欢“空闲通知”：让它在迁移会话结束后通知你，不会在对方启动新一轮或消耗 token。macOS 与 Linux 上自 v2.1.224 起默认开启，其他系统需 claude.ai 登录和 Remote Control。"
+    },
+    {
+      "id": "2132551198972739675",
+      "handle": "adocomplete",
+      "published_at": "2026-12-14T19:00:01+00:00",
+      "text": "Advent of Claude 2026 - Day 14 - Claude Code - Cross-session messaging\n\nTwo Claude Code sessions, two worktrees, one breaking change. Now the session that made it can simply tell the other one. Name the other session and Claude writes the message and delivers it mid-task.",
+      "summary": "Advent of Claude 第 14 天（Claude Code）：跨会话消息。两个会话、两个 worktree 遇到破坏性改动时，做出改动的会话可以直接给另一个会话发消息，任务进行中也能送达。"
+    },
+    {
+      "id": "2132549554658504884",
+      "handle": "sundarpichai",
+      "published_at": "2026-12-14T18:53:29+00:00",
+      "text": "Really enjoy using the new Gemini agent in one continuous thread, we are rolling it out starting today and will be expanding to many countries soon!",
+      "summary": "Sundar 转发 Gemini 新 agent 上线：以一个连续对话处理快速提问和后台杂务，从今天开始推送，将很快扩展到更多国家。原帖称免费，首批覆盖美国、加拿大等地。"
+    },
+    {
+      "id": "2132549501298835851",
+      "handle": "rohanpaul_ai",
+      "published_at": "2026-12-14T18:53:16+00:00",
+      "text": "Really great progress by DeepSeek toward recursive self-improvement.\n\nDeepSeek-V4.1-Flash-1214 passes 65.3% of an internal test of writing Huawei Ascend kernels, up from 6.7% for V4-Pro.\n\nthe new model's kernels run 3.57x faster on average than the October model's.\n\nThe Ascend focus now matches hardware DeepSeek already depends on: it moved to Ascend-first design only with V4-Pro, having earlier trained on Nvidia GPUs and kept Huawei chips for inference, and V4.1 Flash running in production on Ascend 950DT posted a 277 ms median time to first token, with inputs averaging about 98K tokens.\n\nAnd Huawei forecasts about $12B in AI processor revenue for 2026, up from $7.5B, and they have also raised Ascend 950DT prices by 60%, pointing to scarce components, so every gain in kernel speed means less compute DeepSeek has to buy.",
+      "summary": "Rohan 转述 DeepSeek-V4.1-Flash-1214 发布，称其在内部测试中编写华为昇腾内核的通过率为 65.3%，V4-Pro 为 6.7%，内核平均快 3.57 倍；官方称 API 调用保持不变。“递归自我改进”是他的评论。"
+    },
+    {
+      "id": "2132547936395403413",
+      "handle": "sama",
+      "published_at": "2026-12-14T18:47:03+00:00",
+      "text": "This is not our Christmas present, but I am nonetheless very very happy about it.",
+      "summary": "Sam Altman 转发 Chat 与 Work 合并为统一体验的官宣，称这不是圣诞礼物，但自己依然非常开心。暗示后续还有别的发布。"
+    },
+    {
+      "id": "2132542840286879982",
+      "handle": "thsottiaux",
+      "published_at": "2026-12-14T18:26:48+00:00",
+      "text": "Livestream at 11am PST. Something fast.",
+      "summary": "Tibo 预告：太平洋时间上午 11 点有直播，主题是“很快的东西”（Something fast）。只是预告，未透露具体内容；随后 Skydive 发布。"
+    },
+    {
+      "id": "2132540349994438860",
+      "handle": "thsottiaux",
+      "published_at": "2026-12-14T18:16:54+00:00",
+      "text": "This week, Chat and Work are coming together. Thank you to everyone who tried this early and sent us feedback. What should we simplify next?\n\nThis also means that GPT-6.3 Astra is coming to chat!",
+      "summary": "Tibo 转发 OpenAI 官宣：本周 Chat 与 Work 合并为一个简化体验，可在同一对话里从提问直接转到建站、做幻灯片或网页任务；并称 GPT-6.3 Astra 将进入 Chat。"
+    },
+    {
+      "id": "2132539469421261134",
+      "handle": "rohanpaul_ai",
+      "published_at": "2026-12-14T18:13:24+00:00",
+      "text": "Google just launched agents in its Gemini app.\n\nThis sits free in a new Gemini \"Agent\" tab, which absorbs Tasks, the renamed Spark assistant Google made free in 190+ countries this month and will now phase out.\n\nInside it, quick questions, background errands and a morning briefing from Gmail and Calendar share a single ongoing conversation.\n\nFrom that thread it can log in through Google Password Manager, buy tracked deals with Google Pay and phone businesses for quotes.\n\nThe agent launches in the U.S., Canada, Australia and South Korea, though checkout works only in the U.S.\n\nWith this, they have now shipped 3 consumer agent products in 7 months: Spark in May, then Tasks, which went free in 190+ countries in early December, and now the Gemini agent, which replaces Tasks as it is phased out.",
+      "summary": "Rohan 介绍 Gemini 应用新增“Agent”标签页，免费，合并了 Tasks 并将取代 Spark 助手；快速提问、后台杂务和基于 Gmail 与日历的晨间简报共用一个连续对话。"
+    },
+    {
+      "id": "2132530146477556102",
+      "handle": "rohanpaul_ai",
+      "published_at": "2026-12-14T17:36:22+00:00",
+      "text": "New Amazon paper finds that AI coding agents write far more code than tasks need, and telling a coding agent to make the minimal change and skip unrequested tests shrinks its patch size by 40%.\n\nAgents often fix the bug, then add unrequested tests and documentation on top. Pass/fail benchmarks score that the same as a clean fix, yet every extra line must be reviewed and kept.\n\nThey scored patch size against the human fix across 14 public agents on SWE-bench Verified. Then they added 3 sentences to the system prompt telling agents to make the minimal change and skip unrequested tests, docs and refactoring.\n\nPatches 1 to 1.5x the size of the human fix were resolved 59.6% of the time, versus 34.8% above 10x. The prompt cut mean patch size by 40% across 14 models, with no significant change in overall resolve rate.\n\nAdd a minimal-change rule to your coding agent's system prompt, but A/B-test it per model, since resolve rates moved both ways.",
+      "summary": "Rohan 介绍亚马逊论文：编码 agent 写的代码远多于任务所需，会额外加测试和文档；要求“最小改动、不加未要求的测试”可使补丁体积缩小 40%。"
+    },
+    {
+      "id": "2132389629748036062",
+      "handle": "rohanpaul_ai",
+      "published_at": "2026-12-14T08:18:00+00:00",
+      "text": "Asked what smart AI regulation should do, Dario Amodei's first answer is a legal speed limit/circuit breaker on AI improving itself (RSI)\n\n\"One is that RSI loop. We need a circuit breaker in that loop. It can only go so fast. It needs to be slowed down to human speed. We need a speed limit on it so that humans can see what's happening.\"\n\n----\nFull video on \"60 Minutes\" YouTube channel, (link in comment)",
+      "summary": "Rohan 引 Dario Amodei 在《60 分钟》上的发言：AI 监管首先应给 AI 自我改进（RSI）循环加法定速度限制和断路器，让速度降到人类能看清的水平。"
+    },
+    {
+      "id": "2132375249044042232",
+      "handle": "thsottiaux",
+      "published_at": "2026-12-14T07:20:51+00:00",
+      "text": "In a perfect balance of purpose and play, people are doing a lot more science & math, and a lot more creation of animations and video games with GPT-6.3 Astra than with previous models.",
+      "summary": "Tibo 称 GPT-6.3 Astra 用户里做科学、数学以及动画和视频游戏创作的比例，都明显高于以往模型。这是他的使用观察，未给具体数字。"
+    },
+    {
+      "id": "2132373899623178489",
+      "handle": "poteto",
+      "published_at": "2026-12-14T07:15:29+00:00",
+      "text": "@dnapway he described it very well! i have the same feeling for engineers, we have the curse of knowledge so we may sometimes prompt too specifically and actually stop the model from cooking",
+      "summary": "Cursor 的 poteto 谈 xQc 说不懂技术反而利于 vibe coding：他认为工程师有知识的诅咒，会把提示写得过细，反而限制了模型发挥。属个人观点。"
+    },
+    {
+      "id": "2132372708411449393",
+      "handle": "rohanpaul_ai",
+      "published_at": "2026-12-14T07:10:45+00:00",
+      "text": "Dario Amodei: stopping AI altogether is on the table as well.\n\n\"One of the things we could find as we're going slower is we could say, 'Hey, now that we've slowed this process down to where we understand it, we're looking at it and we think it's still fundamentally unsafe.' If we find that, then maybe we should stop the whole thing. Maybe we should stop making AI models altogether.\"\n\n----\nFull video on \"60 Minutes\" YouTube channel, (link in comment)",
+      "summary": "Dario Amodei 在《60 分钟》中说，放慢后若发现 AI 仍根本不安全，那么也许应该停止制造 AI 模型，停止整件事。属其个人表态，Rohan 转述。"
+    },
+    {
+      "id": "2132367600592040296",
+      "handle": "rohanpaul_ai",
+      "published_at": "2026-12-14T06:50:28+00:00",
+      "text": "Dario Amodei just said on 60 Minutes that the math behind global encryption was broken all along, and nobody knew until AI checked it.\n\n\"Our cryptography, our codes were never as secure as we thought they were. And AI models have discovered that fact. Anthropic in roughly September made some discoveries about this.\"\n\n\"It's based on some mathematical facts about the world and that AI models can discover. This isn't something that AI has done. This is something that was was already true about the math of how the world works.\"\n\n----\nFull video on \"60 Minutes\" YouTube channel, (link in comment)",
+      "summary": "Rohan 转述 Dario Amodei 在《60 分钟》的话：全球加密所依赖的数学并不如想象中安全，AI 模型发现了这一点，Anthropic 大约在 9 月有相关发现。细节未披露。"
+    },
+    {
+      "id": "2132364453614330009",
+      "handle": "rohanpaul_ai",
+      "published_at": "2026-12-14T06:37:57+00:00",
+      "text": "Only 21.4% of large organizations can revoke a compromised AI agent's access within an hour, RSA found.\n\nThe largest group, 49.3%, needs between 1 and 24 hours, and 2.2% can't revoke access at all.\n\nOverall, 40.7% report an agent-caused security incident, rising to 70% where revocation takes over a week and falling to 22% where it takes under an hour.\n\nIncident rates also climb with fleet size, from 19% at firms running fewer than 100 agents to 64% above 10,000.\n\nRSA ties the slow response to ownership, since only 33% of organizations link most of their agents to an identifiable human.\n\nFinancial services fares worst, with a 52.1% agent incident rate and 27.1% of firms hit by identity incidents reporting losses above $10M.\n\nAll 2,551 responses are self-reported, the report never defines \"incident\" or \"compromised,\" and RSA sells its own agent identity product.",
+      "summary": "Rohan 引 RSA 调查：仅 21.4% 的大型组织能在一小时内撤销被攻破 AI agent 的权限，49.3% 需要 1 到 24 小时，2.2% 完全无法撤销；40.7% 报告发生过 agent 引发的安全事件。"
+    },
+    {
+      "id": "2132339476580172101",
+      "handle": "thsottiaux",
+      "published_at": "2026-12-14T04:58:42+00:00",
+      "text": "Doing this again, now with DMs fully open as that wasn't fair otherwise. I have another 500 codes to hand out.",
+      "summary": "Tibo 再次发放 Pro 100 免费一个月体验码：这次私信全面开放，另有 500 个码，可试用 GPT-6.3 Astra。"
+    },
+    {
+      "id": "2132280461514924209",
+      "handle": "poteto",
+      "published_at": "2026-12-14T01:04:12+00:00",
+      "text": "@meladdoil13 /reframe and /sharpen are good for improving your prompts\n\nhttps://github.com/cursor/plugins/tree/main/pstack/skills",
+      "summary": "poteto 回复推荐 /reframe 和 /sharpen 两个技能来改进提示词，链接指向 cursor/plugins 仓库的 pstack skills。"
+    },
+    {
+      "id": "2132252980032536589",
+      "handle": "rohanpaul_ai",
+      "published_at": "2026-12-13T23:15:00+00:00",
+      "text": "New Meta paper finds agents doing task after task in 1 session cut effort and skip checks.\n\nFound agents working through long task sessions wrote 20% to 60% fewer tokens, and a 1M-token context made every model worse.\n\nBenchmarks reset the agent between tasks, but real coding and personal agents keep history, memory, and files across many tasks. Leftover scripts and assumptions from earlier tasks can quietly break later ones.\n\nThey ran GAIA2 and SWE-Bench Pro as sequences of up to 40 tasks in 1 session, with tasks and graders unchanged. Seq-RL then trains a 30B model on 6-task continuations that follow a 100K-token session history.\n\nOpus 4.6 and GPT-5.4 held their scores, while DeepSeek v4 Pro lost 5.9 points, and all 3 wrote 20% to 60% fewer tokens. On SWE-Bench Pro, unseen in training, Seq-RL cut the drop to 6.0 points, versus 21.9 for single-task RL.\n\nTest your agents in long persistent sessions, not only fresh ones, and consider training them that way too.",
+      "summary": "Rohan 介绍 Meta 论文：agent 在同一会话连续做任务会减少投入、跳过检查，长会话中写的 token 少 20% 到 60%，100 万 token 上下文让所有模型更差。"
+    },
+    {
+      "id": "2132249207306379718",
+      "handle": "rohanpaul_ai",
+      "published_at": "2026-12-13T23:00:00+00:00",
+      "text": "New Microsoft paper finds that coding agents break about half or more of their process rules, and passing tests says nothing about it.\n\nTeams give coding agents rules on how to work, like reproducing a bug first or staying in scope. Benchmarks only check whether the final patch passes the tests.\n\nThey pulled 771 such rules from 51 sources, including skills and AGENTS.md-style files, and ran 4 models in mini-SWE-agent on 100 SWE-bench Pro tasks. They also deleted or reversed rules to see how behavior changed.\n\nUnder the original rules, the models followed only 38.4% to 52.5% of the rules checked. Deleting a rule still left 28.2% to 42.4% adherence to it, so the written rule explains only part of what agents do.\n\nIf your team relies on agent rules, check agent runs for violations instead of trusting passing tests, and enforce key rules while the agent works.",
+      "summary": "Rohan 介绍微软新论文：编码 agent 会违反约一半或更多的流程规则，测试通过并不能说明遵守了规则。研究收集了来自 51 个来源的 771 条规则，包括 skills 和 AGENTS.md 类文件。"
+    },
+    {
+      "id": "2132245429828145340",
+      "handle": "rohanpaul_ai",
+      "published_at": "2026-12-13T22:45:00+00:00",
+      "text": "Replit CEO Amjad Masad: Open-source models usually match a frontier model's abilities within 3 to 6 months, far too short for a frontier lab to earn back what it spent training that model. \n\nIf that stays the pattern, he says, the frontier labs will struggle to have a real business.\n\n\"The payback period for a Frontier model has to be more than 3, 6 months, which has been the gap that open source had. Typically we have a model in 3 or 6 months that capability gets commoditized. That's not enough time to recoup the model training costs. And if that's the standard for the foreseeable future, these companies will struggle to have a business.\"\n\n----\nFull video on \"Semafor\" YouTube channel, (link in comment)",
+      "summary": "Rohan 引 Replit CEO Amjad Masad：开源模型通常 3 到 6 个月就追平前沿模型能力，这个时间不足以让前沿实验室收回训练成本，若持续则前沿实验室很难有真正的生意。属个人观点。"
+    },
+    {
+      "id": "2132243920314872156",
+      "handle": "poteto",
+      "published_at": "2026-12-13T22:39:00+00:00",
+      "text": "@trq212 i like not having a spec and keeping it fluid and iterative. i almost always learn more about what i want as it's being built, so getting to the first moment i can give critical feedback on something tangible is what i try to get to first",
+      "summary": "poteto 回应 trq212 的“先写规格再做”：他更喜欢不写 spec、保持灵活迭代，因为做的过程中才更清楚想要什么，所以尽快做到能给出具体反馈的第一个版本。"
+    },
+    {
+      "id": "2132238759802675613",
+      "handle": "thsottiaux",
+      "published_at": "2026-12-13T22:18:30+00:00",
+      "text": "Ended up handing out 600 codes. Here is a small recap of what happened.",
+      "summary": "Tibo 汇总：Pro 100 的免费体验码最终发出了 600 个，并附上一份小结复盘。"
+    },
+    {
+      "id": "2132238254233837856",
+      "handle": "rohanpaul_ai",
+      "published_at": "2026-12-13T22:16:29+00:00",
+      "text": "Replit CEO Amjad Masad says that Anthropic's terms of service go beyond banning the use of Claude to build rival AI models: you can't use it to compete with any Anthropic product or service.\n\n\"The terms of service are actually broader than that. You can't compete with products and services of Anthropic. And they want to go into everything. And therefore, if you're a coder and your only option is Anthropic, you have no freedom to build things. And that's devastating.\"\n\n----\nFull video on \"Semafor\" YouTube channel, (link in comment)",
+      "summary": "Rohan 引 Amjad Masad：Anthropic 服务条款不止禁止用 Claude 训练竞品模型，而是不能用它与 Anthropic 的任何产品或服务竞争。这是他对条款的解读。"
+    },
+    {
+      "id": "2132228212935774233",
+      "handle": "fchollet",
+      "published_at": "2026-12-13T21:36:35+00:00",
+      "text": "I frequently have to train small transformers from scratch to check their scaling curves against symbolic learning on a given dataset. My agents were previously using Keras + JAX on Colab for this, but today I'm running Keras + MLX directly on my MacBook.",
+      "summary": "François Chollet 说他常需从头训练小型 Transformer，对比缩放曲线与符号学习。以前他的 agent 在 Colab 上用 Keras + JAX，今天改为直接在 MacBook 上用 Keras + MLX。"
+    },
+    {
+      "id": "2132219007701045566",
+      "handle": "adocomplete",
+      "published_at": "2026-12-13T21:00:00+00:00",
+      "text": "Reuse the container id on the next turn and the files are still there, so \"make slide 3 less smug\" works. Lose the id and you lose the files.\n\nGA. Custom skills are shared across the whole workspace.",
+      "summary": "Ado 补充 Agent Skills 用法：下一轮复用 container id，文件就还在，所以可以接着说“把第 3 页改得不那么得意”；丢了 id 文件就没了。该功能已 GA，自定义 Skills 在整个工作区共享。"
+    },
+    {
       "id": "2132219006992142626",
       "handle": "adocomplete",
       "published_at": "2026-12-13T21:00:00+00:00",
       "text": "",
       "summary": "Anthropic 的 Ado Kukic 在 Advent of Claude 2026 第 13 天演示 Claude Platform API 中的 Agent Skills 用法：向 Messages 请求中加入 Skills 并索要幻灯片，可直接返回真实的 .pptx 文件。官方预置的 pptx、xlsx、docx、pdf Skills 以及用户自行上传的 Skills 都能在请求中加载。"
+    },
+    {
+      "id": "2132203907657117769",
+      "handle": "adocomplete",
+      "published_at": "2026-12-13T20:00:00+00:00",
+      "text": "All plans on iOS and Android. Location isn't available to Team and Enterprise members.\n\nHealth data is a separate beta for Pro, Max and Ultra in the US.",
+      "summary": "手机 App 操作补充：iOS 和 Android 全部套餐可用，Team 和 Enterprise 成员无法使用定位；健康数据是单独的 beta，仅限美国的 Pro、Max 和 Ultra。"
+    },
+    {
+      "id": "2132203906965086649",
+      "handle": "adocomplete",
+      "published_at": "2026-12-13T20:00:00+00:00",
+      "text": "Advent of Claude 2026 - Day 13 - Claude - Phone app actions\n\nOn your phone, Claude can look at a map, check your calendar, add reminders and tee up a text, all from one request. It asks for each permission the first time it needs it, and you press send yourself.",
+      "summary": "Advent of Claude 第 13 天（Claude）：手机 App 操作。在手机上 Claude 可一次请求完成看地图、查日历、加提醒和起草短信，首次需要逐项授权，发送由用户自己点。"
+    },
+    {
+      "id": "2132188812600058186",
+      "handle": "adocomplete",
+      "published_at": "2026-12-13T19:00:01+00:00",
+      "text": "The hidden key is f. Press it on an answer and that exchange becomes a forked subagent with full tools, while you stay where you are (local sessions only).\n\nc copies the answer as raw Markdown, and /btw alone reopens the last one.",
+      "summary": "/btw 的隐藏按键是 f：对一条回答按 f，会把该问答变成拥有完整工具的分叉子 agent，你留在原处（仅本地会话）；c 复制原始 Markdown，单独输入 /btw 重开上一条。"
+    },
+    {
+      "id": "2132188811513770397",
+      "handle": "adocomplete",
+      "published_at": "2026-12-13T19:00:01+00:00",
+      "text": "Advent of Claude 2026 - Day 13 - Claude Code - /btw side questions\n\nCurious about something while Claude is busy? Type /btw and ask. It answers in a little overlay from what it already knows, does not interrupt the work, and leaves no trace in the conversation history.",
+      "summary": "Advent of Claude 第 13 天（Claude Code）：/btw 旁问。Claude 忙着干活时输入 /btw 提问，会在小浮层里用已有知识回答，不打断任务，也不留在对话历史里。"
+    },
+    {
+      "id": "2132177882277662828",
+      "handle": "thsottiaux",
+      "published_at": "2026-12-13T18:16:35+00:00",
+      "text": "@StefanoGPT Hey Stefano. The 3X applies to the weekly limit, while the 5h limit remains unchanged on Plus. On Pro plans, there is no 5h limit.",
+      "summary": "Tibo 回应用户：GPT-6.3 Astra 的 3 倍额度只作用于周限额，Plus 的 5 小时限额不变；Pro 套餐没有 5 小时限额。"
+    },
+    {
+      "id": "2132158212090757612",
+      "handle": "fchollet",
+      "published_at": "2026-12-13T16:58:26+00:00",
+      "text": "Keras now supports ultra-low-bit quantization. You can use TernaryDense, 2-bit packing, and GPTQ/AWQ quantization to reduce memory overhead and accelerate inference for any KerasHub model.",
+      "summary": "Chollet 宣布 Keras 现已支持超低比特量化：TernaryDense、2 bit 打包，以及 GPTQ/AWQ 量化，可降低任意 KerasHub 模型的内存占用并加速推理。"
     },
     {
       "id": "2132152808589971697",
@@ -1153,5 +1482,5 @@
     }
   ],
   "source": "bot",
-  "checked_at": "2026-12-13T16:44:49+00:00"
+  "checked_at": "2026-12-15T02:03:51+00:00"
 }
