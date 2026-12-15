@@ -3,12 +3,17 @@
   "edition_date": "2026-12-15",
   "channel": "deals",
   "source": "bot-x-web",
-  "generated_at": "2026-12-15T10:08:12+08:00",
+  "generated_at": "2026-12-15T22:09:43+08:00",
   "source_meta": {
     "window_start": "2026-12-14T22:12:45+08:00",
-    "window_end": "2026-12-15T10:08:12+08:00",
+    "window_end": "2026-12-15T22:09:36+08:00",
     "ingest_note": "Morning 2026-12-15: new deals items for today's edition; official daily fetched separately.",
-    "research_note": "官方账号组（Cognition/Devin、Factory、Cursor、Windsurf、Replit、Lovable、Bolt、v0、Warp、Augment、Amp、Kilo、Cline、Zed、OpenRouter、Modal）与创始人组（rauchg、amasad、sqs、antonosika、ericsimons40、zachlloydtweets、ScottWu46、mntruell、saoudrizwan、nathansobo、matanSF、thsottiaux、jaredpalmer、jxnlco 等）分别检索。收录 Kilo Solar Mini 4.5 限时免费、Devin 支持 ChatGPT Business 额度两条。未收：Codex/ChatGPT 随 Chat 与 Work 合并“又重置额度”只见于羊毛汇总与 V2EX 讨论，官方未见明确公告（hearsay）；Google AI Plus/Pro 一年、学生优惠、Claude Duet 每周额度、Tibo 赠码、Codex for Open Source 为既有；Google AI Pro 4.99 美元锁一年脚本存在退款争议且涉及非官方脚本；Docker $250 沙箱此前已评估为既有；TOK、Dahl 等中转与代充类、LinkModel 折扣不收。"
+    "research_note": "官方账号组（Cognition/Devin、Factory、Cursor、Windsurf、Replit、Lovable、Bolt、v0、Warp、Augment、Amp、Kilo、Cline、Zed、OpenRouter、Modal）与创始人组（rauchg、amasad、sqs、antonosika、ericsimons40、zachlloydtweets、ScottWu46、mntruell、saoudrizwan、nathansobo、matanSF、thsottiaux、jaredpalmer、jxnlco 等）分别检索。收录 Kilo Solar Mini 4.5 限时免费、Devin 支持 ChatGPT Business 额度两条。未收：Codex/ChatGPT 随 Chat 与 Work 合并“又重置额度”只见于羊毛汇总与 V2EX 讨论，官方未见明确公告（hearsay）；Google AI Plus/Pro 一年、学生优惠、Claude Duet 每周额度、Tibo 赠码、Codex for Open Source 为既有；Google AI Pro 4.99 美元锁一年脚本存在退款争议且涉及非官方脚本；Docker $250 沙箱此前已评估为既有；TOK、Dahl 等中转与代充类、LinkModel 折扣不收。",
+    "evening_window_start": "2026-12-15T10:08:12+08:00",
+    "morning_item_count": 2,
+    "evening_added": 1,
+    "evening_ingest_note": "Evening append 2026-12-15: added 1 deals items after morning 2; official daily and morning items left untouched.",
+    "evening_research_note": "窗口 2026-12-15T10:08:12+08:00 至 2026-12-15T22:09:36+08:00。本机无 grok CLI；使用免费公开 X 读取（x.search_posts_all / get_posts_by_ids），未用用户 X 插件或付费 X API。builder 分组：i built/try it、chatgpt.site、three.js/webgl、中文做了一个、vibe coded、日文作りました、开源 agent 工具、play it here、提示词分享、vercel/netlify/github.io/pages.dev、GPT-6.3 Astra 作品、browser game。羊毛先查官号与创始人名单，再分组查 credits、中文羊毛、hackathon、地区/年付、限时免费。另查 HN Show HN 与最新、V2EX 各节点 RSS 与 promotions；linux.do、Reddit 403。"
   },
   "items": [
     {
@@ -58,6 +63,30 @@
         "regions": [],
         "restrictions": "只覆盖 GPT 模型的调用，其他模型和部分功能仍扣 Devin 配额；ChatGPT 额度用完时 Devin Cloud 会暂停会话，Desktop/CLI 会回落到 Devin 配额。Devin Free、Enterprise 和 ChatGPT Free、Enterprise 不支持。会共用 ChatGPT 套餐的用量上限。未替用户连接。"
       }
+    },
+    {
+      "id": "deal:2132808706794668426",
+      "title": "OpenCode 限时免费开放 DeepSeek V4.1 Flash 1214",
+      "summary": "OpenCode 官方宣布 DeepSeek V4.1 Flash 1214 已在 OpenCode 中免费开放。官方模型文档列出免费模型 ID 为 deepseek-v4.1-flash-free，并写明该免费模型仅限时提供；其提供方遵循零保留策略，不用用户数据训练模型。免费档对话模型需在 OpenCode 内使用，适合想零成本试用新版 DeepSeek 写代码的人。",
+      "source_url": "https://x.com/opencode/status/2132808706794668426",
+      "playable_url": "https://opencode.ai/docs/zen/",
+      "author": "@opencode",
+      "published_at": "2026-12-15T12:03:16.000Z",
+      "author_claim": "DeepSeek V4.1 Flash 1214 is now free in OpenCode",
+      "verified_evidence": "本轮于北京时间 2026-12-15 晚间打开官方文档 https://opencode.ai/docs/zen/ （HTTP 200），模型列表中有“DeepSeek V4.1 Flash Free / deepseek-v4.1-flash-free”，Free models 一节写明“DeepSeek V4.1 Flash Free is free on OpenCode for a limited time. Its provider follows a zero-retention policy and does not use your data for model training.”，并写明“Free-tier chat models require OpenCode”。未替用户调用。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "notes": "A 类：限时免费模型。官方账号 @opencode 北京时间 12-15 20:03 发布，在本轮窗口内，约 7500 赞；此前各期未收录。免费截止日期、速率或每日用量上限官方未写明，待核验。",
+      "score": 20,
+      "deal": {
+        "threshold": "在 OpenCode（桌面端、终端或移动端）中选择免费模型 deepseek-v4.1-flash-free；官方文档称免费档对话模型需在 OpenCode 内使用。是否需要登录官方未针对该模型单独写明，待核验。",
+        "deadline": "官方仅写“for a limited time”，未给出截止日期，待核验",
+        "regions": [],
+        "restrictions": "限时免费，可能随时结束；速率或用量上限未写明。免费档仅限在 OpenCode 内使用。官方称提供方零保留且不用于训练，但仍会把代码发送到服务端处理，敏感代码需自行评估。未替用户开通或调用。"
+      },
+      "verified_at": "2026-12-15T22:09:43+08:00"
     }
   ]
 }

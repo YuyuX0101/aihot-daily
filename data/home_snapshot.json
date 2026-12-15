@@ -3,8 +3,8 @@
   "edition_url": "e/2026-12-15.html",
   "counts": {
     "daily": 12,
-    "builder": 8,
-    "deals": 2
+    "builder": 16,
+    "deals": 3
   },
   "builder_items": [
     {
@@ -15,6 +15,97 @@
       "playable_url": "https://afterlight-piscine-des-ormes.openai.chatgpt.site/?start=nocturne",
       "repo_url": null,
       "published_beijing": "2026-12-15 00:55 北京时间",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ]
+    },
+    {
+      "id": "builder:2132740651238506867",
+      "title": "SUNWAKE 逐晖：贴着海面飞过群岛、穿环蓄能的浏览器飞行游戏",
+      "author": "@ZhanweiC",
+      "source_url": "https://x.com/ZhanweiC/status/2132740651238506867",
+      "playable_url": "https://sunwake.pages.dev/",
+      "repo_url": null,
+      "published_beijing": "2026-12-15 15:32 北京时间",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ]
+    },
+    {
+      "id": "builder:2132694014348402907",
+      "title": "MORROW // DERELICT：用 DeepSeek 开放模型做出的浏览器生存恐怖游戏",
+      "author": "@quimedesu",
+      "source_url": "https://x.com/quimedesu/status/2132694014348402907",
+      "playable_url": "https://quimmedes.github.io/morrow-derelict/",
+      "repo_url": null,
+      "published_beijing": "2026-12-15 12:27 北京时间",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ]
+    },
+    {
+      "id": "builder:2132714815898681536",
+      "title": "HELIOS：可以看片也能亲手操控的 2186 年地月火星际航行 3D 网站",
+      "author": "@AIDREAMMAN",
+      "source_url": "https://x.com/AIDREAMMAN/status/2132714815898681536",
+      "playable_url": "https://helios-transit-2186.vercel.app/",
+      "repo_url": null,
+      "published_beijing": "2026-12-15 13:50 北京时间",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ]
+    },
+    {
+      "id": "builder:2132765665249603808",
+      "title": "Afterglow：在日落时分的孟买开放世界里开车兜风",
+      "author": "@yaashasviii",
+      "source_url": "https://x.com/yaashasviii/status/2132765665249603808",
+      "playable_url": "https://yashasvi0427.github.io/afterglow-mumbai/",
+      "repo_url": null,
+      "published_beijing": "2026-12-15 17:12 北京时间",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ]
+    },
+    {
+      "id": "builder:2132825753482154346",
+      "title": "Kitty Camo：把自己涂成背景色藏起来的躲猫猫涂色游戏",
+      "author": "@ashish__hirpara",
+      "source_url": "https://x.com/ashish__hirpara/status/2132825753482154346",
+      "playable_url": "https://hirpara.com/kitty-camo/",
+      "repo_url": null,
+      "published_beijing": "2026-12-15 21:11 北京时间",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ]
+    },
+    {
+      "id": "builder:2132825908037693495",
+      "title": "Earth64：把地球上任意真实地点变成可驾驶的 N64 风格关卡",
+      "author": "@supermochi64",
+      "source_url": "https://x.com/supermochi64/status/2132825908037693495",
+      "playable_url": "https://supermochi64.github.io/earth64/",
+      "repo_url": "https://github.com/supermochi64/earth64",
+      "published_beijing": "2026-12-15 21:11 北京时间",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ]
+    },
+    {
+      "id": "builder:2132835359038079081",
+      "title": "柏林中央火车站 3D 复刻：在浏览器里逛五层车站并登上 ICE",
+      "author": "@crazy_ai_eng",
+      "source_url": "https://x.com/crazy_ai_eng/status/2132835359038079081",
+      "playable_url": "https://berlin-hauptbahnhof.shadyginger6.chatgpt.site/",
+      "repo_url": null,
+      "published_beijing": "2026-12-15 21:49 北京时间",
       "verification_tags": [
         "author_claim",
         "untested"
@@ -41,6 +132,19 @@
       "playable_url": "https://bhanu.build/kaze",
       "repo_url": null,
       "published_beijing": "2026-12-15 05:24 北京时间",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ]
+    },
+    {
+      "id": "builder:2132689268321714653",
+      "title": "Three Vowel Problem：三分钟找出含指定三个元音的单词",
+      "author": "@3vowelproblem",
+      "source_url": "https://x.com/3vowelproblem/status/2132689268321714653",
+      "playable_url": "https://3vowel.com",
+      "repo_url": null,
+      "published_beijing": "2026-12-15 12:08 北京时间",
       "verification_tags": [
         "author_claim",
         "untested"

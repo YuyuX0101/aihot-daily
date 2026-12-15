@@ -1,6 +1,6 @@
 {
   "edition_date": "2026-12-15",
-  "updated_at": "2026-12-15T02:08:22Z",
+  "updated_at": "2026-12-15T14:09:46Z",
   "channels": {
     "daily": {
       "items": [
@@ -327,6 +327,133 @@
           "verified_at": "2026-12-15T10:08:12+08:00"
         },
         {
+          "id": "builder:2132740651238506867",
+          "title": "SUNWAKE 逐晖：贴着海面飞过群岛、穿环蓄能的浏览器飞行游戏",
+          "summary": "作者用 Codex 负责设计、编程和调试，用 Three.js 搭 3D 场景，WebGL 与 GLSL 做动态海水、天气和粒子，再用 Playwright 自动试玩找 Bug，做出这款贴海飞行 demo。玩法是穿过青色光环蓄能、按住加速冲刺撞碎红礁，每段航线藏一枚金环，重新起飞时障碍会换位置。支持键鼠、触屏和手柄，浏览器直接开始。",
+          "source_url": "https://x.com/ZhanweiC/status/2132740651238506867",
+          "author": "@ZhanweiC",
+          "published_at": "2026-12-15T07:32:50.000Z",
+          "playable_url": "https://sunwake.pages.dev/",
+          "author_claim": "开发了一款游戏DEMO，全程只用了：Codex：负责游戏设计、编程、调试和优化。Three.js：负责 3D 场景、角色和物体建模。WebGL + GLSL：负责动态海水、光影、天气、粒子特效等。Web Audio API：负责背景音乐和游戏音效。Playwright：负责自动试玩、截图和 Bug 排查。体验连接：https://sunwake.pages.dev/",
+          "verified_evidence": "本轮于北京时间 2026-12-15 晚间打开 https://sunwake.pages.dev/ ，HTTP 200，标题“SUNWAKE · 逐晖”，页面有“开始飞行”“飞行指南”，说明写明 A/D、方向键或鼠标转向，穿过青色光环蓄能，按住空格冲刺，每段航线有金环，并注明需要支持 WebGL 2 的浏览器。未实际游玩。",
+          "score": 5,
+          "notes": "帖子 UTC 07:32 = 北京时间 12-15 15:32，在本轮窗口内，约 80 赞、69 条回复。此前各期未收录。",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "verified_at": "2026-12-15T22:09:43+08:00"
+        },
+        {
+          "id": "builder:2132694014348402907",
+          "title": "MORROW // DERELICT：用 DeepSeek 开放模型做出的浏览器生存恐怖游戏",
+          "summary": "作者用 DeepSeek V4.1-Flash-1214 配合 three.js 和 Blender 做了浏览器生存恐怖游戏，场景是失踪 17 年的重型运输船 ISV MORROW。任务从恢复辅助电源开始，要去取低温电池，船上有名为 Warden 的生物，操作包括冲刺、闪避、液压打击和手电。作者称制作花费约 4.76 美元、消耗约 2.7 亿 token。",
+          "source_url": "https://x.com/quimedesu/status/2132694014348402907",
+          "author": "@quimedesu",
+          "published_at": "2026-12-15T04:27:31.000Z",
+          "playable_url": "https://quimmedes.github.io/morrow-derelict/",
+          "author_claim": "OMG, I can't believe Deepseek V4.1-Flash-1214 the top 1 open weight model made this survival horror game with three.js and blender, it runs in the browser and it's optimized. ... This cost 4.76$ to make and used 270M tokens with deepseek harness.",
+          "verified_evidence": "本轮于北京时间 2026-12-15 晚间打开 https://quimmedes.github.io/morrow-derelict/ ，HTTP 200，标题“MORROW // DERELICT”，页面有“BEGIN SALVAGE”“FIELD MANUAL”，任务为恢复辅助电源，列出 WASD 移动、冲刺、闪避、液压打击、手电等操作。未实际游玩。",
+          "score": 4,
+          "notes": "帖子 UTC 04:27 = 北京时间 12-15 12:27，在本轮窗口内。制作成本和 token 用量为作者自述。此前各期未收录。",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "verified_at": "2026-12-15T22:09:43+08:00"
+        },
+        {
+          "id": "builder:2132714815898681536",
+          "title": "HELIOS：可以看片也能亲手操控的 2186 年地月火星际航行 3D 网站",
+          "summary": "作者用 GPT-6.3 Astra、three.js、WebGL 和 Blender Python 纯代码做了 HELIOS，设想 2186 年 SpaceX 在地球、月球和火星之间的星际航行与基地建设。可以先看约 2 分钟的影片，再进入 3D 场景拖动旋转、滚轮缩放，查看航线地图、目的地、机库和设计图。页面注明是独立虚构作品，与 SpaceX 无关。",
+          "source_url": "https://x.com/AIDREAMMAN/status/2132714815898681536",
+          "author": "@AIDREAMMAN",
+          "published_at": "2026-12-15T05:50:10.000Z",
+          "playable_url": "https://helios-transit-2186.vercel.app/",
+          "author_claim": "我做了一个SpaceX未来在地球，月球，火星之间进行星际航行，以及火星殖民和太空基地建设的3D网站，用GPT 6.3 Astra，用纯代码的方式做的。",
+          "verified_evidence": "本轮于北京时间 2026-12-15 晚间打开 https://helios-transit-2186.vercel.app/ ，HTTP 200，标题“HELIOS · A SpaceX Future | 2186”，页面有 Play film 02:00、Explore in 3D、Flight map、Destinations、Hangar，并注明 Unaffiliated with SpaceX。作品链接来自作者引用的原帖 2132710658261332067（北京时间 13:33）。未实际体验。",
+          "score": 4,
+          "notes": "收录帖 UTC 05:50 = 北京时间 12-15 13:50，在本轮窗口内；它引用作者同日 13:33 的英文原帖。此前各期未收录。",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "verified_at": "2026-12-15T22:09:43+08:00"
+        },
+        {
+          "id": "builder:2132765665249603808",
+          "title": "Afterglow：在日落时分的孟买开放世界里开车兜风",
+          "summary": "作者称用 Astra 6.3 细致还原了孟买，做成开放世界驾驶游戏 Afterglow。可以从 7 辆汽车和 5 辆摩托里挑一辆，从滨海的 Marine Drive 出发在城里兜风。浏览器免费直接玩，也提供 macOS、Windows、Linux 的离线开发版下载，页面提示离线版未签名，系统可能拦截。",
+          "source_url": "https://x.com/yaashasviii/status/2132765665249603808",
+          "author": "@yaashasviii",
+          "published_at": "2026-12-15T09:12:14.000Z",
+          "playable_url": "https://yashasvi0427.github.io/afterglow-mumbai/",
+          "author_claim": "mapped out Mumbai in detail using astra 6.3 and built an open world driving game. drive around the city, explore marine drive or take a superbike out for a spin. try it in your browser or download and play it for free",
+          "verified_evidence": "本轮于北京时间 2026-12-15 晚间打开 https://yashasvi0427.github.io/afterglow-mumbai/ ，HTTP 200，标题“Afterglow · Drive Mumbai at sunset”，页面写明 7 辆车、5 辆摩托，浏览器版约 104 MB，并提供三个平台的开发版下载及未签名提示。未实际游玩。",
+          "score": 4,
+          "notes": "帖子 UTC 09:12 = 北京时间 12-15 17:12，在本轮窗口内。浏览器版体积较大，加载可能较慢。此前各期未收录。",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "verified_at": "2026-12-15T22:09:43+08:00"
+        },
+        {
+          "id": "builder:2132825753482154346",
+          "title": "Kitty Camo：把自己涂成背景色藏起来的躲猫猫涂色游戏",
+          "summary": "作者做的免费躲猫猫游戏 Kitty Camo：先选一个姿势，把自己拖到奶奶家客厅的某个角落，再用取自周围的颜色把自己涂进去，手电筒照过来时要按住不动，也可以制造声响引开注意。可以单人对抗奶奶，也能和最多 24 个朋友一起玩，另有每日一只猫的找猫谜题，手机可添加到主屏幕。",
+          "source_url": "https://x.com/ashish__hirpara/status/2132825753482154346",
+          "author": "@ashish__hirpara",
+          "published_at": "2026-12-15T13:11:00.000Z",
+          "playable_url": "https://hirpara.com/kitty-camo/",
+          "author_claim": "there's a cat hiding in this kitchen. I know because I made the game. you'll have to take my word for it. try it here with your friends or solo",
+          "verified_evidence": "本轮于北京时间 2026-12-15 晚间打开 https://hirpara.com/kitty-camo/ ，HTTP 200，标题“Kitty Camo: can you spot the cat?”，描述为免费躲猫猫涂色游戏，可单人、与最多 24 位朋友或玩每日猫；玩法说明包括选姿势、拖动、涂色、按住不动和寻找。未实际游玩。",
+          "score": 4,
+          "notes": "帖子 UTC 13:11 = 北京时间 12-15 21:11，在本轮窗口内。此前各期未收录。",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "verified_at": "2026-12-15T22:09:43+08:00"
+        },
+        {
+          "id": "builder:2132825908037693495",
+          "title": "Earth64：把地球上任意真实地点变成可驾驶的 N64 风格关卡",
+          "summary": "作者做了开源的 Earth64，在地图上选地标或框一块区域，浏览器就会把那里的街道、建筑、水面和行人生成可玩的 N64 关卡，可以在埃菲尔铁塔附近漂移、开进罗马斗兽场或跑纽博格林。生成的关卡能分享链接，手机浏览器也能玩。注意需要自备 Super Mario 64（美版）ROM，页面说明 ROM 只留在本机、不会上传。",
+          "source_url": "https://x.com/supermochi64/status/2132825908037693495",
+          "author": "@supermochi64",
+          "published_at": "2026-12-15T13:11:37.000Z",
+          "playable_url": "https://supermochi64.github.io/earth64/",
+          "repo_url": "https://github.com/supermochi64/earth64",
+          "author_claim": "I built Earth64 which takes real world locations and turns them into playable N64 levels. ... Play directly in your browser, even on mobile. You can create your own maps and share them with anyone. And it's free and open source.",
+          "verified_evidence": "本轮于北京时间 2026-12-15 晚间打开 https://supermochi64.github.io/earth64/ ，HTTP 200，标题“Earth 64 - Turn real places into N64 levels”，页面有地标和赛道的 Quick play、在地图上框选区域、选角色和车辆，并要求选择 Super Mario 64 (USA) ROM；仓库 https://github.com/supermochi64/earth64 返回 200。未实际游玩。",
+          "score": 4,
+          "notes": "帖子 UTC 13:11 = 北京时间 12-15 21:11，在本轮窗口内。需要用户自备游戏 ROM，门槛较高，但对地图生成玩法有参考价值。此前各期未收录。",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "verified_at": "2026-12-15T22:09:43+08:00"
+        },
+        {
+          "id": "builder:2132835359038079081",
+          "title": "柏林中央火车站 3D 复刻：在浏览器里逛五层车站并登上 ICE",
+          "summary": "作者用 Codex 和 Blender 在浏览器里复刻了柏林中央火车站，共五层，有行驶的列车和能用的扶梯，还能登上 ICE 列车，作者称场景以 4K 运行。页面给出的目标是赶在车门关闭前找到 13 站台。适合喜欢在浏览器里漫游真实建筑的人。",
+          "source_url": "https://x.com/crazy_ai_eng/status/2132835359038079081",
+          "author": "@crazy_ai_eng",
+          "published_at": "2026-12-15T13:49:10.000Z",
+          "playable_url": "https://berlin-hauptbahnhof.shadyginger6.chatgpt.site/",
+          "author_claim": "I recreated Berlin Hauptbahnhof in 3D using Codex and Blender. Five levels. Moving trains. Working escalators. You can even board the ICE. And it all runs in your browser, in 4K. Can you catch the train on platform 13 before the doors close?",
+          "verified_evidence": "本轮于北京时间 2026-12-15 晚间打开 https://berlin-hauptbahnhof.shadyginger6.chatgpt.site/ ，HTTP 200，标题“Berlin Hauptbahnhof — Station walk”，描述为可走遍柏林中央车站五层、找到 13 站台并登上 ICE，场景在浏览器中以 4K 运行。未实际游玩。",
+          "score": 4,
+          "notes": "帖子 UTC 13:49 = 北京时间 12-15 21:49，在本轮窗口内。此前各期未收录。",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "verified_at": "2026-12-15T22:09:43+08:00"
+        },
+        {
           "id": "builder:2132553679911723053",
           "title": "Blackwater：暴风雨夜划小船驶向灯塔",
           "summary": "作者想试试 GPT-6.3 Astra 搭配 Tripo H3.5 生成模型能做到什么程度，于是做了这个跑在网页上的 three.js 小体验：暴风雨的夜里，你要左右交替划桨，把小船划向远处的灯塔，船晃时还要连按空格稳住。带闪电和风暴音效，适合想看 AI 三维素材效果的人。",
@@ -361,6 +488,24 @@
             "untested"
           ],
           "verified_at": "2026-12-15T10:08:12+08:00"
+        },
+        {
+          "id": "builder:2132689268321714653",
+          "title": "Three Vowel Problem：三分钟找出含指定三个元音的单词",
+          "summary": "作者账号发布的每日文字游戏 Three Vowel Problem：每天给出三个元音，要按给定顺序找出恰好包含这三个元音的单词，越少见的词得分越高，Y 算辅音。每局三分钟、一次机会，不用注册；也可以开房间和朋友比拼。适合喜欢 Wordle 类每日谜题的人。",
+          "source_url": "https://x.com/3vowelproblem/status/2132689268321714653",
+          "author": "@3vowelproblem",
+          "published_at": "2026-12-15T04:08:39.000Z",
+          "playable_url": "https://3vowel.com",
+          "author_claim": "Three vowels. Three minutes. Try it here: https://3vowel.com",
+          "verified_evidence": "本轮于北京时间 2026-12-15 晚间打开 https://3vowel.com/ ，HTTP 200，标题“Three Vowel Problem”，规则写明找出恰好包含当天 3 个元音且顺序一致的单词，Y 为辅音，稀有词得分更高，3 分钟一次机会、无需注册，可与朋友开房间。未实际游玩。",
+          "score": 3,
+          "notes": "帖子 UTC 04:08 = 北京时间 12-15 12:08，在本轮窗口内。是否使用 AI 制作帖中未说明，属于可直接玩的独立小游戏。此前各期未收录。",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "verified_at": "2026-12-15T22:09:43+08:00"
         },
         {
           "id": "builder:2132485594018091487",
@@ -460,14 +605,24 @@
           "source": "bot-x-web",
           "generated_at": "2026-12-15T10:08:12+08:00",
           "item_count": 8
+        },
+        {
+          "source": "bot-x-web",
+          "generated_at": "2026-12-15T22:09:43+08:00",
+          "item_count": 16
         }
       ],
       "meta": {
         "source_meta": {
           "window_start": "2026-12-14T22:12:45+08:00",
-          "window_end": "2026-12-15T10:08:12+08:00",
+          "window_end": "2026-12-15T22:09:36+08:00",
           "ingest_note": "Morning 2026-12-15: new builder items for today's edition; official daily fetched separately.",
-          "research_note": "窗口 2026-12-14T22:12:45+08:00 至 2026-12-15T10:08:12+08:00。本机无 grok CLI；使用免费公开 X 读取（x.search_posts_all），未用用户 X 插件或付费 X API。关键词分组：i built/try it、chatgpt.site 链接、three.js/webgl、中文做了一个、GPT-6.3 Astra 作品、vibe coded、日文作りました、开源 agent 工具、play it here、提示词分享、vercel/netlify/github.io/pages.dev 链接。另查 V2EX latest；HN Algolia 本轮请求失败。"
+          "research_note": "窗口 2026-12-14T22:12:45+08:00 至 2026-12-15T10:08:12+08:00。本机无 grok CLI；使用免费公开 X 读取（x.search_posts_all），未用用户 X 插件或付费 X API。关键词分组：i built/try it、chatgpt.site 链接、three.js/webgl、中文做了一个、GPT-6.3 Astra 作品、vibe coded、日文作りました、开源 agent 工具、play it here、提示词分享、vercel/netlify/github.io/pages.dev 链接。另查 V2EX latest；HN Algolia 本轮请求失败。",
+          "evening_window_start": "2026-12-15T10:08:12+08:00",
+          "morning_item_count": 8,
+          "evening_added": 8,
+          "evening_ingest_note": "Evening append 2026-12-15: added 8 builder items after morning 8; official daily and morning items left untouched.",
+          "evening_research_note": "窗口 2026-12-15T10:08:12+08:00 至 2026-12-15T22:09:36+08:00。本机无 grok CLI；使用免费公开 X 读取（x.search_posts_all / get_posts_by_ids），未用用户 X 插件或付费 X API。builder 分组：i built/try it、chatgpt.site、three.js/webgl、中文做了一个、vibe coded、日文作りました、开源 agent 工具、play it here、提示词分享、vercel/netlify/github.io/pages.dev、GPT-6.3 Astra 作品、browser game。羊毛先查官号与创始人名单，再分组查 credits、中文羊毛、hackathon、地区/年付、限时免费。另查 HN Show HN 与最新、V2EX 各节点 RSS 与 promotions；linux.do、Reddit 403。"
         },
         "ingest_source": "bot-x-web"
       }
@@ -499,6 +654,30 @@
           }
         },
         {
+          "id": "deal:2132808706794668426",
+          "title": "OpenCode 限时免费开放 DeepSeek V4.1 Flash 1214",
+          "summary": "OpenCode 官方宣布 DeepSeek V4.1 Flash 1214 已在 OpenCode 中免费开放。官方模型文档列出免费模型 ID 为 deepseek-v4.1-flash-free，并写明该免费模型仅限时提供；其提供方遵循零保留策略，不用用户数据训练模型。免费档对话模型需在 OpenCode 内使用，适合想零成本试用新版 DeepSeek 写代码的人。",
+          "source_url": "https://x.com/opencode/status/2132808706794668426",
+          "playable_url": "https://opencode.ai/docs/zen/",
+          "author": "@opencode",
+          "published_at": "2026-12-15T12:03:16.000Z",
+          "author_claim": "DeepSeek V4.1 Flash 1214 is now free in OpenCode",
+          "verified_evidence": "本轮于北京时间 2026-12-15 晚间打开官方文档 https://opencode.ai/docs/zen/ （HTTP 200），模型列表中有“DeepSeek V4.1 Flash Free / deepseek-v4.1-flash-free”，Free models 一节写明“DeepSeek V4.1 Flash Free is free on OpenCode for a limited time. Its provider follows a zero-retention policy and does not use your data for model training.”，并写明“Free-tier chat models require OpenCode”。未替用户调用。",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "notes": "A 类：限时免费模型。官方账号 @opencode 北京时间 12-15 20:03 发布，在本轮窗口内，约 7500 赞；此前各期未收录。免费截止日期、速率或每日用量上限官方未写明，待核验。",
+          "score": 20,
+          "deal": {
+            "threshold": "在 OpenCode（桌面端、终端或移动端）中选择免费模型 deepseek-v4.1-flash-free；官方文档称免费档对话模型需在 OpenCode 内使用。是否需要登录官方未针对该模型单独写明，待核验。",
+            "deadline": "官方仅写“for a limited time”，未给出截止日期，待核验",
+            "regions": [],
+            "restrictions": "限时免费，可能随时结束；速率或用量上限未写明。免费档仅限在 OpenCode 内使用。官方称提供方零保留且不用于训练，但仍会把代码发送到服务端处理，敏感代码需自行评估。未替用户开通或调用。"
+          },
+          "verified_at": "2026-12-15T22:09:43+08:00"
+        },
+        {
           "id": "deal:2132605655840399558",
           "title": "Devin 支持绑定 ChatGPT Business：GPT 模型用量改从 ChatGPT 套餐扣",
           "summary": "Cognition 宣布 Devin 从 12 月 14 日起支持 ChatGPT Business：把 Devin 席位和自己的 ChatGPT 账号连起来后，Devin 调用 GPT 模型的部分改从 ChatGPT 套餐的额度里扣，不再消耗 Devin 配额。此前已支持个人 Go、Plus、Pro。前提是 Devin 为付费的 Pro、Max 或 Teams，且 Business 管理员先在 OpenAI 后台允许共享。",
@@ -528,14 +707,24 @@
           "source": "bot-x-web",
           "generated_at": "2026-12-15T10:08:12+08:00",
           "item_count": 2
+        },
+        {
+          "source": "bot-x-web",
+          "generated_at": "2026-12-15T22:09:43+08:00",
+          "item_count": 3
         }
       ],
       "meta": {
         "source_meta": {
           "window_start": "2026-12-14T22:12:45+08:00",
-          "window_end": "2026-12-15T10:08:12+08:00",
+          "window_end": "2026-12-15T22:09:36+08:00",
           "ingest_note": "Morning 2026-12-15: new deals items for today's edition; official daily fetched separately.",
-          "research_note": "官方账号组（Cognition/Devin、Factory、Cursor、Windsurf、Replit、Lovable、Bolt、v0、Warp、Augment、Amp、Kilo、Cline、Zed、OpenRouter、Modal）与创始人组（rauchg、amasad、sqs、antonosika、ericsimons40、zachlloydtweets、ScottWu46、mntruell、saoudrizwan、nathansobo、matanSF、thsottiaux、jaredpalmer、jxnlco 等）分别检索。收录 Kilo Solar Mini 4.5 限时免费、Devin 支持 ChatGPT Business 额度两条。未收：Codex/ChatGPT 随 Chat 与 Work 合并“又重置额度”只见于羊毛汇总与 V2EX 讨论，官方未见明确公告（hearsay）；Google AI Plus/Pro 一年、学生优惠、Claude Duet 每周额度、Tibo 赠码、Codex for Open Source 为既有；Google AI Pro 4.99 美元锁一年脚本存在退款争议且涉及非官方脚本；Docker $250 沙箱此前已评估为既有；TOK、Dahl 等中转与代充类、LinkModel 折扣不收。"
+          "research_note": "官方账号组（Cognition/Devin、Factory、Cursor、Windsurf、Replit、Lovable、Bolt、v0、Warp、Augment、Amp、Kilo、Cline、Zed、OpenRouter、Modal）与创始人组（rauchg、amasad、sqs、antonosika、ericsimons40、zachlloydtweets、ScottWu46、mntruell、saoudrizwan、nathansobo、matanSF、thsottiaux、jaredpalmer、jxnlco 等）分别检索。收录 Kilo Solar Mini 4.5 限时免费、Devin 支持 ChatGPT Business 额度两条。未收：Codex/ChatGPT 随 Chat 与 Work 合并“又重置额度”只见于羊毛汇总与 V2EX 讨论，官方未见明确公告（hearsay）；Google AI Plus/Pro 一年、学生优惠、Claude Duet 每周额度、Tibo 赠码、Codex for Open Source 为既有；Google AI Pro 4.99 美元锁一年脚本存在退款争议且涉及非官方脚本；Docker $250 沙箱此前已评估为既有；TOK、Dahl 等中转与代充类、LinkModel 折扣不收。",
+          "evening_window_start": "2026-12-15T10:08:12+08:00",
+          "morning_item_count": 2,
+          "evening_added": 1,
+          "evening_ingest_note": "Evening append 2026-12-15: added 1 deals items after morning 2; official daily and morning items left untouched.",
+          "evening_research_note": "窗口 2026-12-15T10:08:12+08:00 至 2026-12-15T22:09:36+08:00。本机无 grok CLI；使用免费公开 X 读取（x.search_posts_all / get_posts_by_ids），未用用户 X 插件或付费 X API。builder 分组：i built/try it、chatgpt.site、three.js/webgl、中文做了一个、vibe coded、日文作りました、开源 agent 工具、play it here、提示词分享、vercel/netlify/github.io/pages.dev、GPT-6.3 Astra 作品、browser game。羊毛先查官号与创始人名单，再分组查 credits、中文羊毛、hackathon、地区/年付、限时免费。另查 HN Show HN 与最新、V2EX 各节点 RSS 与 promotions；linux.do、Reddit 403。"
         },
         "ingest_source": "bot-x-web"
       }
