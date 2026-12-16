@@ -130,6 +130,20 @@
       "summary": "Rohan 转述 Jack Clark 回应 Mustafa Suleyman：Anthropic 像用 MRI 一样观察 Claude 内部，发现 AI 越聪明，内部运作越复杂，他暂称之为需要研究的“内心生活”。属个人观点。"
     },
     {
+      "id": "2132943794501013741",
+      "handle": "adocomplete",
+      "published_at": "2026-12-15T21:00:03+00:00",
+      "text": "Follow it from events: workflow_run.created lists the phases, workflow_run.status_ended carries the result. Up to ~64 agents at once, 1,000 per run, 24 hours by default.\n\nNothing asks before a run starts, so put your rules in the system prompt and set a session budget. Beta.",
+      "summary": "Ado 补充 Workflow runs：可从事件跟踪，created 列出阶段，status_ended 带回结果。最多约 64 个 agent 并行、每次 1,000 个，默认 24 小时。开始前不会询问，建议在 system prompt 写规则并设会话预算。Beta。"
+    },
+    {
+      "id": "2132943793838293284",
+      "handle": "adocomplete",
+      "published_at": "2026-12-15T21:00:03+00:00",
+      "text": "Advent of Claude 2026 - Day 15 - Claude Platform - Workflow runs\n\nGive a Managed Agents session a job too big for one conversation and it writes a program instead. The server runs that program in the background with up to 64 agents at once, phase by phase.",
+      "summary": "Advent of Claude 第 15 天（Claude Platform）：Workflow runs。交给 Managed Agents 会话一个单次对话装不下的任务时，它会改写程序；服务器在后台按阶段运行，最多同时 64 个 agent。"
+    },
+    {
       "id": "2132943121143239029",
       "handle": "thsottiaux",
       "published_at": "2026-12-15T20:57:22+00:00",
@@ -172,6 +186,20 @@
       "summary": "Rohan 介绍 Soniox 发布的实时交互模型 Omnio：把用户的语音、点击和应用自身事件当作同一段持续对话，并结合屏幕上下文自行决定说话、展示选项、填写表单或等待。例如点选某个航班后问“能不能给这个加一件行李”，它知道指的是哪一班。"
     },
     {
+      "id": "2132928689809563896",
+      "handle": "adocomplete",
+      "published_at": "2026-12-15T20:00:02+00:00",
+      "text": "Purchases and account creation are off the table in every mode.\n\nPaid plans, Google Chrome on desktop. The Cowork panel is rolling out on Pro and admin-enabled on Enterprise. Read the safety guide before giving it anything sensitive.",
+      "summary": "Ado 补充：任何模式下都不能购买或创建账号。面向付费方案和桌面版 Google Chrome；Cowork 面板正面向 Pro 推出，Enterprise 需管理员开启。交给它敏感内容前建议先读安全指南。"
+    },
+    {
+      "id": "2132928688584785928",
+      "handle": "adocomplete",
+      "published_at": "2026-12-15T20:00:01+00:00",
+      "text": "Advent of Claude 2026 - Day 15 - Claude - Tab groups in Chrome\n\nClaude in Chrome can work across a whole set of tabs. Drag pages into its tab group and it reads and acts on all of them together, so comparing five listings takes one request in the side panel.",
+      "summary": "Advent of Claude 第 15 天（Claude）：Chrome 标签组。Claude in Chrome 可跨一组标签工作，把页面拖进它的标签组后会一起阅读和操作；比如比较五个商品页，在侧边栏发一次请求即可。"
+    },
+    {
       "id": "2132926090092134492",
       "handle": "rohanpaul_ai",
       "published_at": "2026-12-15T19:49:42+00:00",
@@ -193,6 +221,20 @@
       "summary": "Rohan 介绍 Speechify 的 AdsBench：3 个 AI 广告 agent 与人类团队在真实 Meta 竞价中比拼。9 天后点击率基本持平，人类每展示销售仍约为 AI 的 1.4 倍。Rohan 预计该领先 3 到 6 个月内消失。"
     },
     {
+      "id": "2132913593603567686",
+      "handle": "adocomplete",
+      "published_at": "2026-12-15T19:00:02+00:00",
+      "text": "Auto mode can push to your own repo without asking, so add permissions.ask for \"Bash(git push *)\" if you want a checkpoint.\n\nautoMode is never read from project settings, so a cloned repo can't grant itself trust. /auto-mode-setup drafts entries for you.",
+      "summary": "Ado 补充 Auto mode：它可不经询问推送到你自己的仓库，想保留确认可加 permissions.ask \"Bash(git push *)\"。autoMode 从不读取项目设置，克隆的仓库无法自行获得信任；/auto-mode-setup 可起草条目。"
+    },
+    {
+      "id": "2132913592563269919",
+      "handle": "adocomplete",
+      "published_at": "2026-12-15T19:00:02+00:00",
+      "text": "Advent of Claude 2026 - Day 15 - Claude Code - Auto mode rules in prose\n\nAuto mode lets a classifier approve the routine stuff, but at first it only trusts your repo. Describe your buckets, domains and red lines in plain English in settings.json and it reads them as rules.",
+      "summary": "Advent of Claude 第 15 天（Claude Code）：用自然语言写 Auto mode 规则。Auto mode 由分类器批准常规操作，但起初只信任你的仓库；在 settings.json 里用英文描述分类、域名和红线，它会当作规则。"
+    },
+    {
       "id": "2132913316775543243",
       "handle": "rohanpaul_ai",
       "published_at": "2026-12-15T18:58:56+00:00",
@@ -212,6 +254,13 @@
       "published_at": "2026-12-15T18:26:43+00:00",
       "text": "New Harvard paper finds AI models cite sources whose text they can read, and often pass over sources shown only as a title and snippet.\n\nWhen an AI writes a policy brief, its bibliography is how readers check its claims. A missing report could mean it was never found, never read, or simply passed over.\n\nThe authors traced 80 briefs by GPT-5.5 and Claude Opus 4.8 on 20 European Commission tasks. They then had 6 models pick 5 of 10 sources, removing only 1 source's longer excerpt.\n\nOn the same task, the 2 systems' bibliographies shared only 4.6% of sources. Withholding a source's excerpt cut how often it was picked by 19.8 to 39.6 points across all 6 models.\n\nIf your reports need to be cited by AI research tools, make sure their full text is retrievable, and compare tools on the same documents.",
       "summary": "Rohan 介绍哈佛论文：AI 更倾向引用能读到正文的来源。GPT-5.5 与 Claude Opus 4.8 的 80 份简报参考文献重合仅 4.6%；去掉摘录后，6 个模型选中该来源的比例降 19.8 到 39.6 个百分点。"
+    },
+    {
+      "id": "2132901815448744129",
+      "handle": "adocomplete",
+      "published_at": "2026-12-15T18:13:14+00:00",
+      "text": "Model routing is now available for Claude Enterprise.",
+      "summary": "Ado Kukic 表示 Claude Enterprise 现已上线模型路由。他引用的说明称，Auto（beta）会读取第一条消息，按任务在 Haiku、Sonnet、Opus 之间选择；管理员可对整个组织或按角色开启。"
     },
     {
       "id": "2132898122947035478",
@@ -1776,5 +1825,5 @@
     }
   ],
   "source": "bot",
-  "checked_at": "2026-12-16T02:19:08+00:00"
+  "checked_at": "2026-12-16T02:21:32+00:00"
 }
