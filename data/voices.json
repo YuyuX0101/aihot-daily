@@ -11,6 +11,13 @@
   },
   "posts": [
     {
+      "id": "2133034930909409477",
+      "handle": "thsottiaux",
+      "published_at": "2026-12-16T03:02:12+00:00",
+      "text": "@Nonsolay Plot twist would be that top left is also a model",
+      "summary": "Tibo 回复 @Nonsolay 的 Blender 人像复刻对比，对方称 Astra 6.3 明显领先。Tibo 开玩笑说：“反转可能是左上角那张也是模型。”配图左上角标注的是 Original image，属玩笑。"
+    },
+    {
       "id": "2133023403124850932",
       "handle": "rohanpaul_ai",
       "published_at": "2026-12-16T02:16:23+00:00",
@@ -1825,5 +1832,5 @@
     }
   ],
   "source": "bot",
-  "checked_at": "2026-12-16T02:21:32+00:00"
+  "checked_at": "2026-12-16T05:32:48+00:00"
 }
