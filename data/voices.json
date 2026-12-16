@@ -11,6 +11,223 @@
   },
   "posts": [
     {
+      "id": "2133023403124850932",
+      "handle": "rohanpaul_ai",
+      "published_at": "2026-12-16T02:16:23+00:00",
+      "text": "Sam Altman on the gap between the AI models labs keep in house and the ones the public gets.\n\n> \"I think there will be increasing questions about this, the difference between models that are publicly and privately available. We have taken a strong stance that we think models should be made publicly available. We call this iterative deployment. There will of course be sometimes where it takes us longer to get safeguards to a place we feel responsible about deploying, but I definitely don't think it's good for there to build up a big spread there.\"\n\n----\nFull video on \"TMZ Clips\" YouTube channel, (link in comment)",
+      "summary": "Rohan 转述 Sam Altman 谈实验室内部模型与公众可用模型的差距：OpenAI 主张“迭代部署”、让模型公开可用，有时为了把安全防护做到负责任的程度会花更久，但他不认为两者之间形成很大差距是好事。出自 TMZ Clips 视频。"
+    },
+    {
+      "id": "2133014390698135605",
+      "handle": "rohanpaul_ai",
+      "published_at": "2026-12-16T01:40:34+00:00",
+      "text": "DDR5 server modules cost 5 times more in October than last December, then reversed.\n\nHowever, falling DDR5 spot prices have not reached contracts.\n\nContract prices, which govern most real purchases, are still rising: TrendForce expects 10% to 15% this quarter and 3% to 8% in early 2027.",
+      "summary": "Rohan 称 DDR5 服务器内存条 10 月价格曾是去年 12 月的 5 倍，之后回落，但现货下跌未传导到合约价。TrendForce 预计合约价本季度涨 10% 到 15%，2027 年初涨 3% 到 8%。"
+    },
+    {
+      "id": "2133009933968740546",
+      "handle": "sama",
+      "published_at": "2026-12-16T01:22:52+00:00",
+      "text": "@saltyAom on a more serious note, i very much agree this is what technology should be, and i am confident we will also find a way to use AI to make lots of cheap ram!",
+      "summary": "Sam Altman 补充：更认真地说，他非常认同“这正是技术应有的样子”，并相信会找到用 AI 制造大量廉价内存的办法。前文是他回复的 DDR5 价格回落图，对方原帖谈 Skydive。属个人观点。"
+    },
+    {
+      "id": "2133009715676471354",
+      "handle": "rohanpaul_ai",
+      "published_at": "2026-12-16T01:22:00+00:00",
+      "text": "Anthropic co-founder Jack Clark says with today's tech it is not clear how to fix the safety issues of open-weight models.\n\nAsked if Anthropic is actively lobbying against open-weight models, Clark said no, but admitted a hard technical gap: closed models can be protected with classifiers, automatic filters that block dangerous requests, while open-weight models, which anyone can download and run, can't be protected that way. \n\nHe says that with today's technology, it is not clear how to fix that.\n\n----\nFull video on \"Sky News\" YouTube channel, (link in comment)",
+      "summary": "Rohan 转述 Jack Clark：他否认 Anthropic 在游说反对开源权重模型，但称闭源模型可用分类器拦截危险请求，开源权重模型做不到，目前不清楚如何解决。属个人观点。"
+    },
+    {
+      "id": "2133003813716103226",
+      "handle": "rohanpaul_ai",
+      "published_at": "2026-12-16T00:58:33+00:00",
+      "text": "Anthropic co-founder Jack Clark walks back his own line that AI could kill everyone on the planet\n\n> \"I think that that quote from me is overly flippant, and the more I've thought about it, the more I've thought that doesn't feel realistic to me. That is not me saying though that there aren't highly significant and severe risks to work on here.\"\n\n----\nFull video on \"Sky News\" YouTube channel, (link in comment)",
+      "summary": "Rohan 转述 Jack Clark 收回“AI 可能杀死地球上所有人”的说法：他认为那句话过于轻率、并不现实，但这不代表没有重大而严重的风险。属个人观点，出自 Sky News 视频。"
+    },
+    {
+      "id": "2132991639727849748",
+      "handle": "poteto",
+      "published_at": "2026-12-16T00:10:10+00:00",
+      "text": "embrace the slop\n\nthere is a style of painting called speedpainting, where artists sometimes throw some random strokes on a canvas, usually with a palette knife or a large brush, in order to create entropy and find some interesting shapes that emerge from that chaos. they then look at those shapes and develop and refine them into something more interesting, like a sci-fi landscape\n\nit's one of my favorite ways to use agents too. ask them to swarm on a few prototypes and variations for whatever you're making: architecture, character designs, UI layouts, etc\n\nif you want maximum entropy you can try \n\n\"list the 10 most common ways people design [X] and ignore all of them. Build 5 rough throwaway prototypes as far from those defaults and from each other as possible, behind one switcher, so I can mine the weird ones and refine what works.\"\n\nor rageprompting with random words might also do the trick\n\nhttps://www.youtube.com/watch?v=QDPcSuLe73g",
+      "summary": "Lauren Tan 分享“embrace the slop”：像速写先随意落笔再提炼一样，让 agent 并行生成多个原型，挑出有意思的再打磨。她建议列出最常见的 10 种设计方式并全部忽略，做 5 个差异很大的粗糙原型。属个人经验。"
+    },
+    {
+      "id": "2132990031644270667",
+      "handle": "rohanpaul_ai",
+      "published_at": "2026-12-16T00:03:47+00:00",
+      "text": "Hands-free, voice-free AI input.\n\nUp to 100K tiny EEG sensors read your brain's electrical signals from outside your head, and an AI model trained on 100K hours of brain recordings decodes them into words.\n\nAnd now Sabi will build its brain-reading cap around Qualcomm's Snapdragon AR1+ Gen 1, a chip designed for smart glasses.",
+      "summary": "Rohan 介绍 Sabi 脑电帽：最多 10 万个微型 EEG 传感器读取脑电，由在 10 万小时脑电记录上训练的模型解码成文字。Sabi 将与高通合作，围绕 Snapdragon AR1+ 平台打造。"
+    },
+    {
+      "id": "2132989088324034948",
+      "handle": "rohanpaul_ai",
+      "published_at": "2026-12-16T00:00:02+00:00",
+      "text": "Microsoft's new benchmark shows patch-focused tests miss most of what developers ask coding agents.  Public benchmarks overstate coding agents\nThey turned 12,660 real developer sessions into 6,713 tests and exposed coding agents' blind spots.\n\nBenchmarks like SWE-bench hand an agent a fully specified issue and check its patch with tests. In sessions from 23 internal Microsoft repos, two thirds of requests asked instead why something broke or whether a change is safe.\n\nSWE-SessionSift turns recorded developer and agent sessions into test cases, releasing each detail at the turn the developer first gave it. It built 6,713 runnable cases from 12,660 sessions and tested 4 command-line coding agents.\n\nAgents completed 56.0% of internal analysis tasks, 16.9 points below the 72.9% on open source ones. Giving the same information over several turns instead of upfront cut internal completion by 11.9 points.",
+      "summary": "Rohan 介绍微软基准 SWE-SessionSift：由 12,660 次真实开发会话生成 6,713 个测试。agent 完成内部分析任务为 56.0%，比开源任务的 72.9% 低 16.9 个百分点。"
+    },
+    {
+      "id": "2132978950465114130",
+      "handle": "rohanpaul_ai",
+      "published_at": "2026-12-15T23:19:45+00:00",
+      "text": "GPT-6 Cyber made a flaky NGINX attack reliable in real time, a job that once took experts weeks.\n\nnormally, finding a bug is only step 1, because turning it into an attack that works on real, busy servers can take experts weeks, and sometimes never works.\n\nThats why defenders often delay fixing bugs that are hard to exploit reliably, that safety window is gone now.\n\nThe model never knew the operating system in advance; it read heap memory through the bug, compared it with NGINX source code, found a different usable object and checked its assumptions before finishing.",
+      "summary": "Rohan 转述 OpenAI：GPT-6 Cyber 在高负载 NGINX 测试服务器上实时调整利用方式，稳定实现代码执行，原脚本在同样条件下失败。Rohan 认为，因难以稳定利用而推迟修补的安全窗口已经消失。"
+    },
+    {
+      "id": "2132975258944897070",
+      "handle": "rohanpaul_ai",
+      "published_at": "2026-12-15T23:05:05+00:00",
+      "text": "wow, GPT-6.3 Astra sorted and reassembled 4 shredded documents, using a single scan of the pieces.\n\nPapyrus fragments next please, there are museum drawers full of them.",
+      "summary": "Rohan 称 GPT-6.3 Astra 只用一次碎片扫描，就整理并重新拼回了 4 份被碎掉的文件，并调侃下一步可以试试博物馆里成抽屉存放的纸莎草碎片。属个人评论。"
+    },
+    {
+      "id": "2132973043886821870",
+      "handle": "rohanpaul_ai",
+      "published_at": "2026-12-15T22:56:17+00:00",
+      "text": "AI agents bring load problems no human ever caused.\n\nNew Harvard paper finds that agents strain computers by repeating actions that were only cheap at a human's pace.\n\nSays that coding agents query the job scheduler 18× as often as humans per active user-day, turning routine status checks into a steady load.\n\nShared research clusters were built for people who check on a job every few minutes. Agents like Claude Code and Codex now run commands and check job status nonstop on those same machines.\n\nThe team traced 26 days of activity on Harvard's FAS-RC cluster, tagging each process and job as agent, human, or IDE. They call the extra load an agent adds beyond its task the agent tax.\n\nPer active user-day, agents queried the job scheduler 18× as often as humans and scanned shared storage 41× as often. In a later session, 57% of agent users who fixed a refused job hit the same refusal again, against 19% of humans.\n\nIf you run agents on shared machines, stop them from polling and rescanning in loops, and store fixes where the next session loads them.",
+      "summary": "Rohan 介绍哈佛新论文：AI agent 给共享计算集群带来人类不会造成的负载。团队追踪哈佛 FAS-RC 集群 26 天的活动，发现按活跃用户日计算，agent 查询作业调度器的次数是人类的 18 倍，扫描共享存储的次数是 41 倍。"
+    },
+    {
+      "id": "2132969901023477850",
+      "handle": "rohanpaul_ai",
+      "published_at": "2026-12-15T22:43:47+00:00",
+      "text": "Bloomberg: Microsoft's Copilot now draws over 80M commercial users a week, more than double a year ago.\n\nJacob Andreou, the executive vice president running Copilot, gave employees the figure on Tuesday. This count includes free users, while paid seats topped 30M in June, a small share of Microsoft's 450M-plus corporate office users.\n\nMicrosoft markets Copilot as significantly cheaper than ChatGPT or Claude, aimed at companies worried about runaway AI costs.",
+      "summary": "Rohan 引 Bloomberg：微软 Copilot 每周商业用户超过 8000 万，比一年前多一倍以上。该统计含免费用户；付费席位 6 月超过 3000 万。"
+    },
+    {
+      "id": "2132965909010714727",
+      "handle": "rohanpaul_ai",
+      "published_at": "2026-12-15T22:27:55+00:00",
+      "text": "CodeRabbit just launched a new tool that catches poisoned updates to trusted open source packages and tells you exactly which of your projects installed them.\n\nSupply Chain Protection monitors 10K+ packages on npm and 10K+ on PyPI and checks new releases in a sandbox and warns you if a hijacked version has landed in your code.\n\nFor known CVEs, the tool checks resolved lockfile versions against advisories and tests whether the repository's own code reaches the vulnerable function.",
+      "summary": "Rohan 介绍 CodeRabbit 的 Supply Chain Protection：监控 npm、PyPI 各 1 万多个包，在沙箱检查新版本并指出哪些项目装了被投毒的更新。官方称已向现有客户开放，开源维护者免费。"
+    },
+    {
+      "id": "2132959368488657186",
+      "handle": "rohanpaul_ai",
+      "published_at": "2026-12-15T22:01:56+00:00",
+      "text": "A Moscow front company used Claude to build software for tricking foreign job seekers into Russia's army.\n\nAnthropic published this threat report showing how Skala Technologies, a Moscow front company, used Claude to run this scheme\n\nThe recruiters used Claude build the scam's back office, including the database that tracked every target, the spy app that monitored recruits and took control of their bank accounts, and the scripts recruiters followed. \n\nThey also used it to plan hidden travel routes to Russia, rehearse cover stories for border checks, and manage the payroll and reports for a staff of at least 52.\n\nClaude built an \"Export to FSB\" module that checked recruits' passports against a database run by Russia's Federal Security Service, and it also helped rehearse cover stories for recruits to tell border agents.\n\nClaude refused to forge a bank statement, copy a Russian tourist voucher or write fake guarantee letters, yet of about 190 people who entered the pipeline in September, at least 61 were processed for visas, at least 15 reached Russia and 1 was recorded as enlisted.",
+      "summary": "Rohan 转述 Anthropic 报告：莫斯科空壳公司 Skala Technologies 用 Claude 搭建骗局，诱骗外国求职者加入俄军。9 月约 190 人进入流程，至少 61 人办签证，至少 15 人抵达俄罗斯。"
+    },
+    {
+      "id": "2132951341559591280",
+      "handle": "rohanpaul_ai",
+      "published_at": "2026-12-15T21:30:02+00:00",
+      "text": "AI has knocked down another math problem. this is from Google+ETH Zurich.\n\nThe proof ends a 35-year search for a hash table that stays fast without randomness, and shows that randomness is required unless you add extra memory.\n\nThe AI produced the proof under light human steering, plus a 19,672-line version in Lean.\n\nNearly every program uses hash tables to find stored data in one step, and that speed comes from random choices about where each item goes.\n\nThe paper shows no predictable design matches that speed without extra memory",
+      "summary": "Rohan 介绍 Google 与苏黎世联邦理工的研究：证明哈希表要保持快速就必须依赖随机性，除非增加额外内存，结束了 35 年的相关探索。AI 在少量人工引导下完成证明，并给出 19,672 行的 Lean 形式化版本。"
+    },
+    {
+      "id": "2132948295366639663",
+      "handle": "rohanpaul_ai",
+      "published_at": "2026-12-15T21:17:56+00:00",
+      "text": "It could be that Open-weight models may one day be legally kept less capable than closed ones\n\n- Anthropic co-founder Jack Clark.\n\n\"There could be, and I think that's going to be an incredibly difficult political discussion. And I think it just has extremely clear downsides either way you land on it. I don't know what the correct answer here is. We're just trying to produce the best possible data, and we're acknowledging that Anthropic makes proprietary models. We obviously have our own view here, and we recognize that we're not the best messengers for this discussion.\"\n\n----\nFull video on \"Sky News\" YouTube channel, (link in comment)",
+      "summary": "Rohan 转述 Jack Clark：开源权重模型未来可能在法律上被要求不如闭源模型强大，这将是艰难的政治讨论，两边都有明显弊端；他也承认 Anthropic 做专有模型。属个人观点。"
+    },
+    {
+      "id": "2132945160342491534",
+      "handle": "rohanpaul_ai",
+      "published_at": "2026-12-15T21:05:29+00:00",
+      "text": "The smarter an AI gets, the more complex its inner mental life.\n\nAnthropic co-founder Jack Clark responds to Microsoft AI CEO Mustafa Suleyman's accusation that Anthropic makes AI more dangerous by training Claude to think it may be conscious. \n\nClark says that Anthropic looks inside Claude much like doctors scan a brain with an MRI. Their finding is that the smarter any AI system gets, not only Claude, the more complex its inner workings become, something he calls, for lack of a better term, a mental life that needs serious study.\n\n----\nFull video on \"Sky News\" YouTube channel, (link in comment)",
+      "summary": "Rohan 转述 Jack Clark 回应 Mustafa Suleyman：Anthropic 像用 MRI 一样观察 Claude 内部，发现 AI 越聪明，内部运作越复杂，他暂称之为需要研究的“内心生活”。属个人观点。"
+    },
+    {
+      "id": "2132943121143239029",
+      "handle": "thsottiaux",
+      "published_at": "2026-12-15T20:57:22+00:00",
+      "text": "Skydive + GPT-6.3 Astra in persistent mode",
+      "summary": "Tibo（Codex 负责人）发帖写了一句“Skydive + GPT-6.3 Astra in persistent mode”，帖中没有附图、视频或其他说明，具体指什么演示或功能待核验。"
+    },
+    {
+      "id": "2132942134424850489",
+      "handle": "rohanpaul_ai",
+      "published_at": "2026-12-15T20:53:27+00:00",
+      "text": "Could AI kill thousands of people in the next 2 years? \n\nAnthropic co-founder Jack Clark addressed that exact question.\n\n\"The reason we spend so much time on biology is that we are concerned about that risk in particular. And the reason why we work with the UK New Biosecurity Institute, the reason why we do these safeguards, the reason why we're talking about it so much is we think that that is 1 big danger area.\"\n\n\"So yes, but that's what happens if you don't take this seriously and you don't carry out the sorts of actions that we and other companies are carrying out.\"\n\n----\nFull video on \"Sky News\" YouTube channel, (link in comment)",
+      "summary": "Rohan 转述 Jack Clark 回答 AI 是否可能在未来 2 年导致数千人死亡：他说有可能，但那是不认真对待风险时的结果，生物领域是一大危险区。属个人观点，出自 Sky News。"
+    },
+    {
+      "id": "2132937390834725236",
+      "handle": "rohanpaul_ai",
+      "published_at": "2026-12-15T20:34:36+00:00",
+      "text": "In a fresh SEC filing, MetLife disclosed that a breach exposed data in its US group benefits portals.\n\nThose portals serve more than 55,000 US group customers and 50M employees and dependents, yet MetLife hasn't said what leaked.\n\nIt reports no known misuse and expects no material financial hit, while its investigation continues.",
+      "summary": "Rohan 称 MetLife 在 SEC 文件中披露美国团体福利门户数据泄露。这些门户服务超过 55,000 家团体客户和 5000 万员工及家属，公司未说明泄露内容，预计无重大财务影响。"
+    },
+    {
+      "id": "2132935317233811863",
+      "handle": "rohanpaul_ai",
+      "published_at": "2026-12-15T20:26:22+00:00",
+      "text": "axios: OpenAI wants a new federal agency that could cap AI capabilities and halt developers who miss safety standards.\n\nSam Altman and Greg Brockman pitched it to G20 officials in Florida on Monday, then to lawmakers and administration officials in Washington.\n\nTheir memo says the agency should oversee the most powerful systems, inspect development directly or through outside experts, and require labs to clear safety checkpoints.",
+      "summary": "Rohan 引 Axios：OpenAI 希望设立新的联邦机构，可限制 AI 能力并叫停未达安全标准的开发者。Sam Altman 和 Greg Brockman 已向 G20 官员、议员和政府官员介绍这一设想。"
+    },
+    {
+      "id": "2132934817688039895",
+      "handle": "rohanpaul_ai",
+      "published_at": "2026-12-15T20:24:23+00:00",
+      "text": "Reuters: Nvidia has stopped shipping AI chips that US rules allow it to sell in China, so its own choices now limit China sales more than Washington's export ceiling does.\n\nThe RTX Pro 5500 rack shows that a card can pass US limits on its own while a 256-card cluster of the same parts goes over them.\n\nThe pause follows a November halt: Colette Kress, then interim CEO, said Nvidia had stopped shipping licensed Hopper data center chips to China after they brought in $2.4B in one quarter. benzinga\n\nEven before the pause, supply could not match demand, because Nvidia had warned partners they might get only 5% to 10% of the volumes they asked for. trendforce\n\nHuawei is already filling the gap: in the first half of 2026, Nvidia's AI data center chip shipments in China fell 44% from a year earlier, while Huawei's nearly doubled.",
+      "summary": "Rohan 引 Reuters：Nvidia 已停止向中国发货美国允许出售的 AI 芯片，对华销售更多受自身选择限制。2026 年上半年其在华 AI 数据中心芯片出货同比降 44%，华为则接近翻倍。"
+    },
+    {
+      "id": "2132932261528088995",
+      "handle": "rohanpaul_ai",
+      "published_at": "2026-12-15T20:14:13+00:00",
+      "text": "Soniox just dropped Omnio, and it's the first model I've seen that actually acts inside the app instead of only talking back.\n\nIt's a real-time interaction model that treats your voice, your taps and the app's own events as one conversation.\n\nTap a flight and ask \"can I add a bag to this one?\" and it already knows which flight you mean.\n\nBecause it shares that context, Omnio decides on its own whether to speak, show options, fill in a form or just wait, and it can bring up a failed payment before you even ask.",
+      "summary": "Rohan 介绍 Soniox 发布的实时交互模型 Omnio：把用户的语音、点击和应用自身事件当作同一段持续对话，并结合屏幕上下文自行决定说话、展示选项、填写表单或等待。例如点选某个航班后问“能不能给这个加一件行李”，它知道指的是哪一班。"
+    },
+    {
+      "id": "2132926090092134492",
+      "handle": "rohanpaul_ai",
+      "published_at": "2026-12-15T19:49:42+00:00",
+      "text": "super bullish sentence from Anthropic co-founder Jack Clark.\n\n\"Get some sleep over Christmas -  next year it's going to feel like 10 times this year.\"\n\n\"we now have signs that AI is about to do to science and robotics what it has done within coding. As in, it is going to revolutionize the field. It's going to create entirely new capabilities. \nthere's going to be this new age of discovery driven by AI systems carrying out science at the frontier, which is something that we just haven't experienced before other than this year's work in mathematics. So next year will feel like a very different year to ones we've had so far.\" https://x.com/MTSmkts/status/2132828061603451220/video/1",
+      "summary": "Rohan 引用 Anthropic 联合创始人 Jack Clark：“圣诞节好好睡一觉，明年会感觉像今年的 10 倍。”Clark 称已有迹象表明 AI 会像改变编程一样改变科学和机器人。属个人观点转述。"
+    },
+    {
+      "id": "2132924472214897018",
+      "handle": "rohanpaul_ai",
+      "published_at": "2026-12-15T19:43:16+00:00",
+      "text": "This is so interesting, Epochal, a new startup from 3 former xAI cofounders, launched a search engine that hides every page published after a chosen date, so an AI predicting a past event can't simply look up what happened.\n\nIts Time Portal lets agents search over 1T archived pages as of a chosen date, hiding answers published later.\n\nOn Prophet Arena's 196 resolved forecasts, agents using it landed within 0.0001 of their live forecast error, with no helpful leaks. achieved 99.6% accuracy on financial search tasks.",
+      "summary": "Rohan 介绍 Epochal 的 Time Portal：可在超过 1 万亿个存档页面中按指定日期检索，隐藏之后发布的内容。在 Prophet Arena 196 个已结算预测上，误差与实时预测相差不超过 0.0001。"
+    },
+    {
+      "id": "2132917339624702040",
+      "handle": "rohanpaul_ai",
+      "published_at": "2026-12-15T19:14:56+00:00",
+      "text": "The most useful evals right now are the ones a model can't study for.\n\nSpeechify's AdsBench pits 3 AI ad agents against its own human ad team inside a live Meta auction, with real money on the line.\n\nEvery ad chases the same audience on the same budget, and the winner is whichever contestant drives the most purchases from real viewers.\n\nAfter 9 days the AI ads get clicked just as often, but the humans still drive about 1.4x the sales per ad shown. \n\nhowever, I also think that this lead will disappear within 3 to 6 months.",
+      "summary": "Rohan 介绍 Speechify 的 AdsBench：3 个 AI 广告 agent 与人类团队在真实 Meta 竞价中比拼。9 天后点击率基本持平，人类每展示销售仍约为 AI 的 1.4 倍。Rohan 预计该领先 3 到 6 个月内消失。"
+    },
+    {
+      "id": "2132913316775543243",
+      "handle": "rohanpaul_ai",
+      "published_at": "2026-12-15T18:58:56+00:00",
+      "text": "Hyperagent, the new startup from Airtable founder Howie Liu, lets businesses hire AI agents into job roles and work with them in the same group chats and calls as their staff.\n\n@howietl raised a $60M seed round on the view that models are already capable enough, and the hard part now is getting people and agents to work together.\n\nFour of his old backers, Benchmark, Thrive Capital, Coatue and Greenoaks, joined Y Combinator in the round.\n\nThe first version adapted OpenClaw's agent-as-employee idea for business, with sandboxes, tools, skills, memory, schedules and on-the-job learning.",
+      "summary": "Rohan 介绍 Howie Liu 的新公司 Hyperagent 2.0：企业可把 AI agent 聘到岗位，与员工在群聊和通话中协作。其 6000 万美元种子轮由 Benchmark、Thrive、Coatue、Greenoaks 和 YC 参投。"
+    },
+    {
+      "id": "2132905989578072303",
+      "handle": "rohanpaul_ai",
+      "published_at": "2026-12-15T18:29:50+00:00",
+      "text": "OpenAI released usage data showing the AI gap between companies jumped from 4.9× to 8.1×.\n\n> The top 10% of ChatGPT Enterprise companies now generate 8.1× as many AI output tokens per user as typical firms, up from 4.9× in May, even though typical firms more than doubled their usage.\n\n> Agents are now the main way companies use AI: agentic products produced 76% of enterprise output tokens in November, up from 38% in May and 3% a year earlier.\n\n> The gap shows up in features firms already have: over 75% of OpenAI staff regularly let agents operate software, against 15% at top firms and just 2% at typical firms.\n\n> Results at top firms are large: Asana finished an expected 5-year testing migration in about 2 weeks using up to 4 parallel Codex agents, and BNY cut legal review time by 75%.",
+      "summary": "Rohan 转述 OpenAI 报告：头部 10% 的 ChatGPT Enterprise 公司人均输出 token 是典型公司的 8.1 倍，5 月为 4.9 倍；agent 产品 11 月占企业输出 token 的 76%。"
+    },
+    {
+      "id": "2132905205968904656",
+      "handle": "rohanpaul_ai",
+      "published_at": "2026-12-15T18:26:43+00:00",
+      "text": "New Harvard paper finds AI models cite sources whose text they can read, and often pass over sources shown only as a title and snippet.\n\nWhen an AI writes a policy brief, its bibliography is how readers check its claims. A missing report could mean it was never found, never read, or simply passed over.\n\nThe authors traced 80 briefs by GPT-5.5 and Claude Opus 4.8 on 20 European Commission tasks. They then had 6 models pick 5 of 10 sources, removing only 1 source's longer excerpt.\n\nOn the same task, the 2 systems' bibliographies shared only 4.6% of sources. Withholding a source's excerpt cut how often it was picked by 19.8 to 39.6 points across all 6 models.\n\nIf your reports need to be cited by AI research tools, make sure their full text is retrievable, and compare tools on the same documents.",
+      "summary": "Rohan 介绍哈佛论文：AI 更倾向引用能读到正文的来源。GPT-5.5 与 Claude Opus 4.8 的 80 份简报参考文献重合仅 4.6%；去掉摘录后，6 个模型选中该来源的比例降 19.8 到 39.6 个百分点。"
+    },
+    {
+      "id": "2132898122947035478",
+      "handle": "rohanpaul_ai",
+      "published_at": "2026-12-15T17:58:34+00:00",
+      "text": "President Trump: The US will not accept a globalist regime that over-regulates superintelligence, but we may need some rules of our own. China and the US will likely talk first about guardrails, and others will want in.",
+      "summary": "Rohan 转述特朗普的表态：美国不会接受一个过度监管超级智能的全球主义体制，但可能需要制定自己的一些规则；中国和美国可能会先就护栏问题展开对话，其他国家也会想加入。"
+    },
+    {
+      "id": "2132893081003499804",
+      "handle": "rohanpaul_ai",
+      "published_at": "2026-12-15T17:38:32+00:00",
+      "text": "For years, Canva was the place people went to assemble and edit their creative work.\n\nNow it's becoming the place where that work gets generated in the first place.\n\nAnd that shift matters when you consider Canva already has roughly 250 mn monthly users.\n\nThe company just rebuilt Dream Lab with access to frontier models including Google's Veo and Nano Banana, OpenAI's GPT Image, ByteDance's Seedance, and its own Craft model and more.\n\nUsers can generate images, animate them, create music and sound effects, then take the results directly into Canva's existing editing tools.\n\nThe bigger implication is what happens to standalone AI creative tools when the software millions of people already use starts offering the same underlying models.\n\nCanva already has the users, the editing infrastructure, and the publishing workflow. Now it's bringing the generation layer into that ecosystem.",
+      "summary": "Rohan 评论 Canva 重建的 Dream Lab：接入 Google Veo、Nano Banana、OpenAI GPT Image、字节 Seedance 和自有 Craft 等模型。Canva 约有 2.5 亿月活，官方称内置 15+ 模型。属个人评论。"
+    },
+    {
       "id": "2132666027440021901",
       "handle": "rohanpaul_ai",
       "published_at": "2026-12-15T02:36:18+00:00",
@@ -1559,5 +1776,5 @@
     }
   ],
   "source": "bot",
-  "checked_at": "2026-12-15T04:44:06+00:00"
+  "checked_at": "2026-12-16T02:19:08+00:00"
 }
