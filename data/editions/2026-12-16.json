@@ -1,0 +1,496 @@
+{
+  "edition_date": "2026-12-16",
+  "updated_at": "2026-12-16T02:14:26Z",
+  "channels": {
+    "daily": {
+      "items": [
+        {
+          "id": "daily:bv46ydj3kaw23qpp6k5zebenc",
+          "title": "Anthropic 发布智能体团队规模化研究报告",
+          "summary": "【上游报道 · AIHOT 转载 · 未独立核验】Anthropic 发布关于规模化智能体团队的研究长文，称截至 2026 年 10 月内部平台约有 43,000 个智能体同时运行，远超约 5,300 名员工，约四分之三的智能体以 10 个以上的团队协作。",
+          "author": "Anthropic：The Institute（旗舰研究长文 · 网页）",
+          "published_at": null,
+          "verified_at": "2026-12-16T10:14:26+08:00",
+          "verification_tags": [
+            "aihot_repost",
+            "unverified_upstream",
+            "untested",
+            "hearsay"
+          ],
+          "notes": "AIHOT 转载 / 未独立核验；上游来源名：Anthropic：The Institute（旗舰研究长文 · 网页）；上游栏目：论文研究；分类候选：模型发布/更新；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+          "score": 0,
+          "author_claim": "Anthropic 发布智能体团队规模化研究报告\n\n上游摘要：Anthropic 发布关于规模化智能体团队的研究长文，称截至 2026 年 10 月内部平台约有 43,000 个智能体同时运行，远超约 5,300 名员工，约四分之三的智能体以 10 个以上的团队协作。",
+          "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+          "source_url": "https://aihot.news/items/bv46ydj3kaw23qpp6k5zebenc",
+          "playable_url": "https://www.anthropic.com/institute/scaling-agents"
+        },
+        {
+          "id": "daily:dtz3ls0zx7x4abl1gnr76hhs3",
+          "title": "千问随 Apple 智能在中国正式上线，用户可经 Siri 调用",
+          "summary": "【上游报道 · AIHOT 转载 · 未独立核验】12月15日 Apple 智能在中国正式上线，支持符合条件的 iPhone、iPad 和 Mac 机型，用户可通过 Siri 调用阿里巴巴千问提问并直接获取答案，也可通过视觉智能询问照片或眼前物品相关问题。用户在系统设置中启用千问后可用已有账户或“通过 Apple 登录”，系统发送问题、照片或文档前会先征得同意；写作工具支持起草文字和生成图片，点击回答中的千问图标可在千问 App 继续对话。",
+          "author": "公众号：千问APP（阿里）",
+          "published_at": null,
+          "verified_at": "2026-12-16T10:14:26+08:00",
+          "verification_tags": [
+            "aihot_repost",
+            "unverified_upstream",
+            "untested",
+            "hearsay"
+          ],
+          "notes": "AIHOT 转载 / 未独立核验；上游来源名：公众号：千问APP（阿里）；上游栏目：行业动态；分类候选：产品发布/更新；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+          "score": 0,
+          "author_claim": "千问随 Apple 智能在中国正式上线，用户可经 Siri 调用\n\n上游摘要：12月15日 Apple 智能在中国正式上线，支持符合条件的 iPhone、iPad 和 Mac 机型，用户可通过 Siri 调用阿里巴巴千问提问并直接获取答案，也可通过视觉智能询问照片或眼前物品相关问题。用户在系统设置中启用千问后可用已有账户或“通过 Apple 登录”，系统发送问题、照片或文档前会先征得同意；写作工具支持起草文字和生成图片，点击回答中的千问图标可在千问 App 继续对话。",
+          "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+          "source_url": "https://aihot.news/items/dtz3ls0zx7x4abl1gnr76hhs3",
+          "playable_url": "https://mp.weixin.qq.com/s/OcB7x2rW384MjDGtoHlwAw"
+        },
+        {
+          "id": "daily:e0loonoj1hlq2nooy5e5v9319",
+          "title": "OpenAI 提出动态怪机编程技术，GPT‑6 Cyber 在 NGINX 漏洞测试中每次都实现代码执行",
+          "summary": "【上游报道 · AIHOT 转载 · 未独立核验】OpenAI 描述了一种新的利用技术“动态怪机编程”：让模型在漏洞利用运行期间读取目标的实时堆内存状态并动态定制 payload 与利用路径。在针对 NGINX HTTP/2 漏洞的高负载测试中，硬编码利用脚本每次都停止，而使用 GPT‑6 Cyber 的智能体利用在同样条件下每次都实现代码执行，还能在运行时判断 AVX-512 支持。",
+          "author": "OpenAI 官网动态",
+          "published_at": null,
+          "verified_at": "2026-12-16T10:14:26+08:00",
+          "verification_tags": [
+            "aihot_repost",
+            "unverified_upstream",
+            "untested",
+            "hearsay"
+          ],
+          "notes": "AIHOT 转载 / 未独立核验；上游来源名：OpenAI 官网动态；上游栏目：论文研究；分类候选：模型发布/更新；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+          "score": 0,
+          "author_claim": "OpenAI 提出动态怪机编程技术，GPT‑6 Cyber 在 NGINX 漏洞测试中每次都实现代码执行\n\n上游摘要：OpenAI 描述了一种新的利用技术“动态怪机编程”：让模型在漏洞利用运行期间读取目标的实时堆内存状态并动态定制 payload 与利用路径。在针对 NGINX HTTP/2 漏洞的高负载测试中，硬编码利用脚本每次都停止，而使用 GPT‑6 Cyber 的智能体利用在同样条件下每次都实现代码执行，还能在运行时判断 AVX-512 支持。",
+          "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+          "source_url": "https://aihot.news/items/e0loonoj1hlq2nooy5e5v9319",
+          "playable_url": "https://openai.com/index/dynamic-weird-machine-programming"
+        },
+        {
+          "id": "daily:eh0iexf5y3vo9ix7gvnu7ulle",
+          "title": "OpenAI 发布 Skydive 实时语音电脑操作模式，响应比旧方案快 17-26 倍",
+          "summary": "【上游报道 · AIHOT 转载 · 未独立核验】OpenAI 于 12 月 14 日发布 Skydive，一种可在用户说话或打字时实时操作 Mac 的 ChatGPT/Codex 模式，定位为新输入范式。",
+          "author": "Latent Space（RSS）",
+          "published_at": null,
+          "verified_at": "2026-12-16T10:14:26+08:00",
+          "verification_tags": [
+            "aihot_repost",
+            "unverified_upstream",
+            "untested",
+            "hearsay"
+          ],
+          "notes": "AIHOT 转载 / 未独立核验；上游来源名：Latent Space（RSS）；上游栏目：产品发布/更新；分类候选：模型发布/更新；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+          "score": 0,
+          "author_claim": "OpenAI 发布 Skydive 实时语音电脑操作模式，响应比旧方案快 17-26 倍\n\n上游摘要：OpenAI 于 12 月 14 日发布 Skydive，一种可在用户说话或打字时实时操作 Mac 的 ChatGPT/Codex 模式，定位为新输入范式。",
+          "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+          "source_url": "https://aihot.news/items/eh0iexf5y3vo9ix7gvnu7ulle",
+          "playable_url": "https://latent.space/p/ainews-template-substack-style-6ccd999f58f86e89/"
+        },
+        {
+          "id": "daily:f2jls7x5b06no75au1d7qedp3",
+          "title": "Nvidia 据报道暂停向中国出口部分 AI 芯片",
+          "summary": "【上游报道 · AIHOT 转载 · 未独立核验】据 Reuters 援引匿名消息来源，Nvidia 暂停向中国出口部分 AI 芯片，将停售 L20、RTX Pro 5000、RTX Pro 6000D 等四款芯片，并取消了 12 月少量 RTX Pro 5500 的出货计划。",
+          "author": "TechCrunch：AI（RSS）",
+          "published_at": null,
+          "verified_at": "2026-12-16T10:14:26+08:00",
+          "verification_tags": [
+            "aihot_repost",
+            "unverified_upstream",
+            "untested",
+            "hearsay"
+          ],
+          "notes": "AIHOT 转载 / 未独立核验；上游来源名：TechCrunch：AI（RSS）；上游栏目：行业动态；分类候选：行业动态；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+          "score": 0,
+          "author_claim": "Nvidia 据报道暂停向中国出口部分 AI 芯片\n\n上游摘要：据 Reuters 援引匿名消息来源，Nvidia 暂停向中国出口部分 AI 芯片，将停售 L20、RTX Pro 5000、RTX Pro 6000D 等四款芯片，并取消了 12 月少量 RTX Pro 5500 的出货计划。",
+          "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+          "source_url": "https://aihot.news/items/f2jls7x5b06no75au1d7qedp3",
+          "playable_url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/"
+        },
+        {
+          "id": "daily:i61lr1grz1yxgikhrvdru95ba",
+          "title": "Sakana AI 发布 Sakana Code 开源编码 Agent 与 Fugu Max v2 编排模型",
+          "summary": "【上游报道 · AIHOT 转载 · 未独立核验】Sakana AI 发布开源编码 Agent Sakana Code（核心引擎与 CLI 以 Apache 2.0 协议上架 GitHub）和新一代编排模型 Fugu Max v2，默认搭配使用，API 定价为每 1M 输入/输出/缓存 token $1.0/$4.5/$0.1。",
+          "author": "Sakana AI：Blog（网页）",
+          "published_at": null,
+          "verified_at": "2026-12-16T10:14:26+08:00",
+          "verification_tags": [
+            "aihot_repost",
+            "unverified_upstream",
+            "untested",
+            "hearsay"
+          ],
+          "notes": "AIHOT 转载 / 未独立核验；上游来源名：Sakana AI：Blog（网页）；上游栏目：产品发布/更新；分类候选：模型发布/更新；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+          "score": 0,
+          "author_claim": "Sakana AI 发布 Sakana Code 开源编码 Agent 与 Fugu Max v2 编排模型\n\n上游摘要：Sakana AI 发布开源编码 Agent Sakana Code（核心引擎与 CLI 以 Apache 2.0 协议上架 GitHub）和新一代编排模型 Fugu Max v2，默认搭配使用，API 定价为每 1M 输入/输出/缓存 token $1.0/$4.5/$0.1。",
+          "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+          "source_url": "https://aihot.news/items/i61lr1grz1yxgikhrvdru95ba",
+          "playable_url": "https://sakana.ai/sakana-code-release/"
+        },
+        {
+          "id": "daily:inij3vlwkdlc1khqurrpj9uc1",
+          "title": "WorkBuddy 现已支持体验 GPT-6.3 Astra",
+          "summary": "【上游报道 · AIHOT 转载 · 未独立核验】WorkBuddy 官宣用户现在可以在其产品内体验 OpenAI 的 GPT-6.3 Astra，并建议从一直卡在「快完成」状态的项目开始试用。其引用的 OpenAI 内容称 GPT-6.3 Astra 在编码、视觉设计和专业工作方面设定前沿水平，并面向 Plus、Pro、Business 用户在同等套餐下提供比 GPT-6.2 Astra 多 3 倍的用量。",
+          "author": "X：Tencent WorkBuddy (@WorkBuddy_AI)",
+          "published_at": null,
+          "verified_at": "2026-12-16T10:14:26+08:00",
+          "verification_tags": [
+            "aihot_repost",
+            "unverified_upstream",
+            "untested",
+            "hearsay"
+          ],
+          "notes": "AIHOT 转载 / 未独立核验；上游来源名：X：Tencent WorkBuddy (@WorkBuddy_AI)；上游栏目：产品发布/更新；分类候选：模型发布/更新；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+          "score": 0,
+          "author_claim": "WorkBuddy 现已支持体验 GPT-6.3 Astra\n\n上游摘要：WorkBuddy 官宣用户现在可以在其产品内体验 OpenAI 的 GPT-6.3 Astra，并建议从一直卡在「快完成」状态的项目开始试用。其引用的 OpenAI 内容称 GPT-6.3 Astra 在编码、视觉设计和专业工作方面设定前沿水平，并面向 Plus、Pro、Business 用户在同等套餐下提供比 GPT-6.2 Astra 多 3 倍的用量。",
+          "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+          "source_url": "https://aihot.news/items/inij3vlwkdlc1khqurrpj9uc1",
+          "playable_url": "https://x.com/WorkBuddy_AI/status/2132880959481803040"
+        },
+        {
+          "id": "daily:j8m8lgrm1pi0vwiutogf072bz",
+          "title": "开发者 Riley Walz 让 AI 智能体替他完成 22 门课和视频口试并拿到大学文凭",
+          "summary": "【上游报道 · AIHOT 转载 · 未独立核验】软件开发者 Riley Walz 于 2025 年 5 月替自己在美国犹他州认证在线大学 Newlane University 注册，让 AI 智能体完成 22 门课程和 22 次视频口试，2026 年 9 月拿到副学士学位，无人察觉作弊。",
+          "author": "The Decoder：AI News（RSS）",
+          "published_at": null,
+          "verified_at": "2026-12-16T10:14:26+08:00",
+          "verification_tags": [
+            "aihot_repost",
+            "unverified_upstream",
+            "untested",
+            "hearsay"
+          ],
+          "notes": "AIHOT 转载 / 未独立核验；上游来源名：The Decoder：AI News（RSS）；上游栏目：行业动态；分类候选：行业动态；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+          "score": 0,
+          "author_claim": "开发者 Riley Walz 让 AI 智能体替他完成 22 门课和视频口试并拿到大学文凭\n\n上游摘要：软件开发者 Riley Walz 于 2025 年 5 月替自己在美国犹他州认证在线大学 Newlane University 注册，让 AI 智能体完成 22 门课程和 22 次视频口试，2026 年 9 月拿到副学士学位，无人察觉作弊。",
+          "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+          "source_url": "https://aihot.news/items/j8m8lgrm1pi0vwiutogf072bz",
+          "playable_url": "https://the-decoder.com/this-developer-got-a-real-college-diploma-while-an-ai-agent-handled-his-coursework-and-exams/"
+        },
+        {
+          "id": "daily:ssgeznz3f2afa7a2dpstpjgmd",
+          "title": "Google DeepMind 发布 Lyria 4 音乐模型，主打协作式共同制作",
+          "summary": "【上游报道 · AIHOT 转载 · 未独立核验】Google DeepMind 发布 Lyria 4 音乐模型，定位为与音乐人协作的共同制作工具。模型生成前先制定带时间戳的歌曲结构规划，支持上传用户录音作为音频参考、修改单一段落或乐器、整曲转风格，并支持多语言歌词翻译；曲目以 48kHz 音频渲染，最长五分钟。",
+          "author": "Google Blog：AI（RSS）",
+          "published_at": null,
+          "verified_at": "2026-12-16T10:14:26+08:00",
+          "verification_tags": [
+            "aihot_repost",
+            "unverified_upstream",
+            "untested",
+            "hearsay"
+          ],
+          "notes": "AIHOT 转载 / 未独立核验；上游来源名：Google Blog：AI（RSS）；上游栏目：模型发布/更新；分类候选：模型发布/更新；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+          "score": 0,
+          "author_claim": "Google DeepMind 发布 Lyria 4 音乐模型，主打协作式共同制作\n\n上游摘要：Google DeepMind 发布 Lyria 4 音乐模型，定位为与音乐人协作的共同制作工具。模型生成前先制定带时间戳的歌曲结构规划，支持上传用户录音作为音频参考、修改单一段落或乐器、整曲转风格，并支持多语言歌词翻译；曲目以 48kHz 音频渲染，最长五分钟。",
+          "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+          "source_url": "https://aihot.news/items/ssgeznz3f2afa7a2dpstpjgmd",
+          "playable_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/"
+        },
+        {
+          "id": "daily:u049f52f35npz4qf4469ag7ts",
+          "title": "Anthropic 联合 OpenAI 与 Meta 披露破坏利用 Claude 的对俄欺骗性招募行动 GTG-23003",
+          "summary": "【上游报道 · AIHOT 转载 · 未独立核验】Anthropic 发布报告披露，2026 年 9 月其系统发现至少 12 个账号利用 Claude 支持一场招募外国公民加入俄罗斯武装部队的行动，幕后为莫斯科一家软件公司，团队至少 52 人。",
+          "author": "Anthropic：Newsroom（网页）",
+          "published_at": null,
+          "verified_at": "2026-12-16T10:14:26+08:00",
+          "verification_tags": [
+            "aihot_repost",
+            "unverified_upstream",
+            "untested",
+            "hearsay"
+          ],
+          "notes": "AIHOT 转载 / 未独立核验；上游来源名：Anthropic：Newsroom（网页）；上游栏目：行业动态；分类候选：模型发布/更新；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+          "score": 0,
+          "author_claim": "Anthropic 联合 OpenAI 与 Meta 披露破坏利用 Claude 的对俄欺骗性招募行动 GTG-23003\n\n上游摘要：Anthropic 发布报告披露，2026 年 9 月其系统发现至少 12 个账号利用 Claude 支持一场招募外国公民加入俄罗斯武装部队的行动，幕后为莫斯科一家软件公司，团队至少 52 人。",
+          "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+          "source_url": "https://aihot.news/items/u049f52f35npz4qf4469ag7ts",
+          "playable_url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia"
+        },
+        {
+          "id": "daily:vbj99a725hztidz61bhr44jg9",
+          "title": "Google DeepMind 发布 Gemini Decision 2 决策模型",
+          "summary": "【上游报道 · AIHOT 转载 · 未独立核验】Google DeepMind 发布决策模型 Gemini Decision 2，在 Artificial Analysis Decision Index 以 79 分并列第一，较上代提升 13 分，端到端 API 延迟降至 120-170 ms。",
+          "author": "Google DeepMind：Blog（RSS）",
+          "published_at": null,
+          "verified_at": "2026-12-16T10:14:26+08:00",
+          "verification_tags": [
+            "aihot_repost",
+            "unverified_upstream",
+            "untested",
+            "hearsay"
+          ],
+          "notes": "AIHOT 转载 / 未独立核验；上游来源名：Google DeepMind：Blog（RSS）；上游栏目：模型发布/更新；分类候选：模型发布/更新；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+          "score": 0,
+          "author_claim": "Google DeepMind 发布 Gemini Decision 2 决策模型\n\n上游摘要：Google DeepMind 发布决策模型 Gemini Decision 2，在 Artificial Analysis Decision Index 以 79 分并列第一，较上代提升 13 分，端到端 API 延迟降至 120-170 ms。",
+          "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+          "source_url": "https://aihot.news/items/vbj99a725hztidz61bhr44jg9",
+          "playable_url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/"
+        },
+        {
+          "id": "daily:xaqp50jp6faxjsypexkf1kgu5",
+          "title": "NVIDIA 发布 Nemotron 3.5 Decision：面向 AI 智能体的 8B 决策模型",
+          "summary": "【上游报道 · AIHOT 转载 · 未独立核验】NVIDIA 发布开放可定制的 8B 决策模型 Nemotron 3.5 Decision，输入状态、问题和选项后直接输出各选项概率，不生成文本。该模型在 Decision Index 上单卡中位延迟约 18 ms，为 5B–10B 参数模型中最快，并支持 fast 与 accurate 两种模式。",
+          "author": "NVIDIA Technical Blog：Agentic AI / Generative AI",
+          "published_at": null,
+          "verified_at": "2026-12-16T10:14:26+08:00",
+          "verification_tags": [
+            "aihot_repost",
+            "unverified_upstream",
+            "untested",
+            "hearsay"
+          ],
+          "notes": "AIHOT 转载 / 未独立核验；上游来源名：NVIDIA Technical Blog：Agentic AI / Generative AI；上游栏目：模型发布/更新；分类候选：模型发布/更新；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+          "score": 0,
+          "author_claim": "NVIDIA 发布 Nemotron 3.5 Decision：面向 AI 智能体的 8B 决策模型\n\n上游摘要：NVIDIA 发布开放可定制的 8B 决策模型 Nemotron 3.5 Decision，输入状态、问题和选项后直接输出各选项概率，不生成文本。该模型在 Decision Index 上单卡中位延迟约 18 ms，为 5B–10B 参数模型中最快，并支持 fast 与 accurate 两种模式。",
+          "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+          "source_url": "https://aihot.news/items/xaqp50jp6faxjsypexkf1kgu5",
+          "playable_url": "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/"
+        }
+      ],
+      "sources": [
+        {
+          "source": "aihot-news-api-v1-dailies",
+          "generated_at": "2026-12-16T10:14:26+08:00",
+          "item_count": 12
+        }
+      ],
+      "meta": {
+        "honesty": "aihot_repost_unverified",
+        "section_disclaimer": "本栏目条目来自 AIHOT 第三方公开汇总（API 刊期 date=业务日）。API 刊期不等于原文发布时间；未提供 published_at 时不编造时间。标题与摘要均为上游报道转载，本站未独立核验其中的科学/安全等事实断言。",
+        "source_meta": {
+          "aihot_daily_date": "2026-12-16",
+          "aihot_generated_at": "2026-12-16T00:00:00.484Z",
+          "window_start": "2026-12-15T00:00:00.000Z",
+          "window_end": "2026-12-16T00:00:00.000Z",
+          "lead_title": "Google DeepMind 发布 Lyria 4 音乐模型，主打协作式共同制作",
+          "official_page": "https://aihot.news/daily/2026-12-16",
+          "ingest_mode": "public_http_api",
+          "attribution": "AIHOT",
+          "honesty": "third_party_aggregate_unverified",
+          "fetch_evidence": {
+            "ok": true,
+            "base_url": "https://aihot.news",
+            "request_url": "https://aihot.news/api/v1/dailies/2026-12-16",
+            "http_status": 200,
+            "etag": null,
+            "bytes": 16590,
+            "daily_date": "2026-12-16",
+            "item_count": 12,
+            "highlight_count": 3,
+            "section_labels": [
+              "模型发布/更新",
+              "产品发布/更新",
+              "行业动态",
+              "论文研究"
+            ],
+            "source_urls": [
+              "https://aihot.news/items/ssgeznz3f2afa7a2dpstpjgmd",
+              "https://aihot.news/items/vbj99a725hztidz61bhr44jg9",
+              "https://aihot.news/items/xaqp50jp6faxjsypexkf1kgu5",
+              "https://aihot.news/items/inij3vlwkdlc1khqurrpj9uc1",
+              "https://aihot.news/items/eh0iexf5y3vo9ix7gvnu7ulle",
+              "https://aihot.news/items/i61lr1grz1yxgikhrvdru95ba",
+              "https://aihot.news/items/u049f52f35npz4qf4469ag7ts",
+              "https://aihot.news/items/f2jls7x5b06no75au1d7qedp3",
+              "https://aihot.news/items/dtz3ls0zx7x4abl1gnr76hhs3",
+              "https://aihot.news/items/j8m8lgrm1pi0vwiutogf072bz",
+              "https://aihot.news/items/bv46ydj3kaw23qpp6k5zebenc",
+              "https://aihot.news/items/e0loonoj1hlq2nooy5e5v9319"
+            ],
+            "generated_at": "2026-12-16T00:00:00.484Z",
+            "window_start": "2026-12-15T00:00:00.000Z",
+            "window_end": "2026-12-16T00:00:00.000Z",
+            "error": null,
+            "fetched_at_beijing": "2026-12-16 10:14:26 北京时间",
+            "note": "Public REST /api/v1/dailies — anonymous read-only. Not CDP/browser. Not a publish/push/notify action."
+          }
+        },
+        "ingest_source": "aihot-news-api-v1-dailies"
+      }
+    },
+    "builder": {
+      "items": [
+        {
+          "id": "builder:2132851869806448820",
+          "title": "GPT Dragons：走进山洞看 33 个 OpenAI 模型各画一条龙",
+          "summary": "作者用同一句提示词“一条睡在金币堆上的红龙”，让从 GPT-4o 到 GPT-6.3 Astra 共 33 个 OpenAI 模型各做一条龙，再把它们按新旧顺序摆进一个能在浏览器里走动参观的大山洞。适合想直观对比历代模型生成能力的人，看完还能复制场景改着玩。",
+          "source_url": "https://x.com/mhmazur/status/2132851869806448820",
+          "author": "@mhmazur",
+          "published_at": "2026-12-15T22:54:46+08:00",
+          "playable_url": "https://dreamfield.gg/gpt-dragons",
+          "author_claim": "I built an explorable cave full of 33 dragons, each one made by a different OpenAI model, from GPT-4o to GPT-6.3 Astra. Same prompt every time, only the model changes: > a red dragon sleeping on a pile of gold coins",
+          "verified_evidence": "本轮于北京时间 2026-12-16 上午打开 https://dreamfield.gg/gpt-dragons ，HTTP 200，标题“GPT Dragons | Dreamfield”，描述为 33 个 OpenAI 模型从旧到新各自做了一条睡在金币堆上的红龙，可在浏览器里走动观看，也可复制后打字修改。未实际游玩。",
+          "score": 6,
+          "notes": "帖子 UTC 14:54 = 北京时间 12-15 22:54，在本轮窗口内，约 20 赞。托管在作者参与的 Dreamfield 平台上，复制修改需登录。此前各期未收录。",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "verified_at": "2026-12-16T10:14:09+08:00"
+        },
+        {
+          "id": "builder:2132843420809154913",
+          "title": "葦沢かもめ实测：用 GPT-6.3 Astra 做能语音聊天的开放世界",
+          "summary": "日本作者写的长篇实测：在上次用 Claude Code 做的三维沙盒基础上，改用 Codex 里的 GPT-6.3 Astra 把地图扩成东西约 14 公里的大陆，还加了能语音对话的伙伴 NPC“ミナ”。文中拆解了对话与行动分离、让 NPC 看到画面和状态等做法，适合想照着做 AI 伙伴游戏的人。",
+          "source_url": "https://x.com/AshizawaKamome/status/2132843420809154913",
+          "author": "@AshizawaKamome",
+          "published_at": "2026-12-15T22:21:12+08:00",
+          "playable_url": "https://note.com/ashizawakamome/n/n302d5ebb35b5",
+          "author_claim": "遅くなりましたが、GPT-6.3 Astraを使ったゲーム制作の記事を公開しました！ GPT-6.3 Astraでオープンワールドゲームを作る――会話ができる仲間AIと広大なフィールド制作",
+          "verified_evidence": "本轮于北京时间 2026-12-16 上午打开 https://note.com/ashizawakamome/n/n302d5ebb35b5 ，HTTP 200，note 文章发布于 2026年12月15日 23:12（日本时间，即北京时间 22:12），内容为用 Codex 的 GPT-6.3 Astra 扩展开放世界、东西约 14 公里大陆、语音伙伴ミナ由 GPT-Live 1.1 负责对话、GPT-6 Luna 识别委托，通过 WebRTC 在浏览器通话。文章为日文，未实际运行其游戏。",
+          "score": 5,
+          "notes": "帖子 UTC 14:21 = 北京时间 12-15 22:21，在窗口内，约 30 赞。属于技巧与实测文章而非可直接玩的作品；语音功能需 OpenAI API。此前各期未收录。",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "verified_at": "2026-12-16T10:14:09+08:00"
+        },
+        {
+          "id": "builder:2132916065277763670",
+          "title": "Powderline：在手机上用 5 句提示做出的滑雪 U 型池游戏",
+          "summary": "作者说只在手机上和 GPT-6.3 Astra 来回了大约 5 句提示、花 3 小时，就做出这个单板滑雪 U 型池游戏：可以在加州日出的 Sierra 或夜灯下的 Livigno 场地滑，调板子、连招，结束后从六个机位回放，还有排行榜。浏览器打开就能挑战最高分。",
+          "source_url": "https://x.com/pixelmind0/status/2132916065277763670",
+          "author": "@pixelmind0",
+          "published_at": "2026-12-16T03:09:52+08:00",
+          "playable_url": "https://powderline.island-digital.net/",
+          "author_claim": "A snowboard superpipe game. Sunset Alps, big airs, a real leaderboard. 3 hours, ~5 prompts, built on my phone with GPT-6.3 Astra. Beat the top score.",
+          "verified_evidence": "本轮于北京时间 2026-12-16 上午打开 https://powderline.island-digital.net/ ，HTTP 200，标题“Powderline · Sierra & Livigno”，描述为在 Sierra 日出或 Livigno 夜灯下滑行、调板、连招并从六个机位回放；页面有 Arcade/Simulation 模式、How to play、Leaderboard。未实际游玩。",
+          "score": 5,
+          "notes": "帖子 UTC 19:09 = 北京时间 12-16 03:09，在窗口内。“3 小时、约 5 句提示、手机上完成”为作者说法，未核实。此前各期未收录。",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "verified_at": "2026-12-16T10:14:09+08:00"
+        },
+        {
+          "id": "builder:2132978425145258111",
+          "title": "Umarell FM：一边干活一边看的程序化工地电台",
+          "summary": "一个可以挂在旁边陪你干活的网页：画面是一处施工工地，挖掘机和卡车在忙，配上低保真音乐和工地现场声。作者强调全部由代码生成，没有图片、三维模型和音频文件，用 three.js 跑在 WebGPU 上，由 Claude Code 写成。适合想看纯代码能做出多少氛围的人。",
+          "source_url": "https://x.com/_hermitoad/status/2132978425145258111",
+          "author": "@_hermitoad",
+          "published_at": "2026-12-16T07:17:40+08:00",
+          "playable_url": "https://umarell-fm.pages.dev/",
+          "author_claim": "Umarell FM: a building site to watch while you work, with lo-fi music and the site's own sounds. Everything is code: no images, no 3D models, no audio files. three.js on WebGPU. Built with Claude Code (Claude Opus 5.5).",
+          "verified_evidence": "本轮于北京时间 2026-12-16 上午打开 https://umarell-fm.pages.dev/ ，HTTP 200，标题“Umarell FM”，页面有 Music（Lo-fi radio）与 Environment（The excavator, the trucks, the street）两个声音开关和“Tap to join”入口。需要支持 WebGPU 的浏览器，未实际打开运行。",
+          "score": 5,
+          "notes": "帖子 UTC 23:17 = 北京时间 12-16 07:17，在窗口内。“全部由代码生成、无外部素材”为作者说法，未核实。此前各期未收录。",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "verified_at": "2026-12-16T10:14:09+08:00"
+        },
+        {
+          "id": "builder:2132917582810546224",
+          "title": "Honey Riot：带蜜蜂“亡灵术”的割草类网页游戏",
+          "summary": "作者用 Codex 做的俯视角割草射击游戏：你是蜂后，要打开琥珀巢室救出工蜂，让蜜蜂挡子弹、出击，或者牺牲三只来一次彗星俯冲。选到冰霜加亡灵组合后，击杀的敌虫会短暂倒戈帮你打。免费试玩版含 12 个区域和每日挑战，作者想看反馈决定是否上 Steam。",
+          "source_url": "https://x.com/MoAlsoda/status/2132917582810546224",
+          "author": "@MoAlsoda",
+          "published_at": "2026-12-16T03:15:54+08:00",
+          "playable_url": "https://alsodagames.itch.io/honey-riot",
+          "author_claim": "I made a game about collecting honey and accidentally turned it into bee necromancy. I built Honey Riot with Codex. Can you beat my 11:22 time across six gardens? Play free in your browser.",
+          "verified_evidence": "本轮于北京时间 2026-12-16 上午打开 https://alsodagames.itch.io/honey-riot ，HTTP 200，itch.io 页面“Honey Riot by AlsodaGames”，平台 HTML5 与 Windows，写明免费试玩含 12 个区域、3 个初始蜂后、21 种进化组合和每日挑战，操作为 WASD 飞行、自动射击、空格冲刺；AI Disclosure 标注代码、图像、文本有 AI 辅助。未实际游玩。",
+          "score": 4,
+          "notes": "帖子 UTC 19:15 = 北京时间 12-16 03:15，在窗口内。页面显示发布于约 6 小时前，状态为开发中，桌面端推荐，手机触控为实验性。此前各期未收录。",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "verified_at": "2026-12-16T10:14:09+08:00"
+        },
+        {
+          "id": "builder:2132921659682341192",
+          "title": "AI-games-MCP：让 Claude Code、Codex 通过 MCP 玩星露谷等游戏",
+          "summary": "作者开源了自己写的一组游戏接口：把游戏状态翻译成文字，再通过 MCP 服务器交给 Claude Code 或 Codex，用工具调用来操作，不靠截图和电脑操控。目前支持 Fear & Hunger、PEAK、VRChat 和星露谷物语，AI 甚至能以农场帮工身份加入你的存档。适合想让 AI 陪玩或研究游戏智能体的人。",
+          "source_url": "https://x.com/schizophyllume/status/2132921659682341192",
+          "author": "@schizophyllume",
+          "published_at": "2026-12-16T03:32:06+08:00",
+          "playable_url": "https://github.com/schizophyllume/AI-games-MCP",
+          "author_claim": "all of the video game harnesses for models I've made are open source on GitHub. They translate the games into tool calls and text, served via MCP. So far: Fear & Hunger, Peak, VRChat, Stardew Valley",
+          "verified_evidence": "本轮于北京时间 2026-12-16 上午打开 https://github.com/schizophyllume/AI-games-MCP ，HTTP 200；README 写明通过 MCP 让 AI 经 Codex 或 Claude Code 玩游戏，已有 Fear and Hunger（注入 JS 桥）、PEAK（BepInEx 插件）、VRChat（OSC 与本地 Whisper）、Stardew Valley（SMAPI 模组，AI 以 farmhand 加入），通信只走 127.0.0.1，不附带游戏文件，需自备正版游戏。未实际安装。",
+          "score": 4,
+          "notes": "帖子 UTC 19:32 = 北京时间 12-16 03:32，在窗口内。需要自备 Steam 游戏并修改游戏目录（README 说会备份并可卸载），有一定折腾门槛。此前各期未收录。",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "verified_at": "2026-12-16T10:14:09+08:00",
+          "repo_url": "https://github.com/schizophyllume/AI-games-MCP"
+        },
+        {
+          "id": "builder:2132922605128606155",
+          "title": "BEAT BOXER：跟着节拍出拳的浏览器节奏拳击",
+          "summary": "作者把自己的节奏拳击小游戏用 GPT-6.3 Astra 重制了一遍：跟着音乐节拍左右出拳，按 S、K 键或点屏幕左右两边，打出连击、拿完美判定，体力耗尽前尽量多拿分。three.js 加 WebGPU 渲染，浏览器直接玩，五分钟一局，适合想解压又想看 WebGPU 效果的人。",
+          "source_url": "https://x.com/s_lempens/status/2132922605128606155",
+          "author": "@s_lempens",
+          "published_at": "2026-12-16T03:35:51+08:00",
+          "playable_url": "https://beat-boxer-game.vercel.app/",
+          "author_claim": "Got 5 minutes to blow off some steam? Astra 6.3 Remastered 🥊🎵 Rhythm boxing in your browser, Three.js + WebGPU.",
+          "verified_evidence": "本轮于北京时间 2026-12-16 上午打开 https://beat-boxer-game.vercel.app/ ，HTTP 200，标题“BEAT BOXER — Rhythm Boxing”，页面有 Score、Combo、Stamina，说明“Punch to the beat”，S 左拳、K 右拳或点击屏幕左右侧，结算有 Accuracy、Perfect、Misses 等。页面带 GitHub 链接，本轮访问该仓库返回 404，未列入。未实际游玩。",
+          "score": 4,
+          "notes": "帖子 UTC 19:35 = 北京时间 12-16 03:35，在窗口内。“Remastered”指作者用 GPT-6.3 Astra 重制。此前各期未收录。",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "verified_at": "2026-12-16T10:14:09+08:00"
+        },
+        {
+          "id": "builder:2132921930709864558",
+          "title": "光谷空轨 3D：拆开看武汉“倒挂列车”的轮子藏在哪",
+          "summary": "武汉光谷的悬挂式空中轨道列车常被外网叫作“倒挂火车”，很多人好奇它的轮子在哪。作者做了一个可交互的三维动画，把高架箱形轨道梁剖开，能看到藏在梁里的转向架，还有站台屏蔽门和桥下车流，可暂停、显示标注、按阶段播放。适合喜欢交通和机械科普的人。",
+          "source_url": "https://x.com/vaaisshnav/status/2132921930709864558",
+          "author": "@vaaisshnav",
+          "published_at": "2026-12-16T03:33:10+08:00",
+          "playable_url": "https://upsidedowntrain.vercel.app/",
+          "author_claim": "Where are the wheels on China's 🇨🇳 \"upside-down\" train? 🚅 I built an interactive 3D version so you can see what's hiding inside the beam.",
+          "verified_evidence": "本轮于北京时间 2026-12-16 上午打开 https://upsidedowntrain.vercel.app/ ，HTTP 200，标题“Optics Valley Skyrail — Predefined 3D Suspended Monorail”，描述为武汉光谷“光子号”悬挂式单轨的三维动画，展示高架箱梁、内部转向架、站台屏蔽门和地面车流；有 Pause、Labels、Reset view、Next phase 按钮。未实际操作。",
+          "score": 3,
+          "notes": "帖子 UTC 19:33 = 北京时间 12-16 03:33，在窗口内。帖子未说明是否用 AI 制作；是否与实际车辆结构完全一致未核实。此前各期未收录。",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "verified_at": "2026-12-16T10:14:09+08:00"
+        }
+      ],
+      "sources": [
+        {
+          "source": "bot-x-web",
+          "generated_at": "2026-12-16T10:14:09+08:00",
+          "item_count": 8
+        }
+      ],
+      "meta": {
+        "source_meta": {
+          "window_start": "2026-12-15T22:10:00+08:00",
+          "window_end": "2026-12-16T10:14:09+08:00",
+          "ingest_note": "Morning 2026-12-16: new builder items for today's edition; official daily fetched separately.",
+          "research_note": "窗口 2026-12-15T22:10:00+08:00 至 2026-12-16T10:14:09+08:00。本机无 grok CLI；使用免费公开 X 读取（MCP x.search_posts_all），未用用户 X 插件或付费 X API。builder 关键词分组：i built/i made + play/try it、three.js/webgl/webgpu、vibe coded、中文做了一个、GPT-6.3 Astra/Codex 作品、日文作りました/公開しました、github.io/vercel/pages.dev/netlify 链接、开源 agent/MCP/skill、提示词分享。另查 V2EX latest；HN Algolia 本轮请求返回 400。未收：chatgpt.site 刷屏分享页（Dead Shift、op7418 机甲转述、tokengremlin 骑行等）、“I built this with Grok — try it out”模板帖、仓库合集与聚合帖（awesome-gpt-6.3-astra、14 个 repo 合集等）、Crayon 等平台官号、V2EX 上非原作者的试玩壳（Gali Gali、block-puzzle）。备选：Tuk Tuk Racer、A Hole in the Sun 椋鸟日食、KESTRELQ-07、Rooftop Rush、Flavortown Pro Skater、すしねこ大盛り。"
+        },
+        "ingest_source": "bot-x-web"
+      }
+    },
+    "deals": {
+      "items": [],
+      "sources": [
+        {
+          "source": "bot-x-web",
+          "generated_at": "2026-12-16T10:14:26+08:00",
+          "item_count": 0
+        }
+      ],
+      "meta": {
+        "source_meta": {
+          "window_start": "2026-12-15T22:10:00+08:00",
+          "window_end": "2026-12-16T10:14:09+08:00",
+          "ingest_note": "Morning 2026-12-16: no new verified deals in window; empty deals feed.",
+          "research_note": "窗口 2026-12-15T22:10:00+08:00 至 2026-12-16T10:14:09+08:00。官方账号组（Cognition/Devin、Factory、Cursor、Windsurf、Replit、Lovable、Bolt、v0、Warp、Augment、Amp、Kilo、Cline、Zed、OpenRouter、Modal、OpenCode）与创始人组分别检索，另分组查 credits/限时免费、中文羊毛、hackathon/学生/创业计划、promo/赠码、WorkBuddy/Perplexity/TRAE 线索，并查 V2EX latest。本轮窗口内没有发现官方新发布或有重大更新、且能核实的新羊毛，本文件 items 为空。未收：WorkBuddy 国际版 DeepSeek V4.1 Flash 1214 免费到 12-31（官方帖在北京 12-15 凌晨，早于本窗口）；TRAE 中国版 Kuka-T 限免到 12-17 12:00（12-15 白天已广泛流传，早于窗口）；Kilo Solar Mini 4.5、OpenCode DeepSeek 限免为往期已收；OpenCode Go 新增 DeepSeek V4.1 Flash FAST 为付费套餐内模型更新，不算白送；七牛 Conatus 每日免费 Token（活动自 10-24 起）、marimo molab 免费 GPU（官方博客 2026-06-01）为既有活动；Perplexity Max 加送 350 美元额度、ChatGPT 连续三个月半价只见于羊毛汇总帖，未找到官方来源（hearsay）；谷歌 0.1 美元验卡开 Ultra 属于漏洞/规避类，不收；pirouter、Matrix AI 等中转站，Muse、Freebuff 推广帖，HN Algolia 本轮请求返回 400。"
+        },
+        "ingest_source": "bot-x-web",
+        "empty_reason": "no_match_12h_verifiable",
+        "empty_message": "本次未找到同时满足最近12小时新鲜度与可核验要求的新优惠（不等于全网无优惠）。"
+      }
+    }
+  }
+}

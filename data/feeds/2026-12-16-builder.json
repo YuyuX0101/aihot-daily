@@ -1,0 +1,160 @@
+{
+  "schema_version": "1.0",
+  "edition_date": "2026-12-16",
+  "channel": "builder",
+  "source": "bot-x-web",
+  "generated_at": "2026-12-16T10:14:09+08:00",
+  "source_meta": {
+    "window_start": "2026-12-15T22:10:00+08:00",
+    "window_end": "2026-12-16T10:14:09+08:00",
+    "ingest_note": "Morning 2026-12-16: new builder items for today's edition; official daily fetched separately.",
+    "research_note": "窗口 2026-12-15T22:10:00+08:00 至 2026-12-16T10:14:09+08:00。本机无 grok CLI；使用免费公开 X 读取（MCP x.search_posts_all），未用用户 X 插件或付费 X API。builder 关键词分组：i built/i made + play/try it、three.js/webgl/webgpu、vibe coded、中文做了一个、GPT-6.3 Astra/Codex 作品、日文作りました/公開しました、github.io/vercel/pages.dev/netlify 链接、开源 agent/MCP/skill、提示词分享。另查 V2EX latest；HN Algolia 本轮请求返回 400。未收：chatgpt.site 刷屏分享页（Dead Shift、op7418 机甲转述、tokengremlin 骑行等）、“I built this with Grok — try it out”模板帖、仓库合集与聚合帖（awesome-gpt-6.3-astra、14 个 repo 合集等）、Crayon 等平台官号、V2EX 上非原作者的试玩壳（Gali Gali、block-puzzle）。备选：Tuk Tuk Racer、A Hole in the Sun 椋鸟日食、KESTRELQ-07、Rooftop Rush、Flavortown Pro Skater、すしねこ大盛り。"
+  },
+  "items": [
+    {
+      "id": "builder:2132851869806448820",
+      "title": "GPT Dragons：走进山洞看 33 个 OpenAI 模型各画一条龙",
+      "summary": "作者用同一句提示词“一条睡在金币堆上的红龙”，让从 GPT-4o 到 GPT-6.3 Astra 共 33 个 OpenAI 模型各做一条龙，再把它们按新旧顺序摆进一个能在浏览器里走动参观的大山洞。适合想直观对比历代模型生成能力的人，看完还能复制场景改着玩。",
+      "source_url": "https://x.com/mhmazur/status/2132851869806448820",
+      "author": "@mhmazur",
+      "published_at": "2026-12-15T22:54:46+08:00",
+      "playable_url": "https://dreamfield.gg/gpt-dragons",
+      "author_claim": "I built an explorable cave full of 33 dragons, each one made by a different OpenAI model, from GPT-4o to GPT-6.3 Astra. Same prompt every time, only the model changes: > a red dragon sleeping on a pile of gold coins",
+      "verified_evidence": "本轮于北京时间 2026-12-16 上午打开 https://dreamfield.gg/gpt-dragons ，HTTP 200，标题“GPT Dragons | Dreamfield”，描述为 33 个 OpenAI 模型从旧到新各自做了一条睡在金币堆上的红龙，可在浏览器里走动观看，也可复制后打字修改。未实际游玩。",
+      "score": 6,
+      "notes": "帖子 UTC 14:54 = 北京时间 12-15 22:54，在本轮窗口内，约 20 赞。托管在作者参与的 Dreamfield 平台上，复制修改需登录。此前各期未收录。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "verified_at": "2026-12-16T10:14:09+08:00"
+    },
+    {
+      "id": "builder:2132916065277763670",
+      "title": "Powderline：在手机上用 5 句提示做出的滑雪 U 型池游戏",
+      "summary": "作者说只在手机上和 GPT-6.3 Astra 来回了大约 5 句提示、花 3 小时，就做出这个单板滑雪 U 型池游戏：可以在加州日出的 Sierra 或夜灯下的 Livigno 场地滑，调板子、连招，结束后从六个机位回放，还有排行榜。浏览器打开就能挑战最高分。",
+      "source_url": "https://x.com/pixelmind0/status/2132916065277763670",
+      "author": "@pixelmind0",
+      "published_at": "2026-12-16T03:09:52+08:00",
+      "playable_url": "https://powderline.island-digital.net/",
+      "author_claim": "A snowboard superpipe game. Sunset Alps, big airs, a real leaderboard. 3 hours, ~5 prompts, built on my phone with GPT-6.3 Astra. Beat the top score.",
+      "verified_evidence": "本轮于北京时间 2026-12-16 上午打开 https://powderline.island-digital.net/ ，HTTP 200，标题“Powderline · Sierra & Livigno”，描述为在 Sierra 日出或 Livigno 夜灯下滑行、调板、连招并从六个机位回放；页面有 Arcade/Simulation 模式、How to play、Leaderboard。未实际游玩。",
+      "score": 5,
+      "notes": "帖子 UTC 19:09 = 北京时间 12-16 03:09，在窗口内。“3 小时、约 5 句提示、手机上完成”为作者说法，未核实。此前各期未收录。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "verified_at": "2026-12-16T10:14:09+08:00"
+    },
+    {
+      "id": "builder:2132978425145258111",
+      "title": "Umarell FM：一边干活一边看的程序化工地电台",
+      "summary": "一个可以挂在旁边陪你干活的网页：画面是一处施工工地，挖掘机和卡车在忙，配上低保真音乐和工地现场声。作者强调全部由代码生成，没有图片、三维模型和音频文件，用 three.js 跑在 WebGPU 上，由 Claude Code 写成。适合想看纯代码能做出多少氛围的人。",
+      "source_url": "https://x.com/_hermitoad/status/2132978425145258111",
+      "author": "@_hermitoad",
+      "published_at": "2026-12-16T07:17:40+08:00",
+      "playable_url": "https://umarell-fm.pages.dev/",
+      "author_claim": "Umarell FM: a building site to watch while you work, with lo-fi music and the site's own sounds. Everything is code: no images, no 3D models, no audio files. three.js on WebGPU. Built with Claude Code (Claude Opus 5.5).",
+      "verified_evidence": "本轮于北京时间 2026-12-16 上午打开 https://umarell-fm.pages.dev/ ，HTTP 200，标题“Umarell FM”，页面有 Music（Lo-fi radio）与 Environment（The excavator, the trucks, the street）两个声音开关和“Tap to join”入口。需要支持 WebGPU 的浏览器，未实际打开运行。",
+      "score": 5,
+      "notes": "帖子 UTC 23:17 = 北京时间 12-16 07:17，在窗口内。“全部由代码生成、无外部素材”为作者说法，未核实。此前各期未收录。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "verified_at": "2026-12-16T10:14:09+08:00"
+    },
+    {
+      "id": "builder:2132917582810546224",
+      "title": "Honey Riot：带蜜蜂“亡灵术”的割草类网页游戏",
+      "summary": "作者用 Codex 做的俯视角割草射击游戏：你是蜂后，要打开琥珀巢室救出工蜂，让蜜蜂挡子弹、出击，或者牺牲三只来一次彗星俯冲。选到冰霜加亡灵组合后，击杀的敌虫会短暂倒戈帮你打。免费试玩版含 12 个区域和每日挑战，作者想看反馈决定是否上 Steam。",
+      "source_url": "https://x.com/MoAlsoda/status/2132917582810546224",
+      "author": "@MoAlsoda",
+      "published_at": "2026-12-16T03:15:54+08:00",
+      "playable_url": "https://alsodagames.itch.io/honey-riot",
+      "author_claim": "I made a game about collecting honey and accidentally turned it into bee necromancy. I built Honey Riot with Codex. Can you beat my 11:22 time across six gardens? Play free in your browser.",
+      "verified_evidence": "本轮于北京时间 2026-12-16 上午打开 https://alsodagames.itch.io/honey-riot ，HTTP 200，itch.io 页面“Honey Riot by AlsodaGames”，平台 HTML5 与 Windows，写明免费试玩含 12 个区域、3 个初始蜂后、21 种进化组合和每日挑战，操作为 WASD 飞行、自动射击、空格冲刺；AI Disclosure 标注代码、图像、文本有 AI 辅助。未实际游玩。",
+      "score": 4,
+      "notes": "帖子 UTC 19:15 = 北京时间 12-16 03:15，在窗口内。页面显示发布于约 6 小时前，状态为开发中，桌面端推荐，手机触控为实验性。此前各期未收录。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "verified_at": "2026-12-16T10:14:09+08:00"
+    },
+    {
+      "id": "builder:2132922605128606155",
+      "title": "BEAT BOXER：跟着节拍出拳的浏览器节奏拳击",
+      "summary": "作者把自己的节奏拳击小游戏用 GPT-6.3 Astra 重制了一遍：跟着音乐节拍左右出拳，按 S、K 键或点屏幕左右两边，打出连击、拿完美判定，体力耗尽前尽量多拿分。three.js 加 WebGPU 渲染，浏览器直接玩，五分钟一局，适合想解压又想看 WebGPU 效果的人。",
+      "source_url": "https://x.com/s_lempens/status/2132922605128606155",
+      "author": "@s_lempens",
+      "published_at": "2026-12-16T03:35:51+08:00",
+      "playable_url": "https://beat-boxer-game.vercel.app/",
+      "author_claim": "Got 5 minutes to blow off some steam? Astra 6.3 Remastered 🥊🎵 Rhythm boxing in your browser, Three.js + WebGPU.",
+      "verified_evidence": "本轮于北京时间 2026-12-16 上午打开 https://beat-boxer-game.vercel.app/ ，HTTP 200，标题“BEAT BOXER — Rhythm Boxing”，页面有 Score、Combo、Stamina，说明“Punch to the beat”，S 左拳、K 右拳或点击屏幕左右侧，结算有 Accuracy、Perfect、Misses 等。页面带 GitHub 链接，本轮访问该仓库返回 404，未列入。未实际游玩。",
+      "score": 4,
+      "notes": "帖子 UTC 19:35 = 北京时间 12-16 03:35，在窗口内。“Remastered”指作者用 GPT-6.3 Astra 重制。此前各期未收录。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "verified_at": "2026-12-16T10:14:09+08:00"
+    },
+    {
+      "id": "builder:2132921930709864558",
+      "title": "光谷空轨 3D：拆开看武汉“倒挂列车”的轮子藏在哪",
+      "summary": "武汉光谷的悬挂式空中轨道列车常被外网叫作“倒挂火车”，很多人好奇它的轮子在哪。作者做了一个可交互的三维动画，把高架箱形轨道梁剖开，能看到藏在梁里的转向架，还有站台屏蔽门和桥下车流，可暂停、显示标注、按阶段播放。适合喜欢交通和机械科普的人。",
+      "source_url": "https://x.com/vaaisshnav/status/2132921930709864558",
+      "author": "@vaaisshnav",
+      "published_at": "2026-12-16T03:33:10+08:00",
+      "playable_url": "https://upsidedowntrain.vercel.app/",
+      "author_claim": "Where are the wheels on China's 🇨🇳 \"upside-down\" train? 🚅 I built an interactive 3D version so you can see what's hiding inside the beam.",
+      "verified_evidence": "本轮于北京时间 2026-12-16 上午打开 https://upsidedowntrain.vercel.app/ ，HTTP 200，标题“Optics Valley Skyrail — Predefined 3D Suspended Monorail”，描述为武汉光谷“光子号”悬挂式单轨的三维动画，展示高架箱梁、内部转向架、站台屏蔽门和地面车流；有 Pause、Labels、Reset view、Next phase 按钮。未实际操作。",
+      "score": 3,
+      "notes": "帖子 UTC 19:33 = 北京时间 12-16 03:33，在窗口内。帖子未说明是否用 AI 制作；是否与实际车辆结构完全一致未核实。此前各期未收录。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "verified_at": "2026-12-16T10:14:09+08:00"
+    },
+    {
+      "id": "builder:2132921659682341192",
+      "title": "AI-games-MCP：让 Claude Code、Codex 通过 MCP 玩星露谷等游戏",
+      "summary": "作者开源了自己写的一组游戏接口：把游戏状态翻译成文字，再通过 MCP 服务器交给 Claude Code 或 Codex，用工具调用来操作，不靠截图和电脑操控。目前支持 Fear & Hunger、PEAK、VRChat 和星露谷物语，AI 甚至能以农场帮工身份加入你的存档。适合想让 AI 陪玩或研究游戏智能体的人。",
+      "source_url": "https://x.com/schizophyllume/status/2132921659682341192",
+      "author": "@schizophyllume",
+      "published_at": "2026-12-16T03:32:06+08:00",
+      "playable_url": "https://github.com/schizophyllume/AI-games-MCP",
+      "author_claim": "all of the video game harnesses for models I've made are open source on GitHub. They translate the games into tool calls and text, served via MCP. So far: Fear & Hunger, Peak, VRChat, Stardew Valley",
+      "verified_evidence": "本轮于北京时间 2026-12-16 上午打开 https://github.com/schizophyllume/AI-games-MCP ，HTTP 200；README 写明通过 MCP 让 AI 经 Codex 或 Claude Code 玩游戏，已有 Fear and Hunger（注入 JS 桥）、PEAK（BepInEx 插件）、VRChat（OSC 与本地 Whisper）、Stardew Valley（SMAPI 模组，AI 以 farmhand 加入），通信只走 127.0.0.1，不附带游戏文件，需自备正版游戏。未实际安装。",
+      "score": 4,
+      "notes": "帖子 UTC 19:32 = 北京时间 12-16 03:32，在窗口内。需要自备 Steam 游戏并修改游戏目录（README 说会备份并可卸载），有一定折腾门槛。此前各期未收录。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "verified_at": "2026-12-16T10:14:09+08:00",
+      "repo_url": "https://github.com/schizophyllume/AI-games-MCP"
+    },
+    {
+      "id": "builder:2132843420809154913",
+      "title": "葦沢かもめ实测：用 GPT-6.3 Astra 做能语音聊天的开放世界",
+      "summary": "日本作者写的长篇实测：在上次用 Claude Code 做的三维沙盒基础上，改用 Codex 里的 GPT-6.3 Astra 把地图扩成东西约 14 公里的大陆，还加了能语音对话的伙伴 NPC“ミナ”。文中拆解了对话与行动分离、让 NPC 看到画面和状态等做法，适合想照着做 AI 伙伴游戏的人。",
+      "source_url": "https://x.com/AshizawaKamome/status/2132843420809154913",
+      "author": "@AshizawaKamome",
+      "published_at": "2026-12-15T22:21:12+08:00",
+      "playable_url": "https://note.com/ashizawakamome/n/n302d5ebb35b5",
+      "author_claim": "遅くなりましたが、GPT-6.3 Astraを使ったゲーム制作の記事を公開しました！ GPT-6.3 Astraでオープンワールドゲームを作る――会話ができる仲間AIと広大なフィールド制作",
+      "verified_evidence": "本轮于北京时间 2026-12-16 上午打开 https://note.com/ashizawakamome/n/n302d5ebb35b5 ，HTTP 200，note 文章发布于 2026年12月15日 23:12（日本时间，即北京时间 22:12），内容为用 Codex 的 GPT-6.3 Astra 扩展开放世界、东西约 14 公里大陆、语音伙伴ミナ由 GPT-Live 1.1 负责对话、GPT-6 Luna 识别委托，通过 WebRTC 在浏览器通话。文章为日文，未实际运行其游戏。",
+      "score": 5,
+      "notes": "帖子 UTC 14:21 = 北京时间 12-15 22:21，在窗口内，约 30 赞。属于技巧与实测文章而非可直接玩的作品；语音功能需 OpenAI API。此前各期未收录。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "verified_at": "2026-12-16T10:14:09+08:00"
+    }
+  ]
+}

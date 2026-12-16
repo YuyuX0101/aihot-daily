@@ -1,226 +1,122 @@
 {
-  "edition_date": "2026-12-15",
-  "edition_url": "e/2026-12-15.html",
+  "edition_date": "2026-12-16",
+  "edition_url": "e/2026-12-16.html",
   "counts": {
     "daily": 12,
-    "builder": 16,
-    "deals": 3
+    "builder": 8,
+    "deals": 0
   },
   "builder_items": [
     {
-      "id": "builder:2132519915836088373",
-      "title": "Afterlight 新区域 La Nocturne：在浏览器里夜游废弃泳池",
-      "author": "@Dimillian",
-      "source_url": "https://x.com/Dimillian/status/2132519915836088373",
-      "playable_url": "https://afterlight-piscine-des-ormes.openai.chatgpt.site/?start=nocturne",
+      "id": "builder:2132851869806448820",
+      "title": "GPT Dragons：走进山洞看 33 个 OpenAI 模型各画一条龙",
+      "author": "@mhmazur",
+      "source_url": "https://x.com/mhmazur/status/2132851869806448820",
+      "playable_url": "https://dreamfield.gg/gpt-dragons",
       "repo_url": null,
-      "published_beijing": "2026-12-15 00:55 北京时间",
+      "published_beijing": "2026-12-15 22:54 北京时间",
       "verification_tags": [
         "author_claim",
         "untested"
       ]
     },
     {
-      "id": "builder:2132740651238506867",
-      "title": "SUNWAKE 逐晖：贴着海面飞过群岛、穿环蓄能的浏览器飞行游戏",
-      "author": "@ZhanweiC",
-      "source_url": "https://x.com/ZhanweiC/status/2132740651238506867",
-      "playable_url": "https://sunwake.pages.dev/",
+      "id": "builder:2132843420809154913",
+      "title": "葦沢かもめ实测：用 GPT-6.3 Astra 做能语音聊天的开放世界",
+      "author": "@AshizawaKamome",
+      "source_url": "https://x.com/AshizawaKamome/status/2132843420809154913",
+      "playable_url": "https://note.com/ashizawakamome/n/n302d5ebb35b5",
       "repo_url": null,
-      "published_beijing": "2026-12-15 15:32 北京时间",
+      "published_beijing": "2026-12-15 22:21 北京时间",
       "verification_tags": [
         "author_claim",
         "untested"
       ]
     },
     {
-      "id": "builder:2132694014348402907",
-      "title": "MORROW // DERELICT：用 DeepSeek 开放模型做出的浏览器生存恐怖游戏",
-      "author": "@quimedesu",
-      "source_url": "https://x.com/quimedesu/status/2132694014348402907",
-      "playable_url": "https://quimmedes.github.io/morrow-derelict/",
+      "id": "builder:2132916065277763670",
+      "title": "Powderline：在手机上用 5 句提示做出的滑雪 U 型池游戏",
+      "author": "@pixelmind0",
+      "source_url": "https://x.com/pixelmind0/status/2132916065277763670",
+      "playable_url": "https://powderline.island-digital.net/",
       "repo_url": null,
-      "published_beijing": "2026-12-15 12:27 北京时间",
+      "published_beijing": "2026-12-16 03:09 北京时间",
       "verification_tags": [
         "author_claim",
         "untested"
       ]
     },
     {
-      "id": "builder:2132714815898681536",
-      "title": "HELIOS：可以看片也能亲手操控的 2186 年地月火星际航行 3D 网站",
-      "author": "@AIDREAMMAN",
-      "source_url": "https://x.com/AIDREAMMAN/status/2132714815898681536",
-      "playable_url": "https://helios-transit-2186.vercel.app/",
+      "id": "builder:2132978425145258111",
+      "title": "Umarell FM：一边干活一边看的程序化工地电台",
+      "author": "@_hermitoad",
+      "source_url": "https://x.com/_hermitoad/status/2132978425145258111",
+      "playable_url": "https://umarell-fm.pages.dev/",
       "repo_url": null,
-      "published_beijing": "2026-12-15 13:50 北京时间",
+      "published_beijing": "2026-12-16 07:17 北京时间",
       "verification_tags": [
         "author_claim",
         "untested"
       ]
     },
     {
-      "id": "builder:2132765665249603808",
-      "title": "Afterglow：在日落时分的孟买开放世界里开车兜风",
-      "author": "@yaashasviii",
-      "source_url": "https://x.com/yaashasviii/status/2132765665249603808",
-      "playable_url": "https://yashasvi0427.github.io/afterglow-mumbai/",
+      "id": "builder:2132917582810546224",
+      "title": "Honey Riot：带蜜蜂“亡灵术”的割草类网页游戏",
+      "author": "@MoAlsoda",
+      "source_url": "https://x.com/MoAlsoda/status/2132917582810546224",
+      "playable_url": "https://alsodagames.itch.io/honey-riot",
       "repo_url": null,
-      "published_beijing": "2026-12-15 17:12 北京时间",
+      "published_beijing": "2026-12-16 03:15 北京时间",
       "verification_tags": [
         "author_claim",
         "untested"
       ]
     },
     {
-      "id": "builder:2132825753482154346",
-      "title": "Kitty Camo：把自己涂成背景色藏起来的躲猫猫涂色游戏",
-      "author": "@ashish__hirpara",
-      "source_url": "https://x.com/ashish__hirpara/status/2132825753482154346",
-      "playable_url": "https://hirpara.com/kitty-camo/",
+      "id": "builder:2132921659682341192",
+      "title": "AI-games-MCP：让 Claude Code、Codex 通过 MCP 玩星露谷等游戏",
+      "author": "@schizophyllume",
+      "source_url": "https://x.com/schizophyllume/status/2132921659682341192",
+      "playable_url": "https://github.com/schizophyllume/AI-games-MCP",
+      "repo_url": "https://github.com/schizophyllume/AI-games-MCP",
+      "published_beijing": "2026-12-16 03:32 北京时间",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ]
+    },
+    {
+      "id": "builder:2132922605128606155",
+      "title": "BEAT BOXER：跟着节拍出拳的浏览器节奏拳击",
+      "author": "@s_lempens",
+      "source_url": "https://x.com/s_lempens/status/2132922605128606155",
+      "playable_url": "https://beat-boxer-game.vercel.app/",
       "repo_url": null,
-      "published_beijing": "2026-12-15 21:11 北京时间",
+      "published_beijing": "2026-12-16 03:35 北京时间",
       "verification_tags": [
         "author_claim",
         "untested"
       ]
     },
     {
-      "id": "builder:2132825908037693495",
-      "title": "Earth64：把地球上任意真实地点变成可驾驶的 N64 风格关卡",
-      "author": "@supermochi64",
-      "source_url": "https://x.com/supermochi64/status/2132825908037693495",
-      "playable_url": "https://supermochi64.github.io/earth64/",
-      "repo_url": "https://github.com/supermochi64/earth64",
-      "published_beijing": "2026-12-15 21:11 北京时间",
-      "verification_tags": [
-        "author_claim",
-        "untested"
-      ]
-    },
-    {
-      "id": "builder:2132835359038079081",
-      "title": "柏林中央火车站 3D 复刻：在浏览器里逛五层车站并登上 ICE",
-      "author": "@crazy_ai_eng",
-      "source_url": "https://x.com/crazy_ai_eng/status/2132835359038079081",
-      "playable_url": "https://berlin-hauptbahnhof.shadyginger6.chatgpt.site/",
+      "id": "builder:2132921930709864558",
+      "title": "光谷空轨 3D：拆开看武汉“倒挂列车”的轮子藏在哪",
+      "author": "@vaaisshnav",
+      "source_url": "https://x.com/vaaisshnav/status/2132921930709864558",
+      "playable_url": "https://upsidedowntrain.vercel.app/",
       "repo_url": null,
-      "published_beijing": "2026-12-15 21:49 北京时间",
-      "verification_tags": [
-        "author_claim",
-        "untested"
-      ]
-    },
-    {
-      "id": "builder:2132553679911723053",
-      "title": "Blackwater：暴风雨夜划小船驶向灯塔",
-      "author": "@chirovisuals",
-      "source_url": "https://x.com/chirovisuals/status/2132553679911723053",
-      "playable_url": "https://blackwater.chirostudio.xyz/",
-      "repo_url": null,
-      "published_beijing": "2026-12-15 03:09 北京时间",
-      "verification_tags": [
-        "author_claim",
-        "untested"
-      ]
-    },
-    {
-      "id": "builder:2132587555162124484",
-      "title": "Kaze：可以亲手拨动的五个世纪风铃",
-      "author": "@bhanu_1000",
-      "source_url": "https://x.com/bhanu_1000/status/2132587555162124484",
-      "playable_url": "https://bhanu.build/kaze",
-      "repo_url": null,
-      "published_beijing": "2026-12-15 05:24 北京时间",
-      "verification_tags": [
-        "author_claim",
-        "untested"
-      ]
-    },
-    {
-      "id": "builder:2132689268321714653",
-      "title": "Three Vowel Problem：三分钟找出含指定三个元音的单词",
-      "author": "@3vowelproblem",
-      "source_url": "https://x.com/3vowelproblem/status/2132689268321714653",
-      "playable_url": "https://3vowel.com",
-      "repo_url": null,
-      "published_beijing": "2026-12-15 12:08 北京时间",
-      "verification_tags": [
-        "author_claim",
-        "untested"
-      ]
-    },
-    {
-      "id": "builder:2132485594018091487",
-      "title": "shaadi survival：婚礼上 4 秒内躲开亲戚的追问",
-      "author": "@debojyoti_0_o",
-      "source_url": "https://x.com/debojyoti_0_o/status/2132485594018091487",
-      "playable_url": "https://jyoti369.github.io/shaadi-survival/",
-      "repo_url": null,
-      "published_beijing": "2026-12-14 22:39 北京时间",
-      "verification_tags": [
-        "author_claim",
-        "untested"
-      ]
-    },
-    {
-      "id": "builder:2132504139989237920",
-      "title": "TradeFarers：在手机上指挥 AI 做出的 3D 卡坦岛式交易游戏",
-      "author": "@zathvarun",
-      "source_url": "https://x.com/zathvarun/status/2132504139989237920",
-      "playable_url": "https://tradefarers.com/",
-      "repo_url": null,
-      "published_beijing": "2026-12-14 23:53 北京时间",
-      "verification_tags": [
-        "author_claim",
-        "untested"
-      ]
-    },
-    {
-      "id": "builder:2132605623359451364",
-      "title": "Vesper 沙盒：一小时做出的魔法武器特效试验场",
-      "author": "@sndell_dev",
-      "source_url": "https://x.com/sndell_dev/status/2132605623359451364",
-      "playable_url": "https://vesper.sundell.dev/",
-      "repo_url": null,
-      "published_beijing": "2026-12-15 06:36 北京时间",
-      "verification_tags": [
-        "author_claim",
-        "untested"
-      ]
-    },
-    {
-      "id": "builder:2132610151706141062",
-      "title": "3d-icons：让 Claude Code、Codex、Cursor 做出 Airbnb 风格 3D 图标的技能",
-      "author": "@jaksen",
-      "source_url": "https://x.com/jaksen/status/2132610151706141062",
-      "playable_url": "https://github.com/Jaksenc/3d-icons",
-      "repo_url": "https://github.com/Jaksenc/3d-icons",
-      "published_beijing": "2026-12-15 06:54 北京时间",
-      "verification_tags": [
-        "author_claim",
-        "untested"
-      ]
-    },
-    {
-      "id": "builder:2132653484373942493",
-      "title": "SKYRIFT：一句提示词生成的浏览器 3D 肉鸽射击",
-      "author": "@DistrictCrypto",
-      "source_url": "https://x.com/DistrictCrypto/status/2132653484373942493",
-      "playable_url": "https://immike.github.io/SKYRIFT/",
-      "repo_url": "https://github.com/ImMike/SKYRIFT",
-      "published_beijing": "2026-12-15 09:46 北京时间",
+      "published_beijing": "2026-12-16 03:33 北京时间",
       "verification_tags": [
         "author_claim",
         "untested"
       ]
     }
   ],
-  "deals_empty_message": "本期暂无同时满足新鲜度与可核验要求的优惠，不等于全网无优惠。",
+  "deals_empty_message": "本次未找到同时满足最近12小时新鲜度与可核验要求的新优惠（不等于全网无优惠）。",
   "daily_empty_message": "当日暂无 AI 动态生成结果。",
-  "legacy_daily_url": "2026-12-15.html",
-  "daily_source_date": "2026-12-15",
+  "legacy_daily_url": "2026-12-16.html",
+  "daily_source_date": "2026-12-16",
   "daily_ingest_source": "aihot-news-api-v1-dailies",
-  "daily_official_page": "https://aihot.news/daily/2026-12-15",
-  "note": "网站预览：完整结果在期次页。日报栏目日期=2026-12-15（AIHOT 第三方汇总转载，未独立核验）；官方页=https://aihot.news/daily/2026-12-15。统一飞书摘要发送与生产切流尚未启用。"
+  "daily_official_page": "https://aihot.news/daily/2026-12-16",
+  "note": "网站预览：完整结果在期次页。日报栏目日期=2026-12-16（AIHOT 第三方汇总转载，未独立核验）；官方页=https://aihot.news/daily/2026-12-16。统一飞书摘要发送与生产切流尚未启用。"
 }
