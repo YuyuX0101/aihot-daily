@@ -3,7 +3,7 @@
   "edition_url": "e/2026-12-16.html",
   "counts": {
     "daily": 12,
-    "builder": 8,
+    "builder": 12,
     "deals": 0
   },
   "builder_items": [
@@ -15,6 +15,58 @@
       "playable_url": "https://dreamfield.gg/gpt-dragons",
       "repo_url": null,
       "published_beijing": "2026-12-15 22:54 北京时间",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ]
+    },
+    {
+      "id": "builder:2133069343558942831",
+      "title": "After Rain：用红狐视角逛森林和地下洞穴",
+      "author": "@thebuggeddev",
+      "source_url": "https://x.com/thebuggeddev/status/2133069343558942831",
+      "playable_url": "https://after-rain-foxwood.thebuggeddev.chatgpt.site/",
+      "repo_url": null,
+      "published_beijing": "2026-12-16 13:18 北京时间",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ]
+    },
+    {
+      "id": "builder:2133178781695426756",
+      "title": "太阳系尺度体验：光速飞到土星也要近两小时",
+      "author": "@teovito",
+      "source_url": "https://x.com/teovito/status/2133178781695426756",
+      "playable_url": null,
+      "repo_url": null,
+      "published_beijing": "2026-12-16 20:33 北京时间",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ]
+    },
+    {
+      "id": "builder:2133180045493719532",
+      "title": "オーケストラでシンバルを鳴らそう：想敲就敲的交响乐小游戏",
+      "author": "@moya_vc",
+      "source_url": "https://x.com/moya_vc/status/2133180045493719532",
+      "playable_url": "https://kimyou-museum.com/cymbal/",
+      "repo_url": null,
+      "published_beijing": "2026-12-16 20:38 北京时间",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ]
+    },
+    {
+      "id": "builder:2133181184264036694",
+      "title": "二人で〇〇しないと出られない部屋：两人默契脱出小游戏",
+      "author": "@mameoffice",
+      "source_url": "https://x.com/mameoffice/status/2133181184264036694",
+      "playable_url": "https://mamead.mameoffice.com/games/sync-room",
+      "repo_url": null,
+      "published_beijing": "2026-12-16 20:43 北京时间",
       "verification_tags": [
         "author_claim",
         "untested"

@@ -1,6 +1,6 @@
 {
   "edition_date": "2026-12-16",
-  "updated_at": "2026-12-16T02:14:26Z",
+  "updated_at": "2026-12-16T14:16:00Z",
   "channels": {
     "daily": {
       "items": [
@@ -327,6 +327,77 @@
           "verified_at": "2026-12-16T10:14:09+08:00"
         },
         {
+          "id": "builder:2133069343558942831",
+          "title": "After Rain：用红狐视角逛森林和地下洞穴",
+          "summary": "作者想知道红狐眼里的世界长什么样，就用 Three.js 和 WebGPU（自称借助 GPT-6.3 Astra）做了一个第一人称探索场景，可以在雨后的森林和狐狸地洞里走动。浏览器直接打开，适合找 WebGPU 沉浸场景灵感的人。",
+          "source_url": "https://x.com/thebuggeddev/status/2133069343558942831",
+          "author": "@thebuggeddev",
+          "published_at": "2026-12-16T13:18:56+08:00",
+          "playable_url": "https://after-rain-foxwood.thebuggeddev.chatgpt.site/",
+          "author_claim": "I got curious about what the world looks like through the eyes of a red fox, so I built it 🦊\n\nIt’s an immersive first-person exploration of a red fox’s habitat and underground den. \n\nBuilt using @threejs and WebGPU with GPT-6.3 Astra\n\nTry:",
+          "verified_evidence": "本轮于北京时间 2026-12-16 晚打开 https://after-rain-foxwood.thebuggeddev.chatgpt.site/ ，HTTP 200，标题「After Rain — A Red Fox’s Journey」。未实际游玩，WebGPU 需较新浏览器。",
+          "score": 6,
+          "notes": "帖子在本轮窗口内。模型名称为作者自述。",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "verified_at": "2026-12-16T22:15:57+08:00"
+        },
+        {
+          "id": "builder:2133178781695426756",
+          "title": "太阳系尺度体验：光速飞到土星也要近两小时",
+          "summary": "独立开发者用 Three.js 做的浏览器体验：按真实比例在太阳系里光速穿行，到土星要将近两小时、到海王星要四小时，用来直观感受宇宙有多空、人类有多小。帖子附演示视频，适合做科普类可视化网站的参考。",
+          "source_url": "https://x.com/teovito/status/2133178781695426756",
+          "author": "@teovito",
+          "published_at": "2026-12-16T20:33:48+08:00",
+          "author_claim": "I built a browser experience with @threejs that makes you realize how big our solar system really is (and just how small we are).\n\nYou can travel anywhere in the solar system at the speed of light and it would still take almost two hours to reach Saturn, 4 hours to visit Neptune.",
+          "verified_evidence": "本轮只看到原帖与演示视频，帖子正文没有可直接打开的体验链接；试玩地址待核验。",
+          "score": 6,
+          "notes": "帖子在本轮窗口内，试玩链接待核验。",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "verified_at": "2026-12-16T22:15:57+08:00"
+        },
+        {
+          "id": "builder:2133180045493719532",
+          "title": "オーケストラでシンバルを鳴らそう：想敲就敲的交响乐小游戏",
+          "summary": "日本作者做的网页小游戏：交响乐演奏途中随时点屏幕敲钵，作者说后半段有出人意料的展开，还要打倒 Boss。手机和电脑都能直接玩，原帖两千多赞，适合想看“一个按钮也能做出梗”的人。",
+          "source_url": "https://x.com/moya_vc/status/2133180045493719532",
+          "author": "@moya_vc",
+          "published_at": "2026-12-16T20:38:50+08:00",
+          "playable_url": "https://kimyou-museum.com/cymbal/",
+          "author_claim": "ゲーム『オーケストラで好きなときにシンバルを鳴らそう』を公開しました。\n\n後半、とんでもない展開が待っています。\nぜひ、ボスを倒してください。\n\n\n\n#シンバル鳴らそう",
+          "verified_evidence": "本轮于北京时间 2026-12-16 晚打开 https://kimyou-museum.com/cymbal/ ，HTTP 200，标题「オーケストラで好きなときにシンバルを鳴らそう｜奇妙な美術館」，描述为演奏中点屏幕随时敲钵、手机电脑可玩。未实际游玩。",
+          "score": 6,
+          "notes": "帖子在本轮窗口内，约 2.6k 赞。此前各期未收录。",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "verified_at": "2026-12-16T22:15:57+08:00"
+        },
+        {
+          "id": "builder:2133181184264036694",
+          "title": "二人で〇〇しないと出られない部屋：两人默契脱出小游戏",
+          "summary": "日本作者做的双人在线解谜：实时随机匹配一位陌生人，或者邀请朋友，两人答出一致的答案才能逃出房间，配合默契还能一起定一个秘密暗号。免费、免注册、免安装，手机电脑浏览器即玩，适合拿来做多人轻社交小游戏的参考。",
+          "source_url": "https://x.com/mameoffice/status/2133181184264036694",
+          "author": "@mameoffice",
+          "published_at": "2026-12-16T20:43:21+08:00",
+          "playable_url": "https://mamead.mameoffice.com/games/sync-room",
+          "author_claim": "二人で〇〇しないと出れない部屋。🔒\n\nそんな脱出ゲームを作りました。\n\nリアルタイムでランダムマッチング。\n友達を誘って遊ぶこともできます。\n\n無料・登録不要・インストール不要！\nスマホやPCのブラウザですぐ遊べます👇",
+          "verified_evidence": "本轮于北京时间 2026-12-16 晚打开 https://mamead.mameoffice.com/games/sync-room ，HTTP 200，标题「二人で〇〇しないと出られない部屋｜無料・登録不要 | マメアド」，描述为 3 道题答案一致即可脱出。未实际游玩。",
+          "score": 6,
+          "notes": "帖子在本轮窗口内。原链接带 utm 参数，已去掉。",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "verified_at": "2026-12-16T22:15:57+08:00"
+        },
+        {
           "id": "builder:2132843420809154913",
           "title": "葦沢かもめ实测：用 GPT-6.3 Astra 做能语音聊天的开放世界",
           "summary": "日本作者写的长篇实测：在上次用 Claude Code 做的三维沙盒基础上，改用 Codex 里的 GPT-6.3 Astra 把地图扩成东西约 14 公里的大陆，还加了能语音对话的伙伴 NPC“ミナ”。文中拆解了对话与行动分离、让 NPC 看到画面和状态等做法，适合想照着做 AI 伙伴游戏的人。",
@@ -459,14 +530,23 @@
           "source": "bot-x-web",
           "generated_at": "2026-12-16T10:14:09+08:00",
           "item_count": 8
+        },
+        {
+          "source": "bot-x-web",
+          "generated_at": "2026-12-16T22:15:57+08:00",
+          "item_count": 12
         }
       ],
       "meta": {
         "source_meta": {
-          "window_start": "2026-12-15T22:10:00+08:00",
-          "window_end": "2026-12-16T10:14:09+08:00",
-          "ingest_note": "Morning 2026-12-16: new builder items for today's edition; official daily fetched separately.",
-          "research_note": "窗口 2026-12-15T22:10:00+08:00 至 2026-12-16T10:14:09+08:00。本机无 grok CLI；使用免费公开 X 读取（MCP x.search_posts_all），未用用户 X 插件或付费 X API。builder 关键词分组：i built/i made + play/try it、three.js/webgl/webgpu、vibe coded、中文做了一个、GPT-6.3 Astra/Codex 作品、日文作りました/公開しました、github.io/vercel/pages.dev/netlify 链接、开源 agent/MCP/skill、提示词分享。另查 V2EX latest；HN Algolia 本轮请求返回 400。未收：chatgpt.site 刷屏分享页（Dead Shift、op7418 机甲转述、tokengremlin 骑行等）、“I built this with Grok — try it out”模板帖、仓库合集与聚合帖（awesome-gpt-6.3-astra、14 个 repo 合集等）、Crayon 等平台官号、V2EX 上非原作者的试玩壳（Gali Gali、block-puzzle）。备选：Tuk Tuk Racer、A Hole in the Sun 椋鸟日食、KESTRELQ-07、Rooftop Rush、Flavortown Pro Skater、すしねこ大盛り。"
+          "window_start": "2026-12-16T10:14:09+08:00",
+          "window_end": "2026-12-16T22:09:40+08:00",
+          "ingest_note": "evening append 2026-12-16: added 4 builder; kept prior 8 untouched.",
+          "research_note": "窗口 2026-12-15T22:10:00+08:00 至 2026-12-16T10:14:09+08:00。本机无 grok CLI；使用免费公开 X 读取（MCP x.search_posts_all），未用用户 X 插件或付费 X API。builder 关键词分组：i built/i made + play/try it、three.js/webgl/webgpu、vibe coded、中文做了一个、GPT-6.3 Astra/Codex 作品、日文作りました/公開しました、github.io/vercel/pages.dev/netlify 链接、开源 agent/MCP/skill、提示词分享。另查 V2EX latest；HN Algolia 本轮请求返回 400。未收：chatgpt.site 刷屏分享页（Dead Shift、op7418 机甲转述、tokengremlin 骑行等）、“I built this with Grok — try it out”模板帖、仓库合集与聚合帖（awesome-gpt-6.3-astra、14 个 repo 合集等）、Crayon 等平台官号、V2EX 上非原作者的试玩壳（Gali Gali、block-puzzle）。备选：Tuk Tuk Racer、A Hole in the Sun 椋鸟日食、KESTRELQ-07、Rooftop Rush、Flavortown Pro Skater、すしねこ大盛り。",
+          "slot": "evening",
+          "halfday_script": true,
+          "evening_added": 4,
+          "evening_item_count_before": 8
         },
         "ingest_source": "bot-x-web"
       }
@@ -478,14 +558,23 @@
           "source": "bot-x-web",
           "generated_at": "2026-12-16T10:14:26+08:00",
           "item_count": 0
+        },
+        {
+          "source": "bot-x-web",
+          "generated_at": "2026-12-16T22:15:57+08:00",
+          "item_count": 0
         }
       ],
       "meta": {
         "source_meta": {
-          "window_start": "2026-12-15T22:10:00+08:00",
-          "window_end": "2026-12-16T10:14:09+08:00",
-          "ingest_note": "Morning 2026-12-16: no new verified deals in window; empty deals feed.",
-          "research_note": "窗口 2026-12-15T22:10:00+08:00 至 2026-12-16T10:14:09+08:00。官方账号组（Cognition/Devin、Factory、Cursor、Windsurf、Replit、Lovable、Bolt、v0、Warp、Augment、Amp、Kilo、Cline、Zed、OpenRouter、Modal、OpenCode）与创始人组分别检索，另分组查 credits/限时免费、中文羊毛、hackathon/学生/创业计划、promo/赠码、WorkBuddy/Perplexity/TRAE 线索，并查 V2EX latest。本轮窗口内没有发现官方新发布或有重大更新、且能核实的新羊毛，本文件 items 为空。未收：WorkBuddy 国际版 DeepSeek V4.1 Flash 1214 免费到 12-31（官方帖在北京 12-15 凌晨，早于本窗口）；TRAE 中国版 Kuka-T 限免到 12-17 12:00（12-15 白天已广泛流传，早于窗口）；Kilo Solar Mini 4.5、OpenCode DeepSeek 限免为往期已收；OpenCode Go 新增 DeepSeek V4.1 Flash FAST 为付费套餐内模型更新，不算白送；七牛 Conatus 每日免费 Token（活动自 10-24 起）、marimo molab 免费 GPU（官方博客 2026-06-01）为既有活动；Perplexity Max 加送 350 美元额度、ChatGPT 连续三个月半价只见于羊毛汇总帖，未找到官方来源（hearsay）；谷歌 0.1 美元验卡开 Ultra 属于漏洞/规避类，不收；pirouter、Matrix AI 等中转站，Muse、Freebuff 推广帖，HN Algolia 本轮请求返回 400。"
+          "window_start": "2026-12-16T10:14:09+08:00",
+          "window_end": "2026-12-16T22:09:40+08:00",
+          "ingest_note": "evening append 2026-12-16: added 0 deals; kept prior 0 untouched.",
+          "research_note": "窗口 2026-12-15T22:10:00+08:00 至 2026-12-16T10:14:09+08:00。官方账号组（Cognition/Devin、Factory、Cursor、Windsurf、Replit、Lovable、Bolt、v0、Warp、Augment、Amp、Kilo、Cline、Zed、OpenRouter、Modal、OpenCode）与创始人组分别检索，另分组查 credits/限时免费、中文羊毛、hackathon/学生/创业计划、promo/赠码、WorkBuddy/Perplexity/TRAE 线索，并查 V2EX latest。本轮窗口内没有发现官方新发布或有重大更新、且能核实的新羊毛，本文件 items 为空。未收：WorkBuddy 国际版 DeepSeek V4.1 Flash 1214 免费到 12-31（官方帖在北京 12-15 凌晨，早于本窗口）；TRAE 中国版 Kuka-T 限免到 12-17 12:00（12-15 白天已广泛流传，早于窗口）；Kilo Solar Mini 4.5、OpenCode DeepSeek 限免为往期已收；OpenCode Go 新增 DeepSeek V4.1 Flash FAST 为付费套餐内模型更新，不算白送；七牛 Conatus 每日免费 Token（活动自 10-24 起）、marimo molab 免费 GPU（官方博客 2026-06-01）为既有活动；Perplexity Max 加送 350 美元额度、ChatGPT 连续三个月半价只见于羊毛汇总帖，未找到官方来源（hearsay）；谷歌 0.1 美元验卡开 Ultra 属于漏洞/规避类，不收；pirouter、Matrix AI 等中转站，Muse、Freebuff 推广帖，HN Algolia 本轮请求返回 400。",
+          "slot": "evening",
+          "halfday_script": true,
+          "evening_added": 0,
+          "evening_item_count_before": 0
         },
         "ingest_source": "bot-x-web",
         "empty_reason": "no_match_12h_verifiable",

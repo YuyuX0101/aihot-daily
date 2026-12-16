@@ -3,12 +3,19 @@
   "edition_date": "2026-12-16",
   "channel": "deals",
   "source": "bot-x-web",
-  "generated_at": "2026-12-16T10:14:26+08:00",
+  "generated_at": "2026-12-16T22:15:57+08:00",
   "source_meta": {
-    "window_start": "2026-12-15T22:10:00+08:00",
-    "window_end": "2026-12-16T10:14:09+08:00",
-    "ingest_note": "Morning 2026-12-16: no new verified deals in window; empty deals feed.",
-    "research_note": "窗口 2026-12-15T22:10:00+08:00 至 2026-12-16T10:14:09+08:00。官方账号组（Cognition/Devin、Factory、Cursor、Windsurf、Replit、Lovable、Bolt、v0、Warp、Augment、Amp、Kilo、Cline、Zed、OpenRouter、Modal、OpenCode）与创始人组分别检索，另分组查 credits/限时免费、中文羊毛、hackathon/学生/创业计划、promo/赠码、WorkBuddy/Perplexity/TRAE 线索，并查 V2EX latest。本轮窗口内没有发现官方新发布或有重大更新、且能核实的新羊毛，本文件 items 为空。未收：WorkBuddy 国际版 DeepSeek V4.1 Flash 1214 免费到 12-31（官方帖在北京 12-15 凌晨，早于本窗口）；TRAE 中国版 Kuka-T 限免到 12-17 12:00（12-15 白天已广泛流传，早于窗口）；Kilo Solar Mini 4.5、OpenCode DeepSeek 限免为往期已收；OpenCode Go 新增 DeepSeek V4.1 Flash FAST 为付费套餐内模型更新，不算白送；七牛 Conatus 每日免费 Token（活动自 10-24 起）、marimo molab 免费 GPU（官方博客 2026-06-01）为既有活动；Perplexity Max 加送 350 美元额度、ChatGPT 连续三个月半价只见于羊毛汇总帖，未找到官方来源（hearsay）；谷歌 0.1 美元验卡开 Ultra 属于漏洞/规避类，不收；pirouter、Matrix AI 等中转站，Muse、Freebuff 推广帖，HN Algolia 本轮请求返回 400。"
+    "window_start": "2026-12-16T10:14:09+08:00",
+    "window_end": "2026-12-16T22:09:40+08:00",
+    "ingest_note": "evening append 2026-12-16: added 0 deals; kept prior 0 untouched.",
+    "research_note": "窗口 2026-12-15T22:10:00+08:00 至 2026-12-16T10:14:09+08:00。官方账号组（Cognition/Devin、Factory、Cursor、Windsurf、Replit、Lovable、Bolt、v0、Warp、Augment、Amp、Kilo、Cline、Zed、OpenRouter、Modal、OpenCode）与创始人组分别检索，另分组查 credits/限时免费、中文羊毛、hackathon/学生/创业计划、promo/赠码、WorkBuddy/Perplexity/TRAE 线索，并查 V2EX latest。本轮窗口内没有发现官方新发布或有重大更新、且能核实的新羊毛，本文件 items 为空。未收：WorkBuddy 国际版 DeepSeek V4.1 Flash 1214 免费到 12-31（官方帖在北京 12-15 凌晨，早于本窗口）；TRAE 中国版 Kuka-T 限免到 12-17 12:00（12-15 白天已广泛流传，早于窗口）；Kilo Solar Mini 4.5、OpenCode DeepSeek 限免为往期已收；OpenCode Go 新增 DeepSeek V4.1 Flash FAST 为付费套餐内模型更新，不算白送；七牛 Conatus 每日免费 Token（活动自 10-24 起）、marimo molab 免费 GPU（官方博客 2026-06-01）为既有活动；Perplexity Max 加送 350 美元额度、ChatGPT 连续三个月半价只见于羊毛汇总帖，未找到官方来源（hearsay）；谷歌 0.1 美元验卡开 Ultra 属于漏洞/规避类，不收；pirouter、Matrix AI 等中转站，Muse、Freebuff 推广帖，HN Algolia 本轮请求返回 400。",
+    "slot": "evening",
+    "halfday_script": true,
+    "evening_added": 0,
+    "evening_item_count_before": 0
   },
-  "items": []
+  "items": [],
+  "channel_meta": {
+    "empty_message": "本次未找到同时满足最近12小时新鲜度与可核验要求的新优惠（不等于全网无优惠）。"
+  }
 }
