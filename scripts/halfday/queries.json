@@ -1,0 +1,179 @@
+{
+  "version": 1,
+  "notes": "Fixed search lists for aihot halfday update. Do not invent new broad queries each run. Prefer connectors/x searchPostsAll (free public). If grok CLI exists, it may be used instead. Never use user X plugin or paid X API credits.",
+  "x_search_defaults": {
+    "sort_order": "recency",
+    "max_results": 25,
+    "post_fields": "text,created_at,public_metrics,entities,note_tweet,note_post,conversation_id,author_id,attachments",
+    "expansions": "author_id,attachments.media_keys,referenced_posts",
+    "user_fields": "username,name",
+    "exclude_retweets_suffix": " -is:retweet"
+  },
+  "builder_exclude_from": [
+    "OpenAI",
+    "AnthropicAI",
+    "ClaudeAI",
+    "Google",
+    "GoogleDeepMind",
+    "GoogleAIStudio",
+    "MetaAI",
+    "AIatMeta",
+    "MistralAI",
+    "deepseek_ai",
+    "Alibaba_Qwen",
+    "huggingface",
+    "xai"
+  ],
+  "builder_queries": [
+    {
+      "id": "b1_built",
+      "query": "(\"I built\" OR \"I made\" OR \"I shipped\" OR \"just shipped\") (demo OR \"try it\" OR playable) -is:retweet"
+    },
+    {
+      "id": "b2_github",
+      "query": "github.com (\"I built\" OR \"I made\" OR \"just open sourced\" OR \"open sourced\") (demo OR game OR tool OR app) -is:retweet"
+    },
+    {
+      "id": "b3_browser_game",
+      "query": "(itch.io OR \"web game\" OR \"browser game\") (play OR playable OR \"I made\" OR \"I built\") -is:retweet"
+    },
+    {
+      "id": "b4_hosting",
+      "query": "(vercel.app OR pages.dev OR netlify.app OR github.io OR \"try it here\" OR \"live demo\" OR \"play it here\") (built OR shipped OR made OR demo) -is:retweet"
+    },
+    {
+      "id": "b5_vibe",
+      "query": "(\"vibe coded\" OR \"vibe coding\" OR vibecoded) (demo OR game OR app OR site OR \"try it\") -is:retweet"
+    },
+    {
+      "id": "b6_prompt",
+      "query": "(prompt OR \"system prompt\") (\"I made\" OR \"I built\" OR \"try this\") (demo OR github) -is:retweet"
+    },
+    {
+      "id": "b7_mcp_agent",
+      "query": "(MCP OR agent) (\"I built\" OR shipped OR \"I made\" OR \"open source\") (github OR demo OR server OR tool) -is:retweet"
+    },
+    {
+      "id": "b8_zh_1",
+      "query": "(做了 OR 做了一个 OR 开源了 OR 上线了) (小游戏 OR 演示 OR 可玩 OR demo) -is:retweet"
+    },
+    {
+      "id": "b9_zh_2",
+      "query": "(我做了 OR 刚做好 OR 做了个) (网站 OR 游戏 OR 工具) (链接 OR 试试 OR demo OR github) -is:retweet"
+    },
+    {
+      "id": "b10_three_js",
+      "query": "(three.js OR threejs OR webgl) (\"I built\" OR \"I made\" OR demo OR playable OR scene) -is:retweet"
+    },
+    {
+      "id": "b11_chatgpt_site",
+      "query": "chatgpt.site (\"I built\" OR \"I made\" OR play OR demo OR game) -is:retweet"
+    },
+    {
+      "id": "b12_ja",
+      "query": "(作りました OR 作ってみた OR 公開しました) (デモ OR ゲーム OR ツール OR demo OR github) -is:retweet"
+    }
+  ],
+  "deals_official_queries": [
+    {
+      "id": "d1_cognition_factory",
+      "query": "(from:cognition OR from:DevinAI OR from:FactoryAI OR from:factory) -is:retweet"
+    },
+    {
+      "id": "d2_cursor",
+      "query": "(from:cursor_ai OR from:amanrsanger OR from:Cursor) -is:retweet"
+    },
+    {
+      "id": "d3_replit",
+      "query": "(from:Replit OR from:amasad) -is:retweet"
+    },
+    {
+      "id": "d4_lovable_bolt",
+      "query": "(from:antonosika OR from:Lovable OR from:boltdotnew OR from:stackblitz) -is:retweet"
+    },
+    {
+      "id": "d5_v0_vercel",
+      "query": "(from:v0 OR from:vercel) -is:retweet"
+    },
+    {
+      "id": "d6_warp_aug_amp",
+      "query": "(from:warpdotdev OR from:augmentcode OR from:AmpCode OR from:Sourcegraph OR from:sqs) -is:retweet"
+    },
+    {
+      "id": "d7_kilo_cline_zed",
+      "query": "(from:kilocode OR from:cline OR from:zeddotdev) -is:retweet"
+    },
+    {
+      "id": "d8_openrouter_modal_opencode",
+      "query": "(from:OpenRouterAI OR from:OpenRouter OR from:alexatallah OR from:modal OR from:opencode) -is:retweet"
+    },
+    {
+      "id": "d9_windsurf",
+      "query": "(from:windsurf_ai OR from:windsurf) -is:retweet"
+    }
+  ],
+  "deals_keyword_queries": [
+    {
+      "id": "d_credits",
+      "query": "(credits OR \"free credits\" OR \"promo code\" OR \"限时免费\" OR \"free through\" OR \"free until\") (Cursor OR Windsurf OR Replit OR Lovable OR Bolt OR Warp OR Kilo OR Cline OR OpenRouter OR Devin OR Factory OR OpenCode) -is:retweet"
+    },
+    {
+      "id": "d_hackathon",
+      "query": "(hackathon OR \"student program\" OR \"startup program\" OR 黑客松 OR 学生计划 OR 创业计划) (credits OR grant OR free OR 额度) (Cursor OR Replit OR Lovable OR Warp OR Factory OR Devin OR Kilo) -is:retweet"
+    },
+    {
+      "id": "d_yangmao",
+      "query": "(羊毛 OR 额度 OR 兑换码 OR 赠码) (Cursor OR Windsurf OR Replit OR Lovable OR Warp OR Bolt OR Cline OR Kilo OR OpenCode OR TRAE OR WorkBuddy) -is:retweet"
+    },
+    {
+      "id": "d_price_edu",
+      "query": "(教育优惠 OR 学生优惠 OR 家庭组 OR 年付 OR \"40%\" OR \"region pricing\") (Cursor OR ChatGPT OR Claude OR Replit OR Lovable) -is:retweet"
+    },
+    {
+      "id": "d_clues",
+      "query": "(from:WorkBuddy_AI OR from:AravSrinivas OR TRAE OR Perplexity) (免费 OR free OR credits OR 限免 OR promo) -is:retweet"
+    }
+  ],
+  "deals_fxtwitter_accounts": [
+    "cognition",
+    "DevinAI",
+    "FactoryAI",
+    "cursor_ai",
+    "amanrsanger",
+    "Replit",
+    "amasad",
+    "antonosika",
+    "Lovable",
+    "boltdotnew",
+    "v0",
+    "warpdotdev",
+    "augmentcode",
+    "AmpCode",
+    "kilocode",
+    "cline",
+    "zeddotdev",
+    "OpenRouterAI",
+    "alexatallah",
+    "modal",
+    "opencode",
+    "windsurf_ai",
+    "WorkBuddy_AI"
+  ],
+  "non_x": {
+    "hackernews_algolia_show": "https://hn.algolia.com/api/v1/search_by_date?tags=show_hn&hitsPerPage=50",
+    "hackernews_algolia_newest": "https://hn.algolia.com/api/v1/search_by_date?tags=story&hitsPerPage=50",
+    "v2ex_latest": "https://www.v2ex.com/api/topics/latest.json",
+    "v2ex_hot": "https://www.v2ex.com/api/topics/hot.json"
+  },
+  "trust_tags_allowed": [
+    "aihot_repost",
+    "unverified_upstream",
+    "untested",
+    "hearsay",
+    "author_claim"
+  ],
+  "trust_tags_forbidden": [
+    "verified",
+    "page_reachable"
+  ]
+}
