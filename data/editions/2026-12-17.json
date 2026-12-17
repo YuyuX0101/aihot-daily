@@ -1,0 +1,507 @@
+{
+  "edition_date": "2026-12-17",
+  "updated_at": "2026-12-17T02:19:55Z",
+  "channels": {
+    "daily": {
+      "items": [
+        {
+          "id": "daily:au5oijc16fue2ullwb7olq9b3",
+          "title": "Google 发布 Gemini Live 1 与全双工模型 Gemini Live Duplex 1",
+          "summary": "【上游报道 · AIHOT 转载 · 未独立核验】Google 发布 Gemini Live 1 和 Gemini Live Duplex 1 两款实时音频视频对话模型。",
+          "author": "Google Blog：AI（RSS）",
+          "published_at": null,
+          "verified_at": "2026-12-17T10:19:55+08:00",
+          "verification_tags": [
+            "aihot_repost",
+            "unverified_upstream",
+            "untested",
+            "hearsay"
+          ],
+          "notes": "AIHOT 转载 / 未独立核验；上游来源名：Google Blog：AI（RSS）；上游栏目：模型发布/更新；分类候选：模型发布/更新；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+          "score": 0,
+          "author_claim": "Google 发布 Gemini Live 1 与全双工模型 Gemini Live Duplex 1\n\n上游摘要：Google 发布 Gemini Live 1 和 Gemini Live Duplex 1 两款实时音频视频对话模型。",
+          "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+          "source_url": "https://aihot.news/items/au5oijc16fue2ullwb7olq9b3",
+          "playable_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/"
+        },
+        {
+          "id": "daily:cmx71k7ishpwnecmcqn5yih4k",
+          "title": "Google Notebook 推出沉浸式音频概览，支持配乐与最多 10 位主持人",
+          "summary": "【上游报道 · AIHOT 转载 · 未独立核验】Google Labs 宣布在 Notebook 中逐步推出沉浸式音频概览，是对原有播客格式的最大升级。新功能支持添加音乐和音效、最多 10 位主持人并自定义其角色（如双主播、主持加嘉宾等）。目前面向 Pro 和 Ultra 用户的移动端与网页端开放，未来几周内将逐步覆盖免费用户。",
+          "author": "X：Josh Woodward (@joshwoodward, Google Labs VP)",
+          "published_at": null,
+          "verified_at": "2026-12-17T10:19:55+08:00",
+          "verification_tags": [
+            "aihot_repost",
+            "unverified_upstream",
+            "untested",
+            "hearsay"
+          ],
+          "notes": "AIHOT 转载 / 未独立核验；上游来源名：X：Josh Woodward (@joshwoodward, Google Labs VP)；上游栏目：产品发布/更新；分类候选：产品发布/更新；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+          "score": 0,
+          "author_claim": "Google Notebook 推出沉浸式音频概览，支持配乐与最多 10 位主持人\n\n上游摘要：Google Labs 宣布在 Notebook 中逐步推出沉浸式音频概览，是对原有播客格式的最大升级。新功能支持添加音乐和音效、最多 10 位主持人并自定义其角色（如双主播、主持加嘉宾等）。目前面向 Pro 和 Ultra 用户的移动端与网页端开放，未来几周内将逐步覆盖免费用户。",
+          "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+          "source_url": "https://aihot.news/items/cmx71k7ishpwnecmcqn5yih4k",
+          "playable_url": "https://x.com/joshwoodward/status/2133262953063534669"
+        },
+        {
+          "id": "daily:e05s6quu3bbp42v0fvosnflpv",
+          "title": "Google Labs 的 Josh Woodward：新 Gemini 智能体修复两个 bug 后开始全速放量",
+          "summary": "【上游报道 · AIHOT 转载 · 未独立核验】Josh Woodward 表示连夜修复两个 bug，新 Gemini 智能体此前控制在不到 50% 的灰度发布，现已开始全速放量，并感谢用户耐心等待。其引用的发布说明称该智能体免费、正陆续在美国、加拿大、澳大利亚和韩国推出，定位为连续的助手式线程，原有聊天仍适合写作、编码和深度工作。",
+          "author": "X：Josh Woodward (@joshwoodward, Google Labs VP)",
+          "published_at": null,
+          "verified_at": "2026-12-17T10:19:55+08:00",
+          "verification_tags": [
+            "aihot_repost",
+            "unverified_upstream",
+            "untested",
+            "hearsay"
+          ],
+          "notes": "AIHOT 转载 / 未独立核验；上游来源名：X：Josh Woodward (@joshwoodward, Google Labs VP)；上游栏目：产品发布/更新；分类候选：模型发布/更新；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+          "score": 0,
+          "author_claim": "Google Labs 的 Josh Woodward：新 Gemini 智能体修复两个 bug 后开始全速放量\n\n上游摘要：Josh Woodward 表示连夜修复两个 bug，新 Gemini 智能体此前控制在不到 50% 的灰度发布，现已开始全速放量，并感谢用户耐心等待。其引用的发布说明称该智能体免费、正陆续在美国、加拿大、澳大利亚和韩国推出，定位为连续的助手式线程，原有聊天仍适合写作、编码和深度工作。",
+          "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+          "source_url": "https://aihot.news/items/e05s6quu3bbp42v0fvosnflpv",
+          "playable_url": "https://x.com/joshwoodward/status/2133035614996185445"
+        },
+        {
+          "id": "daily:fhgfnjaowuz2vla2xx2bc0c83",
+          "title": "Wiz Research 剖析 NemesIIS（CVE-2026-142748）：无代理追踪 6,000 台被攻陷 IIS 服务器上的智能体攻击",
+          "summary": "【上游报道 · AIHOT 转载 · 未独立核验】Wiz Research 在 NemesIIS（CVE-2026-142748）12 月 8 日披露数小时内即出现野外利用后，用无代理扫描器在 12 月 13 日前发现超过 6,000 台云 VM 上留有已编译的恶意载荷。",
+          "author": "Wiz：Research（安全研究）",
+          "published_at": null,
+          "verified_at": "2026-12-17T10:19:55+08:00",
+          "verification_tags": [
+            "aihot_repost",
+            "unverified_upstream",
+            "untested",
+            "hearsay"
+          ],
+          "notes": "AIHOT 转载 / 未独立核验；上游来源名：Wiz：Research（安全研究）；上游栏目：行业动态；分类候选：行业动态；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+          "score": 0,
+          "author_claim": "Wiz Research 剖析 NemesIIS（CVE-2026-142748）：无代理追踪 6,000 台被攻陷 IIS 服务器上的智能体攻击\n\n上游摘要：Wiz Research 在 NemesIIS（CVE-2026-142748）12 月 8 日披露数小时内即出现野外利用后，用无代理扫描器在 12 月 13 日前发现超过 6,000 台云 VM 上留有已编译的恶意载荷。",
+          "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+          "source_url": "https://aihot.news/items/fhgfnjaowuz2vla2xx2bc0c83",
+          "playable_url": "https://www.wiz.io/blog/nemesiis-aftermath-agentless-post-exploitation"
+        },
+        {
+          "id": "daily:gitnosb98u9b44ladv7w93mue",
+          "title": "Vercel 详解 WebMCP：让网页把功能以工具形式暴露给 AI Agent 的浏览器 API",
+          "summary": "【上游报道 · AIHOT 转载 · 未独立核验】Vercel 发文详解 WebMCP，一个由 Microsoft 和 Google 工程师通过 W3C 提出的实验性浏览器 API，让网页把功能注册为 Agent 可直接调用的工具，截至 2026 年 12 月在 Chrome 和 Edge 通过 origin trials 提供。",
+          "author": "Vercel AI 动态",
+          "published_at": null,
+          "verified_at": "2026-12-17T10:19:55+08:00",
+          "verification_tags": [
+            "aihot_repost",
+            "unverified_upstream",
+            "untested",
+            "hearsay"
+          ],
+          "notes": "AIHOT 转载 / 未独立核验；上游来源名：Vercel AI 动态；上游栏目：技巧与观点；分类候选：产品发布/更新；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+          "score": 0,
+          "author_claim": "Vercel 详解 WebMCP：让网页把功能以工具形式暴露给 AI Agent 的浏览器 API\n\n上游摘要：Vercel 发文详解 WebMCP，一个由 Microsoft 和 Google 工程师通过 W3C 提出的实验性浏览器 API，让网页把功能注册为 Agent 可直接调用的工具，截至 2026 年 12 月在 Chrome 和 Edge 通过 origin trials 提供。",
+          "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+          "source_url": "https://aihot.news/items/gitnosb98u9b44ladv7w93mue",
+          "playable_url": "https://vercel.com/blog/making-the-web-agent-native-with-webmcp"
+        },
+        {
+          "id": "daily:h3jv5wnsib4aqtf3ulkft0cjr",
+          "title": "实测 OpenAI Skydive：语音操控桌面、额度成本与省额度用法",
+          "summary": "【上游报道 · AIHOT 转载 · 未独立核验】作者实测 OpenAI 新推出的桌面操作功能 Skydive，全程不碰键鼠完成改错字、刷 X 记选题、剪映剪视频、改 PPT 和多 Agent 协同等任务。",
+          "author": "X：卡尔的 AI 沃茨 (@aiwarts)",
+          "published_at": null,
+          "verified_at": "2026-12-17T10:19:55+08:00",
+          "verification_tags": [
+            "aihot_repost",
+            "unverified_upstream",
+            "untested",
+            "hearsay"
+          ],
+          "notes": "AIHOT 转载 / 未独立核验；上游来源名：X：卡尔的 AI 沃茨 (@aiwarts)；上游栏目：技巧与观点；分类候选：行业动态；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+          "score": 0,
+          "author_claim": "实测 OpenAI Skydive：语音操控桌面、额度成本与省额度用法\n\n上游摘要：作者实测 OpenAI 新推出的桌面操作功能 Skydive，全程不碰键鼠完成改错字、刷 X 记选题、剪映剪视频、改 PPT 和多 Agent 协同等任务。",
+          "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+          "source_url": "https://aihot.news/items/h3jv5wnsib4aqtf3ulkft0cjr",
+          "playable_url": "https://x.com/aiwarts/status/2133205921606275227"
+        },
+        {
+          "id": "daily:hmhbcquxkzehr7jvcn4lrdihh",
+          "title": "四州总检察长起诉 OpenAI、Anthropic、Meta 等公司，要求冻结高风险 AI 训练与发布",
+          "summary": "【上游报道 · AIHOT 转载 · 未独立核验】四州总检察长（罗德岛、肯塔基、新墨西哥、新罕布什尔）起诉 Alphabet、Anthropic、Google、OpenAI、Meta、SpaceX 及阿里、DeepSeek、Moonshot AI、Z.ai，主张现有法律已足以约束前沿 AI，请求联邦法官在安全可独立验证前叫停高风险 AI 系统的开发与发布。",
+          "author": "TechCrunch：AI（RSS）",
+          "published_at": null,
+          "verified_at": "2026-12-17T10:19:55+08:00",
+          "verification_tags": [
+            "aihot_repost",
+            "unverified_upstream",
+            "untested",
+            "hearsay"
+          ],
+          "notes": "AIHOT 转载 / 未独立核验；上游来源名：TechCrunch：AI（RSS）；上游栏目：行业动态；分类候选：模型发布/更新；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+          "score": 0,
+          "author_claim": "四州总检察长起诉 OpenAI、Anthropic、Meta 等公司，要求冻结高风险 AI 训练与发布\n\n上游摘要：四州总检察长（罗德岛、肯塔基、新墨西哥、新罕布什尔）起诉 Alphabet、Anthropic、Google、OpenAI、Meta、SpaceX 及阿里、DeepSeek、Moonshot AI、Z.ai，主张现有法律已足以约束前沿 AI，请求联邦法官在安全可独立验证前叫停高风险 AI 系统的开发与发布。",
+          "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+          "source_url": "https://aihot.news/items/hmhbcquxkzehr7jvcn4lrdihh",
+          "playable_url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/"
+        },
+        {
+          "id": "daily:isp0mdpetpp401f0jtvq2f33p",
+          "title": "谷歌与FTC和解：缴10亿美元罚款，学校可停用AI工具",
+          "summary": "【上游报道 · AIHOT 转载 · 未独立核验】谷歌与美国联邦贸易委员会（FTC）达成和解，同意缴纳10亿美元罚款，并允许家长和学校自行选择停用AI工具。根据和解协议，谷歌还将为学校提供不带AI聊天功能的搜索引擎，面向学校的Gemini默认关闭。FTC指控谷歌在推出AI工具前未充分告知家长和学校，默认为13岁以下儿童开启Gemini，违反《儿童在线隐私保护法》。",
+          "author": "IT之家·人工智能",
+          "published_at": null,
+          "verified_at": "2026-12-17T10:19:55+08:00",
+          "verification_tags": [
+            "aihot_repost",
+            "unverified_upstream",
+            "untested",
+            "hearsay"
+          ],
+          "notes": "AIHOT 转载 / 未独立核验；上游来源名：IT之家·人工智能；上游栏目：行业动态；分类候选：产品发布/更新；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+          "score": 0,
+          "author_claim": "谷歌与FTC和解：缴10亿美元罚款，学校可停用AI工具\n\n上游摘要：谷歌与美国联邦贸易委员会（FTC）达成和解，同意缴纳10亿美元罚款，并允许家长和学校自行选择停用AI工具。根据和解协议，谷歌还将为学校提供不带AI聊天功能的搜索引擎，面向学校的Gemini默认关闭。FTC指控谷歌在推出AI工具前未充分告知家长和学校，默认为13岁以下儿童开启Gemini，违反《儿童在线隐私保护法》。",
+          "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+          "source_url": "https://aihot.news/items/isp0mdpetpp401f0jtvq2f33p",
+          "playable_url": "https://www.ithome.com/1/043/192.htm"
+        },
+        {
+          "id": "daily:lfc8mef83mg3h5azkg983pf1g",
+          "title": "Meta 发布 Muse Video 2 与 Muse Image 2 视频和图像生成模型",
+          "summary": "【上游报道 · AIHOT 转载 · 未独立核验】Meta 于 12 月 16 日发布 Muse Video 2 与 Muse Image 2，支持在 Muse 应用内或通过 Agent 和 API 使用，Muse Video 2 定价 $0.08 / second 输入与输出视频，Muse Image 2 为 $0.01 / image。",
+          "author": "Meta AI：Research Blog（网页）",
+          "published_at": null,
+          "verified_at": "2026-12-17T10:19:55+08:00",
+          "verification_tags": [
+            "aihot_repost",
+            "unverified_upstream",
+            "untested",
+            "hearsay"
+          ],
+          "notes": "AIHOT 转载 / 未独立核验；上游来源名：Meta AI：Research Blog（网页）；上游栏目：模型发布/更新；分类候选：模型发布/更新；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+          "score": 0,
+          "author_claim": "Meta 发布 Muse Video 2 与 Muse Image 2 视频和图像生成模型\n\n上游摘要：Meta 于 12 月 16 日发布 Muse Video 2 与 Muse Image 2，支持在 Muse 应用内或通过 Agent 和 API 使用，Muse Video 2 定价 $0.08 / second 输入与输出视频，Muse Image 2 为 $0.01 / image。",
+          "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+          "source_url": "https://aihot.news/items/lfc8mef83mg3h5azkg983pf1g",
+          "playable_url": "https://research.meta.ai/blog/muse-video2-and-image2"
+        },
+        {
+          "id": "daily:pipqitd25lumq17n3pn8wi2rk",
+          "title": "DeepSeek V4.1 Flash 1214 在 Requesty 编码基准上以 $0.13 单任务成本并列第 4",
+          "summary": "【上游报道 · AIHOT 转载 · 未独立核验】Requesty 发布对 DeepSeek V4.1 Flash 1214 的编码基准结果：模型解决 129 个真实 Go 后端任务中的 113 个（87.6%），与 Claude Sonnet 5.5 和 GPT-6 Astra 并列 36 个模型中的第 4，每解决一个任务成本 $0.13，排在其前的三款模型成本高 7.7x 到 30x。",
+          "author": "Hacker News：AI 热帖",
+          "published_at": null,
+          "verified_at": "2026-12-17T10:19:55+08:00",
+          "verification_tags": [
+            "aihot_repost",
+            "unverified_upstream",
+            "untested",
+            "hearsay"
+          ],
+          "notes": "AIHOT 转载 / 未独立核验；上游来源名：Hacker News：AI 热帖；上游栏目：模型发布/更新；分类候选：模型发布/更新；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+          "score": 0,
+          "author_claim": "DeepSeek V4.1 Flash 1214 在 Requesty 编码基准上以 $0.13 单任务成本并列第 4\n\n上游摘要：Requesty 发布对 DeepSeek V4.1 Flash 1214 的编码基准结果：模型解决 129 个真实 Go 后端任务中的 113 个（87.6%），与 Claude Sonnet 5.5 和 GPT-6 Astra 并列 36 个模型中的第 4，每解决一个任务成本 $0.13，排在其前的三款模型成本高 7.7x 到 30x。",
+          "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+          "source_url": "https://aihot.news/items/pipqitd25lumq17n3pn8wi2rk",
+          "playable_url": "https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark"
+        },
+        {
+          "id": "daily:trj8ox7yjzicdd9l368tzy30n",
+          "title": "Google DeepMind 发布前沿网络安全模型 Gemini Titanium",
+          "summary": "【上游报道 · AIHOT 转载 · 未独立核验】Google DeepMind 发布面向网络防御的前沿安全模型 Gemini Titanium，通过新的 Fairwind Beacon 层级向审核通过的合作伙伴提供。",
+          "author": "Google DeepMind：Blog（RSS）",
+          "published_at": null,
+          "verified_at": "2026-12-17T10:19:55+08:00",
+          "verification_tags": [
+            "aihot_repost",
+            "unverified_upstream",
+            "untested",
+            "hearsay"
+          ],
+          "notes": "AIHOT 转载 / 未独立核验；上游来源名：Google DeepMind：Blog（RSS）；上游栏目：模型发布/更新；分类候选：模型发布/更新；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+          "score": 0,
+          "author_claim": "Google DeepMind 发布前沿网络安全模型 Gemini Titanium\n\n上游摘要：Google DeepMind 发布面向网络防御的前沿安全模型 Gemini Titanium，通过新的 Fairwind Beacon 层级向审核通过的合作伙伴提供。",
+          "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+          "source_url": "https://aihot.news/items/trj8ox7yjzicdd9l368tzy30n",
+          "playable_url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/"
+        },
+        {
+          "id": "daily:wuikq8br4a3a5hro7qrh8zccp",
+          "title": "Cognition 收购安全研究公司 Zellic 及其自主安全系统 V12",
+          "summary": "【上游报道 · AIHOT 转载 · 未独立核验】Cognition 宣布收购安全研究公司 Zellic 及其自主安全系统 V12，目标是应对未来 6-12 个月恶意 Agent 对企业系统的攻击。",
+          "author": "Cognition 模型 / Devin 博客（网页）",
+          "published_at": null,
+          "verified_at": "2026-12-17T10:19:55+08:00",
+          "verification_tags": [
+            "aihot_repost",
+            "unverified_upstream",
+            "untested",
+            "hearsay"
+          ],
+          "notes": "AIHOT 转载 / 未独立核验；上游来源名：Cognition 模型 / Devin 博客（网页）；上游栏目：行业动态；分类候选：行业动态；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+          "score": 0,
+          "author_claim": "Cognition 收购安全研究公司 Zellic 及其自主安全系统 V12\n\n上游摘要：Cognition 宣布收购安全研究公司 Zellic 及其自主安全系统 V12，目标是应对未来 6-12 个月恶意 Agent 对企业系统的攻击。",
+          "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+          "source_url": "https://aihot.news/items/wuikq8br4a3a5hro7qrh8zccp",
+          "playable_url": "https://cognition.com/blog/zellic-joining-cognition"
+        }
+      ],
+      "sources": [
+        {
+          "source": "aihot-news-api-v1-dailies",
+          "generated_at": "2026-12-17T10:19:39+08:00",
+          "item_count": 12
+        },
+        {
+          "source": "aihot-news-api-v1-dailies",
+          "generated_at": "2026-12-17T10:19:49+08:00",
+          "item_count": 12
+        },
+        {
+          "source": "aihot-news-api-v1-dailies",
+          "generated_at": "2026-12-17T10:19:55+08:00",
+          "item_count": 12
+        }
+      ],
+      "meta": {
+        "honesty": "aihot_repost_unverified",
+        "section_disclaimer": "本栏目条目来自 AIHOT 第三方公开汇总（API 刊期 date=业务日）。API 刊期不等于原文发布时间；未提供 published_at 时不编造时间。标题与摘要均为上游报道转载，本站未独立核验其中的科学/安全等事实断言。",
+        "source_meta": {
+          "aihot_daily_date": "2026-12-17",
+          "aihot_generated_at": "2026-12-17T00:00:00.343Z",
+          "window_start": "2026-12-16T00:00:00.000Z",
+          "window_end": "2026-12-17T00:00:00.000Z",
+          "lead_title": "Google 发布 Gemini Live 1 与全双工模型 Gemini Live Duplex 1",
+          "official_page": "https://aihot.news/daily/2026-12-17",
+          "ingest_mode": "public_http_api",
+          "attribution": "AIHOT",
+          "honesty": "third_party_aggregate_unverified",
+          "fetch_evidence": {
+            "ok": true,
+            "base_url": "https://aihot.news",
+            "request_url": "https://aihot.news/api/v1/dailies/2026-12-17",
+            "http_status": 200,
+            "etag": null,
+            "bytes": 16065,
+            "daily_date": "2026-12-17",
+            "item_count": 12,
+            "highlight_count": 3,
+            "section_labels": [
+              "模型发布/更新",
+              "产品发布/更新",
+              "行业动态",
+              "技巧与观点"
+            ],
+            "source_urls": [
+              "https://aihot.news/items/au5oijc16fue2ullwb7olq9b3",
+              "https://aihot.news/items/trj8ox7yjzicdd9l368tzy30n",
+              "https://aihot.news/items/lfc8mef83mg3h5azkg983pf1g",
+              "https://aihot.news/items/pipqitd25lumq17n3pn8wi2rk",
+              "https://aihot.news/items/e05s6quu3bbp42v0fvosnflpv",
+              "https://aihot.news/items/cmx71k7ishpwnecmcqn5yih4k",
+              "https://aihot.news/items/hmhbcquxkzehr7jvcn4lrdihh",
+              "https://aihot.news/items/isp0mdpetpp401f0jtvq2f33p",
+              "https://aihot.news/items/fhgfnjaowuz2vla2xx2bc0c83",
+              "https://aihot.news/items/wuikq8br4a3a5hro7qrh8zccp",
+              "https://aihot.news/items/h3jv5wnsib4aqtf3ulkft0cjr",
+              "https://aihot.news/items/gitnosb98u9b44ladv7w93mue"
+            ],
+            "generated_at": "2026-12-17T00:00:00.343Z",
+            "window_start": "2026-12-16T00:00:00.000Z",
+            "window_end": "2026-12-17T00:00:00.000Z",
+            "error": null,
+            "fetched_at_beijing": "2026-12-17 10:19:53 北京时间",
+            "note": "Public REST /api/v1/dailies — anonymous read-only. Not CDP/browser. Not a publish/push/notify action."
+          }
+        },
+        "ingest_source": "aihot-news-api-v1-dailies"
+      }
+    },
+    "builder": {
+      "items": [
+        {
+          "id": "builder:2133221141942784110",
+          "title": "行き先のない列車 Nowhere Train：当列车长，只给“人”开门的电车恐怖游戏",
+          "summary": "日本作者 Sloppier 做的第一人称短篇恐怖游戏：夜里你在四节车厢的通勤电车上当列车长，每站都有“乘客”等着上车，但其中混着长得和人一模一样的东西。要用手里的电话在车厢间切换、观察站台，只给真正的人开门；两节车厢出事这趟车就完了。每次路线从 18 个日本车站里随机抽取，itch.io 上浏览器直接玩，电脑和手机都行。",
+          "source_url": "https://x.com/SloppyGamez/status/2133221141942784110",
+          "author": "@SloppyGamez",
+          "published_at": "2026-12-16T23:22:08+08:00",
+          "playable_url": "https://sloppier.itch.io/nowhere-train",
+          "author_claim": "電車に人だけ乗せるホラーゲーム作りました。\n\nドアが開くたびに、乗せていいのは人間だけ。\n後ろから何かが走ってきたら、すぐ閉めろ。\n\nゲームはこちら👇\nhttps://t.co/9eq7hMHvIX\n\n#ゲーム制作 #ゲーム開発 \n#最後のエレベーター #電車ゲーム #ブラウザゲーム #ゲーム制作 #gamedev https://t.co/kx0TizH64h",
+          "verified_evidence": "本轮于北京时间 2026-12-17 上午打开 https://sloppier.itch.io/nowhere-train ，HTTP 200，标题「行き先のない列車 Nowhere Train by Sloppier」，页面介绍为夜间四节车厢通勤电车的第一人称恐怖游戏、玩家扮演列车长、18 个日本车站、列出电脑与手机操作。未实际游玩。",
+          "score": 7,
+          "notes": "帖子在本轮窗口内，约 1.1k 赞。此前各期未收录。",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "verified_at": "2026-12-17T10:19:36+08:00"
+        },
+        {
+          "id": "builder:2133204050242113982",
+          "title": "Meng To 的 3D 个人网站与教程：用 three.js 做可探索的东京公寓",
+          "summary": "Meng To 录了一段 40 分钟教程，讲他如何用 three.js 和 Astra 6.3 做自己的 3D 个人网站，并公开了配套的 3D skills 仓库。网站本身是一间位于东京神田的 3D 公寓，可以翻书、在笔记本上看他的项目，还能顺着线索找密码，浏览器直接体验，适合想学 Three.js 作品集网站的人跟着做。",
+          "source_url": "https://x.com/MengTo/status/2133204050242113982",
+          "author": "@MengTo",
+          "published_at": "2026-12-16T22:14:13+08:00",
+          "playable_url": "https://mengto.com/",
+          "author_claim": "I recorded a 40-min tutorial on how I built my personal 3D website with three.js and Astra 6.3\n\nSkills and resources\nSite: https://t.co/jGVxAOj6ul\n3D skills: https://t.co/BoiGY8zvA9\nMonid: https://t.co/YOWhkmlNcb\n\nFull video: https://t.co/DnHJDA9mRY https://t.co/hl7UkORSco",
+          "verified_evidence": "本轮于北京时间 2026-12-17 上午打开 https://mengto.com/ （HTTP 200，标题「Meng To - Room 07」，描述为探索位于东京神田的 3D 公寓、翻书、浏览笔记本上的项目、找线索获取密码）和 https://github.com/MengTo/Skills （HTTP 200）。教程视频未观看，未实际操作网站。",
+          "score": 6,
+          "notes": "帖子在本轮窗口内。作者此前 11-28 期收录过另一作品 Cloud Pass，本条为新帖新网站。帖中 Monid 链接带推广参数，未采用。",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "verified_at": "2026-12-17T10:19:36+08:00",
+          "repo_url": "https://github.com/MengTo/Skills"
+        },
+        {
+          "id": "builder:2133222828396724334",
+          "title": "Humanoit：开源的浏览器 3D 人体角色编辑器",
+          "summary": "作者宣布把 Humanoit 以 MIT 协议开源：在浏览器里做 3D 人体角色，包括人体解剖编辑、服装制作与布料模拟、毛发梳理、语音驱动面部动画、肌肉挤压等，并支持 MCP 让 agent 调用。作者称浏览器运行需要下载贴图并配合 GPU 辅助程序，适合做角色和游戏美术工具的人参考。",
+          "source_url": "https://x.com/azakhary/status/2133222828396724334",
+          "author": "@azakhary",
+          "published_at": "2026-12-16T23:28:50+08:00",
+          "playable_url": "https://humanoit.dev/",
+          "author_claim": "As promised, I'm open-sourcing Humanoit\n\nIncludes features like:\nHuman anatomy editor\nCloth creation, fitting and simulation\nHair grooming\nVoice to face animation \nDynamic muscle squishing\nTeeth,Feet,Hands identity\nDetailed Eye iris design\nAgentic MCP Support\n\nFully open source (MIT): https://t.co/sTIm2ma2Hh\nRuns in your browser: https://t.co/Ccq5hTyi6L (texture download+companion gpu helper needed)\n\nHands demo: https://t.co/hT1ZdSo9Pa\n\nMade with GPT 6.3 Astra #threejs (@threejs) Nvidia NeDO simulations on apple silicon\n\nGo build something crazy with it. It's yours ❤️\nand @thsottiaux - now I am out of tokens :'(\n\nGoing live with @RayFernando1337 today to show how it all works 🔥 9am PST",
+          "verified_evidence": "本轮于北京时间 2026-12-17 上午打开 https://humanoit.dev/ （HTTP 200，标题「Humanoit Editor」，页面停在 Preparing the studio，未实际操作）和 https://github.com/azakhary/humanoit （HTTP 200，描述为开源 3D 角色编辑器：身体与面部雕刻、发丝级毛发梳理、服装设计与动画）。",
+          "score": 6,
+          "notes": "帖子在本轮窗口内，约 4k 赞、5.6k 收藏。模型与模拟技术名称为作者自述。所用模型需下载贴图与 GPU 辅助程序，作者自述。",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "verified_at": "2026-12-17T10:19:36+08:00",
+          "repo_url": "https://github.com/azakhary/humanoit"
+        },
+        {
+          "id": "builder:2133292838419148951",
+          "title": "Kestrel Skyline：在曼哈顿楼宇间摆荡滑翔的浏览器蜘蛛侠式游戏",
+          "summary": "作者说从小看蜘蛛侠、玩蜘蛛侠游戏，于是用 GPT 6.3 Astra、Blender 和 Three.js 自己做了一个：在曼哈顿城市里摆荡、滑翔、俯冲，有自由飞行、故事模式和挑战关卡，还有昼夜与黄昏光照切换。浏览器免费打开即可玩，适合看 AI 辅助做 3D 动作游戏能做到什么程度。",
+          "source_url": "https://x.com/16_shazeb/status/2133292838419148951",
+          "author": "@16_shazeb",
+          "published_at": "2026-12-17T04:07:02+08:00",
+          "playable_url": "https://kestrel-open-skies.kestrelstudios.workers.dev/",
+          "author_claim": "Grew up watching Spider-Man and playing his games. Now I built my own. 🕷️\n\nGPT 6.3 Astra + Blender + Three.js\n\nPlay it free in your browser 👇\nhttps://t.co/RCmPcu5iYH https://t.co/m2oxp9zz0l",
+          "verified_evidence": "本轮于北京时间 2026-12-17 上午打开 https://kestrel-open-skies.kestrelstudios.workers.dev/ ，HTTP 200，标题「Kestrel | Skyline」，页面含 Free flight、Story mode、Challenges、Swing/Glide/Dive 操作说明及 MANHATTAN 任务。未实际游玩。",
+          "score": 6,
+          "notes": "帖子在本轮窗口内，互动较少。模型名称为作者自述。",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "verified_at": "2026-12-17T10:19:36+08:00"
+        },
+        {
+          "id": "builder:2133308948262568115",
+          "title": "Iceberg Bay：扮演企鹅找礼物的免费圣诞 3D 浏览器游戏",
+          "summary": "作者发布的免费圣诞主题 3D 浏览器游戏：你扮演一只企鹅，在 Iceberg Bay 里找齐五份礼物、拜访动物、完成“乖孩子名单”，最后看极光。作者称电脑和手机都能玩，支持各类主机手柄，适合节日期间和孩子一起玩。",
+          "source_url": "https://x.com/P1xelCollector/status/2133308948262568115",
+          "author": "@P1xelCollector",
+          "published_at": "2026-12-17T05:11:02+08:00",
+          "playable_url": "https://icebergbay.p1xel.app/",
+          "author_claim": "A free 3D browser game for Christmas? YEP! 🎁 \n\nPlay Iceberg Bay now ➡️ https://t.co/FVReGLFUya \n\nPerfect for the holidays, stream to your tv and grab a controller, kids love it too! 🐧\n\nWorks on PC and mobile, compatible with all console controllers 🎮\n\nMerry Early Christmas from me to you! 🎄\n\n#FreeGames #VeVefam",
+          "verified_evidence": "本轮于北京时间 2026-12-17 上午打开 https://icebergbay.p1xel.app/ ，HTTP 200，标题「Iceberg Bay」，描述为扮演企鹅探索、找五份礼物、见动物、完成 Nice List 看北极光。未实际游玩。",
+          "score": 5,
+          "notes": "帖子在本轮窗口内。帖中未说明是否用 AI 制作，待核验。",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "verified_at": "2026-12-17T10:19:36+08:00"
+        },
+        {
+          "id": "builder:2133376272071868877",
+          "title": "GeoloJS：Three.js 程序化岩石、巨石与崖壁生成器",
+          "summary": "作者发布 GeoloJS v0.3.0，一个用程序生成岩石、巨石和崖壁的开源库（MIT），演示页可以切换砂岩、石灰岩、花岗岩，以及崖壁、岩柱、岩棚等形态，还能调种子和视角。适合做 Three.js 游戏或 3D 场景时生成地形素材的人试用。",
+          "source_url": "https://x.com/maxliebscher/status/2133376272071868877",
+          "author": "@maxliebscher",
+          "published_at": "2026-12-17T09:38:34+08:00",
+          "playable_url": "https://maxliebscher.github.io/GeoloJS/",
+          "author_claim": "GeoloJS v0.3.0 is live *stone-emote*\n\nA modern procedually rocks-boulders-cliffs generator.\nImprovements follow ⌛\n\nTry the live Demo:\nhttps://t.co/8b9yHuDpdC\n\nGet for free: OpenSouce MIT on GitHub\nhttps://t.co/rn6ieGqEJp\n\n#freebie #gamedev #opensource #indidev https://t.co/3cpxhCoafs",
+          "verified_evidence": "本轮于北京时间 2026-12-17 上午打开 https://maxliebscher.github.io/GeoloJS/ （HTTP 200，标题「GeoloJS · Field studies」，页面有 Sandstone/Limestone/Granite 与 Wall/Shelf/Pillar/Alcove 等选项）和 https://github.com/maxliebscher/GeoloJS （HTTP 200，描述为面向 Three.js 的程序化岩层）。未实际操作。",
+          "score": 5,
+          "notes": "帖子在本轮窗口内。是否由 AI 辅助开发帖中未说明。",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "verified_at": "2026-12-17T10:19:36+08:00",
+          "repo_url": "https://github.com/maxliebscher/GeoloJS"
+        }
+      ],
+      "sources": [
+        {
+          "source": "halfday-script",
+          "generated_at": "2026-12-17T10:19:36+08:00",
+          "item_count": 6
+        },
+        {
+          "source": "halfday-script",
+          "generated_at": "2026-12-17T10:19:46+08:00",
+          "item_count": 6
+        }
+      ],
+      "meta": {
+        "source_meta": {
+          "window_start": "2026-12-16T22:09:40+08:00",
+          "window_end": "2026-12-17T10:10:10+08:00",
+          "slot": "morning",
+          "halfday_script": true,
+          "morning_added": 0,
+          "morning_item_count_before": 6,
+          "ingest_note": "morning append 2026-12-17: added 0 builder; kept prior 6 untouched."
+        },
+        "ingest_source": "halfday-script"
+      }
+    },
+    "deals": {
+      "items": [
+        {
+          "id": "deal:2133312101859164660",
+          "title": "OpenRouter 限时免费开放 raven-1：LangChain 的 agent 轨迹评估模型，免费到 12 月 31 日",
+          "summary": "OpenRouter 官方宣布 LangChain 的 raven-1 现已在 OpenRouter 上免费，免费到 12 月 31 日。模型页介绍它是 LangChain 的轨迹模型，可对 agent 运行轨迹提出是非、选择和打分（最多 10 级）问题，适合评估和监控 agent 运行，上下文 5M，12 月 16 日上线。",
+          "source_url": "https://x.com/OpenRouter/status/2133312101859164660",
+          "playable_url": "https://openrouter.ai/langchain/raven-1",
+          "author": "@OpenRouter",
+          "published_at": "2026-12-17T05:23:34+08:00",
+          "author_claim": "raven-1 is now free on OpenRouter through Dec 31. \n\nGo eval all your agent runs https://t.co/hsIfh8FoYm https://t.co/dCpRplxpBc",
+          "verified_evidence": "本轮于北京时间 2026-12-17 上午打开 OpenRouter 模型页 https://openrouter.ai/langchain/raven-1 ，HTTP 200，标题「raven-1 (free) - API Pricing & Providers | OpenRouter」，写明 Price Free、Context 5.0M、Released Dec 16, 2026；“免费到 12 月 31 日”来自 @OpenRouter 官方帖，模型页上未见截止日期原文。未替用户调用。",
+          "verified_at": "2026-12-17T10:19:36+08:00",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "notes": "A 类：限时免费模型。@OpenRouter 官方账号北京时间 12-17 05:23 发布，在窗口内，此前各期未收录。免费速率限制、截止具体时区待核验。",
+          "score": 18,
+          "deal": {
+            "threshold": "通过 OpenRouter 调用 langchain/raven-1；需要 OpenRouter 账号和 API Key，免费模型是否有速率或每日上限官方未写明，待核验。",
+            "deadline": "官方帖写明免费到 12 月 31 日（时区待核验）",
+            "regions": [],
+            "restrictions": "仅限 raven-1 这一模型；评估内容会发送给 OpenRouter 及其提供方 LangChain 处理，敏感轨迹需自行评估数据风险。免费期结束后是否恢复收费及价格官方未说明，待核验。未替用户注册或调用。"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "source": "halfday-script",
+          "generated_at": "2026-12-17T10:19:46+08:00",
+          "item_count": 1
+        }
+      ],
+      "meta": {
+        "empty_message": "本次未找到同时满足最近12小时新鲜度与可核验要求的新优惠（不等于全网无优惠）。",
+        "source_meta": {
+          "window_start": "2026-12-16T22:09:40+08:00",
+          "window_end": "2026-12-17T10:10:10+08:00",
+          "slot": "morning",
+          "halfday_script": true,
+          "morning_added": 0,
+          "morning_item_count_before": 1,
+          "ingest_note": "morning append 2026-12-17: added 0 deals; kept prior 1 untouched."
+        },
+        "ingest_source": "halfday-script"
+      }
+    }
+  }
+}

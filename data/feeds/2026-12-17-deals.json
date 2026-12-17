@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "edition_date": "2026-12-17",
+  "channel": "deals",
+  "source": "halfday-script",
+  "generated_at": "2026-12-17T10:19:46+08:00",
+  "items": [
+    {
+      "id": "deal:2133312101859164660",
+      "title": "OpenRouter 限时免费开放 raven-1：LangChain 的 agent 轨迹评估模型，免费到 12 月 31 日",
+      "summary": "OpenRouter 官方宣布 LangChain 的 raven-1 现已在 OpenRouter 上免费，免费到 12 月 31 日。模型页介绍它是 LangChain 的轨迹模型，可对 agent 运行轨迹提出是非、选择和打分（最多 10 级）问题，适合评估和监控 agent 运行，上下文 5M，12 月 16 日上线。",
+      "source_url": "https://x.com/OpenRouter/status/2133312101859164660",
+      "playable_url": "https://openrouter.ai/langchain/raven-1",
+      "author": "@OpenRouter",
+      "published_at": "2026-12-17T05:23:34+08:00",
+      "author_claim": "raven-1 is now free on OpenRouter through Dec 31. \n\nGo eval all your agent runs https://t.co/hsIfh8FoYm https://t.co/dCpRplxpBc",
+      "verified_evidence": "本轮于北京时间 2026-12-17 上午打开 OpenRouter 模型页 https://openrouter.ai/langchain/raven-1 ，HTTP 200，标题「raven-1 (free) - API Pricing & Providers | OpenRouter」，写明 Price Free、Context 5.0M、Released Dec 16, 2026；“免费到 12 月 31 日”来自 @OpenRouter 官方帖，模型页上未见截止日期原文。未替用户调用。",
+      "verified_at": "2026-12-17T10:19:36+08:00",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "notes": "A 类：限时免费模型。@OpenRouter 官方账号北京时间 12-17 05:23 发布，在窗口内，此前各期未收录。免费速率限制、截止具体时区待核验。",
+      "score": 18,
+      "deal": {
+        "threshold": "通过 OpenRouter 调用 langchain/raven-1；需要 OpenRouter 账号和 API Key，免费模型是否有速率或每日上限官方未写明，待核验。",
+        "deadline": "官方帖写明免费到 12 月 31 日（时区待核验）",
+        "regions": [],
+        "restrictions": "仅限 raven-1 这一模型；评估内容会发送给 OpenRouter 及其提供方 LangChain 处理，敏感轨迹需自行评估数据风险。免费期结束后是否恢复收费及价格官方未说明，待核验。未替用户注册或调用。"
+      }
+    }
+  ],
+  "channel_meta": {
+    "empty_message": "本次未找到同时满足最近12小时新鲜度与可核验要求的新优惠（不等于全网无优惠）。"
+  },
+  "source_meta": {
+    "window_start": "2026-12-16T22:09:40+08:00",
+    "window_end": "2026-12-17T10:10:10+08:00",
+    "slot": "morning",
+    "halfday_script": true,
+    "morning_added": 0,
+    "morning_item_count_before": 1,
+    "ingest_note": "morning append 2026-12-17: added 0 deals; kept prior 1 untouched."
+  }
+}

@@ -1,163 +1,85 @@
 {
-  "edition_date": "2026-12-16",
-  "edition_url": "e/2026-12-16.html",
+  "edition_date": "2026-12-17",
+  "edition_url": "e/2026-12-17.html",
   "counts": {
     "daily": 12,
-    "builder": 12,
-    "deals": 0
+    "builder": 6,
+    "deals": 1
   },
   "builder_items": [
     {
-      "id": "builder:2132851869806448820",
-      "title": "GPT Dragons：走进山洞看 33 个 OpenAI 模型各画一条龙",
-      "author": "@mhmazur",
-      "source_url": "https://x.com/mhmazur/status/2132851869806448820",
-      "playable_url": "https://dreamfield.gg/gpt-dragons",
+      "id": "builder:2133221141942784110",
+      "title": "行き先のない列車 Nowhere Train：当列车长，只给“人”开门的电车恐怖游戏",
+      "author": "@SloppyGamez",
+      "source_url": "https://x.com/SloppyGamez/status/2133221141942784110",
+      "playable_url": "https://sloppier.itch.io/nowhere-train",
       "repo_url": null,
-      "published_beijing": "2026-12-15 22:54 北京时间",
+      "published_beijing": "2026-12-16 23:22 北京时间",
       "verification_tags": [
         "author_claim",
         "untested"
       ]
     },
     {
-      "id": "builder:2133069343558942831",
-      "title": "After Rain：用红狐视角逛森林和地下洞穴",
-      "author": "@thebuggeddev",
-      "source_url": "https://x.com/thebuggeddev/status/2133069343558942831",
-      "playable_url": "https://after-rain-foxwood.thebuggeddev.chatgpt.site/",
-      "repo_url": null,
-      "published_beijing": "2026-12-16 13:18 北京时间",
+      "id": "builder:2133204050242113982",
+      "title": "Meng To 的 3D 个人网站与教程：用 three.js 做可探索的东京公寓",
+      "author": "@MengTo",
+      "source_url": "https://x.com/MengTo/status/2133204050242113982",
+      "playable_url": "https://mengto.com/",
+      "repo_url": "https://github.com/MengTo/Skills",
+      "published_beijing": "2026-12-16 22:14 北京时间",
       "verification_tags": [
         "author_claim",
         "untested"
       ]
     },
     {
-      "id": "builder:2133178781695426756",
-      "title": "太阳系尺度体验：光速飞到土星也要近两小时",
-      "author": "@teovito",
-      "source_url": "https://x.com/teovito/status/2133178781695426756",
-      "playable_url": null,
-      "repo_url": null,
-      "published_beijing": "2026-12-16 20:33 北京时间",
+      "id": "builder:2133222828396724334",
+      "title": "Humanoit：开源的浏览器 3D 人体角色编辑器",
+      "author": "@azakhary",
+      "source_url": "https://x.com/azakhary/status/2133222828396724334",
+      "playable_url": "https://humanoit.dev/",
+      "repo_url": "https://github.com/azakhary/humanoit",
+      "published_beijing": "2026-12-16 23:28 北京时间",
       "verification_tags": [
         "author_claim",
         "untested"
       ]
     },
     {
-      "id": "builder:2133180045493719532",
-      "title": "オーケストラでシンバルを鳴らそう：想敲就敲的交响乐小游戏",
-      "author": "@moya_vc",
-      "source_url": "https://x.com/moya_vc/status/2133180045493719532",
-      "playable_url": "https://kimyou-museum.com/cymbal/",
+      "id": "builder:2133292838419148951",
+      "title": "Kestrel Skyline：在曼哈顿楼宇间摆荡滑翔的浏览器蜘蛛侠式游戏",
+      "author": "@16_shazeb",
+      "source_url": "https://x.com/16_shazeb/status/2133292838419148951",
+      "playable_url": "https://kestrel-open-skies.kestrelstudios.workers.dev/",
       "repo_url": null,
-      "published_beijing": "2026-12-16 20:38 北京时间",
+      "published_beijing": "2026-12-17 04:07 北京时间",
       "verification_tags": [
         "author_claim",
         "untested"
       ]
     },
     {
-      "id": "builder:2133181184264036694",
-      "title": "二人で〇〇しないと出られない部屋：两人默契脱出小游戏",
-      "author": "@mameoffice",
-      "source_url": "https://x.com/mameoffice/status/2133181184264036694",
-      "playable_url": "https://mamead.mameoffice.com/games/sync-room",
+      "id": "builder:2133308948262568115",
+      "title": "Iceberg Bay：扮演企鹅找礼物的免费圣诞 3D 浏览器游戏",
+      "author": "@P1xelCollector",
+      "source_url": "https://x.com/P1xelCollector/status/2133308948262568115",
+      "playable_url": "https://icebergbay.p1xel.app/",
       "repo_url": null,
-      "published_beijing": "2026-12-16 20:43 北京时间",
+      "published_beijing": "2026-12-17 05:11 北京时间",
       "verification_tags": [
         "author_claim",
         "untested"
       ]
     },
     {
-      "id": "builder:2132843420809154913",
-      "title": "葦沢かもめ实测：用 GPT-6.3 Astra 做能语音聊天的开放世界",
-      "author": "@AshizawaKamome",
-      "source_url": "https://x.com/AshizawaKamome/status/2132843420809154913",
-      "playable_url": "https://note.com/ashizawakamome/n/n302d5ebb35b5",
-      "repo_url": null,
-      "published_beijing": "2026-12-15 22:21 北京时间",
-      "verification_tags": [
-        "author_claim",
-        "untested"
-      ]
-    },
-    {
-      "id": "builder:2132916065277763670",
-      "title": "Powderline：在手机上用 5 句提示做出的滑雪 U 型池游戏",
-      "author": "@pixelmind0",
-      "source_url": "https://x.com/pixelmind0/status/2132916065277763670",
-      "playable_url": "https://powderline.island-digital.net/",
-      "repo_url": null,
-      "published_beijing": "2026-12-16 03:09 北京时间",
-      "verification_tags": [
-        "author_claim",
-        "untested"
-      ]
-    },
-    {
-      "id": "builder:2132978425145258111",
-      "title": "Umarell FM：一边干活一边看的程序化工地电台",
-      "author": "@_hermitoad",
-      "source_url": "https://x.com/_hermitoad/status/2132978425145258111",
-      "playable_url": "https://umarell-fm.pages.dev/",
-      "repo_url": null,
-      "published_beijing": "2026-12-16 07:17 北京时间",
-      "verification_tags": [
-        "author_claim",
-        "untested"
-      ]
-    },
-    {
-      "id": "builder:2132917582810546224",
-      "title": "Honey Riot：带蜜蜂“亡灵术”的割草类网页游戏",
-      "author": "@MoAlsoda",
-      "source_url": "https://x.com/MoAlsoda/status/2132917582810546224",
-      "playable_url": "https://alsodagames.itch.io/honey-riot",
-      "repo_url": null,
-      "published_beijing": "2026-12-16 03:15 北京时间",
-      "verification_tags": [
-        "author_claim",
-        "untested"
-      ]
-    },
-    {
-      "id": "builder:2132921659682341192",
-      "title": "AI-games-MCP：让 Claude Code、Codex 通过 MCP 玩星露谷等游戏",
-      "author": "@schizophyllume",
-      "source_url": "https://x.com/schizophyllume/status/2132921659682341192",
-      "playable_url": "https://github.com/schizophyllume/AI-games-MCP",
-      "repo_url": "https://github.com/schizophyllume/AI-games-MCP",
-      "published_beijing": "2026-12-16 03:32 北京时间",
-      "verification_tags": [
-        "author_claim",
-        "untested"
-      ]
-    },
-    {
-      "id": "builder:2132922605128606155",
-      "title": "BEAT BOXER：跟着节拍出拳的浏览器节奏拳击",
-      "author": "@s_lempens",
-      "source_url": "https://x.com/s_lempens/status/2132922605128606155",
-      "playable_url": "https://beat-boxer-game.vercel.app/",
-      "repo_url": null,
-      "published_beijing": "2026-12-16 03:35 北京时间",
-      "verification_tags": [
-        "author_claim",
-        "untested"
-      ]
-    },
-    {
-      "id": "builder:2132921930709864558",
-      "title": "光谷空轨 3D：拆开看武汉“倒挂列车”的轮子藏在哪",
-      "author": "@vaaisshnav",
-      "source_url": "https://x.com/vaaisshnav/status/2132921930709864558",
-      "playable_url": "https://upsidedowntrain.vercel.app/",
-      "repo_url": null,
-      "published_beijing": "2026-12-16 03:33 北京时间",
+      "id": "builder:2133376272071868877",
+      "title": "GeoloJS：Three.js 程序化岩石、巨石与崖壁生成器",
+      "author": "@maxliebscher",
+      "source_url": "https://x.com/maxliebscher/status/2133376272071868877",
+      "playable_url": "https://maxliebscher.github.io/GeoloJS/",
+      "repo_url": "https://github.com/maxliebscher/GeoloJS",
+      "published_beijing": "2026-12-17 09:38 北京时间",
       "verification_tags": [
         "author_claim",
         "untested"
@@ -166,9 +88,9 @@
   ],
   "deals_empty_message": "本次未找到同时满足最近12小时新鲜度与可核验要求的新优惠（不等于全网无优惠）。",
   "daily_empty_message": "当日暂无 AI 动态生成结果。",
-  "legacy_daily_url": "2026-12-16.html",
-  "daily_source_date": "2026-12-16",
+  "legacy_daily_url": "2026-12-17.html",
+  "daily_source_date": "2026-12-17",
   "daily_ingest_source": "aihot-news-api-v1-dailies",
-  "daily_official_page": "https://aihot.news/daily/2026-12-16",
-  "note": "网站预览：完整结果在期次页。日报栏目日期=2026-12-16（AIHOT 第三方汇总转载，未独立核验）；官方页=https://aihot.news/daily/2026-12-16。统一飞书摘要发送与生产切流尚未启用。"
+  "daily_official_page": "https://aihot.news/daily/2026-12-17",
+  "note": "网站预览：完整结果在期次页。日报栏目日期=2026-12-17（AIHOT 第三方汇总转载，未独立核验）；官方页=https://aihot.news/daily/2026-12-17。统一飞书摘要发送与生产切流尚未启用。"
 }
