@@ -3,10 +3,36 @@
   "edition_url": "e/2026-12-17.html",
   "counts": {
     "daily": 12,
-    "builder": 6,
-    "deals": 1
+    "builder": 10,
+    "deals": 2
   },
   "builder_items": [
+    {
+      "id": "builder:2133494429512261704",
+      "title": "SHIFT RIOT：在浏览器里开夜间霓虹城市的赛车游戏",
+      "author": "@CaffinatedAK",
+      "source_url": "https://x.com/CaffinatedAK/status/2133494429512261704",
+      "playable_url": "https://shift-riot.vercel.app/",
+      "repo_url": null,
+      "published_beijing": "2026-12-17 17:28 北京时间",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ]
+    },
+    {
+      "id": "builder:2133528826768416841",
+      "title": "Vocabula：155 个让 AI 做出你想要效果的提示词“行话”，每个都带前后对比演示",
+      "author": "@0xEnsp1re",
+      "source_url": "https://x.com/0xEnsp1re/status/2133528826768416841",
+      "playable_url": "https://vocabula-vibe.vercel.app/",
+      "repo_url": null,
+      "published_beijing": "2026-12-17 19:44 北京时间",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ]
+    },
     {
       "id": "builder:2133221141942784110",
       "title": "行き先のない列車 Nowhere Train：当列车长，只给“人”开门的电车恐怖游戏",
@@ -15,6 +41,19 @@
       "playable_url": "https://sloppier.itch.io/nowhere-train",
       "repo_url": null,
       "published_beijing": "2026-12-16 23:22 北京时间",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ]
+    },
+    {
+      "id": "builder:2133521669624914102",
+      "title": "現ノ森駅：可切换春夏秋冬的 Three.js 无人小站，作者附上完整提示词",
+      "author": "@sho4771k",
+      "source_url": "https://x.com/sho4771k/status/2133521669624914102",
+      "playable_url": "https://ai.shoya-kajita.com/001/",
+      "repo_url": null,
+      "published_beijing": "2026-12-17 19:16 北京时间",
       "verification_tags": [
         "author_claim",
         "untested"
@@ -57,6 +96,20 @@
       "verification_tags": [
         "author_claim",
         "untested"
+      ]
+    },
+    {
+      "id": "builder:2133526140291821755",
+      "title": "Vesper Sunfall：作者用 GPT Astra 6.3 做的开源浏览器 3D 游戏",
+      "author": "@pradeepXkapoor",
+      "source_url": "https://x.com/pradeepXkapoor/status/2133526140291821755",
+      "playable_url": "https://vesper-sunfall.lazypers.chatgpt.site/",
+      "repo_url": null,
+      "published_beijing": "2026-12-17 19:34 北京时间",
+      "verification_tags": [
+        "author_claim",
+        "untested",
+        "unverified_upstream"
       ]
     },
     {

@@ -1,6 +1,6 @@
 {
   "edition_date": "2026-12-17",
-  "updated_at": "2026-12-17T02:19:55Z",
+  "updated_at": "2026-12-17T14:11:31Z",
   "channels": {
     "daily": {
       "items": [
@@ -319,6 +319,42 @@
     "builder": {
       "items": [
         {
+          "id": "builder:2133494429512261704",
+          "source_url": "https://x.com/CaffinatedAK/status/2133494429512261704",
+          "author": "@CaffinatedAK",
+          "published_at": "2026-12-17T17:28:05+08:00",
+          "author_claim": "I built a racing game that runs entirely in your browser.\n\nAnd somehow, my favourite thing to do in it is just drive.\n\nIt’s called SHIFT RIOT, and you can play it today.\n\nI wanted to recreate that feeling of driving through a city at 2am. Music turned up, rain on the windshield, neon lights reflecting off the bonnet, and absolutely nowhere to be.\n\nSo I built it.\n\nWith Codex, Blender, Three.js and WebGPU. From procedurally generated cities and custom-built cars to real-time reflections and music generated entirely in code.\n\nAll running inside a browser.\n\nNo installation. No downloads. Just you and your keyboard.\n\nhttps://t.co/1Q6NaaZ2Lk\n\nTurn up the volume and take it for a spin. \n\nWhich city should I build next?",
+          "verified_at": "2026-12-17T22:11:20+08:00",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "title": "SHIFT RIOT：在浏览器里开夜间霓虹城市的赛车游戏",
+          "summary": "独立作者用 Codex、Blender、Three.js 和 WebGPU 做的浏览器赛车游戏，作者称城市为程序化生成、车辆自建、实时反射，连音乐也由代码生成；免安装，键盘 WASD 驾驶、空格漂移，有比赛和自由漫游两种模式。作者说最喜欢的玩法就是凌晨两点在雨夜城市里随便开。",
+          "playable_url": "https://shift-riot.vercel.app/",
+          "verified_evidence": "本轮于北京时间 2026-12-17 晚打开 https://shift-riot.vercel.app/ ，HTTP 200，页面含 OCEAN DRIVE、Start race、FREE ROAM、WASD Drive / SPACE Drift 等操作说明。未实际游玩。",
+          "score": 8,
+          "notes": "帖子在本轮窗口内（北京时间 17:28），此前各期未收录。"
+        },
+        {
+          "id": "builder:2133528826768416841",
+          "source_url": "https://x.com/0xEnsp1re/status/2133528826768416841",
+          "author": "@0xEnsp1re",
+          "published_at": "2026-12-17T19:44:46+08:00",
+          "author_claim": "i got inspired by xQc's stream, he was told to use some words for vibe coding but he didn't know what they mean\n\nso i made a site with words that make ai build what you mean\n\nevery word has a plain meaning, the prompt without and with the word, a live before/after demo and more\n\nas @poteto said, \"learn new words. you can only ask for what you can imagine\"\n\nif you know a word that should be there, you can suggest it or add it yourself on github, it's open source\n\nhttps://t.co/LSP5e1iboC",
+          "verified_at": "2026-12-17T22:11:20+08:00",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "title": "Vocabula：155 个让 AI 做出你想要效果的提示词“行话”，每个都带前后对比演示",
+          "summary": "作者看到 xQc 直播 vibe coding 时听不懂别人教的术语，于是做了这个网站：收录 155 个设计/前端用词，每个词给出白话解释、不带这个词和带上这个词的提示词，以及两种结果的实时对比演示。项目开源，可在 GitHub 上补充新词。适合想把提示词写得更准的人照着用。",
+          "playable_url": "https://vocabula-vibe.vercel.app/",
+          "verified_evidence": "本轮于北京时间 2026-12-17 晚打开 https://vocabula-vibe.vercel.app/ ，HTTP 200，标题「Vocabula: words that change what AI builds」，页面写明 155 个词，每个含 plain meaning、with/without prompt 与 live demo。GitHub 仓库地址未在本轮核到。",
+          "score": 8,
+          "notes": "帖子在本轮窗口内（北京时间 19:44），此前各期未收录。"
+        },
+        {
           "id": "builder:2133221141942784110",
           "title": "行き先のない列車 Nowhere Train：当列车长，只给“人”开门的电车恐怖游戏",
           "summary": "日本作者 Sloppier 做的第一人称短篇恐怖游戏：夜里你在四节车厢的通勤电车上当列车长，每站都有“乘客”等着上车，但其中混着长得和人一模一样的东西。要用手里的电话在车厢间切换、观察站台，只给真正的人开门；两节车厢出事这趟车就完了。每次路线从 18 个日本车站里随机抽取，itch.io 上浏览器直接玩，电脑和手机都行。",
@@ -335,6 +371,24 @@
             "untested"
           ],
           "verified_at": "2026-12-17T10:19:36+08:00"
+        },
+        {
+          "id": "builder:2133521669624914102",
+          "source_url": "https://x.com/sho4771k/status/2133521669624914102",
+          "author": "@sho4771k",
+          "published_at": "2026-12-17T19:16:19+08:00",
+          "author_claim": "GPT-6.3 Astra\n1時間ちょっと試してみた、AIのすごいパワーを感じた\n\n現ノ森駅を春夏秋冬で楽しめるようにしたから、作業用BGMとしても使えるようにした\n\n▶︎ demo url：https://t.co/mzJxG2K9I2\n\n▼ プロンプト ▼\nThree.js https://t.co/tNxzkyAIpQ",
+          "verified_at": "2026-12-17T22:11:20+08:00",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "title": "現ノ森駅：可切换春夏秋冬的 Three.js 无人小站，作者附上完整提示词",
+          "summary": "日本作者用 GPT-6.3 Astra 试了一个多小时做出的 Three.js 场景：一个森林里的无人车站，可以在春夏秋冬之间切换，作者说也能当工作时的背景 BGM 画面。原帖附了生成用的提示词，适合想照着做氛围类 3D 小场景的人参考。",
+          "playable_url": "https://ai.shoya-kajita.com/001/",
+          "verified_evidence": "本轮于北京时间 2026-12-17 晚打开 https://ai.shoya-kajita.com/001/ ，HTTP 200，标题「現ノ森 ｜ 無人駅」，页面显示「現ノ森駅 01 - UTSUSHIMORI」。未实际体验四季切换；提示词全文见原帖，本轮未逐字核对。",
+          "score": 7,
+          "notes": "帖子在本轮窗口内（北京时间 19:16），此前各期未收录。"
         },
         {
           "id": "builder:2133204050242113982",
@@ -393,6 +447,25 @@
           "verified_at": "2026-12-17T10:19:36+08:00"
         },
         {
+          "id": "builder:2133526140291821755",
+          "source_url": "https://x.com/pradeepXkapoor/status/2133526140291821755",
+          "author": "@pradeepXkapoor",
+          "published_at": "2026-12-17T19:34:05+08:00",
+          "author_claim": "I think I may have taken this too far!! \n\nCreated a game with GPT Astra 6.3 that can run in a browser, this took 30% of weekly limit. Made it Open source, repo added in replies :)\n\nPlay it here: https://t.co/btmxhOxLhE\n\nI tried to push the graphics as much as I can while still https://t.co/SbH523UW8T",
+          "verified_at": "2026-12-17T22:11:20+08:00",
+          "verification_tags": [
+            "author_claim",
+            "untested",
+            "unverified_upstream"
+          ],
+          "title": "Vesper Sunfall：作者用 GPT Astra 6.3 做的开源浏览器 3D 游戏",
+          "summary": "作者称用 GPT Astra 6.3 做了一款能在浏览器里跑的游戏，尽量把画面做到极致，花掉了约 30% 的周额度；游戏部署在 chatgpt.site，作者说已开源、仓库链接放在回复里。",
+          "playable_url": "https://vesper-sunfall.lazypers.chatgpt.site/",
+          "verified_evidence": "本轮于北京时间 2026-12-17 晚通过帖内短链解析到 https://vesper-sunfall.lazypers.chatgpt.site/ ，HTTP 200；网页抓取未能取到页面内容，玩法与开源仓库均待核验。",
+          "score": 6,
+          "notes": "帖子在本轮窗口内（北京时间 19:34），此前各期未收录。"
+        },
+        {
           "id": "builder:2133308948262568115",
           "title": "Iceberg Bay：扮演企鹅找礼物的免费圣诞 3D 浏览器游戏",
           "summary": "作者发布的免费圣诞主题 3D 浏览器游戏：你扮演一只企鹅，在 Iceberg Bay 里找齐五份礼物、拜访动物、完成“乖孩子名单”，最后看极光。作者称电脑和手机都能玩，支持各类主机手柄，适合节日期间和孩子一起玩。",
@@ -440,17 +513,24 @@
           "source": "halfday-script",
           "generated_at": "2026-12-17T10:19:46+08:00",
           "item_count": 6
+        },
+        {
+          "source": "halfday-script",
+          "generated_at": "2026-12-17T22:11:20+08:00",
+          "item_count": 10
         }
       ],
       "meta": {
         "source_meta": {
-          "window_start": "2026-12-16T22:09:40+08:00",
-          "window_end": "2026-12-17T10:10:10+08:00",
-          "slot": "morning",
+          "window_start": "2026-12-17T10:10:10+08:00",
+          "window_end": "2026-12-17T22:02:54+08:00",
+          "slot": "evening",
           "halfday_script": true,
           "morning_added": 0,
           "morning_item_count_before": 6,
-          "ingest_note": "morning append 2026-12-17: added 0 builder; kept prior 6 untouched."
+          "ingest_note": "evening append 2026-12-17: added 4 builder; kept prior 6 untouched.",
+          "evening_added": 4,
+          "evening_item_count_before": 6
         },
         "ingest_source": "halfday-script"
       }
@@ -480,6 +560,30 @@
             "regions": [],
             "restrictions": "仅限 raven-1 这一模型；评估内容会发送给 OpenRouter 及其提供方 LangChain 处理，敏感轨迹需自行评估数据风险。免费期结束后是否恢复收费及价格官方未说明，待核验。未替用户注册或调用。"
           }
+        },
+        {
+          "id": "deal:replit-holiday-promo-2026",
+          "title": "Replit Pro 免费 2 个月：限 12 月 31 日前用企业邮箱新注册，免绑卡",
+          "summary": "Replit 官方活动页写明：活动期内用符合条件的公司域名企业邮箱注册并验证邮箱，即可免费获得 2 个月 Replit Pro（从验证时起算），无需信用卡，每人限一次。Pro 含最多 15 名协作者、最多 10 个并行 Agent 任务及可结转的工作区额度。个人邮箱和已有订阅账号绑定的邮箱不符合条件。线索来自中文羊毛汇总帖，条款以官方页为准。",
+          "source_url": "https://replit.com/holiday-promo-2026",
+          "playable_url": "https://replit.com/holiday-promo-2026",
+          "author": "Replit",
+          "published_at": "2026-12-17T19:44:37+08:00",
+          "author_claim": "Valid December 10, 2026 through December 31, 2026, 11:59 p.m. PST. Eligible users who verify their email receive 2 months of Replit Pro free, starting at verification. No credit card required.",
+          "verified_evidence": "本轮于北京时间 2026-12-17 晚打开 https://replit.com/holiday-promo-2026 ，标题「Two free months of Replit Pro | Replit」，条款写明活动期 2026-12-10 至 2026-12-31 23:59 PST、需在活动期内用 Replit 认定的合格公司域名企业邮箱注册、个人邮箱及已有订阅账号的邮箱不符合、免信用卡、每人限一次、可因欺诈或误用撤销。未替用户注册。线索来源：https://x.com/cy666cy666/status/2133528789464355022",
+          "verified_at": "2026-12-17T22:11:20+08:00",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "notes": "A 类：试用赠送。活动 12 月 10 日开始，本轮窗口内经汇总帖出现，此前各期未收录。哪些公司域名算合格由 Replit 判定，汇总帖称 .xyz 邮箱有人失败，属传闻待核验。",
+          "score": 15,
+          "deal": {
+            "threshold": "活动期内新注册 Replit，并用 Replit 认定合格的公司域名企业邮箱完成验证；个人邮箱、已绑定现有订阅的邮箱不符合。",
+            "deadline": "2026-12-31 23:59 PST",
+            "regions": [],
+            "restrictions": "每人限一次、不可转让、无现金价值；Replit 可因欺诈、滥用或错误撤销；官方提示用户需自行遵守雇主政策。2 个月到期后是否自动转付费，官方页未写明，待核验。 截止时间折合北京时间 2027-01-01 15:59。"
+          }
         }
       ],
       "sources": [
@@ -487,20 +591,27 @@
           "source": "halfday-script",
           "generated_at": "2026-12-17T10:19:46+08:00",
           "item_count": 1
+        },
+        {
+          "source": "halfday-script",
+          "generated_at": "2026-12-17T22:11:20+08:00",
+          "item_count": 2
         }
       ],
       "meta": {
-        "empty_message": "本次未找到同时满足最近12小时新鲜度与可核验要求的新优惠（不等于全网无优惠）。",
         "source_meta": {
-          "window_start": "2026-12-16T22:09:40+08:00",
-          "window_end": "2026-12-17T10:10:10+08:00",
-          "slot": "morning",
+          "window_start": "2026-12-17T10:10:10+08:00",
+          "window_end": "2026-12-17T22:02:54+08:00",
+          "slot": "evening",
           "halfday_script": true,
           "morning_added": 0,
           "morning_item_count_before": 1,
-          "ingest_note": "morning append 2026-12-17: added 0 deals; kept prior 1 untouched."
+          "ingest_note": "evening append 2026-12-17: added 1 deals; kept prior 1 untouched.",
+          "evening_added": 1,
+          "evening_item_count_before": 1
         },
-        "ingest_source": "halfday-script"
+        "ingest_source": "halfday-script",
+        "empty_message": "本次未找到同时满足最近12小时新鲜度与可核验要求的新优惠（不等于全网无优惠）。"
       }
     }
   }

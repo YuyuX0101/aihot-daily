@@ -3,7 +3,7 @@
   "edition_date": "2026-12-17",
   "channel": "deals",
   "source": "halfday-script",
-  "generated_at": "2026-12-17T10:19:46+08:00",
+  "generated_at": "2026-12-17T22:11:20+08:00",
   "items": [
     {
       "id": "deal:2133312101859164660",
@@ -28,18 +28,44 @@
         "regions": [],
         "restrictions": "仅限 raven-1 这一模型；评估内容会发送给 OpenRouter 及其提供方 LangChain 处理，敏感轨迹需自行评估数据风险。免费期结束后是否恢复收费及价格官方未说明，待核验。未替用户注册或调用。"
       }
+    },
+    {
+      "id": "deal:replit-holiday-promo-2026",
+      "title": "Replit Pro 免费 2 个月：限 12 月 31 日前用企业邮箱新注册，免绑卡",
+      "summary": "Replit 官方活动页写明：活动期内用符合条件的公司域名企业邮箱注册并验证邮箱，即可免费获得 2 个月 Replit Pro（从验证时起算），无需信用卡，每人限一次。Pro 含最多 15 名协作者、最多 10 个并行 Agent 任务及可结转的工作区额度。个人邮箱和已有订阅账号绑定的邮箱不符合条件。线索来自中文羊毛汇总帖，条款以官方页为准。",
+      "source_url": "https://replit.com/holiday-promo-2026",
+      "playable_url": "https://replit.com/holiday-promo-2026",
+      "author": "Replit",
+      "published_at": "2026-12-17T19:44:37+08:00",
+      "author_claim": "Valid December 10, 2026 through December 31, 2026, 11:59 p.m. PST. Eligible users who verify their email receive 2 months of Replit Pro free, starting at verification. No credit card required.",
+      "verified_evidence": "本轮于北京时间 2026-12-17 晚打开 https://replit.com/holiday-promo-2026 ，标题「Two free months of Replit Pro | Replit」，条款写明活动期 2026-12-10 至 2026-12-31 23:59 PST、需在活动期内用 Replit 认定的合格公司域名企业邮箱注册、个人邮箱及已有订阅账号的邮箱不符合、免信用卡、每人限一次、可因欺诈或误用撤销。未替用户注册。线索来源：https://x.com/cy666cy666/status/2133528789464355022",
+      "verified_at": "2026-12-17T22:11:20+08:00",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "notes": "A 类：试用赠送。活动 12 月 10 日开始，本轮窗口内经汇总帖出现，此前各期未收录。哪些公司域名算合格由 Replit 判定，汇总帖称 .xyz 邮箱有人失败，属传闻待核验。",
+      "score": 15,
+      "deal": {
+        "threshold": "活动期内新注册 Replit，并用 Replit 认定合格的公司域名企业邮箱完成验证；个人邮箱、已绑定现有订阅的邮箱不符合。",
+        "deadline": "2026-12-31 23:59 PST",
+        "regions": [],
+        "restrictions": "每人限一次、不可转让、无现金价值；Replit 可因欺诈、滥用或错误撤销；官方提示用户需自行遵守雇主政策。2 个月到期后是否自动转付费，官方页未写明，待核验。 截止时间折合北京时间 2027-01-01 15:59。"
+      }
     }
   ],
   "channel_meta": {
     "empty_message": "本次未找到同时满足最近12小时新鲜度与可核验要求的新优惠（不等于全网无优惠）。"
   },
   "source_meta": {
-    "window_start": "2026-12-16T22:09:40+08:00",
-    "window_end": "2026-12-17T10:10:10+08:00",
-    "slot": "morning",
+    "window_start": "2026-12-17T10:10:10+08:00",
+    "window_end": "2026-12-17T22:02:54+08:00",
+    "slot": "evening",
     "halfday_script": true,
     "morning_added": 0,
     "morning_item_count_before": 1,
-    "ingest_note": "morning append 2026-12-17: added 0 deals; kept prior 1 untouched."
+    "ingest_note": "evening append 2026-12-17: added 1 deals; kept prior 1 untouched.",
+    "evening_added": 1,
+    "evening_item_count_before": 1
   }
 }

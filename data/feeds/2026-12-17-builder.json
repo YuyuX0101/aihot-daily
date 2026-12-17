@@ -3,7 +3,7 @@
   "edition_date": "2026-12-17",
   "channel": "builder",
   "source": "halfday-script",
-  "generated_at": "2026-12-17T10:19:46+08:00",
+  "generated_at": "2026-12-17T22:11:20+08:00",
   "items": [
     {
       "id": "builder:2133221141942784110",
@@ -115,16 +115,91 @@
         "untested"
       ],
       "verified_at": "2026-12-17T10:19:36+08:00"
+    },
+    {
+      "id": "builder:2133494429512261704",
+      "source_url": "https://x.com/CaffinatedAK/status/2133494429512261704",
+      "author": "@CaffinatedAK",
+      "published_at": "2026-12-17T17:28:05+08:00",
+      "author_claim": "I built a racing game that runs entirely in your browser.\n\nAnd somehow, my favourite thing to do in it is just drive.\n\nIt’s called SHIFT RIOT, and you can play it today.\n\nI wanted to recreate that feeling of driving through a city at 2am. Music turned up, rain on the windshield, neon lights reflecting off the bonnet, and absolutely nowhere to be.\n\nSo I built it.\n\nWith Codex, Blender, Three.js and WebGPU. From procedurally generated cities and custom-built cars to real-time reflections and music generated entirely in code.\n\nAll running inside a browser.\n\nNo installation. No downloads. Just you and your keyboard.\n\nhttps://t.co/1Q6NaaZ2Lk\n\nTurn up the volume and take it for a spin. \n\nWhich city should I build next?",
+      "verified_at": "2026-12-17T22:11:20+08:00",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "title": "SHIFT RIOT：在浏览器里开夜间霓虹城市的赛车游戏",
+      "summary": "独立作者用 Codex、Blender、Three.js 和 WebGPU 做的浏览器赛车游戏，作者称城市为程序化生成、车辆自建、实时反射，连音乐也由代码生成；免安装，键盘 WASD 驾驶、空格漂移，有比赛和自由漫游两种模式。作者说最喜欢的玩法就是凌晨两点在雨夜城市里随便开。",
+      "playable_url": "https://shift-riot.vercel.app/",
+      "verified_evidence": "本轮于北京时间 2026-12-17 晚打开 https://shift-riot.vercel.app/ ，HTTP 200，页面含 OCEAN DRIVE、Start race、FREE ROAM、WASD Drive / SPACE Drift 等操作说明。未实际游玩。",
+      "score": 8,
+      "notes": "帖子在本轮窗口内（北京时间 17:28），此前各期未收录。"
+    },
+    {
+      "id": "builder:2133528826768416841",
+      "source_url": "https://x.com/0xEnsp1re/status/2133528826768416841",
+      "author": "@0xEnsp1re",
+      "published_at": "2026-12-17T19:44:46+08:00",
+      "author_claim": "i got inspired by xQc's stream, he was told to use some words for vibe coding but he didn't know what they mean\n\nso i made a site with words that make ai build what you mean\n\nevery word has a plain meaning, the prompt without and with the word, a live before/after demo and more\n\nas @poteto said, \"learn new words. you can only ask for what you can imagine\"\n\nif you know a word that should be there, you can suggest it or add it yourself on github, it's open source\n\nhttps://t.co/LSP5e1iboC",
+      "verified_at": "2026-12-17T22:11:20+08:00",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "title": "Vocabula：155 个让 AI 做出你想要效果的提示词“行话”，每个都带前后对比演示",
+      "summary": "作者看到 xQc 直播 vibe coding 时听不懂别人教的术语，于是做了这个网站：收录 155 个设计/前端用词，每个词给出白话解释、不带这个词和带上这个词的提示词，以及两种结果的实时对比演示。项目开源，可在 GitHub 上补充新词。适合想把提示词写得更准的人照着用。",
+      "playable_url": "https://vocabula-vibe.vercel.app/",
+      "verified_evidence": "本轮于北京时间 2026-12-17 晚打开 https://vocabula-vibe.vercel.app/ ，HTTP 200，标题「Vocabula: words that change what AI builds」，页面写明 155 个词，每个含 plain meaning、with/without prompt 与 live demo。GitHub 仓库地址未在本轮核到。",
+      "score": 8,
+      "notes": "帖子在本轮窗口内（北京时间 19:44），此前各期未收录。"
+    },
+    {
+      "id": "builder:2133521669624914102",
+      "source_url": "https://x.com/sho4771k/status/2133521669624914102",
+      "author": "@sho4771k",
+      "published_at": "2026-12-17T19:16:19+08:00",
+      "author_claim": "GPT-6.3 Astra\n1時間ちょっと試してみた、AIのすごいパワーを感じた\n\n現ノ森駅を春夏秋冬で楽しめるようにしたから、作業用BGMとしても使えるようにした\n\n▶︎ demo url：https://t.co/mzJxG2K9I2\n\n▼ プロンプト ▼\nThree.js https://t.co/tNxzkyAIpQ",
+      "verified_at": "2026-12-17T22:11:20+08:00",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "title": "現ノ森駅：可切换春夏秋冬的 Three.js 无人小站，作者附上完整提示词",
+      "summary": "日本作者用 GPT-6.3 Astra 试了一个多小时做出的 Three.js 场景：一个森林里的无人车站，可以在春夏秋冬之间切换，作者说也能当工作时的背景 BGM 画面。原帖附了生成用的提示词，适合想照着做氛围类 3D 小场景的人参考。",
+      "playable_url": "https://ai.shoya-kajita.com/001/",
+      "verified_evidence": "本轮于北京时间 2026-12-17 晚打开 https://ai.shoya-kajita.com/001/ ，HTTP 200，标题「現ノ森 ｜ 無人駅」，页面显示「現ノ森駅 01 - UTSUSHIMORI」。未实际体验四季切换；提示词全文见原帖，本轮未逐字核对。",
+      "score": 7,
+      "notes": "帖子在本轮窗口内（北京时间 19:16），此前各期未收录。"
+    },
+    {
+      "id": "builder:2133526140291821755",
+      "source_url": "https://x.com/pradeepXkapoor/status/2133526140291821755",
+      "author": "@pradeepXkapoor",
+      "published_at": "2026-12-17T19:34:05+08:00",
+      "author_claim": "I think I may have taken this too far!! \n\nCreated a game with GPT Astra 6.3 that can run in a browser, this took 30% of weekly limit. Made it Open source, repo added in replies :)\n\nPlay it here: https://t.co/btmxhOxLhE\n\nI tried to push the graphics as much as I can while still https://t.co/SbH523UW8T",
+      "verified_at": "2026-12-17T22:11:20+08:00",
+      "verification_tags": [
+        "author_claim",
+        "untested",
+        "unverified_upstream"
+      ],
+      "title": "Vesper Sunfall：作者用 GPT Astra 6.3 做的开源浏览器 3D 游戏",
+      "summary": "作者称用 GPT Astra 6.3 做了一款能在浏览器里跑的游戏，尽量把画面做到极致，花掉了约 30% 的周额度；游戏部署在 chatgpt.site，作者说已开源、仓库链接放在回复里。",
+      "playable_url": "https://vesper-sunfall.lazypers.chatgpt.site/",
+      "verified_evidence": "本轮于北京时间 2026-12-17 晚通过帖内短链解析到 https://vesper-sunfall.lazypers.chatgpt.site/ ，HTTP 200；网页抓取未能取到页面内容，玩法与开源仓库均待核验。",
+      "score": 6,
+      "notes": "帖子在本轮窗口内（北京时间 19:34），此前各期未收录。"
     }
   ],
   "channel_meta": {},
   "source_meta": {
-    "window_start": "2026-12-16T22:09:40+08:00",
-    "window_end": "2026-12-17T10:10:10+08:00",
-    "slot": "morning",
+    "window_start": "2026-12-17T10:10:10+08:00",
+    "window_end": "2026-12-17T22:02:54+08:00",
+    "slot": "evening",
     "halfday_script": true,
     "morning_added": 0,
     "morning_item_count_before": 6,
-    "ingest_note": "morning append 2026-12-17: added 0 builder; kept prior 6 untouched."
+    "ingest_note": "evening append 2026-12-17: added 4 builder; kept prior 6 untouched.",
+    "evening_added": 4,
+    "evening_item_count_before": 6
   }
 }
