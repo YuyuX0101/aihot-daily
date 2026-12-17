@@ -11,6 +11,20 @@
   },
   "posts": [
     {
+      "id": "2133473420990136781",
+      "handle": "thsottiaux",
+      "published_at": "2026-12-17T08:04:36+00:00",
+      "text": "@bcherny Maybe we should all take 2 months off",
+      "summary": "Tibo 回复 Boris Cherny 关于“Tech Credit”的观察：对方注意到团队有人把工作推迟一两个月，等更强的新模型来更容易地完成。Tibo 开玩笑回了一句：“也许我们都该休两个月假。”属玩笑式回复。"
+    },
+    {
+      "id": "2133467480266011127",
+      "handle": "thsottiaux",
+      "published_at": "2026-12-17T07:40:59+00:00",
+      "text": "@Jason It's already super fast, but there is a significantly faster version on the Pro 500 if you want.",
+      "summary": "Tibo 回复 @Jason。对方说此前在播客里因 Skydive 在桌面上运行太慢、看着着急而评价负面。Tibo 回应称 Skydive 已经非常快，并提到 Pro 500 上还有一个明显更快的版本。属个人回复，非官方发布。"
+    },
+    {
       "id": "2133034930909409477",
       "handle": "thsottiaux",
       "published_at": "2026-12-16T03:02:12+00:00",
@@ -1832,5 +1846,5 @@
     }
   ],
   "source": "bot",
-  "checked_at": "2026-12-16T05:32:48+00:00"
+  "checked_at": "2026-12-17T09:17:27+00:00"
 }
