@@ -3,7 +3,7 @@
   "edition_date": "2026-12-18",
   "channel": "deals",
   "source": "halfday-script",
-  "generated_at": "2026-12-18T10:15:43+08:00",
+  "generated_at": "2026-12-18T22:19:09+08:00",
   "items": [
     {
       "id": "deal:2133564135090896979",
@@ -76,18 +76,92 @@
         "restrictions": "需人工审核通过后发放；6 个月免费期结束后，若账号此前为付费套餐且未主动取消，将恢复按原套餐与价格续费，否则退回 Free 套餐。具体可用地区受 Claude 服务条款约束。未替用户申请。"
       },
       "verified_at": "2026-12-18T10:15:43+08:00"
+    },
+    {
+      "id": "deal:exa-for-startups-credits-202612",
+      "title": "Exa for Startups 计划：早期 AI 项目审核通过送 $2,500 起始 API 额度，充值 1:1 匹配最高再送 $5,000",
+      "summary": "Cursor 等工具底层使用的 AI 联网搜索引擎 Exa 开放 Exa for Startups 扶持计划：符合条件的早期 AI 初创项目（pre-seed 至 A 轮，申请表包含尚未融资/自筹项目选项，且未使用过 Exa 付费套餐）审核通过即获 $2,500 起始 API 额度（6 个月有效），后续充值 1:1 匹配最高再解锁 $5,000（合作机构项目最高可达 $15,000），可用于 Search、Contents、Agent、Websets、Monitors、Snapshot 等 API。此外学生可申 $100、教育者与研究者最高可申 $1,000。",
+      "source_url": "https://x.com/milesfroqx/status/2133854010138599596",
+      "playable_url": "https://exa.ai/startups",
+      "author": "@ExaAILabs / 线索 @milesfroqx",
+      "published_at": "2026-12-18T17:16:55+08:00",
+      "author_claim": "For eligible startups: up to $15,000 in Exa credits, with starting credits ($2.5k) on approval and more unlocked 1:1 ($5k) as you reload. Startups from pre-seed through Series A that are building with AI and are new to Exa's paid plans.",
+      "verified_evidence": "本轮于北京时间 2026-12-18 晚打开官方页面 https://exa.ai/startups （HTTP 200），页内明确写明：$2.5k 起始额度（发放后 6 个月有效）、充值 1:1 匹配最高 $5k（入计划 12 个月内解锁且 12 个月有效）、合作项目最高 $15,000；FAQ 明确适用 pre-seed 至 A 轮且未开过付费版的 AI 项目（表单含 Bootstrapped / 未融资项），每家公司限一次，学生可申 $100、教育/研究者最高 $1,000。未替用户提交申请。",
+      "score": 9,
+      "notes": "A 类：高额度开发者/初创 API 免费 credits，官方页面已核实，往期未收录。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "deal": {
+        "threshold": "面向 pre-seed 至 A 轮的早期 AI 项目（含 Bootstrapped/未融资选项），须未开通过 Exa 付费套餐，每家公司限申请 1 次；学生可另申 $100，教育者/研究者最高 $1,000。",
+        "deadline": "官方未公布截止日期（待核验）",
+        "regions": [],
+        "restrictions": "由 Exa 审核资格（多数自动审核几分钟内出结果），不同合作项目额度不同；额度仅限 Exa API 调用，无现金价值且不可与其他优惠叠加。未替用户申请。"
+      },
+      "verified_at": "2026-12-18T22:19:09+08:00"
+    },
+    {
+      "id": "deal:qoder-ultimate-free-dec-2026",
+      "title": "Qoder 国际版「极致」档位限时每日 0× 限免，超额与全员享 4 折（至 12 月 21 日 23:59）",
+      "summary": "Qoder 国际版在 2026 年 12 月 16 日至 12 月 21 日 23:59（北京时间/UTC+8）推出「极致」（Ultimate）档位限时活动：个人版 Pro、Pro+、Ultra 付费用户每日自动获得专属免费额度，额度内按 0× 计费不扣 Credits（即使 Credits 余额为 0 也可使用，每日零点重置不结转）；超额后以及所有个人用户活动期间均可按 0.8×（原价 2×，相当于 4 折）继续使用，覆盖 Qoder、Qoder IDE、JetBrains 插件与 Qoder CLI。",
+      "source_url": "https://x.com/ymtuanlive/status/2133865269990936673",
+      "playable_url": "https://docs.qoder.com/zh/events/ultimatefreedec",
+      "author": "@Qoder / 线索 @ymtuanlive",
+      "published_at": "2026-12-18T18:01:40+08:00",
+      "author_claim": "2026 年 12 月 16 日至 12 月 21 日 23:59，Qoder 国际版面向个人版用户开放「极致」（Ultimate）档位限时免费与 4 折活动。",
+      "verified_evidence": "本轮于北京时间 2026-12-18 晚打开官方文档 https://docs.qoder.com/zh/events/ultimatefreedec （HTTP 200），页内核实活动时间为 2026-12-16 至 2026-12-21 23:59（UTC+8），Pro/Pro+/Ultra 自动享每日 0× 免费额度且余额为 0 也能用，超额及所有个人用户享 0.8×（原价 2×），Lite/Free/Teams/Enterprise 不参与每日限免。每日具体额度上限以产品内提示为准（待核验）。",
+      "score": 9,
+      "notes": "A/C 类：现有付费订阅限时白送高阶档位每日额度 + 全员 4 折，截止时间明确且官方中文文档完整，往期未收录。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "deal": {
+        "threshold": "每日 0× 免费额度限 Qoder 国际版个人版付费用户（Pro、Pro+、Ultra，不含 Lite、Free、Teams、Enterprise），无需报名自动生效；0.8×（4 折）面向所有个人用户。",
+        "deadline": "2026-12-21 23:59（北京时间）",
+        "regions": [],
+        "restrictions": "每日免费额度于每日 00:00（UTC+8）重置且不结转，具体额度数额官方未在文档写死、以客户端内提示为准；多客户端共享同一份额度；严禁未经授权转接、转售或共享访问，违规可能封禁；部分调用特定模型的功能不计入限免。"
+      },
+      "verified_at": "2026-12-18T22:19:09+08:00"
+    },
+    {
+      "id": "deal:coderouter-free-qwen-coding-202701",
+      "title": "CodeRouter 限时免费开放 Qwen3.8-27B / Qwen3.6-35B-A3B 编码模型 API 至 2027 年 1 月 6 日",
+      "summary": "CodeRouter（与 TokenWatt 同团队运营）将 Qwen3.8-27B、Qwen3.6-35B-A3B 及 pi 适配版（tokenwatt-qwen3.8-27b / tokenwatt-qwen3.6-35b-a3b / tokenwatt-qwen3.8-27b-pi）等 262K 上下文开源编码模型延长免费至北京时间 2027 年 1 月 6 日 08:00（UTC 1 月 6 日 00:00）。免费注册拿 Key 即可接入 Claude Code、Codex、Cursor、Aider 等工具，不扣余额和试用额度。",
+      "source_url": "https://x.com/aloneyue1988/status/2133908559608135925",
+      "playable_url": "https://www.coderouter.io/blog/free-open-models-qwen38-qwen36-pi-claude-code",
+      "author": "CodeRouter / 线索 @aloneyue1988",
+      "published_at": "2026-12-18T20:53:41+08:00",
+      "author_claim": "Update, December 1, 2026: the three models stay free for 30 more days, until January 5, 2027 (January 6, 00:00 UTC). From December 7 the limits are 100 requests a day per account and 1 at a time.",
+      "verified_evidence": "本轮于北京时间 2026-12-18 晚打开官方博客 https://www.coderouter.io/blog/free-open-models-qwen38-qwen36-pi-claude-code （HTTP 200）与接入文档 https://www.coderouter.io/docs/integrations （HTTP 200），确认免费延长至 2027-01-06 00:00 UTC（北京时间 08:00）、每账号每日 100 次请求与并发 1、免费注册拿 Key 即可不扣余额与试用额度；线索帖提到的 12 月 16 日新增 OpenCode/Hermes 适配版未在博客正文页单独核验（标待核验）。",
+      "score": 8,
+      "notes": "A 类：免费编码模型 API，免绑卡可直连 Claude Code/Cursor/Codex 等主力工具，往期未收录。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "deal": {
+        "threshold": "注册 CodeRouter 免费账号并获取 API Key，请求时须明确指定免费模型 ID（如 tokenwatt-qwen3.8-27b 等）。",
+        "deadline": "2027-01-06 08:00（北京时间）",
+        "regions": [],
+        "restrictions": "每账号每天限 100 次免费请求、同时仅限 1 路并发；若在 Direct 模式下账户充有预付余额，超过每日 100 次后会按牌价继续扣费而非返回 429 限流；官方自测基准说明其能力低于前沿闭源模型，更适合日常改小 bug、写测试/文档与代码探索。"
+      },
+      "verified_at": "2026-12-18T22:19:09+08:00"
     }
   ],
   "channel_meta": {
     "empty_message": "本次未找到同时满足最近12小时新鲜度与可核验要求的新优惠（不等于全网无优惠）。"
   },
   "source_meta": {
-    "window_start": "2026-12-17T22:02:54+08:00",
-    "window_end": "2026-12-18T10:07:24+08:00",
-    "slot": "morning",
+    "window_start": "2026-12-18T10:07:24+08:00",
+    "window_end": "2026-12-18T22:10:30+08:00",
+    "slot": "evening",
     "halfday_script": true,
     "morning_added": 3,
     "morning_item_count_before": 0,
-    "ingest_note": "morning append 2026-12-18: added 3 deals; kept prior 0 untouched."
+    "ingest_note": "evening append 2026-12-18: added 3 deals; kept prior 3 untouched.",
+    "evening_added": 3,
+    "evening_item_count_before": 3
   }
 }

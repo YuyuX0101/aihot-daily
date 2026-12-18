@@ -3,8 +3,8 @@
   "edition_url": "e/2026-12-18.html",
   "counts": {
     "daily": 12,
-    "builder": 7,
-    "deals": 3
+    "builder": 13,
+    "deals": 6
   },
   "builder_items": [
     {
@@ -15,6 +15,45 @@
       "playable_url": "https://sunnev.github.io/Eteru-ThreeJS-VFX/",
       "repo_url": null,
       "published_beijing": "2026-12-18 05:20 北京时间",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ]
+    },
+    {
+      "id": "builder:2133893869582352856",
+      "title": "Swash：浏览器直跑的 WebGPU 实时海浪与可挖沙海滩沙盒（MIT 开源）",
+      "author": "@ZicoreNeo",
+      "source_url": "https://x.com/ZicoreNeo/status/2133893869582352856",
+      "playable_url": "https://zicore.github.io/swash/",
+      "repo_url": null,
+      "published_beijing": "2026-12-18 19:55 北京时间",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ]
+    },
+    {
+      "id": "builder:2133895087549743232",
+      "title": "この針、通せますか：从棉被针一路穿到比质子还小的第 7 根针眼，晃动穿针小游戏",
+      "author": "@yuaitech",
+      "source_url": "https://x.com/yuaitech/status/2133895087549743232",
+      "playable_url": "https://play.mk-lab.app/itotoshi/",
+      "repo_url": null,
+      "published_beijing": "2026-12-18 20:00 北京时间",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ]
+    },
+    {
+      "id": "builder:2133896240765288707",
+      "title": "そのメイクで行くの？：出发前限时按场合化妆的网页小游戏，画过头就出局",
+      "author": "@gunhana_games",
+      "source_url": "https://x.com/gunhana_games/status/2133896240765288707",
+      "playable_url": "https://gunhana.com/make-tpo/",
+      "repo_url": null,
+      "published_beijing": "2026-12-18 20:04 北京时间",
       "verification_tags": [
         "author_claim",
         "untested"
@@ -41,6 +80,45 @@
       "playable_url": "https://www.vladshumov.com/konoha",
       "repo_url": null,
       "published_beijing": "2026-12-18 06:57 北京时间",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ]
+    },
+    {
+      "id": "builder:2133825785580388690",
+      "title": "Auge Mountaintop Observatory：浏览器直跑的 WebGPU 3D 山顶天文台实时演示",
+      "author": "@SoftEngineer",
+      "source_url": "https://x.com/SoftEngineer/status/2133825785580388690",
+      "playable_url": "https://server2.company-named.com/demos/2026/12/auge-observatory/",
+      "repo_url": null,
+      "published_beijing": "2026-12-18 15:24 北京时间",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ]
+    },
+    {
+      "id": "builder:2133851824063197189",
+      "title": "MESSI WebGL：物理驱动的多专家足球技能网页试玩，支持点球与自由操控模式",
+      "author": "@EricPeng1207",
+      "source_url": "https://x.com/EricPeng1207/status/2133851824063197189",
+      "playable_url": "https://neu-3dvi.github.io/MESSI/",
+      "repo_url": null,
+      "published_beijing": "2026-12-18 17:08 北京时间",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ]
+    },
+    {
+      "id": "builder:2133911647509242340",
+      "title": "箱の中身はなんだろな：摸黑靠触感词与音效猜 30 种物品的 3D 网页游戏",
+      "author": "@vyaPudzd1E54661",
+      "source_url": "https://x.com/vyaPudzd1E54661/status/2133911647509242340",
+      "playable_url": "https://nkworks-games.com/hako-nakami/",
+      "repo_url": null,
+      "published_beijing": "2026-12-18 21:05 北京时间",
       "verification_tags": [
         "author_claim",
         "untested"

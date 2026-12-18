@@ -3,7 +3,7 @@
   "edition_date": "2026-12-18",
   "channel": "builder",
   "source": "halfday-script",
-  "generated_at": "2026-12-18T10:15:43+08:00",
+  "generated_at": "2026-12-18T22:19:09+08:00",
   "items": [
     {
       "id": "builder:2133673713253982629",
@@ -130,16 +130,126 @@
         "untested"
       ],
       "verified_at": "2026-12-18T10:15:43+08:00"
+    },
+    {
+      "id": "builder:2133893869582352856",
+      "title": "Swash：浏览器直跑的 WebGPU 实时海浪与可挖沙海滩沙盒（MIT 开源）",
+      "summary": "独立作者基于 Three.js 和 WebGPU 打造的浏览器实时海滩物理模拟，支持真实浅水波动力学、碎浪拍岸、直接挖沙塑形以及把石块扔进海浪互动。项目完全免费且以 MIT 协议开源，打开网页即可试玩，也能直接看源码学习 WebGPU 水体与沙地渲染。",
+      "source_url": "https://x.com/ZicoreNeo/status/2133893869582352856",
+      "author": "@ZicoreNeo",
+      "published_at": "2026-12-18T19:55:18+08:00",
+      "playable_url": "https://zicore.github.io/swash/",
+      "author_claim": "I built a beach. In the browser. Real shallow-water physics, breaking surf, sand you can dig in, rocks you can toss into the waves. three.js + WebGPU. Free & open source (MIT).",
+      "verified_evidence": "本轮于北京时间 2026-12-18 晚核查原帖并打开试玩页 https://zicore.github.io/swash/ （HTTP 200，标题「Swash」）与开源仓库 https://github.com/Zicore/swash （HTTP 200，简介确认 three.js + WebGPU 实时海洋、冲浪与沙地模拟）。交互手感与物理效果为作者声明，未在浏览器实机操作。",
+      "score": 9,
+      "notes": "本轮窗口内发布（69 赞），直接可玩且 MIT 开源，视觉与交互创意突出。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "verified_at": "2026-12-18T22:19:09+08:00"
+    },
+    {
+      "id": "builder:2133896240765288707",
+      "title": "そのメイクで行くの？：出发前限时按场合化妆的网页小游戏，画过头就出局",
+      "summary": "日本独立开发者制作的趣味浏览器小游戏：面向通勤、面试、初约会、婚礼、葬礼等不同场合，玩家必须在出门倒计时内完成符合 TPO（场合）的妆容，每局挑战 3 个场景，画得太夸张或画过头就会判定出局。打开网页即可免费试玩，节奏轻快、梗感十足。",
+      "source_url": "https://x.com/gunhana_games/status/2133896240765288707",
+      "author": "@gunhana_games",
+      "published_at": "2026-12-18T20:04:44+08:00",
+      "playable_url": "https://gunhana.com/make-tpo/",
+      "author_claim": "行き先に合うメイクを、出発までの時間内に仕上げるゲームを作りました。",
+      "verified_evidence": "本轮于北京时间 2026-12-18 晚打开 https://gunhana.com/make-tpo/ ，HTTP 200，页面标题「そのメイクで行くの？ ― TPOメイクゲーム」，元描述确认包含出勤、面接、初デート、結婚式、お葬式等场景、每局 3 场且画过头判定出局。未在浏览器实机试玩。",
+      "score": 9,
+      "notes": "本轮窗口内高热度独立网页游戏（585 赞），创意有趣且打开即玩。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "verified_at": "2026-12-18T22:19:09+08:00"
+    },
+    {
+      "id": "builder:2133895087549743232",
+      "title": "この針、通せますか：从棉被针一路穿到比质子还小的第 7 根针眼，晃动穿针小游戏",
+      "summary": "独立开发者制作的极简穿针网页游戏：玩家要向晃动的针眼穿线，每成功一次针眼就会急剧缩小，从棉被针、头发丝、细胞一路缩到原子间隙，第 7 根针眼甚至比质子还小。点开链接即可直接在浏览器里挑战，概念简单但极具上头感。",
+      "source_url": "https://x.com/yuaitech/status/2133895087549743232",
+      "author": "@yuaitech",
+      "published_at": "2026-12-18T20:00:09+08:00",
+      "playable_url": "https://play.mk-lab.app/itotoshi/",
+      "author_claim": "針に糸を通すゲームを作りました。ふとん針から始まって、穴はどんどん小さくなります。気づけば、原子のすき間に糸を通していました。",
+      "verified_evidence": "本轮于北京时间 2026-12-18 晚打开 https://play.mk-lab.app/itotoshi/ ，HTTP 200，页面标题「この針、通せますか | Can You Thread This Needle?」，页面简介确认逐关缩小至头发、细胞、原子间隙及小于质子的第 7 根针眼。未在浏览器实机试玩。",
+      "score": 9,
+      "notes": "本轮窗口内发布（132 赞），脑洞清奇、打开即玩，很适合图文/短视频选题。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "verified_at": "2026-12-18T22:19:09+08:00"
+    },
+    {
+      "id": "builder:2133825785580388690",
+      "title": "Auge Mountaintop Observatory：浏览器直跑的 WebGPU 3D 山顶天文台实时演示",
+      "summary": "独立图形开发者发布的浏览器端 WebGPU 实时渲染演示「Auge Observatory」，在网页里直接跑起了虚拟阴影贴图（Virtual Shadowmaps）、虚拟几何体（Virtual Geometry）、体积光与粒子系统，适合前端图形和 WebGPU 爱好者打开体验并研究现代渲染管线在浏览器的表现。",
+      "source_url": "https://x.com/SoftEngineer/status/2133825785580388690",
+      "author": "@SoftEngineer",
+      "published_at": "2026-12-18T15:24:46+08:00",
+      "playable_url": "https://server2.company-named.com/demos/2026/12/auge-observatory/",
+      "author_claim": "Auge Observatory - WebGPU (browser) live demo: Virtual Shadowmaps, Virtual Geometry, volumetric lighting, particles.",
+      "verified_evidence": "本轮于北京时间 2026-12-18 晚打开 https://server2.company-named.com/demos/2026/12/auge-observatory/ ，HTTP 200，页面标题「Auge Mountaintop Observatory · Meep」。具体渲染特性来自作者原帖声明，未在支持 WebGPU 的浏览器实测帧率。",
+      "score": 8,
+      "notes": "本轮窗口内发布（51 赞），直接可访问的 WebGPU 高级图形演示。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "verified_at": "2026-12-18T22:19:09+08:00"
+    },
+    {
+      "id": "builder:2133851824063197189",
+      "title": "MESSI WebGL：物理驱动的多专家足球技能网页试玩，支持点球与自由操控模式",
+      "summary": "研究团队上线的浏览器 WebGL 互动演示：将 8 个独立训练的足球技能专家整合进同一个物理驱动控制器，并实现动作间的平滑衔接。页面提供点球模式（可选左右脚、射门方式与目标角落）以及自由踢球模式，可在网页里直接操控体验多种基础足球技巧。",
+      "source_url": "https://x.com/EricPeng1207/status/2133851824063197189",
+      "author": "@EricPeng1207",
+      "published_at": "2026-12-18T17:08:14+08:00",
+      "playable_url": "https://neu-3dvi.github.io/MESSI/",
+      "author_claim": "Our MESSI WebGL demo is now online! Pick a foot. Pick a corner. Hit it. Try different shooting styles, feet, and targets in Penalty mode. Jump into Free Play mode and control several basic soccer skills directly on the field.",
+      "verified_evidence": "本轮于北京时间 2026-12-18 晚打开 https://neu-3dvi.github.io/MESSI/ ，HTTP 200，页面标题「MESSI: Multi-Expert Soccer Skill Integration」，简介确认基于 8 个独立训练的足球专家整合物理控制器。未在浏览器实机操作。",
+      "score": 8,
+      "notes": "本轮窗口内发布（16 赞），AI 物理角色控制做成直接可玩的 WebGL 足球 Demo，演示感强。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "verified_at": "2026-12-18T22:19:09+08:00"
+    },
+    {
+      "id": "builder:2133911647509242340",
+      "title": "箱の中身はなんだろな：摸黑靠触感词与音效猜 30 种物品的 3D 网页游戏",
+      "summary": "日本个人开发者上线的「摸箱猜物」3D 网页小游戏：把手指伸进看不见的箱子划动，只有触碰到的局部会在黑暗中微光显现，配合文字触感描述和音效猜出箱子里是什么，共内置 30 种物品；长按到快惹怒目标前还能拿勇气加分，也支持把自定义文字放进箱子生成链接发给朋友猜。",
+      "source_url": "https://x.com/vyaPudzd1E54661/status/2133911647509242340",
+      "author": "@vyaPudzd1E54661",
+      "published_at": "2026-12-18T21:05:57+08:00",
+      "playable_url": "https://nkworks-games.com/hako-nakami/",
+      "author_claim": "手ざわりだけで箱の中身を当てるゲームを公開しました。全30種類あります。",
+      "verified_evidence": "本轮于北京时间 2026-12-18 晚打开 https://nkworks-games.com/hako-nakami/ ，HTTP 200，页面标题「箱の中身はなんだろな | N.K. Works」，页面简介确认 30 种物品、局部发光与文字/音效触感提示、勇气加分及自定义文字箱分享链接。未在浏览器实机试玩。",
+      "score": 8,
+      "notes": "本轮窗口内发布，创意玩法少见且支持分享自定义关卡链接。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "verified_at": "2026-12-18T22:19:09+08:00"
     }
   ],
   "channel_meta": {},
   "source_meta": {
-    "window_start": "2026-12-17T22:02:54+08:00",
-    "window_end": "2026-12-18T10:07:24+08:00",
-    "slot": "morning",
+    "window_start": "2026-12-18T10:07:24+08:00",
+    "window_end": "2026-12-18T22:10:30+08:00",
+    "slot": "evening",
     "halfday_script": true,
     "morning_added": 7,
     "morning_item_count_before": 0,
-    "ingest_note": "morning append 2026-12-18: added 7 builder; kept prior 0 untouched."
+    "ingest_note": "evening append 2026-12-18: added 6 builder; kept prior 7 untouched.",
+    "evening_added": 6,
+    "evening_item_count_before": 7
   }
 }
