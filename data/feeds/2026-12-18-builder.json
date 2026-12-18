@@ -1,0 +1,145 @@
+{
+  "schema_version": "1.0",
+  "edition_date": "2026-12-18",
+  "channel": "builder",
+  "source": "halfday-script",
+  "generated_at": "2026-12-18T10:15:43+08:00",
+  "items": [
+    {
+      "id": "builder:2133673713253982629",
+      "title": "Eteru-ThreeJS-VFX：浏览器直跑的程序化 3D 特效工作室，内置 3000+ 特效",
+      "summary": "独立作者用 Three.js 和 WebGL 2 打造的免费网页端程序化特效工作室，无需安装和构建，浏览器打开即可试玩。内置 3000 多种火焰、水流、雷电、星云等确定性特效，支持逐帧拖拽时间轴、调色盘与最多 6 层附加粒子、6 种渲染风格切换，以及导出 Three.js 模块、GIF、WebM、精灵表或 Bevy/Godot/Unity/Unreal 着色器。",
+      "source_url": "https://x.com/_SunneV_/status/2133673713253982629",
+      "author": "@_SunneV_",
+      "published_at": "2026-12-18T05:20:29+08:00",
+      "playable_url": "https://sunnev.github.io/Eteru-ThreeJS-VFX/",
+      "author_claim": "I made a free VFX studio that runs right in your browser: Eteru-ThreeJS-VFX. A procedural effects studio built on Three.js and WebGL 2. No install, no build step. browse over 3,000 deterministic effects... export a Three.js module, GIF, WebM, PNG or sprite sheet, or baked shaders for Bevy, Godot, Unity and Unreal. The tool is built 100% with vibe coding, using the newest GPT Astra and Gemini Neon.",
+      "verified_evidence": "本轮于北京时间 2026-12-18 上午打开 https://sunnev.github.io/Eteru-ThreeJS-VFX/ ，HTTP 200，页面标题「Eteru-ThreeJS-VFX · 2026.12.4」。特效数量、导出格式与开发方式来自作者原帖声明，未实际在浏览器交互测试。",
+      "score": 9,
+      "notes": "帖子在本轮窗口内（55 赞），直接可玩且面向独立游戏与前端视觉创作者，此前各期未收录。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "verified_at": "2026-12-18T10:15:43+08:00"
+    },
+    {
+      "id": "builder:2133698038896205972",
+      "title": "Konoha Battle Arena：用 GPT-6.3 Astra 与 Three.js 做的可玩 3D 木叶村",
+      "summary": "独立开发者让 GPT-6.3 Astra 参考火影动画，用纯 Three.js 前端搭配 Cloudflare Workers 后端重建了可探索的 3D 木叶村。作者称玩家可在浏览器里自由逛村子、施放多种忍术，还能开启多人 PvP 模式与其他玩家对战。原帖附带实机演示视频，并在回复线程中放出直接试玩入口。",
+      "source_url": "https://x.com/VladShumovv/status/2133698038896205972",
+      "author": "@VladShumovv",
+      "published_at": "2026-12-18T06:57:09+08:00",
+      "playable_url": "https://www.vladshumov.com/konoha",
+      "author_claim": "I had GPT-6.3 Astra watch every single episode of Naruto and recreate Konohagakure / Leaf Village in three.js. I also decided to make it playable so you can explore the leaf village, use a few jutsu, turn on pvp mode and fight other players!",
+      "verified_evidence": "本轮于北京时间 2026-12-18 上午核查作者原帖与回复线程（含链接 https://www.vladshumov.com/konoha ），打开试玩页返回 HTTP 200，标题「Konoha Battle Arena - Play in browser | Vlad Shumov」。未实际游玩或测试联机 PvP。",
+      "score": 8,
+      "notes": "帖子在本轮窗口内（28 赞），浏览器直接可玩，此前各期未收录。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "verified_at": "2026-12-18T10:15:43+08:00"
+    },
+    {
+      "id": "builder:2133616966984401160",
+      "title": "AnyWater：开源跨引擎海洋渲染与浮力波浪模拟项目",
+      "summary": "作者开源的海洋水面与波浪研究工具，支持在 Three.js、Blender 和 Unreal Engine 三套环境里复现同一套海面场景，涵盖海洋渲染、浮力相机与同步波浪模拟。作者在原帖展示了完全用 AnyWater 搭建的实时水面演示视频，适合做 3D 场景和网页图形效果的开发者直接拉取源码参考。",
+      "source_url": "https://x.com/apekshik/status/2133616966984401160",
+      "author": "@apekshik",
+      "published_at": "2026-12-18T01:35:00+08:00",
+      "playable_url": "https://github.com/apekshik/anywater",
+      "author_claim": "a beatiful demo i built entirely with AnyWater https://github.com/apekshik/anywater you can build the exact same scene in Unreal, Blender or three.js",
+      "verified_evidence": "本轮于北京时间 2026-12-18 上午打开 https://github.com/apekshik/anywater ，HTTP 200，仓库简介写明「Any Water — ocean rendering, buoyant cameras and synchronized wave studies in Three.js, Blender and Unreal Engine」。未本地运行构建。",
+      "score": 8,
+      "notes": "帖子在本轮窗口内（46 赞），开源项目且附演示，此前各期未收录。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "verified_at": "2026-12-18T10:15:43+08:00"
+    },
+    {
+      "id": "builder:2133735258017448174",
+      "title": "NEON RIFT：以 AI 帧级 TAS 攻略为前提的超高难度网页射击游戏",
+      "summary": "日本独立作者公开的网页端高难度弹幕射击游戏，设计理念是让 AI 构建路线并用帧级操作完成 TAS 级通关，同时也允许人类玩家亲自上手挑战。作者介绍完整版包含 5 个关卡、12 种装备以及全语音剧情模式，打开网页即可直接运行，适合喜欢硬核弹幕或 AI 游戏操控实验的读者试玩。",
+      "source_url": "https://x.com/AI_Illust_000/status/2133735258017448174",
+      "author": "@AI_Illust_000",
+      "published_at": "2026-12-18T09:25:03+08:00",
+      "playable_url": "https://neon-rift-ai-play.ai-illust-000.chatgpt.site/game",
+      "author_claim": "AIがチャートを構築し、フレーム単位の操作で攻略する、TAS前提の超高難易度シューティング『NEON RIFT』を公開しました！全5ステージ、12種類の装備、フルボイスのストーリーモードを搭載。一応、人間も遊べます。",
+      "verified_evidence": "本轮于北京时间 2026-12-18 上午打开 https://neon-rift-ai-play.ai-illust-000.chatgpt.site/game ，HTTP 200，标题「NEON RIFT ｜ ネオンリフト」。关卡数、装备与语音模式说明来自作者原帖，未实际游玩。",
+      "score": 7,
+      "notes": "帖子在本轮窗口内（20 赞），浏览器直玩，此前各期未收录。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "verified_at": "2026-12-18T10:15:43+08:00"
+    },
+    {
+      "id": "builder:2133675211564445901",
+      "title": "Robotics Parts Snap：用真实元件微距图学硬件与中英日术语的开源网页游戏",
+      "summary": "独立作者做的免费开源浏览器小游戏，收录 86 种真实电子与机器人硬件元件的微距照片，拆分成被动元件、半导体供电、主控芯片、传感器、执行器等 8 组工单任务与 Boss 挑战。边识别电路板器件边同步记中、日、英三语技术词汇，既好玩又实用，适合硬件入门者或做教育类互动应用的人参考。",
+      "source_url": "https://x.com/0xroshii/status/2133675211564445901",
+      "author": "@0xroshii",
+      "published_at": "2026-12-18T05:26:26+08:00",
+      "playable_url": "https://0xroshii.github.io/robotics-parts-snap/",
+      "author_claim": "I built a free, open-source browser game to learn robotics & PCB hardware & Mandarin / Japanese / English tech vocabulary at the same time. Robotics Parts Snap teaches you to recognize and understand 86 real-world electronic & robotics components using real macro hardware photos",
+      "verified_evidence": "本轮于北京时间 2026-12-18 上午打开 https://0xroshii.github.io/robotics-parts-snap/ ，HTTP 200，标题「Robotics Parts Snap — PCB & Robotics Hardware Lab」，页面可见 Mastered 0/86、Board explorer 与 01–08 共 8 组 Work orders。未实际通关测试。",
+      "score": 7,
+      "notes": "帖子在本轮窗口内，开源可玩且选题独特，此前各期未收录。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "verified_at": "2026-12-18T10:15:43+08:00"
+    },
+    {
+      "id": "builder:2133657241752416442",
+      "title": "Hidebit：纯本地浏览器截图脱敏工具，自动识别敏感信息并手动遮挡",
+      "summary": "独立开发者上线的网页端截图打码小工具，主打分享截图前自动扫描邮箱、API 密钥等敏感字段，并允许用户手动微调遮挡区域与样式。作者称全程在本地浏览器运行，免注册也不上传图片到服务器；基础功能可免费试用，适合经常发产品截图或写技术教程的创作者顺手使用。",
+      "source_url": "https://x.com/ammaredit/status/2133657241752416442",
+      "author": "@ammaredit",
+      "published_at": "2026-12-18T04:15:02+08:00",
+      "playable_url": "https://hidebit.vercel.app/",
+      "author_claim": "I Built Hidebit so you can share screenshots without sharing private data. Auto-detect sensitive info, Choose what to hide, Runs locally in your browser. No signup. No uploads. Try it free.",
+      "verified_evidence": "本轮于北京时间 2026-12-18 上午打开 https://hidebit.vercel.app/ ，HTTP 200，标题「Hidebit — Redact screenshots in your browser」，meta 描述写明扫描邮箱、密钥等敏感信息并在浏览器本地审查遮挡。未上传测试图核验识别准确率。",
+      "score": 6,
+      "notes": "帖子在本轮窗口内，开箱即用，此前各期未收录。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "verified_at": "2026-12-18T10:15:43+08:00"
+    },
+    {
+      "id": "builder:2133687068857381311",
+      "title": "Endless Skies：免费无广告的程序化云海飞行网页小游戏",
+      "summary": "独立开发者为深夜放空听音乐做的轻量浏览器飞行游戏：无广告、免下载、完全免费，打开网页就能在程序生成的无尽云海与大气景观里自由翱翔。整体风格偏治愈减压，适合作为短平快的氛围型网页小游戏案例体验或拆解其视觉节奏。",
+      "source_url": "https://x.com/EndlessSkiesio/status/2133687068857381311",
+      "author": "@EndlessSkiesio",
+      "published_at": "2026-12-18T06:13:33+08:00",
+      "playable_url": "https://endlessskies.io/",
+      "author_claim": "I made a little browser game for those nights when you just want to put on some music and disappear for a while. An endless world, completely free. No ads, no downloads.",
+      "verified_evidence": "本轮于北京时间 2026-12-18 上午打开 https://endlessskies.io/ ，HTTP 200，标题「Endless Skies — Free Flight Game in Your Browser」，简介写明为程序化世界的无尽飞行体验。未实际游玩。",
+      "score": 6,
+      "notes": "帖子在本轮窗口内，直接可玩，此前各期未收录。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "verified_at": "2026-12-18T10:15:43+08:00"
+    }
+  ],
+  "channel_meta": {},
+  "source_meta": {
+    "window_start": "2026-12-17T22:02:54+08:00",
+    "window_end": "2026-12-18T10:07:24+08:00",
+    "slot": "morning",
+    "halfday_script": true,
+    "morning_added": 7,
+    "morning_item_count_before": 0,
+    "ingest_note": "morning append 2026-12-18: added 7 builder; kept prior 0 untouched."
+  }
+}

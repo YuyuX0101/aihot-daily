@@ -1,138 +1,98 @@
 {
-  "edition_date": "2026-12-17",
-  "edition_url": "e/2026-12-17.html",
+  "edition_date": "2026-12-18",
+  "edition_url": "e/2026-12-18.html",
   "counts": {
     "daily": 12,
-    "builder": 10,
-    "deals": 2
+    "builder": 7,
+    "deals": 3
   },
   "builder_items": [
     {
-      "id": "builder:2133494429512261704",
-      "title": "SHIFT RIOT：在浏览器里开夜间霓虹城市的赛车游戏",
-      "author": "@CaffinatedAK",
-      "source_url": "https://x.com/CaffinatedAK/status/2133494429512261704",
-      "playable_url": "https://shift-riot.vercel.app/",
+      "id": "builder:2133673713253982629",
+      "title": "Eteru-ThreeJS-VFX：浏览器直跑的程序化 3D 特效工作室，内置 3000+ 特效",
+      "author": "@_SunneV_",
+      "source_url": "https://x.com/_SunneV_/status/2133673713253982629",
+      "playable_url": "https://sunnev.github.io/Eteru-ThreeJS-VFX/",
       "repo_url": null,
-      "published_beijing": "2026-12-17 17:28 北京时间",
+      "published_beijing": "2026-12-18 05:20 北京时间",
       "verification_tags": [
         "author_claim",
         "untested"
       ]
     },
     {
-      "id": "builder:2133528826768416841",
-      "title": "Vocabula：155 个让 AI 做出你想要效果的提示词“行话”，每个都带前后对比演示",
-      "author": "@0xEnsp1re",
-      "source_url": "https://x.com/0xEnsp1re/status/2133528826768416841",
-      "playable_url": "https://vocabula-vibe.vercel.app/",
+      "id": "builder:2133616966984401160",
+      "title": "AnyWater：开源跨引擎海洋渲染与浮力波浪模拟项目",
+      "author": "@apekshik",
+      "source_url": "https://x.com/apekshik/status/2133616966984401160",
+      "playable_url": "https://github.com/apekshik/anywater",
       "repo_url": null,
-      "published_beijing": "2026-12-17 19:44 北京时间",
+      "published_beijing": "2026-12-18 01:35 北京时间",
       "verification_tags": [
         "author_claim",
         "untested"
       ]
     },
     {
-      "id": "builder:2133221141942784110",
-      "title": "行き先のない列車 Nowhere Train：当列车长，只给“人”开门的电车恐怖游戏",
-      "author": "@SloppyGamez",
-      "source_url": "https://x.com/SloppyGamez/status/2133221141942784110",
-      "playable_url": "https://sloppier.itch.io/nowhere-train",
+      "id": "builder:2133698038896205972",
+      "title": "Konoha Battle Arena：用 GPT-6.3 Astra 与 Three.js 做的可玩 3D 木叶村",
+      "author": "@VladShumovv",
+      "source_url": "https://x.com/VladShumovv/status/2133698038896205972",
+      "playable_url": "https://www.vladshumov.com/konoha",
       "repo_url": null,
-      "published_beijing": "2026-12-16 23:22 北京时间",
+      "published_beijing": "2026-12-18 06:57 北京时间",
       "verification_tags": [
         "author_claim",
         "untested"
       ]
     },
     {
-      "id": "builder:2133521669624914102",
-      "title": "現ノ森駅：可切换春夏秋冬的 Three.js 无人小站，作者附上完整提示词",
-      "author": "@sho4771k",
-      "source_url": "https://x.com/sho4771k/status/2133521669624914102",
-      "playable_url": "https://ai.shoya-kajita.com/001/",
+      "id": "builder:2133675211564445901",
+      "title": "Robotics Parts Snap：用真实元件微距图学硬件与中英日术语的开源网页游戏",
+      "author": "@0xroshii",
+      "source_url": "https://x.com/0xroshii/status/2133675211564445901",
+      "playable_url": "https://0xroshii.github.io/robotics-parts-snap/",
       "repo_url": null,
-      "published_beijing": "2026-12-17 19:16 北京时间",
+      "published_beijing": "2026-12-18 05:26 北京时间",
       "verification_tags": [
         "author_claim",
         "untested"
       ]
     },
     {
-      "id": "builder:2133204050242113982",
-      "title": "Meng To 的 3D 个人网站与教程：用 three.js 做可探索的东京公寓",
-      "author": "@MengTo",
-      "source_url": "https://x.com/MengTo/status/2133204050242113982",
-      "playable_url": "https://mengto.com/",
-      "repo_url": "https://github.com/MengTo/Skills",
-      "published_beijing": "2026-12-16 22:14 北京时间",
-      "verification_tags": [
-        "author_claim",
-        "untested"
-      ]
-    },
-    {
-      "id": "builder:2133222828396724334",
-      "title": "Humanoit：开源的浏览器 3D 人体角色编辑器",
-      "author": "@azakhary",
-      "source_url": "https://x.com/azakhary/status/2133222828396724334",
-      "playable_url": "https://humanoit.dev/",
-      "repo_url": "https://github.com/azakhary/humanoit",
-      "published_beijing": "2026-12-16 23:28 北京时间",
-      "verification_tags": [
-        "author_claim",
-        "untested"
-      ]
-    },
-    {
-      "id": "builder:2133292838419148951",
-      "title": "Kestrel Skyline：在曼哈顿楼宇间摆荡滑翔的浏览器蜘蛛侠式游戏",
-      "author": "@16_shazeb",
-      "source_url": "https://x.com/16_shazeb/status/2133292838419148951",
-      "playable_url": "https://kestrel-open-skies.kestrelstudios.workers.dev/",
+      "id": "builder:2133735258017448174",
+      "title": "NEON RIFT：以 AI 帧级 TAS 攻略为前提的超高难度网页射击游戏",
+      "author": "@AI_Illust_000",
+      "source_url": "https://x.com/AI_Illust_000/status/2133735258017448174",
+      "playable_url": "https://neon-rift-ai-play.ai-illust-000.chatgpt.site/game",
       "repo_url": null,
-      "published_beijing": "2026-12-17 04:07 北京时间",
+      "published_beijing": "2026-12-18 09:25 北京时间",
       "verification_tags": [
         "author_claim",
         "untested"
       ]
     },
     {
-      "id": "builder:2133526140291821755",
-      "title": "Vesper Sunfall：作者用 GPT Astra 6.3 做的开源浏览器 3D 游戏",
-      "author": "@pradeepXkapoor",
-      "source_url": "https://x.com/pradeepXkapoor/status/2133526140291821755",
-      "playable_url": "https://vesper-sunfall.lazypers.chatgpt.site/",
+      "id": "builder:2133657241752416442",
+      "title": "Hidebit：纯本地浏览器截图脱敏工具，自动识别敏感信息并手动遮挡",
+      "author": "@ammaredit",
+      "source_url": "https://x.com/ammaredit/status/2133657241752416442",
+      "playable_url": "https://hidebit.vercel.app/",
       "repo_url": null,
-      "published_beijing": "2026-12-17 19:34 北京时间",
-      "verification_tags": [
-        "author_claim",
-        "untested",
-        "unverified_upstream"
-      ]
-    },
-    {
-      "id": "builder:2133308948262568115",
-      "title": "Iceberg Bay：扮演企鹅找礼物的免费圣诞 3D 浏览器游戏",
-      "author": "@P1xelCollector",
-      "source_url": "https://x.com/P1xelCollector/status/2133308948262568115",
-      "playable_url": "https://icebergbay.p1xel.app/",
-      "repo_url": null,
-      "published_beijing": "2026-12-17 05:11 北京时间",
+      "published_beijing": "2026-12-18 04:15 北京时间",
       "verification_tags": [
         "author_claim",
         "untested"
       ]
     },
     {
-      "id": "builder:2133376272071868877",
-      "title": "GeoloJS：Three.js 程序化岩石、巨石与崖壁生成器",
-      "author": "@maxliebscher",
-      "source_url": "https://x.com/maxliebscher/status/2133376272071868877",
-      "playable_url": "https://maxliebscher.github.io/GeoloJS/",
-      "repo_url": "https://github.com/maxliebscher/GeoloJS",
-      "published_beijing": "2026-12-17 09:38 北京时间",
+      "id": "builder:2133687068857381311",
+      "title": "Endless Skies：免费无广告的程序化云海飞行网页小游戏",
+      "author": "@EndlessSkiesio",
+      "source_url": "https://x.com/EndlessSkiesio/status/2133687068857381311",
+      "playable_url": "https://endlessskies.io/",
+      "repo_url": null,
+      "published_beijing": "2026-12-18 06:13 北京时间",
       "verification_tags": [
         "author_claim",
         "untested"
@@ -141,9 +101,9 @@
   ],
   "deals_empty_message": "本次未找到同时满足最近12小时新鲜度与可核验要求的新优惠（不等于全网无优惠）。",
   "daily_empty_message": "当日暂无 AI 动态生成结果。",
-  "legacy_daily_url": "2026-12-17.html",
-  "daily_source_date": "2026-12-17",
+  "legacy_daily_url": "2026-12-18.html",
+  "daily_source_date": "2026-12-18",
   "daily_ingest_source": "aihot-news-api-v1-dailies",
-  "daily_official_page": "https://aihot.news/daily/2026-12-17",
-  "note": "网站预览：完整结果在期次页。日报栏目日期=2026-12-17（AIHOT 第三方汇总转载，未独立核验）；官方页=https://aihot.news/daily/2026-12-17。统一飞书摘要发送与生产切流尚未启用。"
+  "daily_official_page": "https://aihot.news/daily/2026-12-18",
+  "note": "网站预览：完整结果在期次页。日报栏目日期=2026-12-18（AIHOT 第三方汇总转载，未独立核验）；官方页=https://aihot.news/daily/2026-12-18。统一飞书摘要发送与生产切流尚未启用。"
 }

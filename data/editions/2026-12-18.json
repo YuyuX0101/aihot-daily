@@ -1,0 +1,560 @@
+{
+  "edition_date": "2026-12-18",
+  "updated_at": "2026-12-18T02:16:22Z",
+  "channels": {
+    "daily": {
+      "items": [
+        {
+          "id": "daily:bjcwenk1d25weuy0sk1948562",
+          "title": "Mistral 发布 Mistral 5 Nano 与 Flash 预览版，与 NVIDIA 合作开源",
+          "summary": "【上游报道 · AIHOT 转载 · 未独立核验】Mistral 宣布 Mistral 5 家族（NemoChonks）预览版：Nano 为 95B 参数（7B 激活），可在单张 NVIDIA Hopper GPU 上运行；Flash 为 422B（24B 激活），AA Intelligence Index 得分 40.4，对标 DeepSeek、GLM 和 Qwen 的最新模型。",
+          "author": "Mistral AI：News（网页）",
+          "published_at": null,
+          "verified_at": "2026-12-18T10:16:22+08:00",
+          "verification_tags": [
+            "aihot_repost",
+            "unverified_upstream",
+            "untested",
+            "hearsay"
+          ],
+          "notes": "AIHOT 转载 / 未独立核验；上游来源名：Mistral AI：News（网页）；上游栏目：模型发布/更新；分类候选：模型发布/更新；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+          "score": 0,
+          "author_claim": "Mistral 发布 Mistral 5 Nano 与 Flash 预览版，与 NVIDIA 合作开源\n\n上游摘要：Mistral 宣布 Mistral 5 家族（NemoChonks）预览版：Nano 为 95B 参数（7B 激活），可在单张 NVIDIA Hopper GPU 上运行；Flash 为 422B（24B 激活），AA Intelligence Index 得分 40.4，对标 DeepSeek、GLM 和 Qwen 的最新模型。",
+          "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+          "source_url": "https://aihot.news/items/bjcwenk1d25weuy0sk1948562",
+          "playable_url": "https://mistral.ai/news/mistral-5/"
+        },
+        {
+          "id": "daily:cuyobrnr0tj0xwvixkqnaupvn",
+          "title": "Anthropic 发布 Claude Conjectures 并提供 1 亿美元资助科学家验证 AI 生成的生物学猜想",
+          "summary": "【上游报道 · AIHOT 转载 · 未独立核验】Anthropic 发布 Claude Conjectures 项目，其生命科学团队用 Claude 智能体从 DNA 等数据中挖出数万个候选发现，首批公开数百条猜想，并提供最高 1 亿美元资助和 Claude credits 供科学家独立验证。其中 RNA 引导的 DNA 切割酶家族 FRIDGE 在智能体提出后仅两周即获团队实验验证，所有猜想仍需实验确认。",
+          "author": "X：Dario Amodei (@DarioAmodei)",
+          "published_at": null,
+          "verified_at": "2026-12-18T10:16:22+08:00",
+          "verification_tags": [
+            "aihot_repost",
+            "unverified_upstream",
+            "untested",
+            "hearsay"
+          ],
+          "notes": "AIHOT 转载 / 未独立核验；上游来源名：X：Dario Amodei (@DarioAmodei)；上游栏目：行业动态；分类候选：模型发布/更新；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+          "score": 0,
+          "author_claim": "Anthropic 发布 Claude Conjectures 并提供 1 亿美元资助科学家验证 AI 生成的生物学猜想\n\n上游摘要：Anthropic 发布 Claude Conjectures 项目，其生命科学团队用 Claude 智能体从 DNA 等数据中挖出数万个候选发现，首批公开数百条猜想，并提供最高 1 亿美元资助和 Claude credits 供科学家独立验证。其中 RNA 引导的 DNA 切割酶家族 FRIDGE 在智能体提出后仅两周即获团队实验验证，所有猜想仍需实验确认。",
+          "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+          "source_url": "https://aihot.news/items/cuyobrnr0tj0xwvixkqnaupvn",
+          "playable_url": "https://x.com/DarioAmodei/status/2133656852638634030"
+        },
+        {
+          "id": "daily:dyukb1psc5lgjgcgnhrksafx2",
+          "title": "Vercel AI Gateway 上线 Google Gemini Live 1 与 Gemini Live Duplex 1",
+          "summary": "【上游报道 · AIHOT 转载 · 未独立核验】Vercel 宣布 Google 的 Gemini Live 1 和 Gemini Live Duplex 1 已在 AI Gateway 上线，两款均为实时音视频对话模型，支持超过 2,000 个表现力语音、摄像头和屏幕理解、自动隐式上下文缓存、Google Search grounding 和 SynthID 音频水印。",
+          "author": "Vercel AI 动态",
+          "published_at": null,
+          "verified_at": "2026-12-18T10:16:22+08:00",
+          "verification_tags": [
+            "aihot_repost",
+            "unverified_upstream",
+            "untested",
+            "hearsay"
+          ],
+          "notes": "AIHOT 转载 / 未独立核验；上游来源名：Vercel AI 动态；上游栏目：产品发布/更新；分类候选：模型发布/更新；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+          "score": 0,
+          "author_claim": "Vercel AI Gateway 上线 Google Gemini Live 1 与 Gemini Live Duplex 1\n\n上游摘要：Vercel 宣布 Google 的 Gemini Live 1 和 Gemini Live Duplex 1 已在 AI Gateway 上线，两款均为实时音视频对话模型，支持超过 2,000 个表现力语音、摄像头和屏幕理解、自动隐式上下文缓存、Google Search grounding 和 SynthID 音频水印。",
+          "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+          "source_url": "https://aihot.news/items/dyukb1psc5lgjgcgnhrksafx2",
+          "playable_url": "https://vercel.com/changelog/gemini-live-1-and-gemini-live-duplex-1-now-available-on-ai-gateway"
+        },
+        {
+          "id": "daily:jdqlqh03jora0d8chn1na926q",
+          "title": "Anthropic 发布 Claude Conjectures：Claude 智能体产出数百条生物学猜想并开放目录",
+          "summary": "【上游报道 · AIHOT 转载 · 未独立核验】Anthropic 发布 Claude Conjectures，其分子生物学团队与数千个 Claude 智能体协作，从公开基因组与蛋白质数据中做出数万个候选发现，并精选数百条猜想开放成目录，供研究者查看证据并开展验证。",
+          "author": "Anthropic：Newsroom（网页）",
+          "published_at": null,
+          "verified_at": "2026-12-18T10:16:22+08:00",
+          "verification_tags": [
+            "aihot_repost",
+            "unverified_upstream",
+            "untested",
+            "hearsay"
+          ],
+          "notes": "AIHOT 转载 / 未独立核验；上游来源名：Anthropic：Newsroom（网页）；上游栏目：论文研究；分类候选：模型发布/更新；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+          "score": 0,
+          "author_claim": "Anthropic 发布 Claude Conjectures：Claude 智能体产出数百条生物学猜想并开放目录\n\n上游摘要：Anthropic 发布 Claude Conjectures，其分子生物学团队与数千个 Claude 智能体协作，从公开基因组与蛋白质数据中做出数万个候选发现，并精选数百条猜想开放成目录，供研究者查看证据并开展验证。",
+          "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+          "source_url": "https://aihot.news/items/jdqlqh03jora0d8chn1na926q",
+          "playable_url": "https://www.anthropic.com/conjectures"
+        },
+        {
+          "id": "daily:kx01o941ddigcat4ktxoam38c",
+          "title": "Meta 发布语音到语音模型 Muse Realtime Voice 并开放开发者使用",
+          "summary": "【上游报道 · AIHOT 转载 · 未独立核验】Meta 发布语音到语音模型 Muse Realtime Voice，用于驱动 AI 智能体的流畅对话，已接入 Muse 并通过 Meta Model API、LiveKit 和 Pipecat 开放给开发者。",
+          "author": "Meta AI：Research Blog（网页）",
+          "published_at": null,
+          "verified_at": "2026-12-18T10:16:22+08:00",
+          "verification_tags": [
+            "aihot_repost",
+            "unverified_upstream",
+            "untested",
+            "hearsay"
+          ],
+          "notes": "AIHOT 转载 / 未独立核验；上游来源名：Meta AI：Research Blog（网页）；上游栏目：模型发布/更新；分类候选：模型发布/更新；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+          "score": 0,
+          "author_claim": "Meta 发布语音到语音模型 Muse Realtime Voice 并开放开发者使用\n\n上游摘要：Meta 发布语音到语音模型 Muse Realtime Voice，用于驱动 AI 智能体的流畅对话，已接入 Muse 并通过 Meta Model API、LiveKit 和 Pipecat 开放给开发者。",
+          "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+          "source_url": "https://aihot.news/items/kx01o941ddigcat4ktxoam38c",
+          "playable_url": "https://research.meta.ai/blog/muse-realtime-voice"
+        },
+        {
+          "id": "daily:n6v3xarvnu83c2ls1f7fvkutl",
+          "title": "Factory 在 Workstreams 中推出自主多智能体研究功能 Autoresearch",
+          "summary": "【上游报道 · AIHOT 转载 · 未独立核验】Factory 在 Workstreams 中推出 Autoresearch，一个面向自主多智能体研究的系统，通过 orchestrator 拆分任务、并行验证假设并管理预算。",
+          "author": "Factory 研究 / 产品（RSS）",
+          "published_at": null,
+          "verified_at": "2026-12-18T10:16:22+08:00",
+          "verification_tags": [
+            "aihot_repost",
+            "unverified_upstream",
+            "untested",
+            "hearsay"
+          ],
+          "notes": "AIHOT 转载 / 未独立核验；上游来源名：Factory 研究 / 产品（RSS）；上游栏目：产品发布/更新；分类候选：产品发布/更新；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+          "score": 0,
+          "author_claim": "Factory 在 Workstreams 中推出自主多智能体研究功能 Autoresearch\n\n上游摘要：Factory 在 Workstreams 中推出 Autoresearch，一个面向自主多智能体研究的系统，通过 orchestrator 拆分任务、并行验证假设并管理预算。",
+          "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+          "source_url": "https://aihot.news/items/n6v3xarvnu83c2ls1f7fvkutl",
+          "playable_url": "https://factory.com/news/autoresearch"
+        },
+        {
+          "id": "daily:pj7w0v8repoo9z0p9d5oa9jw1",
+          "title": "腾讯混元发布 Hy Image3.5 正式版图像生成与编辑模型",
+          "summary": "【上游报道 · AIHOT 转载 · 未独立核验】腾讯混元发布 Hy Image3.5 正式版，相比 9 月的 preview 版提升了文生图与图生图的可控性、一致性和图像质量，新增视觉指代、透明图生成和组图生成功能，并支持更多小语种。腾讯云 API 生成 2K 图像定价为中国 0.2 元/张、国际 0.032USD/张；官方同时表示该模型在指令遵循和画面美感方面与 GPT-Image 2.6-sunburst-max 仍有差距。",
+          "author": "腾讯混元：Research（API）",
+          "published_at": null,
+          "verified_at": "2026-12-18T10:16:22+08:00",
+          "verification_tags": [
+            "aihot_repost",
+            "unverified_upstream",
+            "untested",
+            "hearsay"
+          ],
+          "notes": "AIHOT 转载 / 未独立核验；上游来源名：腾讯混元：Research（API）；上游栏目：模型发布/更新；分类候选：模型发布/更新；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+          "score": 0,
+          "author_claim": "腾讯混元发布 Hy Image3.5 正式版图像生成与编辑模型\n\n上游摘要：腾讯混元发布 Hy Image3.5 正式版，相比 9 月的 preview 版提升了文生图与图生图的可控性、一致性和图像质量，新增视觉指代、透明图生成和组图生成功能，并支持更多小语种。腾讯云 API 生成 2K 图像定价为中国 0.2 元/张、国际 0.032USD/张；官方同时表示该模型在指令遵循和画面美感方面与 GPT-Image 2.6-sunburst-max 仍有差距。",
+          "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+          "source_url": "https://aihot.news/items/pj7w0v8repoo9z0p9d5oa9jw1",
+          "playable_url": "https://hunyuan.tencent.com/research/100154?langVersion=zh"
+        },
+        {
+          "id": "daily:r3mkxwa60l7tzy94mmkxcytar",
+          "title": "Thinking Machines Lab 发布实时交互模型 Inkling Interaction",
+          "summary": "【上游报道 · AIHOT 转载 · 未独立核验】Thinking Machines Lab 开放 Inkling Interaction 供试用，该模型基于 Inkling 2 家族（约 410B 总参数、约 11.6B 激活参数），主打交互本身具备智能与并行输出。",
+          "author": "Thinking Machines Lab：News（网页）",
+          "published_at": null,
+          "verified_at": "2026-12-18T10:16:22+08:00",
+          "verification_tags": [
+            "aihot_repost",
+            "unverified_upstream",
+            "untested",
+            "hearsay"
+          ],
+          "notes": "AIHOT 转载 / 未独立核验；上游来源名：Thinking Machines Lab：News（网页）；上游栏目：产品发布/更新；分类候选：模型发布/更新；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+          "score": 0,
+          "author_claim": "Thinking Machines Lab 发布实时交互模型 Inkling Interaction\n\n上游摘要：Thinking Machines Lab 开放 Inkling Interaction 供试用，该模型基于 Inkling 2 家族（约 410B 总参数、约 11.6B 激活参数），主打交互本身具备智能与并行输出。",
+          "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+          "source_url": "https://aihot.news/items/r3mkxwa60l7tzy94mmkxcytar",
+          "playable_url": "https://thinkingmachines.ai/news/inkling-interaction/"
+        },
+        {
+          "id": "daily:tv5vn7rq37oez6a83ntirjoms",
+          "title": "Meta Muse Video 2 登顶 Artificial Analysis 六个视频榜单中的五项第一",
+          "summary": "【上游报道 · AIHOT 转载 · 未独立核验】Artificial Analysis 报告 Meta 的 Muse Video 2 在其六个视频榜单中的五个排名第一，Text to Video with audio 超过次优模型 50 Elo 以上。",
+          "author": "X：Artificial Analysis (@ArtificialAnlys)",
+          "published_at": null,
+          "verified_at": "2026-12-18T10:16:22+08:00",
+          "verification_tags": [
+            "aihot_repost",
+            "unverified_upstream",
+            "untested",
+            "hearsay"
+          ],
+          "notes": "AIHOT 转载 / 未独立核验；上游来源名：X：Artificial Analysis (@ArtificialAnlys)；上游栏目：模型发布/更新；分类候选：行业动态；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+          "score": 0,
+          "author_claim": "Meta Muse Video 2 登顶 Artificial Analysis 六个视频榜单中的五项第一\n\n上游摘要：Artificial Analysis 报告 Meta 的 Muse Video 2 在其六个视频榜单中的五个排名第一，Text to Video with audio 超过次优模型 50 Elo 以上。",
+          "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+          "source_url": "https://aihot.news/items/tv5vn7rq37oez6a83ntirjoms",
+          "playable_url": "https://x.com/ArtificialAnlys/status/2133359406905761985"
+        },
+        {
+          "id": "daily:txs8eb9is1enjhuvsg45gpuht",
+          "title": "报告揭露经台湾向中国走私 12 亿美元被禁 Nvidia Blackwell Ultra 芯片的管道",
+          "summary": "【上游报道 · AIHOT 转载 · 未独立核验】据 CBS News 审阅的外交电报，调查人员在 18 个月内记录了至少 12 亿美元芯片经台湾周边网络走私至中国，其中包括被全面禁运的 Nvidia Blackwell Ultra 处理器，交易商使用空壳公司、多层中间商和伪造数据中心货运文件规避管制。",
+          "author": "The Decoder：AI News（RSS）",
+          "published_at": null,
+          "verified_at": "2026-12-18T10:16:22+08:00",
+          "verification_tags": [
+            "aihot_repost",
+            "unverified_upstream",
+            "untested",
+            "hearsay"
+          ],
+          "notes": "AIHOT 转载 / 未独立核验；上游来源名：The Decoder：AI News（RSS）；上游栏目：行业动态；分类候选：行业动态；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+          "score": 0,
+          "author_claim": "报告揭露经台湾向中国走私 12 亿美元被禁 Nvidia Blackwell Ultra 芯片的管道\n\n上游摘要：据 CBS News 审阅的外交电报，调查人员在 18 个月内记录了至少 12 亿美元芯片经台湾周边网络走私至中国，其中包括被全面禁运的 Nvidia Blackwell Ultra 处理器，交易商使用空壳公司、多层中间商和伪造数据中心货运文件规避管制。",
+          "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+          "source_url": "https://aihot.news/items/txs8eb9is1enjhuvsg45gpuht",
+          "playable_url": "https://the-decoder.com/reports-detail-a-1-2-billion-taiwan-pipeline-funneling-banned-nvidia-blackwell-ultra-chips-to-china/"
+        },
+        {
+          "id": "daily:xqoqgfsws929v0tsa08ptujm6",
+          "title": "Anthropic 数学家 Alpöge 借助 Claude 完成的 41 项猜想证明通过 Lean 独立验证，但因代码混淆遭数学界谴责",
+          "summary": "【上游报道 · AIHOT 转载 · 未独立核验】MIT 数学家 Andrew Sutherland 独立验证了 Anthropic 数学家 Levent Alpöge 及匿名同事借助 Claude 完成的 41 项数学命题证明，涉及 abc 猜想、扩展黎曼猜想、Vojta 猜想等，15 个 Lean 工程共 14577554 行代码，全部通过 Lean 内核及多个独立检查器验证。",
+          "author": "IT之家·人工智能",
+          "published_at": null,
+          "verified_at": "2026-12-18T10:16:22+08:00",
+          "verification_tags": [
+            "aihot_repost",
+            "unverified_upstream",
+            "untested",
+            "hearsay"
+          ],
+          "notes": "AIHOT 转载 / 未独立核验；上游来源名：IT之家·人工智能；上游栏目：行业动态；分类候选：模型发布/更新；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+          "score": 0,
+          "author_claim": "Anthropic 数学家 Alpöge 借助 Claude 完成的 41 项猜想证明通过 Lean 独立验证，但因代码混淆遭数学界谴责\n\n上游摘要：MIT 数学家 Andrew Sutherland 独立验证了 Anthropic 数学家 Levent Alpöge 及匿名同事借助 Claude 完成的 41 项数学命题证明，涉及 abc 猜想、扩展黎曼猜想、Vojta 猜想等，15 个 Lean 工程共 14577554 行代码，全部通过 Lean 内核及多个独立检查器验证。",
+          "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+          "source_url": "https://aihot.news/items/xqoqgfsws929v0tsa08ptujm6",
+          "playable_url": "https://www.ithome.com/1/043/583.htm"
+        },
+        {
+          "id": "daily:xwq8fr25f0xg85saouk7kjzzx",
+          "title": "美国参议院要求 Nvidia 董事会明年 1 月就芯片走私指控公开作证",
+          "summary": "【上游报道 · AIHOT 转载 · 未独立核验】参议院银行委员会两党领导人致信要求 Nvidia 董事长 Harvey Jones 及国家安全委员会成员明年 1 月出席公开听证，就其先进 AI 芯片被走私流入中国的指控作证，若拒绝将发传票强制到庭。",
+          "author": "TechCrunch：AI（RSS）",
+          "published_at": null,
+          "verified_at": "2026-12-18T10:16:22+08:00",
+          "verification_tags": [
+            "aihot_repost",
+            "unverified_upstream",
+            "untested",
+            "hearsay"
+          ],
+          "notes": "AIHOT 转载 / 未独立核验；上游来源名：TechCrunch：AI（RSS）；上游栏目：行业动态；分类候选：行业动态；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+          "score": 0,
+          "author_claim": "美国参议院要求 Nvidia 董事会明年 1 月就芯片走私指控公开作证\n\n上游摘要：参议院银行委员会两党领导人致信要求 Nvidia 董事长 Harvey Jones 及国家安全委员会成员明年 1 月出席公开听证，就其先进 AI 芯片被走私流入中国的指控作证，若拒绝将发传票强制到庭。",
+          "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+          "source_url": "https://aihot.news/items/xwq8fr25f0xg85saouk7kjzzx",
+          "playable_url": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/"
+        }
+      ],
+      "sources": [
+        {
+          "source": "aihot-news-api-v1-dailies",
+          "generated_at": "2026-12-18T10:15:50+08:00",
+          "item_count": 12
+        },
+        {
+          "source": "aihot-news-api-v1-dailies",
+          "generated_at": "2026-12-18T10:16:22+08:00",
+          "item_count": 12
+        }
+      ],
+      "meta": {
+        "honesty": "aihot_repost_unverified",
+        "section_disclaimer": "本栏目条目来自 AIHOT 第三方公开汇总（API 刊期 date=业务日）。API 刊期不等于原文发布时间；未提供 published_at 时不编造时间。标题与摘要均为上游报道转载，本站未独立核验其中的科学/安全等事实断言。",
+        "source_meta": {
+          "aihot_daily_date": "2026-12-18",
+          "aihot_generated_at": "2026-12-18T00:00:00.540Z",
+          "window_start": "2026-12-17T00:00:00.000Z",
+          "window_end": "2026-12-18T00:00:00.000Z",
+          "lead_title": "Anthropic 发布 Claude Conjectures 并提供 1 亿美元资助科学家验证 AI 生成的生物学猜想",
+          "official_page": "https://aihot.news/daily/2026-12-18",
+          "ingest_mode": "public_http_api",
+          "attribution": "AIHOT",
+          "honesty": "third_party_aggregate_unverified",
+          "fetch_evidence": {
+            "ok": true,
+            "base_url": "https://aihot.news",
+            "request_url": "https://aihot.news/api/v1/dailies/2026-12-18",
+            "http_status": 200,
+            "etag": null,
+            "bytes": 16510,
+            "daily_date": "2026-12-18",
+            "item_count": 12,
+            "highlight_count": 3,
+            "section_labels": [
+              "模型发布/更新",
+              "产品发布/更新",
+              "行业动态",
+              "论文研究"
+            ],
+            "source_urls": [
+              "https://aihot.news/items/bjcwenk1d25weuy0sk1948562",
+              "https://aihot.news/items/kx01o941ddigcat4ktxoam38c",
+              "https://aihot.news/items/pj7w0v8repoo9z0p9d5oa9jw1",
+              "https://aihot.news/items/tv5vn7rq37oez6a83ntirjoms",
+              "https://aihot.news/items/r3mkxwa60l7tzy94mmkxcytar",
+              "https://aihot.news/items/dyukb1psc5lgjgcgnhrksafx2",
+              "https://aihot.news/items/n6v3xarvnu83c2ls1f7fvkutl",
+              "https://aihot.news/items/cuyobrnr0tj0xwvixkqnaupvn",
+              "https://aihot.news/items/xwq8fr25f0xg85saouk7kjzzx",
+              "https://aihot.news/items/xqoqgfsws929v0tsa08ptujm6",
+              "https://aihot.news/items/txs8eb9is1enjhuvsg45gpuht",
+              "https://aihot.news/items/jdqlqh03jora0d8chn1na926q"
+            ],
+            "generated_at": "2026-12-18T00:00:00.540Z",
+            "window_start": "2026-12-17T00:00:00.000Z",
+            "window_end": "2026-12-18T00:00:00.000Z",
+            "error": null,
+            "fetched_at_beijing": "2026-12-18 10:16:22 北京时间",
+            "note": "Public REST /api/v1/dailies — anonymous read-only. Not CDP/browser. Not a publish/push/notify action."
+          }
+        },
+        "ingest_source": "aihot-news-api-v1-dailies"
+      }
+    },
+    "builder": {
+      "items": [
+        {
+          "id": "builder:2133673713253982629",
+          "title": "Eteru-ThreeJS-VFX：浏览器直跑的程序化 3D 特效工作室，内置 3000+ 特效",
+          "summary": "独立作者用 Three.js 和 WebGL 2 打造的免费网页端程序化特效工作室，无需安装和构建，浏览器打开即可试玩。内置 3000 多种火焰、水流、雷电、星云等确定性特效，支持逐帧拖拽时间轴、调色盘与最多 6 层附加粒子、6 种渲染风格切换，以及导出 Three.js 模块、GIF、WebM、精灵表或 Bevy/Godot/Unity/Unreal 着色器。",
+          "source_url": "https://x.com/_SunneV_/status/2133673713253982629",
+          "author": "@_SunneV_",
+          "published_at": "2026-12-18T05:20:29+08:00",
+          "playable_url": "https://sunnev.github.io/Eteru-ThreeJS-VFX/",
+          "author_claim": "I made a free VFX studio that runs right in your browser: Eteru-ThreeJS-VFX. A procedural effects studio built on Three.js and WebGL 2. No install, no build step. browse over 3,000 deterministic effects... export a Three.js module, GIF, WebM, PNG or sprite sheet, or baked shaders for Bevy, Godot, Unity and Unreal. The tool is built 100% with vibe coding, using the newest GPT Astra and Gemini Neon.",
+          "verified_evidence": "本轮于北京时间 2026-12-18 上午打开 https://sunnev.github.io/Eteru-ThreeJS-VFX/ ，HTTP 200，页面标题「Eteru-ThreeJS-VFX · 2026.12.4」。特效数量、导出格式与开发方式来自作者原帖声明，未实际在浏览器交互测试。",
+          "score": 9,
+          "notes": "帖子在本轮窗口内（55 赞），直接可玩且面向独立游戏与前端视觉创作者，此前各期未收录。",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "verified_at": "2026-12-18T10:15:43+08:00"
+        },
+        {
+          "id": "builder:2133616966984401160",
+          "title": "AnyWater：开源跨引擎海洋渲染与浮力波浪模拟项目",
+          "summary": "作者开源的海洋水面与波浪研究工具，支持在 Three.js、Blender 和 Unreal Engine 三套环境里复现同一套海面场景，涵盖海洋渲染、浮力相机与同步波浪模拟。作者在原帖展示了完全用 AnyWater 搭建的实时水面演示视频，适合做 3D 场景和网页图形效果的开发者直接拉取源码参考。",
+          "source_url": "https://x.com/apekshik/status/2133616966984401160",
+          "author": "@apekshik",
+          "published_at": "2026-12-18T01:35:00+08:00",
+          "playable_url": "https://github.com/apekshik/anywater",
+          "author_claim": "a beatiful demo i built entirely with AnyWater https://github.com/apekshik/anywater you can build the exact same scene in Unreal, Blender or three.js",
+          "verified_evidence": "本轮于北京时间 2026-12-18 上午打开 https://github.com/apekshik/anywater ，HTTP 200，仓库简介写明「Any Water — ocean rendering, buoyant cameras and synchronized wave studies in Three.js, Blender and Unreal Engine」。未本地运行构建。",
+          "score": 8,
+          "notes": "帖子在本轮窗口内（46 赞），开源项目且附演示，此前各期未收录。",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "verified_at": "2026-12-18T10:15:43+08:00"
+        },
+        {
+          "id": "builder:2133698038896205972",
+          "title": "Konoha Battle Arena：用 GPT-6.3 Astra 与 Three.js 做的可玩 3D 木叶村",
+          "summary": "独立开发者让 GPT-6.3 Astra 参考火影动画，用纯 Three.js 前端搭配 Cloudflare Workers 后端重建了可探索的 3D 木叶村。作者称玩家可在浏览器里自由逛村子、施放多种忍术，还能开启多人 PvP 模式与其他玩家对战。原帖附带实机演示视频，并在回复线程中放出直接试玩入口。",
+          "source_url": "https://x.com/VladShumovv/status/2133698038896205972",
+          "author": "@VladShumovv",
+          "published_at": "2026-12-18T06:57:09+08:00",
+          "playable_url": "https://www.vladshumov.com/konoha",
+          "author_claim": "I had GPT-6.3 Astra watch every single episode of Naruto and recreate Konohagakure / Leaf Village in three.js. I also decided to make it playable so you can explore the leaf village, use a few jutsu, turn on pvp mode and fight other players!",
+          "verified_evidence": "本轮于北京时间 2026-12-18 上午核查作者原帖与回复线程（含链接 https://www.vladshumov.com/konoha ），打开试玩页返回 HTTP 200，标题「Konoha Battle Arena - Play in browser | Vlad Shumov」。未实际游玩或测试联机 PvP。",
+          "score": 8,
+          "notes": "帖子在本轮窗口内（28 赞），浏览器直接可玩，此前各期未收录。",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "verified_at": "2026-12-18T10:15:43+08:00"
+        },
+        {
+          "id": "builder:2133675211564445901",
+          "title": "Robotics Parts Snap：用真实元件微距图学硬件与中英日术语的开源网页游戏",
+          "summary": "独立作者做的免费开源浏览器小游戏，收录 86 种真实电子与机器人硬件元件的微距照片，拆分成被动元件、半导体供电、主控芯片、传感器、执行器等 8 组工单任务与 Boss 挑战。边识别电路板器件边同步记中、日、英三语技术词汇，既好玩又实用，适合硬件入门者或做教育类互动应用的人参考。",
+          "source_url": "https://x.com/0xroshii/status/2133675211564445901",
+          "author": "@0xroshii",
+          "published_at": "2026-12-18T05:26:26+08:00",
+          "playable_url": "https://0xroshii.github.io/robotics-parts-snap/",
+          "author_claim": "I built a free, open-source browser game to learn robotics & PCB hardware & Mandarin / Japanese / English tech vocabulary at the same time. Robotics Parts Snap teaches you to recognize and understand 86 real-world electronic & robotics components using real macro hardware photos",
+          "verified_evidence": "本轮于北京时间 2026-12-18 上午打开 https://0xroshii.github.io/robotics-parts-snap/ ，HTTP 200，标题「Robotics Parts Snap — PCB & Robotics Hardware Lab」，页面可见 Mastered 0/86、Board explorer 与 01–08 共 8 组 Work orders。未实际通关测试。",
+          "score": 7,
+          "notes": "帖子在本轮窗口内，开源可玩且选题独特，此前各期未收录。",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "verified_at": "2026-12-18T10:15:43+08:00"
+        },
+        {
+          "id": "builder:2133735258017448174",
+          "title": "NEON RIFT：以 AI 帧级 TAS 攻略为前提的超高难度网页射击游戏",
+          "summary": "日本独立作者公开的网页端高难度弹幕射击游戏，设计理念是让 AI 构建路线并用帧级操作完成 TAS 级通关，同时也允许人类玩家亲自上手挑战。作者介绍完整版包含 5 个关卡、12 种装备以及全语音剧情模式，打开网页即可直接运行，适合喜欢硬核弹幕或 AI 游戏操控实验的读者试玩。",
+          "source_url": "https://x.com/AI_Illust_000/status/2133735258017448174",
+          "author": "@AI_Illust_000",
+          "published_at": "2026-12-18T09:25:03+08:00",
+          "playable_url": "https://neon-rift-ai-play.ai-illust-000.chatgpt.site/game",
+          "author_claim": "AIがチャートを構築し、フレーム単位の操作で攻略する、TAS前提の超高難易度シューティング『NEON RIFT』を公開しました！全5ステージ、12種類の装備、フルボイスのストーリーモードを搭載。一応、人間も遊べます。",
+          "verified_evidence": "本轮于北京时间 2026-12-18 上午打开 https://neon-rift-ai-play.ai-illust-000.chatgpt.site/game ，HTTP 200，标题「NEON RIFT ｜ ネオンリフト」。关卡数、装备与语音模式说明来自作者原帖，未实际游玩。",
+          "score": 7,
+          "notes": "帖子在本轮窗口内（20 赞），浏览器直玩，此前各期未收录。",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "verified_at": "2026-12-18T10:15:43+08:00"
+        },
+        {
+          "id": "builder:2133657241752416442",
+          "title": "Hidebit：纯本地浏览器截图脱敏工具，自动识别敏感信息并手动遮挡",
+          "summary": "独立开发者上线的网页端截图打码小工具，主打分享截图前自动扫描邮箱、API 密钥等敏感字段，并允许用户手动微调遮挡区域与样式。作者称全程在本地浏览器运行，免注册也不上传图片到服务器；基础功能可免费试用，适合经常发产品截图或写技术教程的创作者顺手使用。",
+          "source_url": "https://x.com/ammaredit/status/2133657241752416442",
+          "author": "@ammaredit",
+          "published_at": "2026-12-18T04:15:02+08:00",
+          "playable_url": "https://hidebit.vercel.app/",
+          "author_claim": "I Built Hidebit so you can share screenshots without sharing private data. Auto-detect sensitive info, Choose what to hide, Runs locally in your browser. No signup. No uploads. Try it free.",
+          "verified_evidence": "本轮于北京时间 2026-12-18 上午打开 https://hidebit.vercel.app/ ，HTTP 200，标题「Hidebit — Redact screenshots in your browser」，meta 描述写明扫描邮箱、密钥等敏感信息并在浏览器本地审查遮挡。未上传测试图核验识别准确率。",
+          "score": 6,
+          "notes": "帖子在本轮窗口内，开箱即用，此前各期未收录。",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "verified_at": "2026-12-18T10:15:43+08:00"
+        },
+        {
+          "id": "builder:2133687068857381311",
+          "title": "Endless Skies：免费无广告的程序化云海飞行网页小游戏",
+          "summary": "独立开发者为深夜放空听音乐做的轻量浏览器飞行游戏：无广告、免下载、完全免费，打开网页就能在程序生成的无尽云海与大气景观里自由翱翔。整体风格偏治愈减压，适合作为短平快的氛围型网页小游戏案例体验或拆解其视觉节奏。",
+          "source_url": "https://x.com/EndlessSkiesio/status/2133687068857381311",
+          "author": "@EndlessSkiesio",
+          "published_at": "2026-12-18T06:13:33+08:00",
+          "playable_url": "https://endlessskies.io/",
+          "author_claim": "I made a little browser game for those nights when you just want to put on some music and disappear for a while. An endless world, completely free. No ads, no downloads.",
+          "verified_evidence": "本轮于北京时间 2026-12-18 上午打开 https://endlessskies.io/ ，HTTP 200，标题「Endless Skies — Free Flight Game in Your Browser」，简介写明为程序化世界的无尽飞行体验。未实际游玩。",
+          "score": 6,
+          "notes": "帖子在本轮窗口内，直接可玩，此前各期未收录。",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "verified_at": "2026-12-18T10:15:43+08:00"
+        }
+      ],
+      "sources": [
+        {
+          "source": "halfday-script",
+          "generated_at": "2026-12-18T10:15:43+08:00",
+          "item_count": 7
+        }
+      ],
+      "meta": {
+        "source_meta": {
+          "window_start": "2026-12-17T22:02:54+08:00",
+          "window_end": "2026-12-18T10:07:24+08:00",
+          "slot": "morning",
+          "halfday_script": true,
+          "morning_added": 7,
+          "morning_item_count_before": 0,
+          "ingest_note": "morning append 2026-12-18: added 7 builder; kept prior 0 untouched."
+        },
+        "ingest_source": "halfday-script"
+      }
+    },
+    "deals": {
+      "items": [
+        {
+          "id": "deal:2133564135090896979",
+          "title": "Lovable 上线原生 iOS/Android 移动应用构建，首次移动端 Prompt 免费体验",
+          "summary": "Lovable 官方宣布支持直接通过对话构建原生 iOS 和 Android 移动应用（基于 Expo 与 React Native），并协助准备应用商店物料与审核迭代；官号同时注明「首次移动端 prompt 免费」。适合想零门槛试用 Lovable 移动应用生成工作流的开发者，后续继续迭代或发布上架所需的订阅与苹果/谷歌开发者账号费用需另行承担。",
+          "source_url": "https://x.com/Lovable/status/2133564135090896979",
+          "playable_url": "https://lovable.dev/mobile-apps",
+          "author": "@Lovable",
+          "published_at": "2026-12-17T22:05:04+08:00",
+          "author_claim": "It’s the easiest path from idea to app store. Plus your first mobile prompt is free. Learn more: https://lovable.dev/mobile-apps",
+          "verified_evidence": "本轮于北京时间 2026-12-18 上午核查 @Lovable 官方帖（发布于北京时间 2026-12-17 22:05）并打开 https://lovable.dev/mobile-apps ，HTTP 200，标题「Mobile apps: From idea to the App Store | Lovable」，页内确认支持基于 Expo 与 React Native 构建原生 iOS/Android 应用；「首次移动端 prompt 免费」来自官号声明，截止时间未公布。未替用户注册或调用。",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "notes": "A/C 类：官方新功能上线附带首次免费试用。在本轮 12 小时窗口内发布，此前各期未收录。",
+          "score": 9,
+          "deal": {
+            "threshold": "需要 Lovable 账号；官方帖称首次移动端 prompt 免费，是否限新老用户或单账号仅限 1 次待核验。",
+            "deadline": "官方未公布截止日期（待核验）",
+            "regions": [],
+            "restrictions": "仅覆盖首次移动端构建 prompt，后续迭代需按 Lovable 正常额度/套餐计费；若需真正提交 App Store 或 Google Play，仍需自行承担相应平台的开发者账号费用与审核要求。未替用户注册或试用。"
+          },
+          "verified_at": "2026-12-18T10:15:43+08:00"
+        },
+        {
+          "id": "deal:claude-for-oss-ultra-6m",
+          "title": "Anthropic Claude for Open Source 计划：符合条件的开源维护者与贡献者免费领 6 个月 Claude Ultra",
+          "summary": "Anthropic 官方「Claude for Open Source」页面写明，符合条件的开源项目维护者或核心/活跃贡献者可申请免费获得 6 个月 Claude Ultra 订阅。门槛包括：维护的包被 500+ 仓库依赖或月下载超 20 万、知名基金会/语言核心提交者、近 12 个月向非本人仓库合并 100+ PR、单仓库有 20+ 外部贡献者，或 OpenSSF 关键度不低于 0.4。",
+          "source_url": "https://claude.com/contact-sales/claude-for-oss",
+          "playable_url": "https://claude.com/contact-sales/claude-for-oss",
+          "author": "Anthropic",
+          "published_at": "2026-12-18T01:38:24+08:00",
+          "author_claim": "Apply to the Claude for Open Source program. Eligible OSS maintainers and contributors get Claude Ultra for 6 months on us.",
+          "verified_evidence": "本轮于北京时间 2026-12-18 上午根据线索帖（@jackluos3lpo）打开官方申请页 https://claude.com/contact-sales/claude-for-oss ，HTTP 200，标题「Claude for Open Source | Claude by Anthropic」，核实 6 个月免费 Claude Ultra、5 类资格条件与到期后处理说明（原付费用户若未取消将恢复原套餐计费，其余退回免费版）。申请审核周期与截止日期官方页未写明。未替用户提交申请。",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "notes": "A 类：面向开源开发者的 6 个月高阶订阅赠送，此前各期未收录。",
+          "score": 8,
+          "deal": {
+            "threshold": "需满足 5 类开源条件之一（如 500+ 依赖仓库/100+ 依赖包/月下载 20 万+、核心项目 committer、近 12 个月向他人仓库合并 100+ PR、单仓库 20+ 外部贡献者、或 OpenSSF criticality >= 0.4）并提交官方审核；不完全达标但维护关键生态项目也可提交说明申请。",
+            "deadline": "官方申请页未写明截止日期（待核验）",
+            "regions": [],
+            "restrictions": "需人工审核通过后发放；6 个月免费期结束后，若账号此前为付费套餐且未主动取消，将恢复按原套餐与价格续费，否则退回 Free 套餐。具体可用地区受 Claude 服务条款约束。未替用户申请。"
+          },
+          "verified_at": "2026-12-18T10:15:43+08:00"
+        },
+        {
+          "id": "deal:cloudbase-ai-inspire-plan-202612",
+          "title": "微信云开发「小程序成长计划」二期：送 10 亿 Token 与 10 万张生图额度（12 月 31 日截止，24 日起收紧来源）",
+          "summary": "腾讯云开发官方「小程序成长计划」二期（至 2026 年 12 月 31 日）向报名成功的小程序、小游戏或微信教育平台账号赠送 10 亿混元 Token、10 万张生图额度，以及 6 个月个人版云开发环境（已有非免费体验环境则发 120 元代金券）。官方最新公告提示：原定 12 月 21 日的调用来源收紧顺延至 12 月 24 日，且云函数/云托管 access_token 预计 12 月 18 日上线。",
+          "source_url": "https://docs.cloudbase.net/ai/ai-inspire-plan",
+          "playable_url": "https://docs.cloudbase.net/ai/ai-inspire-plan",
+          "author": "腾讯云开发 CloudBase",
+          "published_at": "2026-12-18T01:38:24+08:00",
+          "author_claim": "成功报名“小程序成长计划”的用户可免费获得 6 个月个人版环境（或 120 元代金券）与 AI 资源包（二期 2026-07-01~2026-12-31 含 10 亿 Token 与 10 万张图片生成额度）；自 2026 年 12 月 24 日起启动 AI 资源包来源治理。",
+          "verified_evidence": "本轮于北京时间 2026-12-18 上午根据线索帖（@jackluos3lpo）打开官方说明页 https://docs.cloudbase.net/ai/ai-inspire-plan ，HTTP 200，核实二期时间（2026-07-01~2026-12-31）、10 亿 Token / 10 万张生图额度、6 个月有效期，以及「12 月 24 日起收紧调用来源」「12 月 18 日部分环境注入 access_token」等最新条款。未替用户报名。",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "notes": "A 类：开发者大额免费额度，且在 12 月 18 日有调用来源治理顺延与 access_token 上线节点更新，此前各期未收录。",
+          "score": 8,
+          "deal": {
+            "threshold": "需有微信小程序、小游戏或微信教育平台账号，通过微信公众平台「行业能力 -> 小程序成长计划」等官方入口报名；一个小程序账号仅能参与一次。",
+            "deadline": "2026-12-31（领后 6 个月有效）",
+            "regions": [],
+            "restrictions": "自 2026 年 12 月 24 日起严格限制仅小程序基础库、小程序调用云函数/云托管、云开发控制台三类来源可消耗成长计划额度，外部直连或中转调用不再抵扣且可能扣套餐或报错；领取后不支持切换腾讯云账号或云开发环境；教育平台报名不发放代金券。未替用户注册或领取。"
+          },
+          "verified_at": "2026-12-18T10:15:43+08:00"
+        }
+      ],
+      "sources": [
+        {
+          "source": "halfday-script",
+          "generated_at": "2026-12-18T10:15:43+08:00",
+          "item_count": 3
+        }
+      ],
+      "meta": {
+        "empty_message": "本次未找到同时满足最近12小时新鲜度与可核验要求的新优惠（不等于全网无优惠）。",
+        "source_meta": {
+          "window_start": "2026-12-17T22:02:54+08:00",
+          "window_end": "2026-12-18T10:07:24+08:00",
+          "slot": "morning",
+          "halfday_script": true,
+          "morning_added": 3,
+          "morning_item_count_before": 0,
+          "ingest_note": "morning append 2026-12-18: added 3 deals; kept prior 0 untouched."
+        },
+        "ingest_source": "halfday-script"
+      }
+    }
+  }
+}

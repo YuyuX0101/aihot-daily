@@ -1,0 +1,93 @@
+{
+  "schema_version": "1.0",
+  "edition_date": "2026-12-18",
+  "channel": "deals",
+  "source": "halfday-script",
+  "generated_at": "2026-12-18T10:15:43+08:00",
+  "items": [
+    {
+      "id": "deal:2133564135090896979",
+      "title": "Lovable 上线原生 iOS/Android 移动应用构建，首次移动端 Prompt 免费体验",
+      "summary": "Lovable 官方宣布支持直接通过对话构建原生 iOS 和 Android 移动应用（基于 Expo 与 React Native），并协助准备应用商店物料与审核迭代；官号同时注明「首次移动端 prompt 免费」。适合想零门槛试用 Lovable 移动应用生成工作流的开发者，后续继续迭代或发布上架所需的订阅与苹果/谷歌开发者账号费用需另行承担。",
+      "source_url": "https://x.com/Lovable/status/2133564135090896979",
+      "playable_url": "https://lovable.dev/mobile-apps",
+      "author": "@Lovable",
+      "published_at": "2026-12-17T22:05:04+08:00",
+      "author_claim": "It’s the easiest path from idea to app store. Plus your first mobile prompt is free. Learn more: https://lovable.dev/mobile-apps",
+      "verified_evidence": "本轮于北京时间 2026-12-18 上午核查 @Lovable 官方帖（发布于北京时间 2026-12-17 22:05）并打开 https://lovable.dev/mobile-apps ，HTTP 200，标题「Mobile apps: From idea to the App Store | Lovable」，页内确认支持基于 Expo 与 React Native 构建原生 iOS/Android 应用；「首次移动端 prompt 免费」来自官号声明，截止时间未公布。未替用户注册或调用。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "notes": "A/C 类：官方新功能上线附带首次免费试用。在本轮 12 小时窗口内发布，此前各期未收录。",
+      "score": 9,
+      "deal": {
+        "threshold": "需要 Lovable 账号；官方帖称首次移动端 prompt 免费，是否限新老用户或单账号仅限 1 次待核验。",
+        "deadline": "官方未公布截止日期（待核验）",
+        "regions": [],
+        "restrictions": "仅覆盖首次移动端构建 prompt，后续迭代需按 Lovable 正常额度/套餐计费；若需真正提交 App Store 或 Google Play，仍需自行承担相应平台的开发者账号费用与审核要求。未替用户注册或试用。"
+      },
+      "verified_at": "2026-12-18T10:15:43+08:00"
+    },
+    {
+      "id": "deal:cloudbase-ai-inspire-plan-202612",
+      "title": "微信云开发「小程序成长计划」二期：送 10 亿 Token 与 10 万张生图额度（12 月 31 日截止，24 日起收紧来源）",
+      "summary": "腾讯云开发官方「小程序成长计划」二期（至 2026 年 12 月 31 日）向报名成功的小程序、小游戏或微信教育平台账号赠送 10 亿混元 Token、10 万张生图额度，以及 6 个月个人版云开发环境（已有非免费体验环境则发 120 元代金券）。官方最新公告提示：原定 12 月 21 日的调用来源收紧顺延至 12 月 24 日，且云函数/云托管 access_token 预计 12 月 18 日上线。",
+      "source_url": "https://docs.cloudbase.net/ai/ai-inspire-plan",
+      "playable_url": "https://docs.cloudbase.net/ai/ai-inspire-plan",
+      "author": "腾讯云开发 CloudBase",
+      "published_at": "2026-12-18T01:38:24+08:00",
+      "author_claim": "成功报名“小程序成长计划”的用户可免费获得 6 个月个人版环境（或 120 元代金券）与 AI 资源包（二期 2026-07-01~2026-12-31 含 10 亿 Token 与 10 万张图片生成额度）；自 2026 年 12 月 24 日起启动 AI 资源包来源治理。",
+      "verified_evidence": "本轮于北京时间 2026-12-18 上午根据线索帖（@jackluos3lpo）打开官方说明页 https://docs.cloudbase.net/ai/ai-inspire-plan ，HTTP 200，核实二期时间（2026-07-01~2026-12-31）、10 亿 Token / 10 万张生图额度、6 个月有效期，以及「12 月 24 日起收紧调用来源」「12 月 18 日部分环境注入 access_token」等最新条款。未替用户报名。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "notes": "A 类：开发者大额免费额度，且在 12 月 18 日有调用来源治理顺延与 access_token 上线节点更新，此前各期未收录。",
+      "score": 8,
+      "deal": {
+        "threshold": "需有微信小程序、小游戏或微信教育平台账号，通过微信公众平台「行业能力 -> 小程序成长计划」等官方入口报名；一个小程序账号仅能参与一次。",
+        "deadline": "2026-12-31（领后 6 个月有效）",
+        "regions": [],
+        "restrictions": "自 2026 年 12 月 24 日起严格限制仅小程序基础库、小程序调用云函数/云托管、云开发控制台三类来源可消耗成长计划额度，外部直连或中转调用不再抵扣且可能扣套餐或报错；领取后不支持切换腾讯云账号或云开发环境；教育平台报名不发放代金券。未替用户注册或领取。"
+      },
+      "verified_at": "2026-12-18T10:15:43+08:00"
+    },
+    {
+      "id": "deal:claude-for-oss-ultra-6m",
+      "title": "Anthropic Claude for Open Source 计划：符合条件的开源维护者与贡献者免费领 6 个月 Claude Ultra",
+      "summary": "Anthropic 官方「Claude for Open Source」页面写明，符合条件的开源项目维护者或核心/活跃贡献者可申请免费获得 6 个月 Claude Ultra 订阅。门槛包括：维护的包被 500+ 仓库依赖或月下载超 20 万、知名基金会/语言核心提交者、近 12 个月向非本人仓库合并 100+ PR、单仓库有 20+ 外部贡献者，或 OpenSSF 关键度不低于 0.4。",
+      "source_url": "https://claude.com/contact-sales/claude-for-oss",
+      "playable_url": "https://claude.com/contact-sales/claude-for-oss",
+      "author": "Anthropic",
+      "published_at": "2026-12-18T01:38:24+08:00",
+      "author_claim": "Apply to the Claude for Open Source program. Eligible OSS maintainers and contributors get Claude Ultra for 6 months on us.",
+      "verified_evidence": "本轮于北京时间 2026-12-18 上午根据线索帖（@jackluos3lpo）打开官方申请页 https://claude.com/contact-sales/claude-for-oss ，HTTP 200，标题「Claude for Open Source | Claude by Anthropic」，核实 6 个月免费 Claude Ultra、5 类资格条件与到期后处理说明（原付费用户若未取消将恢复原套餐计费，其余退回免费版）。申请审核周期与截止日期官方页未写明。未替用户提交申请。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "notes": "A 类：面向开源开发者的 6 个月高阶订阅赠送，此前各期未收录。",
+      "score": 8,
+      "deal": {
+        "threshold": "需满足 5 类开源条件之一（如 500+ 依赖仓库/100+ 依赖包/月下载 20 万+、核心项目 committer、近 12 个月向他人仓库合并 100+ PR、单仓库 20+ 外部贡献者、或 OpenSSF criticality >= 0.4）并提交官方审核；不完全达标但维护关键生态项目也可提交说明申请。",
+        "deadline": "官方申请页未写明截止日期（待核验）",
+        "regions": [],
+        "restrictions": "需人工审核通过后发放；6 个月免费期结束后，若账号此前为付费套餐且未主动取消，将恢复按原套餐与价格续费，否则退回 Free 套餐。具体可用地区受 Claude 服务条款约束。未替用户申请。"
+      },
+      "verified_at": "2026-12-18T10:15:43+08:00"
+    }
+  ],
+  "channel_meta": {
+    "empty_message": "本次未找到同时满足最近12小时新鲜度与可核验要求的新优惠（不等于全网无优惠）。"
+  },
+  "source_meta": {
+    "window_start": "2026-12-17T22:02:54+08:00",
+    "window_end": "2026-12-18T10:07:24+08:00",
+    "slot": "morning",
+    "halfday_script": true,
+    "morning_added": 3,
+    "morning_item_count_before": 0,
+    "ingest_note": "morning append 2026-12-18: added 3 deals; kept prior 0 untouched."
+  }
+}
