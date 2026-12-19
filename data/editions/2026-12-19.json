@@ -1,0 +1,565 @@
+{
+  "edition_date": "2026-12-19",
+  "updated_at": "2026-12-19T02:15:18Z",
+  "channels": {
+    "daily": {
+      "items": [
+        {
+          "id": "daily:abk23wtff8x00mztbp95ucjyr",
+          "title": "Google 发布 Gemini Helium，主打高并发工作流的低延迟低成本",
+          "summary": "【上游报道 · AIHOT 转载 · 未独立核验】Google 发布 Gemini Helium，面向高负载工作流、并行子智能体和复杂日常任务，默认思考档匹配 Gemini Hydrogen 最高智能分的同时输出 token 减少 40% 以上，xhigh 档编码回合最快快 2 倍。",
+          "author": "Google Blog：AI（RSS）",
+          "published_at": null,
+          "verified_at": "2026-12-19T10:15:18+08:00",
+          "verification_tags": [
+            "aihot_repost",
+            "unverified_upstream",
+            "untested",
+            "hearsay"
+          ],
+          "notes": "AIHOT 转载 / 未独立核验；上游来源名：Google Blog：AI（RSS）；上游栏目：模型发布/更新；分类候选：模型发布/更新；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+          "score": 0,
+          "author_claim": "Google 发布 Gemini Helium，主打高并发工作流的低延迟低成本\n\n上游摘要：Google 发布 Gemini Helium，面向高负载工作流、并行子智能体和复杂日常任务，默认思考档匹配 Gemini Hydrogen 最高智能分的同时输出 token 减少 40% 以上，xhigh 档编码回合最快快 2 倍。",
+          "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+          "source_url": "https://aihot.news/items/abk23wtff8x00mztbp95ucjyr",
+          "playable_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
+        },
+        {
+          "id": "daily:bn3fzoj4n12voxwsfkzn5mdjg",
+          "title": "卡兹克分享用 GPT-6.3 Astra 配合 Blender 复原圆明园的完整工作流",
+          "summary": "【上游报道 · AIHOT 转载 · 未独立核验】卡兹克完整分享其用 GPT-6.3 Astra 通过 3D 建模复原圆明园的工作流，此前相关视频在单视频号获得近千万播放并登上微博热搜第一。文章给出两段可直接复用的 Prompt，并总结实例化将 Blender 采样内存从 33GB 降到 2GB、模块化工程、自动化性能检查、先糙后精渲染及渲染农场等踩坑经验；作者强调复原的功劳 90% 属于圆明园研究者，并向郭黛姮先生及各研究团队致意。",
+          "author": "公众号：数字生命卡兹克",
+          "published_at": null,
+          "verified_at": "2026-12-19T10:15:18+08:00",
+          "verification_tags": [
+            "aihot_repost",
+            "unverified_upstream",
+            "untested",
+            "hearsay"
+          ],
+          "notes": "AIHOT 转载 / 未独立核验；上游来源名：公众号：数字生命卡兹克；上游栏目：技巧与观点；分类候选：模型发布/更新；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+          "score": 0,
+          "author_claim": "卡兹克分享用 GPT-6.3 Astra 配合 Blender 复原圆明园的完整工作流\n\n上游摘要：卡兹克完整分享其用 GPT-6.3 Astra 通过 3D 建模复原圆明园的工作流，此前相关视频在单视频号获得近千万播放并登上微博热搜第一。文章给出两段可直接复用的 Prompt，并总结实例化将 Blender 采样内存从 33GB 降到 2GB、模块化工程、自动化性能检查、先糙后精渲染及渲染农场等踩坑经验；作者强调复原的功劳 90% 属于圆明园研究者，并向郭黛姮先生及各研究团队致意。",
+          "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+          "source_url": "https://aihot.news/items/bn3fzoj4n12voxwsfkzn5mdjg",
+          "playable_url": "https://mp.weixin.qq.com/s/S6P9gXTWy1r9B7qc46KfTQ"
+        },
+        {
+          "id": "daily:e2ftdpvgpfmdh5cdxotbyqdfg",
+          "title": "Google 论文指出欧盟 DMA 搜索数据共享的匿名化措施无法保护用户隐私",
+          "summary": "【上游报道 · AIHOT 转载 · 未独立核验】Google Research 发布论文《How Not to Anonymize Search Logs》，评估欧盟委员会针对 DMA 要求的搜索数据匿名化技术措施，结论是不足以保护用户隐私。",
+          "author": "Google Research：Blog（网页）",
+          "published_at": null,
+          "verified_at": "2026-12-19T10:15:18+08:00",
+          "verification_tags": [
+            "aihot_repost",
+            "unverified_upstream",
+            "untested",
+            "hearsay"
+          ],
+          "notes": "AIHOT 转载 / 未独立核验；上游来源名：Google Research：Blog（网页）；上游栏目：论文研究；分类候选：论文研究；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+          "score": 0,
+          "author_claim": "Google 论文指出欧盟 DMA 搜索数据共享的匿名化措施无法保护用户隐私\n\n上游摘要：Google Research 发布论文《How Not to Anonymize Search Logs》，评估欧盟委员会针对 DMA 要求的搜索数据匿名化技术措施，结论是不足以保护用户隐私。",
+          "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+          "source_url": "https://aihot.news/items/e2ftdpvgpfmdh5cdxotbyqdfg",
+          "playable_url": "https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk/"
+        },
+        {
+          "id": "daily:jhlk8z7oqi6pyf1e8mwhn54sy",
+          "title": "OpenAI 发布 GPT-Live-1.2，语音模型原生支持全双工视频",
+          "summary": "【上游报道 · AIHOT 转载 · 未独立核验】OpenAI 发布 GPT-Live-1.2，语音模型原生支持全双工视频，可同时听、说、看，并成为 Plus、Pro、Business 和 Enterprise 用户的 ChatGPT 默认语音模型。",
+          "author": "OpenAI 官网动态",
+          "published_at": null,
+          "verified_at": "2026-12-19T10:15:18+08:00",
+          "verification_tags": [
+            "aihot_repost",
+            "unverified_upstream",
+            "untested",
+            "hearsay"
+          ],
+          "notes": "AIHOT 转载 / 未独立核验；上游来源名：OpenAI 官网动态；上游栏目：模型发布/更新；分类候选：模型发布/更新；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+          "score": 0,
+          "author_claim": "OpenAI 发布 GPT-Live-1.2，语音模型原生支持全双工视频\n\n上游摘要：OpenAI 发布 GPT-Live-1.2，语音模型原生支持全双工视频，可同时听、说、看，并成为 Plus、Pro、Business 和 Enterprise 用户的 ChatGPT 默认语音模型。",
+          "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+          "source_url": "https://aihot.news/items/jhlk8z7oqi6pyf1e8mwhn54sy",
+          "playable_url": "https://openai.com/index/introducing-gpt-live-1-2"
+        },
+        {
+          "id": "daily:mutz8svy1aatkx4m846dn4v9w",
+          "title": "Gemini Helium 全球推送，覆盖 Gemini App、搜索 AI Mode、Workspace 和开发者 API",
+          "summary": "【上游报道 · AIHOT 转载 · 未独立核验】Google AI 宣布 Gemini Helium 当日起向全球推送。",
+          "author": "X：Google AI (@GoogleAI)",
+          "published_at": null,
+          "verified_at": "2026-12-19T10:15:18+08:00",
+          "verification_tags": [
+            "aihot_repost",
+            "unverified_upstream",
+            "untested",
+            "hearsay"
+          ],
+          "notes": "AIHOT 转载 / 未独立核验；上游来源名：X：Google AI (@GoogleAI)；上游栏目：模型发布/更新；分类候选：产品发布/更新；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+          "score": 0,
+          "author_claim": "Gemini Helium 全球推送，覆盖 Gemini App、搜索 AI Mode、Workspace 和开发者 API\n\n上游摘要：Google AI 宣布 Gemini Helium 当日起向全球推送。",
+          "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+          "source_url": "https://aihot.news/items/mutz8svy1aatkx4m846dn4v9w",
+          "playable_url": "https://x.com/GoogleAI/status/2133964673212895362"
+        },
+        {
+          "id": "daily:ncud8tr81k9bv8lvmorwv0npz",
+          "title": "OpenAI 介绍 ChatGPT iOS 和 Android 实时视频对话的使用方法",
+          "summary": "【上游报道 · AIHOT 转载 · 未独立核验】OpenAI 介绍 ChatGPT 移动端实时视频功能的使用方法：在 iOS 或 Android 上发起语音对话后，点击右上角视频图标即可开启，之后可就摄像头看到的任何内容与 ChatGPT 对话。对 Plus、Pro 和 Business 用户，开启视频不会更快消耗使用额度。",
+          "author": "X：OpenAI (@OpenAI)",
+          "published_at": null,
+          "verified_at": "2026-12-19T10:15:18+08:00",
+          "verification_tags": [
+            "aihot_repost",
+            "unverified_upstream",
+            "untested",
+            "hearsay"
+          ],
+          "notes": "AIHOT 转载 / 未独立核验；上游来源名：X：OpenAI (@OpenAI)；上游栏目：产品发布/更新；分类候选：模型发布/更新；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+          "score": 0,
+          "author_claim": "OpenAI 介绍 ChatGPT iOS 和 Android 实时视频对话的使用方法\n\n上游摘要：OpenAI 介绍 ChatGPT 移动端实时视频功能的使用方法：在 iOS 或 Android 上发起语音对话后，点击右上角视频图标即可开启，之后可就摄像头看到的任何内容与 ChatGPT 对话。对 Plus、Pro 和 Business 用户，开启视频不会更快消耗使用额度。",
+          "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+          "source_url": "https://aihot.news/items/ncud8tr81k9bv8lvmorwv0npz",
+          "playable_url": "https://x.com/OpenAI/status/2133960985832759588"
+        },
+        {
+          "id": "daily:qevzbvp3o1jsc3ov820uxlxt0",
+          "title": "OpenAI 解析 ChatGPT Intelligent UI 的构建过程",
+          "summary": "【上游报道 · AIHOT 转载 · 未独立核验】OpenAI 发文解析如何为 ChatGPT 构建 Intelligent UI，一种可为每个答案生成专属交互界面的响应系统，被称为 ChatGPT 响应系统自上线以来最大更新之一。",
+          "author": "OpenAI 官网动态",
+          "published_at": null,
+          "verified_at": "2026-12-19T10:15:18+08:00",
+          "verification_tags": [
+            "aihot_repost",
+            "unverified_upstream",
+            "untested",
+            "hearsay"
+          ],
+          "notes": "AIHOT 转载 / 未独立核验；上游来源名：OpenAI 官网动态；上游栏目：技巧与观点；分类候选：模型发布/更新；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+          "score": 0,
+          "author_claim": "OpenAI 解析 ChatGPT Intelligent UI 的构建过程\n\n上游摘要：OpenAI 发文解析如何为 ChatGPT 构建 Intelligent UI，一种可为每个答案生成专属交互界面的响应系统，被称为 ChatGPT 响应系统自上线以来最大更新之一。",
+          "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+          "source_url": "https://aihot.news/items/qevzbvp3o1jsc3ov820uxlxt0",
+          "playable_url": "https://openai.com/index/how-we-built-intelligent-ui"
+        },
+        {
+          "id": "daily:svdwllxqwquedaimrfkuc8mzp",
+          "title": "Google DeepMind 推出 Gemini 新模型，成为 Gemini agent 默认模型",
+          "summary": "【上游报道 · AIHOT 转载 · 未独立核验】Google DeepMind 宣布新模型上线，配备 minimal thinking level 以更快处理简单请求，代码编辑更干净、分析更锐利。该模型在 Gemini App 中更擅长多步任务，现已成为 Gemini agent 的默认模型，并正在 Gemini API、Google AI Studio、Google Antigravity 及通过 API 提供的 Gemini for business 中推出。详情与可用性见 https://goo.gle/4a3M01z",
+          "author": "X：Google DeepMind (@GoogleDeepMind)",
+          "published_at": null,
+          "verified_at": "2026-12-19T10:15:18+08:00",
+          "verification_tags": [
+            "aihot_repost",
+            "unverified_upstream",
+            "untested",
+            "hearsay"
+          ],
+          "notes": "AIHOT 转载 / 未独立核验；上游来源名：X：Google DeepMind (@GoogleDeepMind)；上游栏目：模型发布/更新；分类候选：模型发布/更新；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+          "score": 0,
+          "author_claim": "Google DeepMind 推出 Gemini 新模型，成为 Gemini agent 默认模型\n\n上游摘要：Google DeepMind 宣布新模型上线，配备 minimal thinking level 以更快处理简单请求，代码编辑更干净、分析更锐利。该模型在 Gemini App 中更擅长多步任务，现已成为 Gemini agent 的默认模型，并正在 Gemini API、Google AI Studio、Google Antigravity 及通过 API 提供的 Gemini for business 中推出。详情与可用性见 https://goo.gle/4a3M01z",
+          "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+          "source_url": "https://aihot.news/items/svdwllxqwquedaimrfkuc8mzp",
+          "playable_url": "https://x.com/GoogleDeepMind/status/2133963961175314607"
+        },
+        {
+          "id": "daily:w2tm1yd5j8y17f085qas7n8aq",
+          "title": "Google 用 Gemini 驱动的 Cogentic 系统在数论、博弈论等领域取得多项数学证明突破",
+          "summary": "【上游报道 · AIHOT 转载 · 未独立核验】Google Research 发布博客，介绍基于 Gemini 4 Argon、Gemini 4 Carbon、Gemini 4 Neon 的多智能体系统 Cogentic 在数学与理论计算机科学多项开放问题上取得进展。",
+          "author": "Google Research：Blog（网页）",
+          "published_at": null,
+          "verified_at": "2026-12-19T10:15:18+08:00",
+          "verification_tags": [
+            "aihot_repost",
+            "unverified_upstream",
+            "untested",
+            "hearsay"
+          ],
+          "notes": "AIHOT 转载 / 未独立核验；上游来源名：Google Research：Blog（网页）；上游栏目：论文研究；分类候选：模型发布/更新；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+          "score": 0,
+          "author_claim": "Google 用 Gemini 驱动的 Cogentic 系统在数论、博弈论等领域取得多项数学证明突破\n\n上游摘要：Google Research 发布博客，介绍基于 Gemini 4 Argon、Gemini 4 Carbon、Gemini 4 Neon 的多智能体系统 Cogentic 在数学与理论计算机科学多项开放问题上取得进展。",
+          "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+          "source_url": "https://aihot.news/items/w2tm1yd5j8y17f085qas7n8aq",
+          "playable_url": "https://research.google/blog/mathematical-proof-discovery-with-gemini/"
+        },
+        {
+          "id": "daily:yk9ob5p720fc50xh3rk4yl4sp",
+          "title": "Google DeepMind 用 AlphaProof Code 对 Signal 加密代码完成机器码级形式化验证",
+          "summary": "【上游报道 · AIHOT 转载 · 未独立核验】Google DeepMind 发布论文，用 AlphaProof Code 数学证明 Signal 的加密有效，即只有发送方和接收方能读取消息，即使攻击者控制网络和 Signal 服务器。",
+          "author": "X：Rohan Paul (@rohanpaul_ai)",
+          "published_at": null,
+          "verified_at": "2026-12-19T10:15:18+08:00",
+          "verification_tags": [
+            "aihot_repost",
+            "unverified_upstream",
+            "untested",
+            "hearsay"
+          ],
+          "notes": "AIHOT 转载 / 未独立核验；上游来源名：X：Rohan Paul (@rohanpaul_ai)；上游栏目：论文研究；分类候选：行业动态；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+          "score": 0,
+          "author_claim": "Google DeepMind 用 AlphaProof Code 对 Signal 加密代码完成机器码级形式化验证\n\n上游摘要：Google DeepMind 发布论文，用 AlphaProof Code 数学证明 Signal 的加密有效，即只有发送方和接收方能读取消息，即使攻击者控制网络和 Signal 服务器。",
+          "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+          "source_url": "https://aihot.news/items/yk9ob5p720fc50xh3rk4yl4sp",
+          "playable_url": "https://x.com/rohanpaul_ai/status/2133782186000310464"
+        },
+        {
+          "id": "daily:yl0qhg7xs4nbcewrrdxk5wb7r",
+          "title": "Meta 发布 30B 开源多模态模型 Muse Glimmer 1.5，单张消费级 GPU 可本地运行",
+          "summary": "【上游报道 · AIHOT 转载 · 未独立核验】Meta 发布 30B 参数稠密多模态模型 Muse Glimmer 1.5，以 Apache 2.0 开源权重，在单张消费级 GPU 上实现同类最佳 Agentic 和编码性能，官方称达到此前需要数千亿参数模型才有的水平。",
+          "author": "Meta AI：Research Blog（网页）",
+          "published_at": null,
+          "verified_at": "2026-12-19T10:15:18+08:00",
+          "verification_tags": [
+            "aihot_repost",
+            "unverified_upstream",
+            "untested",
+            "hearsay"
+          ],
+          "notes": "AIHOT 转载 / 未独立核验；上游来源名：Meta AI：Research Blog（网页）；上游栏目：模型发布/更新；分类候选：模型发布/更新；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+          "score": 0,
+          "author_claim": "Meta 发布 30B 开源多模态模型 Muse Glimmer 1.5，单张消费级 GPU 可本地运行\n\n上游摘要：Meta 发布 30B 参数稠密多模态模型 Muse Glimmer 1.5，以 Apache 2.0 开源权重，在单张消费级 GPU 上实现同类最佳 Agentic 和编码性能，官方称达到此前需要数千亿参数模型才有的水平。",
+          "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+          "source_url": "https://aihot.news/items/yl0qhg7xs4nbcewrrdxk5wb7r",
+          "playable_url": "https://research.meta.ai/blog/muse-glimmer-1-5"
+        },
+        {
+          "id": "daily:z3ii94hqkgmqb189a044npmpf",
+          "title": "Jan Leike 转发 Neel Nanda 从 Google 辞职：AI 发展过快，需放缓开发、加快安全",
+          "summary": "【上游报道 · AIHOT 转载 · 未独立核验】Jan Leike 转发 Neel Nanda 的动态：Nanda 今日从 Google 辞职，此前领导可解释性团队 3 年，认为该领域无法及时解决 AI 安全与可解释性问题，AI 发展过快，亟需放缓开发、加快安全研究，并将转向争取时间的工作。Leike 评价称这是对齐与安全研究同事中越来越普遍的情绪。",
+          "author": "X：Jan Leike (@janleike)",
+          "published_at": null,
+          "verified_at": "2026-12-19T10:15:18+08:00",
+          "verification_tags": [
+            "aihot_repost",
+            "unverified_upstream",
+            "untested",
+            "hearsay"
+          ],
+          "notes": "AIHOT 转载 / 未独立核验；上游来源名：X：Jan Leike (@janleike)；上游栏目：技巧与观点；分类候选：行业动态；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+          "score": 0,
+          "author_claim": "Jan Leike 转发 Neel Nanda 从 Google 辞职：AI 发展过快，需放缓开发、加快安全\n\n上游摘要：Jan Leike 转发 Neel Nanda 的动态：Nanda 今日从 Google 辞职，此前领导可解释性团队 3 年，认为该领域无法及时解决 AI 安全与可解释性问题，AI 发展过快，亟需放缓开发、加快安全研究，并将转向争取时间的工作。Leike 评价称这是对齐与安全研究同事中越来越普遍的情绪。",
+          "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+          "source_url": "https://aihot.news/items/z3ii94hqkgmqb189a044npmpf",
+          "playable_url": "https://x.com/janleike/status/2134043129854714321"
+        }
+      ],
+      "sources": [
+        {
+          "source": "aihot-news-api-v1-dailies",
+          "generated_at": "2026-12-19T10:14:55+08:00",
+          "item_count": 12
+        },
+        {
+          "source": "aihot-news-api-v1-dailies",
+          "generated_at": "2026-12-19T10:15:18+08:00",
+          "item_count": 12
+        }
+      ],
+      "meta": {
+        "honesty": "aihot_repost_unverified",
+        "section_disclaimer": "本栏目条目来自 AIHOT 第三方公开汇总（API 刊期 date=业务日）。API 刊期不等于原文发布时间；未提供 published_at 时不编造时间。标题与摘要均为上游报道转载，本站未独立核验其中的科学/安全等事实断言。",
+        "source_meta": {
+          "aihot_daily_date": "2026-12-19",
+          "aihot_generated_at": "2026-12-19T00:00:02.688Z",
+          "window_start": "2026-12-18T00:00:00.000Z",
+          "window_end": "2026-12-19T00:00:00.000Z",
+          "lead_title": "Google 发布 Gemini Helium，主打高并发工作流的低延迟低成本",
+          "official_page": "https://aihot.news/daily/2026-12-19",
+          "ingest_mode": "public_http_api",
+          "attribution": "AIHOT",
+          "honesty": "third_party_aggregate_unverified",
+          "fetch_evidence": {
+            "ok": true,
+            "base_url": "https://aihot.news",
+            "request_url": "https://aihot.news/api/v1/dailies/2026-12-19",
+            "http_status": 200,
+            "etag": null,
+            "bytes": 15925,
+            "daily_date": "2026-12-19",
+            "item_count": 12,
+            "highlight_count": 3,
+            "section_labels": [
+              "模型发布/更新",
+              "产品发布/更新",
+              "论文研究",
+              "技巧与观点"
+            ],
+            "source_urls": [
+              "https://aihot.news/items/abk23wtff8x00mztbp95ucjyr",
+              "https://aihot.news/items/jhlk8z7oqi6pyf1e8mwhn54sy",
+              "https://aihot.news/items/yl0qhg7xs4nbcewrrdxk5wb7r",
+              "https://aihot.news/items/mutz8svy1aatkx4m846dn4v9w",
+              "https://aihot.news/items/svdwllxqwquedaimrfkuc8mzp",
+              "https://aihot.news/items/ncud8tr81k9bv8lvmorwv0npz",
+              "https://aihot.news/items/w2tm1yd5j8y17f085qas7n8aq",
+              "https://aihot.news/items/yk9ob5p720fc50xh3rk4yl4sp",
+              "https://aihot.news/items/e2ftdpvgpfmdh5cdxotbyqdfg",
+              "https://aihot.news/items/bn3fzoj4n12voxwsfkzn5mdjg",
+              "https://aihot.news/items/qevzbvp3o1jsc3ov820uxlxt0",
+              "https://aihot.news/items/z3ii94hqkgmqb189a044npmpf"
+            ],
+            "generated_at": "2026-12-19T00:00:02.688Z",
+            "window_start": "2026-12-18T00:00:00.000Z",
+            "window_end": "2026-12-19T00:00:00.000Z",
+            "error": null,
+            "fetched_at_beijing": "2026-12-19 10:15:17 北京时间",
+            "note": "Public REST /api/v1/dailies — anonymous read-only. Not CDP/browser. Not a publish/push/notify action."
+          }
+        },
+        "ingest_source": "aihot-news-api-v1-dailies"
+      }
+    },
+    "builder": {
+      "items": [
+        {
+          "id": "builder:2134047844617138404",
+          "title": "WateryJS：基于 Three.js 的开源浏览器实时水体模拟（河流、湖泊、碎浪与冰面，MIT）",
+          "summary": "独立开发者开源的 Three.js 水体渲染与物理模拟实验项目 v0.7.0，在浏览器内即可实时呈现河流、湖泊、拍岸碎浪与冰面等多种水态效果。项目提供可直接打开交互的在线演示页，并以 MIT 协议在 GitHub 公开源码，适合 WebGL 与 WebGPU 图形开发者参考复用。",
+          "source_url": "https://x.com/maxliebscher/status/2134047844617138404",
+          "author": "@maxliebscher",
+          "published_at": "2026-12-19T06:07:09+08:00",
+          "playable_url": "https://maxliebscher.github.io/WateryJS/",
+          "author_claim": "WateryJS is out! Rivers, lakes, breaking waves and ice for Three.js, running smoothly in your browser. Live demo v0.7.0 + Free Open Source MIT on GitHub.",
+          "verified_evidence": "本轮于北京时间 2026-12-19 上午核查原帖，并打开在线演示页 https://maxliebscher.github.io/WateryJS/ （HTTP 200，标题「WateryJS · Water studies」）与开源仓库 https://github.com/maxliebscher/WateryJS （HTTP 200）。渲染帧率与物理细节为作者声明，未在浏览器实机操作。",
+          "score": 9,
+          "notes": "本轮窗口内发布（61 赞），浏览器直接可试玩且 MIT 开源，视觉与技术价值突出。",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "verified_at": "2026-12-19T10:14:51+08:00"
+        },
+        {
+          "id": "builder:2134051665607090639",
+          "title": "Spellforge：手绘水墨风 Three.js 开放世界造法术网页游戏，6 元素组合 415 种法术",
+          "summary": "独立作者结合 Three.js、WebGL2 自研铅笔水墨着色器、Tripo AI 3D 角色、Supabase Realtime 与 Claude 打造的开放世界网页游戏。玩家可自由组合火、冰、雷、土、奥术与生命六种元素创造多达 415 种法术，升级飞升并单人或联机挑战四位 Boss，打开网页即可免费试玩。",
+          "source_url": "https://x.com/PeradzeVan58311/status/2134051665607090639",
+          "author": "@PeradzeVan58311",
+          "published_at": "2026-12-19T06:22:20+08:00",
+          "playable_url": "https://spellforge.expo.app/",
+          "author_claim": "I built Spellforge, a hand-drawn, open-world spell-crafting game that runs right in your browser. Mix 6 elements into 415 spells, level up, ascend and take on 4 bosses, solo or with friends.",
+          "verified_evidence": "本轮于北京时间 2026-12-19 上午打开试玩页 https://spellforge.expo.app/ （HTTP 200，标题「Spellforge」），页面描述确认支持六大元素组合 415 种法术与四位 Boss 挑战。实际战斗手感与联机稳定性为作者声明，未在浏览器实机操作。",
+          "score": 9,
+          "notes": "本轮窗口内发布，AI 辅助独立开发的完整可玩 3D 网页游戏，美术风格与玩法创意俱佳。",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "verified_at": "2026-12-19T10:14:51+08:00"
+        },
+        {
+          "id": "builder:2133952083183206713",
+          "title": "Dream Cat: Sky Swing：用红领带在城市屋顶间摆荡飞跃的独立网页小游戏",
+          "summary": "独立作者打造的轻快浏览器动作小游戏：玩家操控主角 Dream Cat 甩出标志性的红领带，在城市高楼屋顶之间借力摆荡、腾空飞跃并稳稳落地。作品部署为免安装的纯网页版本，打开链接即可在浏览器里直接试玩，画风与玩法都很讨喜。",
+          "source_url": "https://x.com/DreamCaseFiles/status/2133952083183206713",
+          "author": "@DreamCaseFiles",
+          "published_at": "2026-12-18T23:46:38+08:00",
+          "playable_url": "https://dream-cat-sky-swing.dagato.chatgpt.site/",
+          "author_claim": "Dream Cat takes to the skies in Sky Swing. Swing rooftop to rooftop using his red tie in this browser game.",
+          "verified_evidence": "本轮于北京时间 2026-12-19 上午打开 https://dream-cat-sky-swing.dagato.chatgpt.site/ （HTTP 200，标题「Dream Cat: Sky Swing」），元描述确认「Swing, soar and stick the landing in Dream Cat: Sky Swing」。实际操作手感未在浏览器实机体验。",
+          "score": 8,
+          "notes": "本轮窗口内发布，直接可玩的创意浏览器小游戏。",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "verified_at": "2026-12-19T10:14:51+08:00"
+        },
+        {
+          "id": "builder:2133957404346003588",
+          "title": "Trouble Mountain：独立工作室 Second Nature 打造的音乐专辑互动网页游戏",
+          "summary": "由独立创意工作室 Second Nature 为音乐人 Aesop Rock 开发的互动网页游戏。玩家可以在浏览器里一边收听完整专辑曲目，一边游玩闯关冲刺高分，还能在游玩过程中解锁周边折扣码，把音乐发行做成可直接上手试玩的互动体验。",
+          "source_url": "https://x.com/AesopRockWins/status/2133957404346003588",
+          "author": "@AesopRockWins",
+          "published_at": "2026-12-19T00:07:46+08:00",
+          "playable_url": "https://tmgame.aesoprock.com/",
+          "author_claim": "Trouble Mountain. A Web Game. Developed by: Second Nature. Stream the full album, chase the high score, and unlock discount codes as you play.",
+          "verified_evidence": "本轮于北京时间 2026-12-19 上午打开 https://tmgame.aesoprock.com/ （HTTP 200，标题「Trouble Mountain」），确认网页游戏已上线可访问。游戏关卡与折扣码解锁机制为原帖说明，未在浏览器实机通关。",
+          "score": 8,
+          "notes": "本轮窗口内高热度网页游戏（228 赞），音乐与互动网页结合创意有意思。",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "verified_at": "2026-12-19T10:14:51+08:00"
+        },
+        {
+          "id": "builder:2134012475691639056",
+          "title": "Daily Full Court：35 秒内说出最冷门符合条件 NBA 球员的每日篮球问答小游戏",
+          "summary": "独立开发者制作的免费每日 NBA 篮球问答网页游戏：每局包含 7 项篮球条件、最多允许 3 次失误、限时 35 秒作答，核心乐趣在于不仅要答对，还要尽量说出最冷门的球员来拿更高分数。适合球迷每天花一分钟检验自己的看球深度。",
+          "source_url": "https://x.com/Benhrsn/status/2134012475691639056",
+          "author": "@Benhrsn",
+          "published_at": "2026-12-19T03:46:36+08:00",
+          "playable_url": "https://dailyfullcourt.com/",
+          "author_claim": "I made a new game, a daily basketball game where you name the rarest players that fit the criteria.",
+          "verified_evidence": "本轮于北京时间 2026-12-19 上午解析原帖短链并打开 https://dailyfullcourt.com/ （HTTP 200，标题「Daily Full Court — Daily NBA Basketball Trivia Game」），元描述确认免费每日玩法、7 项条件、3 次容错与 35 秒倒计时。未实机作答。",
+          "score": 8,
+          "notes": "本轮窗口内发布，机制克制好玩，点开即玩。",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "verified_at": "2026-12-19T10:14:51+08:00"
+        },
+        {
+          "id": "builder:2134037209665950178",
+          "title": "PDFMint：20 款纯浏览器本地运行的免费 PDF 工具箱，合并、压缩、签名与 OCR 零上传",
+          "summary": "独立开发者因不愿把私密文档上传到陌生服务器而打造的纯前端 PDF 工具集，内置合并、压缩、签名、敏感信息涂黑乃至 OCR 识别等 20 项常用功能。全程免注册登录、文件无需上传云端，所有处理均在本地浏览器完成，打开网页即可直接使用。",
+          "source_url": "https://x.com/aryan48849/status/2134037209665950178",
+          "author": "@aryan48849",
+          "published_at": "2026-12-19T05:24:53+08:00",
+          "playable_url": "https://pdfmintt.pages.dev/",
+          "author_claim": "I built PDFMint: 20 free PDF tools. No signups. No uploads. Everything runs in your browser. Merge, compress, sign, redact, and even OCR.",
+          "verified_evidence": "本轮于北京时间 2026-12-19 上午打开 https://pdfmintt.pages.dev/ （HTTP 200，标题「Free PDF Tools in Your Browser | PDFMint」），元描述确认包含 20 款免费浏览器端 PDF 工具且文件留存本机无需上传或账号。各工具实际处理效果未逐一实测。",
+          "score": 8,
+          "notes": "本轮窗口内发布，解决隐私文档处理痛点，实用性强且打开即用。",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "verified_at": "2026-12-19T10:14:51+08:00"
+        },
+        {
+          "id": "builder:2134101446807470089",
+          "title": "ゆきだるまシミュレーター（雪人模拟器）：滚雪球拼装专属原创雪人的网页小游戏",
+          "summary": "日本独立开发者推出的冬日主题浏览器小游戏：玩家只需在网页里滚动雪球控制大小与形状，就能亲手堆出独一无二的原创雪人。作品玩法轻松直观、打开链接即可在浏览器直接开玩，非常适合在冬日碎片时间随手体验或作为小游戏创意参考。",
+          "source_url": "https://x.com/sunohara_kos/status/2134101446807470089",
+          "author": "@sunohara_kos",
+          "published_at": "2026-12-19T09:40:09+08:00",
+          "playable_url": "https://snowmansimulator.kosukuma.com/",
+          "author_claim": "雪玉を転がしてオリジナル雪だるまが作れるゲーム「ゆきだるまシミュレーター」を公開しました。",
+          "verified_evidence": "本轮于北京时间 2026-12-19 上午解析原帖短链并打开试玩页 https://snowmansimulator.kosukuma.com/ （HTTP 200，标题「ゆきだるまシミュレーター」，描述确认「雪玉を転がして雪だるまを作ろう」）。未在浏览器实机操作。",
+          "score": 8,
+          "notes": "本轮窗口内发布（38 赞），轻松有趣、应景且点开即玩。",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "verified_at": "2026-12-19T10:14:51+08:00"
+        }
+      ],
+      "sources": [
+        {
+          "source": "halfday-script",
+          "generated_at": "2026-12-19T10:14:51+08:00",
+          "item_count": 7
+        },
+        {
+          "source": "halfday-script",
+          "generated_at": "2026-12-19T10:15:14+08:00",
+          "item_count": 7
+        }
+      ],
+      "meta": {
+        "source_meta": {
+          "window_start": "2026-12-18T22:10:30+08:00",
+          "window_end": "2026-12-19T10:09:20+08:00",
+          "slot": "morning",
+          "halfday_script": true,
+          "morning_added": 0,
+          "morning_item_count_before": 7,
+          "ingest_note": "morning append 2026-12-19: added 0 builder; kept prior 7 untouched."
+        },
+        "ingest_source": "halfday-script"
+      }
+    },
+    "deals": {
+      "items": [
+        {
+          "id": "deal:openai-skydive-holiday-promo-202612",
+          "title": "OpenAI Skydive 假期福利：ChatGPT Plus 与 Business 标准版每周免费解锁 1 小时 Skydive（至 2027 年 1 月 3 日）",
+          "summary": "OpenAI 推出 Skydive 假期限时权益：符合条件的 ChatGPT Plus 订阅用户（不含欧洲经济区、英国与瑞士）以及 ChatGPT Business 标准版用户，无需额外付费或手动报名，自动获得每周 1 小时默认速度的 Skydive 免费用量，独立于常规 Codex 额度，每 7 天按首次使用时间重置，活动持续至北京时间 2027 年 1 月 3 日 02:00。",
+          "source_url": "https://x.com/GateTiou/status/2134065788470366478",
+          "playable_url": "https://help.openai.com/en/articles/20001753-skydive-holiday-promo",
+          "author": "@OpenAI / 线索 @GateTiou",
+          "published_at": "2026-12-19T07:18:27+08:00",
+          "author_claim": "Eligible ChatGPT Plus and ChatGPT Business Standard users can try Skydive for free for up to one hour each week at Default speed until January 2, 2027, at 10 a.m. PT.",
+          "verified_evidence": "本轮于北京时间 2026-12-19 上午核查 OpenAI 官方帮助中心页面 https://help.openai.com/en/articles/20001753-skydive-holiday-promo （页面显示 1 小时前更新），确认活动截止美国太平洋时间 2027 年 1 月 2 日 10:00（北京时间 2027 年 1 月 3 日 02:00）、每周 1 小时免费额度不计入 Codex 限额、Plus 需在 EEA/英国/瑞士以外地区且逐步灰度推送、Mac 需 macOS 26 及以上版本。未替用户操作账号。",
+          "score": 9,
+          "notes": "C 类：现有 ChatGPT Plus/Business 订阅新加入的高价值限时权益，官方帮助页已核实且往期未收录。",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "deal": {
+            "threshold": "有效 ChatGPT Plus（不含 EEA/英/瑞）或 Business 标准版用户自动生效，无需报名；Mac 需 macOS 26 及以上版本。",
+            "deadline": "2027-01-03 02:00（北京时间）",
+            "regions": [],
+            "restrictions": "官方分批灰度开放，Plus 不含 EEA/英国/瑞士；免费 1 小时按首次使用起每 7 天重置，不计入 Codex 限额；活动结束后未用完时长作废且失去访问权限。"
+          },
+          "verified_at": "2026-12-19T10:15:14+08:00"
+        },
+        {
+          "id": "deal:modal-ambassadors-program-202612",
+          "title": "Modal Ambassadors 计划开放申请：入选享项目与活动 Modal Credits 及线下活动经费支持",
+          "summary": "云算力平台 Modal 正式启动首期为期 6 个月的 Modal Ambassadors 社区大使计划，面向全球能够组织技术开发者聚会的学生、创始人、研究者与独立开发者开放申请。入选者可获得用于个人项目及活动参与者的 Modal Credits、场地餐饮与奖品报销预算、新功能抢先体验及 Modal 团队一对一交流通道。",
+          "source_url": "https://x.com/modal/status/2133961778081980917",
+          "playable_url": "https://modal.com/ambassadors",
+          "author": "@modal",
+          "published_at": "2026-12-19T00:25:09+08:00",
+          "author_claim": "We’re launching Modal Ambassadors: event funding, Modal credits for your projects and attendees, early access, and direct line to the Modal team. First cohort runs 6 months.",
+          "verified_evidence": "本轮于北京时间 2026-12-19 上午核查 @modal 原帖及官方申请页 https://modal.com/ambassadors （HTTP 200），页内 FAQ 明确提供项目与活动参会者 Modal credits、按事前约定预算事后报销的活动经费、6 个月任期；全球可申请但首期优先伦敦、巴黎、慕尼黑、柏林、苏黎世、斯德哥尔摩、特拉维夫、新加坡、东京及中东欧地区。未替用户提交申请。",
+          "score": 8,
+          "notes": "A 类：官方新发布的开发者社区计划，直接提供 Modal credits 与活动预算，本轮窗口内发布且往期未收录。",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "deal": {
+            "threshold": "面向有社区组织经验的学生、创始人、研究者或独立开发者，全球可申请，首期优先英法德瑞以新日及中东欧；需经官方筛选并组织线下活动。",
+            "deadline": "未公布截止日期（待核验）",
+            "regions": [],
+            "restrictions": "非带薪岗位，小规模择优录取；活动经费须事前约定预算并事后报销，具体 Modal Credits 额度未公开（待核验）。"
+          },
+          "verified_at": "2026-12-19T10:15:14+08:00"
+        },
+        {
+          "id": "deal:scaledown-december-unlimited-free-202612",
+          "title": "ScaleDown 12 月全月不限量免费开放 5 款专用小模型 API（抽取、摘要、分类、压缩、工具调用）",
+          "summary": "面向结构化抽取、忠实摘要、文本分类、提示词与上下文压缩以及工具调用的专用小模型平台 ScaleDown 在定价页宣布 2026 年 12 月全月提供不限量免费用量。旗下 5 款任务专用模型原价文本输入 0.05 美元每百万 Token、图像输入 0.15 美元每百万 Token，活动期间全部降至 0 美元且输出免费、不设速率限制。",
+          "source_url": "https://x.com/DoonG2109/status/2134085051335975183",
+          "playable_url": "https://scaledown.ai/pricing/",
+          "author": "ScaleDown / 线索 @DoonG2109",
+          "published_at": "2026-12-19T08:35:00+08:00",
+          "author_claim": "Unlimited Free Usage for December: all five models included, no rate limits ($0.00 / 1M input, output free).",
+          "verified_evidence": "本轮于北京时间 2026-12-19 上午打开官方定价页 https://scaledown.ai/pricing/ （HTTP 200），页面明确标示「Unlimited Free Usage for December」「All five models included」「No rate limits」，且 5 款模型输入价均划线由 $0.05/$0.15 降至 $0.00/1M、输出 Free。原帖提及「不用绑卡」及 5000 万 Token 说法在定价页未见细则，已标待核验；未替用户注册调用。",
+          "score": 8,
+          "notes": "A 类：面向开发者的限时全免专用小模型 API，官方定价页已核实，往期未收录。",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "deal": {
+            "threshold": "注册 ScaleDown 账号调用 5 款任务专用模型（抽取/摘要/分类/压缩/工具调用）；是否免绑卡及新客独立额度细则待核验。",
+            "deadline": "2026-12-31（12月全月，时区待核验）",
+            "regions": [],
+            "restrictions": "仅限 12 月活动期内全免，期满后预计恢复原价（文本输入 $0.05/1M、图像输入 $0.15/1M、输出免费）；高并发稳定性与公平使用条款未实测。"
+          },
+          "verified_at": "2026-12-19T10:15:14+08:00"
+        }
+      ],
+      "sources": [
+        {
+          "source": "halfday-script",
+          "generated_at": "2026-12-19T10:15:14+08:00",
+          "item_count": 3
+        }
+      ],
+      "meta": {
+        "empty_message": "本次未找到同时满足最近12小时新鲜度与可核验要求的新优惠（不等于全网无优惠）。",
+        "source_meta": {
+          "window_start": "2026-12-18T22:10:30+08:00",
+          "window_end": "2026-12-19T10:09:20+08:00",
+          "slot": "morning",
+          "halfday_script": true,
+          "morning_added": 3,
+          "morning_item_count_before": 0,
+          "ingest_note": "morning append 2026-12-19: added 3 deals; kept prior 0 untouched."
+        },
+        "ingest_source": "halfday-script"
+      }
+    }
+  }
+}

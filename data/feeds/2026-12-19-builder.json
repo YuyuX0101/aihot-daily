@@ -1,0 +1,145 @@
+{
+  "schema_version": "1.0",
+  "edition_date": "2026-12-19",
+  "channel": "builder",
+  "source": "halfday-script",
+  "generated_at": "2026-12-19T10:15:14+08:00",
+  "items": [
+    {
+      "id": "builder:2134047844617138404",
+      "title": "WateryJS：基于 Three.js 的开源浏览器实时水体模拟（河流、湖泊、碎浪与冰面，MIT）",
+      "summary": "独立开发者开源的 Three.js 水体渲染与物理模拟实验项目 v0.7.0，在浏览器内即可实时呈现河流、湖泊、拍岸碎浪与冰面等多种水态效果。项目提供可直接打开交互的在线演示页，并以 MIT 协议在 GitHub 公开源码，适合 WebGL 与 WebGPU 图形开发者参考复用。",
+      "source_url": "https://x.com/maxliebscher/status/2134047844617138404",
+      "author": "@maxliebscher",
+      "published_at": "2026-12-19T06:07:09+08:00",
+      "playable_url": "https://maxliebscher.github.io/WateryJS/",
+      "author_claim": "WateryJS is out! Rivers, lakes, breaking waves and ice for Three.js, running smoothly in your browser. Live demo v0.7.0 + Free Open Source MIT on GitHub.",
+      "verified_evidence": "本轮于北京时间 2026-12-19 上午核查原帖，并打开在线演示页 https://maxliebscher.github.io/WateryJS/ （HTTP 200，标题「WateryJS · Water studies」）与开源仓库 https://github.com/maxliebscher/WateryJS （HTTP 200）。渲染帧率与物理细节为作者声明，未在浏览器实机操作。",
+      "score": 9,
+      "notes": "本轮窗口内发布（61 赞），浏览器直接可试玩且 MIT 开源，视觉与技术价值突出。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "verified_at": "2026-12-19T10:14:51+08:00"
+    },
+    {
+      "id": "builder:2134051665607090639",
+      "title": "Spellforge：手绘水墨风 Three.js 开放世界造法术网页游戏，6 元素组合 415 种法术",
+      "summary": "独立作者结合 Three.js、WebGL2 自研铅笔水墨着色器、Tripo AI 3D 角色、Supabase Realtime 与 Claude 打造的开放世界网页游戏。玩家可自由组合火、冰、雷、土、奥术与生命六种元素创造多达 415 种法术，升级飞升并单人或联机挑战四位 Boss，打开网页即可免费试玩。",
+      "source_url": "https://x.com/PeradzeVan58311/status/2134051665607090639",
+      "author": "@PeradzeVan58311",
+      "published_at": "2026-12-19T06:22:20+08:00",
+      "playable_url": "https://spellforge.expo.app/",
+      "author_claim": "I built Spellforge, a hand-drawn, open-world spell-crafting game that runs right in your browser. Mix 6 elements into 415 spells, level up, ascend and take on 4 bosses, solo or with friends.",
+      "verified_evidence": "本轮于北京时间 2026-12-19 上午打开试玩页 https://spellforge.expo.app/ （HTTP 200，标题「Spellforge」），页面描述确认支持六大元素组合 415 种法术与四位 Boss 挑战。实际战斗手感与联机稳定性为作者声明，未在浏览器实机操作。",
+      "score": 9,
+      "notes": "本轮窗口内发布，AI 辅助独立开发的完整可玩 3D 网页游戏，美术风格与玩法创意俱佳。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "verified_at": "2026-12-19T10:14:51+08:00"
+    },
+    {
+      "id": "builder:2134101446807470089",
+      "title": "ゆきだるまシミュレーター（雪人模拟器）：滚雪球拼装专属原创雪人的网页小游戏",
+      "summary": "日本独立开发者推出的冬日主题浏览器小游戏：玩家只需在网页里滚动雪球控制大小与形状，就能亲手堆出独一无二的原创雪人。作品玩法轻松直观、打开链接即可在浏览器直接开玩，非常适合在冬日碎片时间随手体验或作为小游戏创意参考。",
+      "source_url": "https://x.com/sunohara_kos/status/2134101446807470089",
+      "author": "@sunohara_kos",
+      "published_at": "2026-12-19T09:40:09+08:00",
+      "playable_url": "https://snowmansimulator.kosukuma.com/",
+      "author_claim": "雪玉を転がしてオリジナル雪だるまが作れるゲーム「ゆきだるまシミュレーター」を公開しました。",
+      "verified_evidence": "本轮于北京时间 2026-12-19 上午解析原帖短链并打开试玩页 https://snowmansimulator.kosukuma.com/ （HTTP 200，标题「ゆきだるまシミュレーター」，描述确认「雪玉を転がして雪だるまを作ろう」）。未在浏览器实机操作。",
+      "score": 8,
+      "notes": "本轮窗口内发布（38 赞），轻松有趣、应景且点开即玩。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "verified_at": "2026-12-19T10:14:51+08:00"
+    },
+    {
+      "id": "builder:2134037209665950178",
+      "title": "PDFMint：20 款纯浏览器本地运行的免费 PDF 工具箱，合并、压缩、签名与 OCR 零上传",
+      "summary": "独立开发者因不愿把私密文档上传到陌生服务器而打造的纯前端 PDF 工具集，内置合并、压缩、签名、敏感信息涂黑乃至 OCR 识别等 20 项常用功能。全程免注册登录、文件无需上传云端，所有处理均在本地浏览器完成，打开网页即可直接使用。",
+      "source_url": "https://x.com/aryan48849/status/2134037209665950178",
+      "author": "@aryan48849",
+      "published_at": "2026-12-19T05:24:53+08:00",
+      "playable_url": "https://pdfmintt.pages.dev/",
+      "author_claim": "I built PDFMint: 20 free PDF tools. No signups. No uploads. Everything runs in your browser. Merge, compress, sign, redact, and even OCR.",
+      "verified_evidence": "本轮于北京时间 2026-12-19 上午打开 https://pdfmintt.pages.dev/ （HTTP 200，标题「Free PDF Tools in Your Browser | PDFMint」），元描述确认包含 20 款免费浏览器端 PDF 工具且文件留存本机无需上传或账号。各工具实际处理效果未逐一实测。",
+      "score": 8,
+      "notes": "本轮窗口内发布，解决隐私文档处理痛点，实用性强且打开即用。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "verified_at": "2026-12-19T10:14:51+08:00"
+    },
+    {
+      "id": "builder:2133957404346003588",
+      "title": "Trouble Mountain：独立工作室 Second Nature 打造的音乐专辑互动网页游戏",
+      "summary": "由独立创意工作室 Second Nature 为音乐人 Aesop Rock 开发的互动网页游戏。玩家可以在浏览器里一边收听完整专辑曲目，一边游玩闯关冲刺高分，还能在游玩过程中解锁周边折扣码，把音乐发行做成可直接上手试玩的互动体验。",
+      "source_url": "https://x.com/AesopRockWins/status/2133957404346003588",
+      "author": "@AesopRockWins",
+      "published_at": "2026-12-19T00:07:46+08:00",
+      "playable_url": "https://tmgame.aesoprock.com/",
+      "author_claim": "Trouble Mountain. A Web Game. Developed by: Second Nature. Stream the full album, chase the high score, and unlock discount codes as you play.",
+      "verified_evidence": "本轮于北京时间 2026-12-19 上午打开 https://tmgame.aesoprock.com/ （HTTP 200，标题「Trouble Mountain」），确认网页游戏已上线可访问。游戏关卡与折扣码解锁机制为原帖说明，未在浏览器实机通关。",
+      "score": 8,
+      "notes": "本轮窗口内高热度网页游戏（228 赞），音乐与互动网页结合创意有意思。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "verified_at": "2026-12-19T10:14:51+08:00"
+    },
+    {
+      "id": "builder:2134012475691639056",
+      "title": "Daily Full Court：35 秒内说出最冷门符合条件 NBA 球员的每日篮球问答小游戏",
+      "summary": "独立开发者制作的免费每日 NBA 篮球问答网页游戏：每局包含 7 项篮球条件、最多允许 3 次失误、限时 35 秒作答，核心乐趣在于不仅要答对，还要尽量说出最冷门的球员来拿更高分数。适合球迷每天花一分钟检验自己的看球深度。",
+      "source_url": "https://x.com/Benhrsn/status/2134012475691639056",
+      "author": "@Benhrsn",
+      "published_at": "2026-12-19T03:46:36+08:00",
+      "playable_url": "https://dailyfullcourt.com/",
+      "author_claim": "I made a new game, a daily basketball game where you name the rarest players that fit the criteria.",
+      "verified_evidence": "本轮于北京时间 2026-12-19 上午解析原帖短链并打开 https://dailyfullcourt.com/ （HTTP 200，标题「Daily Full Court — Daily NBA Basketball Trivia Game」），元描述确认免费每日玩法、7 项条件、3 次容错与 35 秒倒计时。未实机作答。",
+      "score": 8,
+      "notes": "本轮窗口内发布，机制克制好玩，点开即玩。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "verified_at": "2026-12-19T10:14:51+08:00"
+    },
+    {
+      "id": "builder:2133952083183206713",
+      "title": "Dream Cat: Sky Swing：用红领带在城市屋顶间摆荡飞跃的独立网页小游戏",
+      "summary": "独立作者打造的轻快浏览器动作小游戏：玩家操控主角 Dream Cat 甩出标志性的红领带，在城市高楼屋顶之间借力摆荡、腾空飞跃并稳稳落地。作品部署为免安装的纯网页版本，打开链接即可在浏览器里直接试玩，画风与玩法都很讨喜。",
+      "source_url": "https://x.com/DreamCaseFiles/status/2133952083183206713",
+      "author": "@DreamCaseFiles",
+      "published_at": "2026-12-18T23:46:38+08:00",
+      "playable_url": "https://dream-cat-sky-swing.dagato.chatgpt.site/",
+      "author_claim": "Dream Cat takes to the skies in Sky Swing. Swing rooftop to rooftop using his red tie in this browser game.",
+      "verified_evidence": "本轮于北京时间 2026-12-19 上午打开 https://dream-cat-sky-swing.dagato.chatgpt.site/ （HTTP 200，标题「Dream Cat: Sky Swing」），元描述确认「Swing, soar and stick the landing in Dream Cat: Sky Swing」。实际操作手感未在浏览器实机体验。",
+      "score": 8,
+      "notes": "本轮窗口内发布，直接可玩的创意浏览器小游戏。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "verified_at": "2026-12-19T10:14:51+08:00"
+    }
+  ],
+  "channel_meta": {},
+  "source_meta": {
+    "window_start": "2026-12-18T22:10:30+08:00",
+    "window_end": "2026-12-19T10:09:20+08:00",
+    "slot": "morning",
+    "halfday_script": true,
+    "morning_added": 0,
+    "morning_item_count_before": 7,
+    "ingest_note": "morning append 2026-12-19: added 0 builder; kept prior 7 untouched."
+  }
+}

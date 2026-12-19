@@ -1,176 +1,98 @@
 {
-  "edition_date": "2026-12-18",
-  "edition_url": "e/2026-12-18.html",
+  "edition_date": "2026-12-19",
+  "edition_url": "e/2026-12-19.html",
   "counts": {
     "daily": 12,
-    "builder": 13,
-    "deals": 6
+    "builder": 7,
+    "deals": 3
   },
   "builder_items": [
     {
-      "id": "builder:2133673713253982629",
-      "title": "Eteru-ThreeJS-VFX：浏览器直跑的程序化 3D 特效工作室，内置 3000+ 特效",
-      "author": "@_SunneV_",
-      "source_url": "https://x.com/_SunneV_/status/2133673713253982629",
-      "playable_url": "https://sunnev.github.io/Eteru-ThreeJS-VFX/",
+      "id": "builder:2134047844617138404",
+      "title": "WateryJS：基于 Three.js 的开源浏览器实时水体模拟（河流、湖泊、碎浪与冰面，MIT）",
+      "author": "@maxliebscher",
+      "source_url": "https://x.com/maxliebscher/status/2134047844617138404",
+      "playable_url": "https://maxliebscher.github.io/WateryJS/",
       "repo_url": null,
-      "published_beijing": "2026-12-18 05:20 北京时间",
+      "published_beijing": "2026-12-19 06:07 北京时间",
       "verification_tags": [
         "author_claim",
         "untested"
       ]
     },
     {
-      "id": "builder:2133893869582352856",
-      "title": "Swash：浏览器直跑的 WebGPU 实时海浪与可挖沙海滩沙盒（MIT 开源）",
-      "author": "@ZicoreNeo",
-      "source_url": "https://x.com/ZicoreNeo/status/2133893869582352856",
-      "playable_url": "https://zicore.github.io/swash/",
+      "id": "builder:2134051665607090639",
+      "title": "Spellforge：手绘水墨风 Three.js 开放世界造法术网页游戏，6 元素组合 415 种法术",
+      "author": "@PeradzeVan58311",
+      "source_url": "https://x.com/PeradzeVan58311/status/2134051665607090639",
+      "playable_url": "https://spellforge.expo.app/",
       "repo_url": null,
-      "published_beijing": "2026-12-18 19:55 北京时间",
+      "published_beijing": "2026-12-19 06:22 北京时间",
       "verification_tags": [
         "author_claim",
         "untested"
       ]
     },
     {
-      "id": "builder:2133895087549743232",
-      "title": "この針、通せますか：从棉被针一路穿到比质子还小的第 7 根针眼，晃动穿针小游戏",
-      "author": "@yuaitech",
-      "source_url": "https://x.com/yuaitech/status/2133895087549743232",
-      "playable_url": "https://play.mk-lab.app/itotoshi/",
+      "id": "builder:2133952083183206713",
+      "title": "Dream Cat: Sky Swing：用红领带在城市屋顶间摆荡飞跃的独立网页小游戏",
+      "author": "@DreamCaseFiles",
+      "source_url": "https://x.com/DreamCaseFiles/status/2133952083183206713",
+      "playable_url": "https://dream-cat-sky-swing.dagato.chatgpt.site/",
       "repo_url": null,
-      "published_beijing": "2026-12-18 20:00 北京时间",
+      "published_beijing": "2026-12-18 23:46 北京时间",
       "verification_tags": [
         "author_claim",
         "untested"
       ]
     },
     {
-      "id": "builder:2133896240765288707",
-      "title": "そのメイクで行くの？：出发前限时按场合化妆的网页小游戏，画过头就出局",
-      "author": "@gunhana_games",
-      "source_url": "https://x.com/gunhana_games/status/2133896240765288707",
-      "playable_url": "https://gunhana.com/make-tpo/",
+      "id": "builder:2133957404346003588",
+      "title": "Trouble Mountain：独立工作室 Second Nature 打造的音乐专辑互动网页游戏",
+      "author": "@AesopRockWins",
+      "source_url": "https://x.com/AesopRockWins/status/2133957404346003588",
+      "playable_url": "https://tmgame.aesoprock.com/",
       "repo_url": null,
-      "published_beijing": "2026-12-18 20:04 北京时间",
+      "published_beijing": "2026-12-19 00:07 北京时间",
       "verification_tags": [
         "author_claim",
         "untested"
       ]
     },
     {
-      "id": "builder:2133616966984401160",
-      "title": "AnyWater：开源跨引擎海洋渲染与浮力波浪模拟项目",
-      "author": "@apekshik",
-      "source_url": "https://x.com/apekshik/status/2133616966984401160",
-      "playable_url": "https://github.com/apekshik/anywater",
+      "id": "builder:2134012475691639056",
+      "title": "Daily Full Court：35 秒内说出最冷门符合条件 NBA 球员的每日篮球问答小游戏",
+      "author": "@Benhrsn",
+      "source_url": "https://x.com/Benhrsn/status/2134012475691639056",
+      "playable_url": "https://dailyfullcourt.com/",
       "repo_url": null,
-      "published_beijing": "2026-12-18 01:35 北京时间",
+      "published_beijing": "2026-12-19 03:46 北京时间",
       "verification_tags": [
         "author_claim",
         "untested"
       ]
     },
     {
-      "id": "builder:2133698038896205972",
-      "title": "Konoha Battle Arena：用 GPT-6.3 Astra 与 Three.js 做的可玩 3D 木叶村",
-      "author": "@VladShumovv",
-      "source_url": "https://x.com/VladShumovv/status/2133698038896205972",
-      "playable_url": "https://www.vladshumov.com/konoha",
+      "id": "builder:2134037209665950178",
+      "title": "PDFMint：20 款纯浏览器本地运行的免费 PDF 工具箱，合并、压缩、签名与 OCR 零上传",
+      "author": "@aryan48849",
+      "source_url": "https://x.com/aryan48849/status/2134037209665950178",
+      "playable_url": "https://pdfmintt.pages.dev/",
       "repo_url": null,
-      "published_beijing": "2026-12-18 06:57 北京时间",
+      "published_beijing": "2026-12-19 05:24 北京时间",
       "verification_tags": [
         "author_claim",
         "untested"
       ]
     },
     {
-      "id": "builder:2133825785580388690",
-      "title": "Auge Mountaintop Observatory：浏览器直跑的 WebGPU 3D 山顶天文台实时演示",
-      "author": "@SoftEngineer",
-      "source_url": "https://x.com/SoftEngineer/status/2133825785580388690",
-      "playable_url": "https://server2.company-named.com/demos/2026/12/auge-observatory/",
+      "id": "builder:2134101446807470089",
+      "title": "ゆきだるまシミュレーター（雪人模拟器）：滚雪球拼装专属原创雪人的网页小游戏",
+      "author": "@sunohara_kos",
+      "source_url": "https://x.com/sunohara_kos/status/2134101446807470089",
+      "playable_url": "https://snowmansimulator.kosukuma.com/",
       "repo_url": null,
-      "published_beijing": "2026-12-18 15:24 北京时间",
-      "verification_tags": [
-        "author_claim",
-        "untested"
-      ]
-    },
-    {
-      "id": "builder:2133851824063197189",
-      "title": "MESSI WebGL：物理驱动的多专家足球技能网页试玩，支持点球与自由操控模式",
-      "author": "@EricPeng1207",
-      "source_url": "https://x.com/EricPeng1207/status/2133851824063197189",
-      "playable_url": "https://neu-3dvi.github.io/MESSI/",
-      "repo_url": null,
-      "published_beijing": "2026-12-18 17:08 北京时间",
-      "verification_tags": [
-        "author_claim",
-        "untested"
-      ]
-    },
-    {
-      "id": "builder:2133911647509242340",
-      "title": "箱の中身はなんだろな：摸黑靠触感词与音效猜 30 种物品的 3D 网页游戏",
-      "author": "@vyaPudzd1E54661",
-      "source_url": "https://x.com/vyaPudzd1E54661/status/2133911647509242340",
-      "playable_url": "https://nkworks-games.com/hako-nakami/",
-      "repo_url": null,
-      "published_beijing": "2026-12-18 21:05 北京时间",
-      "verification_tags": [
-        "author_claim",
-        "untested"
-      ]
-    },
-    {
-      "id": "builder:2133675211564445901",
-      "title": "Robotics Parts Snap：用真实元件微距图学硬件与中英日术语的开源网页游戏",
-      "author": "@0xroshii",
-      "source_url": "https://x.com/0xroshii/status/2133675211564445901",
-      "playable_url": "https://0xroshii.github.io/robotics-parts-snap/",
-      "repo_url": null,
-      "published_beijing": "2026-12-18 05:26 北京时间",
-      "verification_tags": [
-        "author_claim",
-        "untested"
-      ]
-    },
-    {
-      "id": "builder:2133735258017448174",
-      "title": "NEON RIFT：以 AI 帧级 TAS 攻略为前提的超高难度网页射击游戏",
-      "author": "@AI_Illust_000",
-      "source_url": "https://x.com/AI_Illust_000/status/2133735258017448174",
-      "playable_url": "https://neon-rift-ai-play.ai-illust-000.chatgpt.site/game",
-      "repo_url": null,
-      "published_beijing": "2026-12-18 09:25 北京时间",
-      "verification_tags": [
-        "author_claim",
-        "untested"
-      ]
-    },
-    {
-      "id": "builder:2133657241752416442",
-      "title": "Hidebit：纯本地浏览器截图脱敏工具，自动识别敏感信息并手动遮挡",
-      "author": "@ammaredit",
-      "source_url": "https://x.com/ammaredit/status/2133657241752416442",
-      "playable_url": "https://hidebit.vercel.app/",
-      "repo_url": null,
-      "published_beijing": "2026-12-18 04:15 北京时间",
-      "verification_tags": [
-        "author_claim",
-        "untested"
-      ]
-    },
-    {
-      "id": "builder:2133687068857381311",
-      "title": "Endless Skies：免费无广告的程序化云海飞行网页小游戏",
-      "author": "@EndlessSkiesio",
-      "source_url": "https://x.com/EndlessSkiesio/status/2133687068857381311",
-      "playable_url": "https://endlessskies.io/",
-      "repo_url": null,
-      "published_beijing": "2026-12-18 06:13 北京时间",
+      "published_beijing": "2026-12-19 09:40 北京时间",
       "verification_tags": [
         "author_claim",
         "untested"
@@ -179,9 +101,9 @@
   ],
   "deals_empty_message": "本次未找到同时满足最近12小时新鲜度与可核验要求的新优惠（不等于全网无优惠）。",
   "daily_empty_message": "当日暂无 AI 动态生成结果。",
-  "legacy_daily_url": "2026-12-18.html",
-  "daily_source_date": "2026-12-18",
+  "legacy_daily_url": "2026-12-19.html",
+  "daily_source_date": "2026-12-19",
   "daily_ingest_source": "aihot-news-api-v1-dailies",
-  "daily_official_page": "https://aihot.news/daily/2026-12-18",
-  "note": "网站预览：完整结果在期次页。日报栏目日期=2026-12-18（AIHOT 第三方汇总转载，未独立核验）；官方页=https://aihot.news/daily/2026-12-18。统一飞书摘要发送与生产切流尚未启用。"
+  "daily_official_page": "https://aihot.news/daily/2026-12-19",
+  "note": "网站预览：完整结果在期次页。日报栏目日期=2026-12-19（AIHOT 第三方汇总转载，未独立核验）；官方页=https://aihot.news/daily/2026-12-19。统一飞书摘要发送与生产切流尚未启用。"
 }

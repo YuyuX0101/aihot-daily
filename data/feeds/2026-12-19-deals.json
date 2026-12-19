@@ -1,0 +1,93 @@
+{
+  "schema_version": "1.0",
+  "edition_date": "2026-12-19",
+  "channel": "deals",
+  "source": "halfday-script",
+  "generated_at": "2026-12-19T10:15:14+08:00",
+  "items": [
+    {
+      "id": "deal:openai-skydive-holiday-promo-202612",
+      "title": "OpenAI Skydive 假期福利：ChatGPT Plus 与 Business 标准版每周免费解锁 1 小时 Skydive（至 2027 年 1 月 3 日）",
+      "summary": "OpenAI 推出 Skydive 假期限时权益：符合条件的 ChatGPT Plus 订阅用户（不含欧洲经济区、英国与瑞士）以及 ChatGPT Business 标准版用户，无需额外付费或手动报名，自动获得每周 1 小时默认速度的 Skydive 免费用量，独立于常规 Codex 额度，每 7 天按首次使用时间重置，活动持续至北京时间 2027 年 1 月 3 日 02:00。",
+      "source_url": "https://x.com/GateTiou/status/2134065788470366478",
+      "playable_url": "https://help.openai.com/en/articles/20001753-skydive-holiday-promo",
+      "author": "@OpenAI / 线索 @GateTiou",
+      "published_at": "2026-12-19T07:18:27+08:00",
+      "author_claim": "Eligible ChatGPT Plus and ChatGPT Business Standard users can try Skydive for free for up to one hour each week at Default speed until January 2, 2027, at 10 a.m. PT.",
+      "verified_evidence": "本轮于北京时间 2026-12-19 上午核查 OpenAI 官方帮助中心页面 https://help.openai.com/en/articles/20001753-skydive-holiday-promo （页面显示 1 小时前更新），确认活动截止美国太平洋时间 2027 年 1 月 2 日 10:00（北京时间 2027 年 1 月 3 日 02:00）、每周 1 小时免费额度不计入 Codex 限额、Plus 需在 EEA/英国/瑞士以外地区且逐步灰度推送、Mac 需 macOS 26 及以上版本。未替用户操作账号。",
+      "score": 9,
+      "notes": "C 类：现有 ChatGPT Plus/Business 订阅新加入的高价值限时权益，官方帮助页已核实且往期未收录。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "deal": {
+        "threshold": "有效 ChatGPT Plus（不含 EEA/英/瑞）或 Business 标准版用户自动生效，无需报名；Mac 需 macOS 26 及以上版本。",
+        "deadline": "2027-01-03 02:00（北京时间）",
+        "regions": [],
+        "restrictions": "官方分批灰度开放，Plus 不含 EEA/英国/瑞士；免费 1 小时按首次使用起每 7 天重置，不计入 Codex 限额；活动结束后未用完时长作废且失去访问权限。"
+      },
+      "verified_at": "2026-12-19T10:15:14+08:00"
+    },
+    {
+      "id": "deal:modal-ambassadors-program-202612",
+      "title": "Modal Ambassadors 计划开放申请：入选享项目与活动 Modal Credits 及线下活动经费支持",
+      "summary": "云算力平台 Modal 正式启动首期为期 6 个月的 Modal Ambassadors 社区大使计划，面向全球能够组织技术开发者聚会的学生、创始人、研究者与独立开发者开放申请。入选者可获得用于个人项目及活动参与者的 Modal Credits、场地餐饮与奖品报销预算、新功能抢先体验及 Modal 团队一对一交流通道。",
+      "source_url": "https://x.com/modal/status/2133961778081980917",
+      "playable_url": "https://modal.com/ambassadors",
+      "author": "@modal",
+      "published_at": "2026-12-19T00:25:09+08:00",
+      "author_claim": "We’re launching Modal Ambassadors: event funding, Modal credits for your projects and attendees, early access, and direct line to the Modal team. First cohort runs 6 months.",
+      "verified_evidence": "本轮于北京时间 2026-12-19 上午核查 @modal 原帖及官方申请页 https://modal.com/ambassadors （HTTP 200），页内 FAQ 明确提供项目与活动参会者 Modal credits、按事前约定预算事后报销的活动经费、6 个月任期；全球可申请但首期优先伦敦、巴黎、慕尼黑、柏林、苏黎世、斯德哥尔摩、特拉维夫、新加坡、东京及中东欧地区。未替用户提交申请。",
+      "score": 8,
+      "notes": "A 类：官方新发布的开发者社区计划，直接提供 Modal credits 与活动预算，本轮窗口内发布且往期未收录。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "deal": {
+        "threshold": "面向有社区组织经验的学生、创始人、研究者或独立开发者，全球可申请，首期优先英法德瑞以新日及中东欧；需经官方筛选并组织线下活动。",
+        "deadline": "未公布截止日期（待核验）",
+        "regions": [],
+        "restrictions": "非带薪岗位，小规模择优录取；活动经费须事前约定预算并事后报销，具体 Modal Credits 额度未公开（待核验）。"
+      },
+      "verified_at": "2026-12-19T10:15:14+08:00"
+    },
+    {
+      "id": "deal:scaledown-december-unlimited-free-202612",
+      "title": "ScaleDown 12 月全月不限量免费开放 5 款专用小模型 API（抽取、摘要、分类、压缩、工具调用）",
+      "summary": "面向结构化抽取、忠实摘要、文本分类、提示词与上下文压缩以及工具调用的专用小模型平台 ScaleDown 在定价页宣布 2026 年 12 月全月提供不限量免费用量。旗下 5 款任务专用模型原价文本输入 0.05 美元每百万 Token、图像输入 0.15 美元每百万 Token，活动期间全部降至 0 美元且输出免费、不设速率限制。",
+      "source_url": "https://x.com/DoonG2109/status/2134085051335975183",
+      "playable_url": "https://scaledown.ai/pricing/",
+      "author": "ScaleDown / 线索 @DoonG2109",
+      "published_at": "2026-12-19T08:35:00+08:00",
+      "author_claim": "Unlimited Free Usage for December: all five models included, no rate limits ($0.00 / 1M input, output free).",
+      "verified_evidence": "本轮于北京时间 2026-12-19 上午打开官方定价页 https://scaledown.ai/pricing/ （HTTP 200），页面明确标示「Unlimited Free Usage for December」「All five models included」「No rate limits」，且 5 款模型输入价均划线由 $0.05/$0.15 降至 $0.00/1M、输出 Free。原帖提及「不用绑卡」及 5000 万 Token 说法在定价页未见细则，已标待核验；未替用户注册调用。",
+      "score": 8,
+      "notes": "A 类：面向开发者的限时全免专用小模型 API，官方定价页已核实，往期未收录。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "deal": {
+        "threshold": "注册 ScaleDown 账号调用 5 款任务专用模型（抽取/摘要/分类/压缩/工具调用）；是否免绑卡及新客独立额度细则待核验。",
+        "deadline": "2026-12-31（12月全月，时区待核验）",
+        "regions": [],
+        "restrictions": "仅限 12 月活动期内全免，期满后预计恢复原价（文本输入 $0.05/1M、图像输入 $0.15/1M、输出免费）；高并发稳定性与公平使用条款未实测。"
+      },
+      "verified_at": "2026-12-19T10:15:14+08:00"
+    }
+  ],
+  "channel_meta": {
+    "empty_message": "本次未找到同时满足最近12小时新鲜度与可核验要求的新优惠（不等于全网无优惠）。"
+  },
+  "source_meta": {
+    "window_start": "2026-12-18T22:10:30+08:00",
+    "window_end": "2026-12-19T10:09:20+08:00",
+    "slot": "morning",
+    "halfday_script": true,
+    "morning_added": 3,
+    "morning_item_count_before": 0,
+    "ingest_note": "morning append 2026-12-19: added 3 deals; kept prior 0 untouched."
+  }
+}
