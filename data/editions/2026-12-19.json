@@ -1,6 +1,6 @@
 {
   "edition_date": "2026-12-19",
-  "updated_at": "2026-12-19T02:15:18Z",
+  "updated_at": "2026-12-19T14:10:26Z",
   "channels": {
     "daily": {
       "items": [
@@ -350,6 +350,24 @@
           "verified_at": "2026-12-19T10:14:51+08:00"
         },
         {
+          "id": "builder:2134253472212304010",
+          "title": "トロンボーン演奏小游戏：推拉长号滑管跟奏音高，千万别戳到前排人的脑袋",
+          "summary": "日本独立开发者推出的脑洞音乐浏览器小游戏，隶属「奇妙な美術館」系列：玩家需要推拉长号滑管对准示范音高演奏，同时提防滑管伸太长撞到前排乐手的后脑勺，后半段还藏有意外剧情展开，打开网页即可直接试玩。",
+          "source_url": "https://x.com/moya_vc/status/2134253472212304010",
+          "author": "@moya_vc",
+          "published_at": "2026-12-19T19:44:14+08:00",
+          "playable_url": "https://kimyou-museum.com/trombone/",
+          "author_claim": "ゲーム『トロンボーンで前の人の頭をガンガン突かないように演奏しよう』を公開しました。前の人に当たらないように注意して演奏してください。",
+          "verified_evidence": "本轮于北京时间 2026-12-19 晚间打开原帖试玩页 https://kimyou-museum.com/trombone/ （HTTP 200，标题「トロンボーンで前の人の頭をガンガン突かないように演奏しよう｜奇妙な美術館」，描述确认通过移动长号滑管对准示范音高游玩）。未在浏览器实机操作。",
+          "score": 9,
+          "notes": "本轮窗口内发布且热度极高（7,333 赞），创意讨喜、点开即玩。",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "verified_at": "2026-12-19T22:09:57+08:00"
+        },
+        {
           "id": "builder:2133952083183206713",
           "title": "Dream Cat: Sky Swing：用红领带在城市屋顶间摆荡飞跃的独立网页小游戏",
           "summary": "独立作者打造的轻快浏览器动作小游戏：玩家操控主角 Dream Cat 甩出标志性的红领带，在城市高楼屋顶之间借力摆荡、腾空飞跃并稳稳落地。作品部署为免安装的纯网页版本，打开链接即可在浏览器里直接试玩，画风与玩法都很讨喜。",
@@ -438,6 +456,96 @@
             "untested"
           ],
           "verified_at": "2026-12-19T10:14:51+08:00"
+        },
+        {
+          "id": "builder:2134164554427125916",
+          "title": "LocalFlow：开源免费的跨平台本地 AI 语音听写工具，替代 Wispr Flow 且支持 Mac 离线运行",
+          "summary": "面向 Mac、Windows 与 Linux 的免费开源本地语音输入工具，主打无需账号、永久免费，按住快捷键说话松手即可将整理后的文本插入 Slack、Gmail、VS Code、Cursor、Claude Code 等任意输入框；能保留文件路径与命令标识符，受支持的 Mac 上甚至可在断网环境运行。",
+          "source_url": "https://x.com/AnuragTummapudi/status/2134164554427125916",
+          "author": "@AnuragTummapudi",
+          "published_at": "2026-12-19T13:50:55+08:00",
+          "playable_url": "https://www.localflow.in/",
+          "author_claim": "I built LocalFlow, a free, open-source alternative for Mac, Windows and Linux. Hit a shortcut, say your reply out loud, and it appears right where you're typing. On supported Macs, try it with Wi-Fi off.",
+          "verified_evidence": "本轮于北京时间 2026-12-19 晚间解析原帖短链并打开官网 https://www.localflow.in/ （HTTP 200，确认定位为免费开源跨平台语音听写工具，免账号、支持 macOS 14+ 与 Windows/Linux，面向 Codex/Claude Code/Cursor/VS Code 等工作流）。未在本地安装实测。",
+          "score": 8,
+          "notes": "本轮窗口内发布，实用型独立开源桌面工具，与 AI 编程工作流高度契合。",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "verified_at": "2026-12-19T22:09:57+08:00"
+        },
+        {
+          "id": "builder:2134254920509587804",
+          "title": "ねむねこ電車（瞌睡猫电车）：看清车票、在到站前摸醒打盹猫咪的治愈系浏览器小游戏",
+          "summary": "独立开发者打造的轻量治愈网页小游戏：在一辆摇晃的地方电车上，你要留意每只打盹猫咪的车票，在快到站时用鼠标或手指轻轻抚摸把它们叫醒以免坐过站；叫醒的猫咪之后还可能回来道谢，甚至可设闹钟让猫反过来叫醒你。",
+          "source_url": "https://x.com/soncho_kitsune/status/2134254920509587804",
+          "author": "@soncho_kitsune",
+          "published_at": "2026-12-19T19:50:00+08:00",
+          "playable_url": "https://sonchofox.com/nemuneko/",
+          "author_claim": "猫たちと電車にゆられる、まったりゲーム作りました。寝過ごしそうな子をなでて起こすと、あとでお礼に来てくれることも。無料・ブラウザで遊べます。",
+          "verified_evidence": "本轮于北京时间 2026-12-19 晚间打开试玩页 https://sonchofox.com/nemuneko/ （HTTP 200，标题「ねむねこ電車｜眠る猫をなでて起こす無料ブラウザゲーム」，描述确认手机/PC 免费浏览器游玩及闹钟回叫机制）。未在浏览器实机操作。",
+          "score": 8,
+          "notes": "本轮窗口内发布，玩法温暖有记忆点，手机和 PC 浏览器直接可玩。",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "verified_at": "2026-12-19T22:09:57+08:00"
+        },
+        {
+          "id": "builder:2134257445057024308",
+          "title": "理想メイクシミュレーター（理想化妆模拟器）：30 种彩妆与 5,200 种发型服饰组合，无评分自由上妆网页游戏",
+          "summary": "个人开发者制作的免费浏览器自由化妆小游戏：没有分数评判也没有标准答案，玩家可在素颜脸庞上随心挑选 30 种彩妆、自定义颜色与浓淡，还能添加泪痣、贴纸、涂鸦并搭配 5,200 种发型与服装配色，手机与电脑打开即玩。",
+          "source_url": "https://x.com/gunhana_games/status/2134257445057024308",
+          "author": "@gunhana_games",
+          "published_at": "2026-12-19T20:00:02+08:00",
+          "playable_url": "https://gunhana.com/make-free/",
+          "author_claim": "すっぴんの顔に、好きな色を好きな濃さで。点数も正解もない、メイクし放題のゲームを作りました。",
+          "verified_evidence": "本轮于北京时间 2026-12-19 晚间打开试玩页 https://gunhana.com/make-free/ （HTTP 200，标题「理想メイクシミュレーター」，页面描述确认包含 30 种彩妆、痣/贴纸/涂鸦以及 5,200 种发型服装组合）。未在浏览器实机操作。",
+          "score": 8,
+          "notes": "本轮窗口内发布（406 赞），视觉精致、无门槛直玩。",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "verified_at": "2026-12-19T22:09:57+08:00"
+        },
+        {
+          "id": "builder:2134268128381276664",
+          "title": "Barcelona Life Simulator：在浏览器里入住巴塞罗那街区、装扮小屋并与 AI NPC 聊天社交的模拟网页游戏",
+          "summary": "独立开发者打造的巴塞罗那题材生活模拟网页游戏：玩家可在浏览器中搬入扩展区（Eixample）街区，布置自己的小家、打工、逛街区，并与全部由 AI 驱动的邻居 NPC（Laia、Marc、Inès、Nil 等）展开自由对话、建立关系。",
+          "source_url": "https://x.com/pau/status/2134268128381276664",
+          "author": "@pau",
+          "published_at": "2026-12-19T20:42:29+08:00",
+          "playable_url": "https://barcelonasim.com/",
+          "author_claim": "I built Barcelona Life Simulator, where you can design your own home, explore the city, work and build relationships with any NPC. Every character is powered by AI.",
+          "verified_evidence": "本轮于北京时间 2026-12-19 晚间解析原帖短链并打开试玩页 https://barcelonasim.com/ （HTTP 200，标题「Barcelona Life Simulator」，描述确认可在浏览器中入住 Eixample 街区并与角色互动游玩）。未在浏览器实机操作。",
+          "score": 8,
+          "notes": "本轮窗口内发布，AI NPC + 城市生活模拟，直接提供可玩网页入口。",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "verified_at": "2026-12-19T22:09:57+08:00"
+        },
+        {
+          "id": "builder:2134113877474619536",
+          "title": "Hello Live（gpt-live-1.2 版）：支持 Instant Connect 与实时视频流的浏览器语音 Agent 演示",
+          "summary": "独立开发者将实时语音互动 Demo「Hello Live」升级适配 gpt-live-1.2，新增 Instant Connect 即时连接与实时视频流交互能力，可直接在浏览器体验低延迟多模态实时对话效果。",
+          "source_url": "https://x.com/juberti/status/2134113877474619536",
+          "author": "@juberti",
+          "published_at": "2026-12-19T10:29:32+08:00",
+          "playable_url": "https://hello-live.replit.app/",
+          "author_claim": "Updated my Hello Live demo for gpt-live-1.2, now with Instant Connect and live video.",
+          "verified_evidence": "本轮于北京时间 2026-12-19 晚间解析原帖短链并打开演示页 https://hello-live.replit.app/ （HTTP 200，标题「OpenAI GPT-Live Voice Agent」）。未实际授权麦克风/摄像头测试。",
+          "score": 7,
+          "notes": "本轮窗口内发布（25 赞），适合关注实时多模态语音视频交互的开发者参考。",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "verified_at": "2026-12-19T22:09:57+08:00"
         }
       ],
       "sources": [
@@ -450,23 +558,54 @@
           "source": "halfday-script",
           "generated_at": "2026-12-19T10:15:14+08:00",
           "item_count": 7
+        },
+        {
+          "source": "halfday-script",
+          "generated_at": "2026-12-19T22:09:57+08:00",
+          "item_count": 13
         }
       ],
       "meta": {
         "source_meta": {
-          "window_start": "2026-12-18T22:10:30+08:00",
-          "window_end": "2026-12-19T10:09:20+08:00",
-          "slot": "morning",
+          "window_start": "2026-12-19T10:09:20+08:00",
+          "window_end": "2026-12-19T22:02:59+08:00",
+          "slot": "evening",
           "halfday_script": true,
           "morning_added": 0,
           "morning_item_count_before": 7,
-          "ingest_note": "morning append 2026-12-19: added 0 builder; kept prior 7 untouched."
+          "ingest_note": "evening append 2026-12-19: added 6 builder; kept prior 7 untouched.",
+          "evening_added": 6,
+          "evening_item_count_before": 7
         },
         "ingest_source": "halfday-script"
       }
     },
     "deals": {
       "items": [
+        {
+          "id": "deal:arena-direct-mode-gpt63-astra-72h-202612",
+          "title": "Arena Direct Mode 限时 72 小时免费直选试用 GPT-6.3 Astra (Medium)（至 12 月 22 日 02:00）",
+          "summary": "Arena 宣布限时 72 小时在 Direct Mode 下拉菜单中开放 OpenAI GPT-6.3 Astra (Medium) 免费直接测试（平时仅在 Battle 盲测与 Agent Mode 随机出现），无需消耗个人 ChatGPT 订阅额度，活动截止北京时间 2026 年 12 月 22 日 02:00。",
+          "source_url": "https://x.com/fanfankp/status/2134199123662311583",
+          "playable_url": "https://x.com/arena/status/2133653364080771423",
+          "author": "@arena / 线索 @fanfankp",
+          "published_at": "2026-12-19T16:08:17+08:00",
+          "author_claim": "For a limited time starting December 18 at 10am PT, GPT-6.3 Astra (Medium) by @OpenAI will be available to test directly on Arena in Direct Mode for 72 hours.",
+          "verified_evidence": "本轮于北京时间 2026-12-19 晚间通过搜索核对 Arena 官方帖子 https://x.com/arena/status/2133653364080771423 及媒体报道摘要，确认自美国太平洋时间 2026 年 12 月 18 日 10:00 起在 Direct Mode 限时开放 72 小时，至美国太平洋时间 12 月 21 日 10:00（北京时间 12 月 22 日 02:00）结束，之后仅保留在 Battle 与 Agent Mode。未实测具体速率限制。",
+          "score": 9,
+          "notes": "A 类：高热度旗舰模型 72 小时限时免费直连试用，时效性强且往期未收录。",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "deal": {
+            "threshold": "登录 Arena 网页端并在 Direct Mode 下拉菜单选择 GPT-6.3 Astra (Medium) 即可免费体验。",
+            "deadline": "2026-12-22 02:00（北京时间）",
+            "regions": [],
+            "restrictions": "限时 72 小时；结束后该模型仅留在 Battle 与 Agent Mode；平台可能存在公共限流与对话数据公开/评测使用条款，切勿输入敏感隐私信息。"
+          },
+          "verified_at": "2026-12-19T22:09:57+08:00"
+        },
         {
           "id": "deal:openai-skydive-holiday-promo-202612",
           "title": "OpenAI Skydive 假期福利：ChatGPT Plus 与 Business 标准版每周免费解锁 1 小时 Skydive（至 2027 年 1 月 3 日）",
@@ -490,6 +629,30 @@
             "restrictions": "官方分批灰度开放，Plus 不含 EEA/英国/瑞士；免费 1 小时按首次使用起每 7 天重置，不计入 Codex 限额；活动结束后未用完时长作废且失去访问权限。"
           },
           "verified_at": "2026-12-19T10:15:14+08:00"
+        },
+        {
+          "id": "deal:vercel-token-pass-5usd-tier-202612",
+          "title": "Vercel Token Pass 降门槛拆分两档：$5/月享最高 $100 开源模型 API 额度，$20/月享 $200 无 5 小时限速",
+          "summary": "Vercel 将 AI Gateway 的 Token Pass 拆分为两档月付订阅，个人 Hobby 与 Pro 团队均可开通：基础档 $5/月可使用最高 $100 月度额度（每 5 小时窗口上限为总额度的 20%），Plus 档 $20/月可使用最高 $200 额度且无 5 小时窗口限制；覆盖 Kimi K3.1 Pro、GLM 5.3 Flash、Ergo 1.0、DeepSeek V4.1 Flash 1214，兼容 fx、Pi、Cline、Command Code 等 Agent 工具，全请求零数据留存。",
+          "source_url": "https://x.com/KOF97AI/status/2134214204316147712",
+          "playable_url": "https://vercel.com/changelog/token-pass-now-starts-at-5-for-up-to-100-in-tokens",
+          "author": "@vercel / 线索 @KOF97AI",
+          "published_at": "2026-12-19T17:08:12+08:00",
+          "author_claim": "Token Pass ($5/month): Up to $100 in monthly model usage, capped at 20% of your allowance per five-hour window. Token Pass Plus ($20/month): Up to $200 in monthly model usage with no five-hour cap.",
+          "verified_evidence": "本轮于北京时间 2026-12-19 晚间核查 Vercel 官方更新日志 https://vercel.com/changelog/token-pass-now-starts-at-5-for-up-to-100-in-tokens （发布日期 2026 年 12 月 18 日），确认 $5/$20 两档定价、$100/$200 额度上限、每 5 小时 20% 速率上限（基础档）、支持模型清单（Kimi K3.1 Pro、GLM 5.3 Flash、Ergo 1.0、DeepSeek V4.1 Flash 1214）及 Zero Data Retention 承诺。未替用户开通订阅。",
+          "score": 9,
+          "notes": "B 类：相对按量付费极具折扣力度的高性价比官方月付包（$5 撬动最高 $100 开源模型额度），12 月 18 日新发布且往期未收录。",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "deal": {
+            "threshold": "Vercel Hobby 或 Pro 团队账号均可按团队开通月付订阅（$5/月或 $20/月）。",
+            "deadline": "长期档位（2026-12-18 上线，以官网为准）",
+            "regions": [],
+            "restrictions": "仅限 AI Gateway 精选开源权重模型（当前含 Kimi K3.1 Pro、GLM 5.3 Flash、Ergo 1.0、DeepSeek V4.1 Flash 1214）；$5 基础档有每 5 小时 20% 额度上限，高频 Agent 调用需考虑 $20 Plus 档。"
+          },
+          "verified_at": "2026-12-19T22:09:57+08:00"
         },
         {
           "id": "deal:modal-ambassadors-program-202612",
@@ -538,6 +701,55 @@
             "restrictions": "仅限 12 月活动期内全免，期满后预计恢复原价（文本输入 $0.05/1M、图像输入 $0.15/1M、输出免费）；高并发稳定性与公平使用条款未实测。"
           },
           "verified_at": "2026-12-19T10:15:14+08:00"
+        },
+        {
+          "id": "deal:simular-box-free-5000-credits-202612",
+          "title": "Simular Box 免费档新号送 5,000 Credits（等值 $5 云端 Linux 沙箱，4 vCPU / 8 GB）",
+          "summary": "面向 Claude Code、Codex 等 AI Agent 的云端桌面沙箱 Simular Box 提供 $0 免费档：新账号先送 3,000 credits，AI 完成首次调用后再送 2,000 credits（合计 5,000 credits，官方定价 1,000 credits = $1，每笔有效期 90 天），提供 4 vCPU / 8 GB 云端 Linux 环境，且平台不对用户自有 AI 模型调用额外收费。",
+          "source_url": "https://x.com/aloneyue1988/status/2134210243941089727",
+          "playable_url": "https://box.simular.ai/docs/pricing.md",
+          "author": "Simular / 线索 @aloneyue1988",
+          "published_at": "2026-12-19T16:52:28+08:00",
+          "author_claim": "Free ($0): 3,000 credits to start and 2,000 more after your AI's first call, each valid 90 days. Your own box (4 vCPU / 8 GB). 1,000 credits = $1.",
+          "verified_evidence": "本轮于北京时间 2026-12-19 晚间核查 Simular Box 官方定价文档 https://box.simular.ai/docs/pricing.md （HTTP 200），确认 Free 档 $0 提供 3,000 + 2,000（AI 首次调用后发放）共 5,000 credits、每笔有效期 90 天、配置为 4 vCPU / 8 GB Linux 沙箱，经 Agent 注册认领则按先 2,000 后 3,000 顺序发放，且不代扣用户自有 AI 订阅费用。未替用户注册。",
+          "score": 8,
+          "notes": "A 类：实打实的 $5 等值云端 Agent 沙箱免费额度，官方文档已核实且往期未收录。",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "deal": {
+            "threshold": "注册 Simular Box 免费账号（$0 Free 档）并完成一次 AI 首次调用即可领满 5,000 credits。",
+            "deadline": "未标截止日（赠送 credits 90 天有效）",
+            "regions": [],
+            "restrictions": "免费额度仅用于 Simular Box 云端主机时长等消耗，需自行连接 Claude Code / Codex 等 AI 账号；超额或到期后需按量充值（$5 起）或升级付费套餐。"
+          },
+          "verified_at": "2026-12-19T22:09:57+08:00"
+        },
+        {
+          "id": "deal:agentphone-5usd-free-credit-202612",
+          "title": "AgentPhone 新号送 $5 免费起步额度：支持 MCP 接入 AI Agent，美国/加拿大号码 $3/月起",
+          "summary": "面向 AI Agent 的虚拟号码服务 AgentPhone 为新用户提供 $5 免费起步额度：美国或加拿大本地号 $3/月起，语音通话 13¢/分钟起、短信 2¢/条起，支持统一 Webhook 与 `npx agentphone-mcp` 接入 Claude Code / Cursor 等客户端，让 Agent 具备独立收发短信和接打电话能力。",
+          "source_url": "https://x.com/Lniosytest/status/2134151341232853497",
+          "playable_url": "https://agentphone.ai/",
+          "author": "AgentPhone / 线索 @Lniosytest",
+          "published_at": "2026-12-19T12:58:25+08:00",
+          "author_claim": "Phone numbers for AI agents from $3/month. Calls from 13¢/min, SMS from 2¢/segment. $5 free credit to start.",
+          "verified_evidence": "本轮于北京时间 2026-12-19 晚间核查官网 https://agentphone.ai/ （HTTP 200），确认首页明示「Phone numbers for AI agents from $3/month. Calls from 13¢/min, SMS from 2¢/segment. $5 free credit to start」以及 US/Canada 号码与 MCP 接入方式。原帖所称“不用绑卡”未在注册流程中实测，标待核验。",
+          "score": 7,
+          "notes": "A 类：新账号 $5 起步额度可覆盖首月开号与少量短信语音测试，往期未收录。",
+          "verification_tags": [
+            "author_claim",
+            "untested",
+            "unverified_upstream"
+          ],
+          "deal": {
+            "threshold": "注册 AgentPhone 新账号领取 $5 起步免费额度（是否完全免绑卡待核验）。",
+            "deadline": "未标截止日（以官网实时政策为准）",
+            "regions": [],
+            "restrictions": "虚拟/VoIP 号段可能被部分银行或高风控平台的短信验证码拦截；赠送额度用完后需付费续费（$3/月起），且避免用于违反合规或骚扰用途。"
+          },
+          "verified_at": "2026-12-19T22:09:57+08:00"
         }
       ],
       "sources": [
@@ -545,20 +757,27 @@
           "source": "halfday-script",
           "generated_at": "2026-12-19T10:15:14+08:00",
           "item_count": 3
+        },
+        {
+          "source": "halfday-script",
+          "generated_at": "2026-12-19T22:09:57+08:00",
+          "item_count": 7
         }
       ],
       "meta": {
-        "empty_message": "本次未找到同时满足最近12小时新鲜度与可核验要求的新优惠（不等于全网无优惠）。",
         "source_meta": {
-          "window_start": "2026-12-18T22:10:30+08:00",
-          "window_end": "2026-12-19T10:09:20+08:00",
-          "slot": "morning",
+          "window_start": "2026-12-19T10:09:20+08:00",
+          "window_end": "2026-12-19T22:02:59+08:00",
+          "slot": "evening",
           "halfday_script": true,
           "morning_added": 3,
           "morning_item_count_before": 0,
-          "ingest_note": "morning append 2026-12-19: added 3 deals; kept prior 0 untouched."
+          "ingest_note": "evening append 2026-12-19: added 4 deals; kept prior 3 untouched.",
+          "evening_added": 4,
+          "evening_item_count_before": 3
         },
-        "ingest_source": "halfday-script"
+        "ingest_source": "halfday-script",
+        "empty_message": "本次未找到同时满足最近12小时新鲜度与可核验要求的新优惠（不等于全网无优惠）。"
       }
     }
   }

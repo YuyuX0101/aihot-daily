@@ -3,8 +3,8 @@
   "edition_url": "e/2026-12-19.html",
   "counts": {
     "daily": 12,
-    "builder": 7,
-    "deals": 3
+    "builder": 13,
+    "deals": 7
   },
   "builder_items": [
     {
@@ -28,6 +28,19 @@
       "playable_url": "https://spellforge.expo.app/",
       "repo_url": null,
       "published_beijing": "2026-12-19 06:22 北京时间",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ]
+    },
+    {
+      "id": "builder:2134253472212304010",
+      "title": "トロンボーン演奏小游戏：推拉长号滑管跟奏音高，千万别戳到前排人的脑袋",
+      "author": "@moya_vc",
+      "source_url": "https://x.com/moya_vc/status/2134253472212304010",
+      "playable_url": "https://kimyou-museum.com/trombone/",
+      "repo_url": null,
+      "published_beijing": "2026-12-19 19:44 北京时间",
       "verification_tags": [
         "author_claim",
         "untested"
@@ -93,6 +106,71 @@
       "playable_url": "https://snowmansimulator.kosukuma.com/",
       "repo_url": null,
       "published_beijing": "2026-12-19 09:40 北京时间",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ]
+    },
+    {
+      "id": "builder:2134164554427125916",
+      "title": "LocalFlow：开源免费的跨平台本地 AI 语音听写工具，替代 Wispr Flow 且支持 Mac 离线运行",
+      "author": "@AnuragTummapudi",
+      "source_url": "https://x.com/AnuragTummapudi/status/2134164554427125916",
+      "playable_url": "https://www.localflow.in/",
+      "repo_url": null,
+      "published_beijing": "2026-12-19 13:50 北京时间",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ]
+    },
+    {
+      "id": "builder:2134254920509587804",
+      "title": "ねむねこ電車（瞌睡猫电车）：看清车票、在到站前摸醒打盹猫咪的治愈系浏览器小游戏",
+      "author": "@soncho_kitsune",
+      "source_url": "https://x.com/soncho_kitsune/status/2134254920509587804",
+      "playable_url": "https://sonchofox.com/nemuneko/",
+      "repo_url": null,
+      "published_beijing": "2026-12-19 19:50 北京时间",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ]
+    },
+    {
+      "id": "builder:2134257445057024308",
+      "title": "理想メイクシミュレーター（理想化妆模拟器）：30 种彩妆与 5,200 种发型服饰组合，无评分自由上妆网页游戏",
+      "author": "@gunhana_games",
+      "source_url": "https://x.com/gunhana_games/status/2134257445057024308",
+      "playable_url": "https://gunhana.com/make-free/",
+      "repo_url": null,
+      "published_beijing": "2026-12-19 20:00 北京时间",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ]
+    },
+    {
+      "id": "builder:2134268128381276664",
+      "title": "Barcelona Life Simulator：在浏览器里入住巴塞罗那街区、装扮小屋并与 AI NPC 聊天社交的模拟网页游戏",
+      "author": "@pau",
+      "source_url": "https://x.com/pau/status/2134268128381276664",
+      "playable_url": "https://barcelonasim.com/",
+      "repo_url": null,
+      "published_beijing": "2026-12-19 20:42 北京时间",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ]
+    },
+    {
+      "id": "builder:2134113877474619536",
+      "title": "Hello Live（gpt-live-1.2 版）：支持 Instant Connect 与实时视频流的浏览器语音 Agent 演示",
+      "author": "@juberti",
+      "source_url": "https://x.com/juberti/status/2134113877474619536",
+      "playable_url": "https://hello-live.replit.app/",
+      "repo_url": null,
+      "published_beijing": "2026-12-19 10:29 北京时间",
       "verification_tags": [
         "author_claim",
         "untested"

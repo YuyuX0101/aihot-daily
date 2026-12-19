@@ -3,7 +3,7 @@
   "edition_date": "2026-12-19",
   "channel": "builder",
   "source": "halfday-script",
-  "generated_at": "2026-12-19T10:15:14+08:00",
+  "generated_at": "2026-12-19T22:09:57+08:00",
   "items": [
     {
       "id": "builder:2134047844617138404",
@@ -130,16 +130,126 @@
         "untested"
       ],
       "verified_at": "2026-12-19T10:14:51+08:00"
+    },
+    {
+      "id": "builder:2134253472212304010",
+      "title": "トロンボーン演奏小游戏：推拉长号滑管跟奏音高，千万别戳到前排人的脑袋",
+      "summary": "日本独立开发者推出的脑洞音乐浏览器小游戏，隶属「奇妙な美術館」系列：玩家需要推拉长号滑管对准示范音高演奏，同时提防滑管伸太长撞到前排乐手的后脑勺，后半段还藏有意外剧情展开，打开网页即可直接试玩。",
+      "source_url": "https://x.com/moya_vc/status/2134253472212304010",
+      "author": "@moya_vc",
+      "published_at": "2026-12-19T19:44:14+08:00",
+      "playable_url": "https://kimyou-museum.com/trombone/",
+      "author_claim": "ゲーム『トロンボーンで前の人の頭をガンガン突かないように演奏しよう』を公開しました。前の人に当たらないように注意して演奏してください。",
+      "verified_evidence": "本轮于北京时间 2026-12-19 晚间打开原帖试玩页 https://kimyou-museum.com/trombone/ （HTTP 200，标题「トロンボーンで前の人の頭をガンガン突かないように演奏しよう｜奇妙な美術館」，描述确认通过移动长号滑管对准示范音高游玩）。未在浏览器实机操作。",
+      "score": 9,
+      "notes": "本轮窗口内发布且热度极高（7,333 赞），创意讨喜、点开即玩。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "verified_at": "2026-12-19T22:09:57+08:00"
+    },
+    {
+      "id": "builder:2134257445057024308",
+      "title": "理想メイクシミュレーター（理想化妆模拟器）：30 种彩妆与 5,200 种发型服饰组合，无评分自由上妆网页游戏",
+      "summary": "个人开发者制作的免费浏览器自由化妆小游戏：没有分数评判也没有标准答案，玩家可在素颜脸庞上随心挑选 30 种彩妆、自定义颜色与浓淡，还能添加泪痣、贴纸、涂鸦并搭配 5,200 种发型与服装配色，手机与电脑打开即玩。",
+      "source_url": "https://x.com/gunhana_games/status/2134257445057024308",
+      "author": "@gunhana_games",
+      "published_at": "2026-12-19T20:00:02+08:00",
+      "playable_url": "https://gunhana.com/make-free/",
+      "author_claim": "すっぴんの顔に、好きな色を好きな濃さで。点数も正解もない、メイクし放題のゲームを作りました。",
+      "verified_evidence": "本轮于北京时间 2026-12-19 晚间打开试玩页 https://gunhana.com/make-free/ （HTTP 200，标题「理想メイクシミュレーター」，页面描述确认包含 30 种彩妆、痣/贴纸/涂鸦以及 5,200 种发型服装组合）。未在浏览器实机操作。",
+      "score": 8,
+      "notes": "本轮窗口内发布（406 赞），视觉精致、无门槛直玩。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "verified_at": "2026-12-19T22:09:57+08:00"
+    },
+    {
+      "id": "builder:2134254920509587804",
+      "title": "ねむねこ電車（瞌睡猫电车）：看清车票、在到站前摸醒打盹猫咪的治愈系浏览器小游戏",
+      "summary": "独立开发者打造的轻量治愈网页小游戏：在一辆摇晃的地方电车上，你要留意每只打盹猫咪的车票，在快到站时用鼠标或手指轻轻抚摸把它们叫醒以免坐过站；叫醒的猫咪之后还可能回来道谢，甚至可设闹钟让猫反过来叫醒你。",
+      "source_url": "https://x.com/soncho_kitsune/status/2134254920509587804",
+      "author": "@soncho_kitsune",
+      "published_at": "2026-12-19T19:50:00+08:00",
+      "playable_url": "https://sonchofox.com/nemuneko/",
+      "author_claim": "猫たちと電車にゆられる、まったりゲーム作りました。寝過ごしそうな子をなでて起こすと、あとでお礼に来てくれることも。無料・ブラウザで遊べます。",
+      "verified_evidence": "本轮于北京时间 2026-12-19 晚间打开试玩页 https://sonchofox.com/nemuneko/ （HTTP 200，标题「ねむねこ電車｜眠る猫をなでて起こす無料ブラウザゲーム」，描述确认手机/PC 免费浏览器游玩及闹钟回叫机制）。未在浏览器实机操作。",
+      "score": 8,
+      "notes": "本轮窗口内发布，玩法温暖有记忆点，手机和 PC 浏览器直接可玩。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "verified_at": "2026-12-19T22:09:57+08:00"
+    },
+    {
+      "id": "builder:2134268128381276664",
+      "title": "Barcelona Life Simulator：在浏览器里入住巴塞罗那街区、装扮小屋并与 AI NPC 聊天社交的模拟网页游戏",
+      "summary": "独立开发者打造的巴塞罗那题材生活模拟网页游戏：玩家可在浏览器中搬入扩展区（Eixample）街区，布置自己的小家、打工、逛街区，并与全部由 AI 驱动的邻居 NPC（Laia、Marc、Inès、Nil 等）展开自由对话、建立关系。",
+      "source_url": "https://x.com/pau/status/2134268128381276664",
+      "author": "@pau",
+      "published_at": "2026-12-19T20:42:29+08:00",
+      "playable_url": "https://barcelonasim.com/",
+      "author_claim": "I built Barcelona Life Simulator, where you can design your own home, explore the city, work and build relationships with any NPC. Every character is powered by AI.",
+      "verified_evidence": "本轮于北京时间 2026-12-19 晚间解析原帖短链并打开试玩页 https://barcelonasim.com/ （HTTP 200，标题「Barcelona Life Simulator」，描述确认可在浏览器中入住 Eixample 街区并与角色互动游玩）。未在浏览器实机操作。",
+      "score": 8,
+      "notes": "本轮窗口内发布，AI NPC + 城市生活模拟，直接提供可玩网页入口。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "verified_at": "2026-12-19T22:09:57+08:00"
+    },
+    {
+      "id": "builder:2134113877474619536",
+      "title": "Hello Live（gpt-live-1.2 版）：支持 Instant Connect 与实时视频流的浏览器语音 Agent 演示",
+      "summary": "独立开发者将实时语音互动 Demo「Hello Live」升级适配 gpt-live-1.2，新增 Instant Connect 即时连接与实时视频流交互能力，可直接在浏览器体验低延迟多模态实时对话效果。",
+      "source_url": "https://x.com/juberti/status/2134113877474619536",
+      "author": "@juberti",
+      "published_at": "2026-12-19T10:29:32+08:00",
+      "playable_url": "https://hello-live.replit.app/",
+      "author_claim": "Updated my Hello Live demo for gpt-live-1.2, now with Instant Connect and live video.",
+      "verified_evidence": "本轮于北京时间 2026-12-19 晚间解析原帖短链并打开演示页 https://hello-live.replit.app/ （HTTP 200，标题「OpenAI GPT-Live Voice Agent」）。未实际授权麦克风/摄像头测试。",
+      "score": 7,
+      "notes": "本轮窗口内发布（25 赞），适合关注实时多模态语音视频交互的开发者参考。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "verified_at": "2026-12-19T22:09:57+08:00"
+    },
+    {
+      "id": "builder:2134164554427125916",
+      "title": "LocalFlow：开源免费的跨平台本地 AI 语音听写工具，替代 Wispr Flow 且支持 Mac 离线运行",
+      "summary": "面向 Mac、Windows 与 Linux 的免费开源本地语音输入工具，主打无需账号、永久免费，按住快捷键说话松手即可将整理后的文本插入 Slack、Gmail、VS Code、Cursor、Claude Code 等任意输入框；能保留文件路径与命令标识符，受支持的 Mac 上甚至可在断网环境运行。",
+      "source_url": "https://x.com/AnuragTummapudi/status/2134164554427125916",
+      "author": "@AnuragTummapudi",
+      "published_at": "2026-12-19T13:50:55+08:00",
+      "playable_url": "https://www.localflow.in/",
+      "author_claim": "I built LocalFlow, a free, open-source alternative for Mac, Windows and Linux. Hit a shortcut, say your reply out loud, and it appears right where you're typing. On supported Macs, try it with Wi-Fi off.",
+      "verified_evidence": "本轮于北京时间 2026-12-19 晚间解析原帖短链并打开官网 https://www.localflow.in/ （HTTP 200，确认定位为免费开源跨平台语音听写工具，免账号、支持 macOS 14+ 与 Windows/Linux，面向 Codex/Claude Code/Cursor/VS Code 等工作流）。未在本地安装实测。",
+      "score": 8,
+      "notes": "本轮窗口内发布，实用型独立开源桌面工具，与 AI 编程工作流高度契合。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "verified_at": "2026-12-19T22:09:57+08:00"
     }
   ],
   "channel_meta": {},
   "source_meta": {
-    "window_start": "2026-12-18T22:10:30+08:00",
-    "window_end": "2026-12-19T10:09:20+08:00",
-    "slot": "morning",
+    "window_start": "2026-12-19T10:09:20+08:00",
+    "window_end": "2026-12-19T22:02:59+08:00",
+    "slot": "evening",
     "halfday_script": true,
     "morning_added": 0,
     "morning_item_count_before": 7,
-    "ingest_note": "morning append 2026-12-19: added 0 builder; kept prior 7 untouched."
+    "ingest_note": "evening append 2026-12-19: added 6 builder; kept prior 7 untouched.",
+    "evening_added": 6,
+    "evening_item_count_before": 7
   }
 }
