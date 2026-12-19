@@ -11,6 +11,20 @@
   },
   "posts": [
     {
+      "id": "2134009075126161575",
+      "handle": "thsottiaux",
+      "published_at": "2026-12-18T19:33:06+00:00",
+      "text": "Live video and audio rolling out to ChatGPT across all paid plans. It's also a big upgrade in quality of voice and intelligence. Future is now.",
+      "summary": "Tibo 引用 OpenAI 发布的 GPT-Live-1.2，称实时视频和音频正在向 ChatGPT 所有付费套餐推送，语音质量和智能也有大幅提升。OpenAI 原帖称该模型可同时听、说、看，支持实时视频、屏幕共享，并新增 15 种声音。"
+    },
+    {
+      "id": "2134008577266188647",
+      "handle": "thsottiaux",
+      "published_at": "2026-12-18T19:31:07+00:00",
+      "text": "What would make your team or company insta switch to GPT-6.3 Astra?",
+      "summary": "Tibo 发帖向大家提问：什么会让你的团队或公司立刻切换到 GPT-6.3 Astra？这是他在征集用户反馈的互动提问，不是官方发布，帖中也没有宣布新功能或价格。"
+    },
+    {
       "id": "2133473420990136781",
       "handle": "thsottiaux",
       "published_at": "2026-12-17T08:04:36+00:00",
@@ -1846,5 +1860,5 @@
     }
   ],
   "source": "bot",
-  "checked_at": "2026-12-17T09:17:27+00:00"
+  "checked_at": "2026-12-19T00:12:41+00:00"
 }
