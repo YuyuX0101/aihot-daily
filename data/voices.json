@@ -11,6 +11,20 @@
   },
   "posts": [
     {
+      "id": "2134450547923259663",
+      "handle": "thsottiaux",
+      "published_at": "2026-12-20T00:47:21+00:00",
+      "text": "@Dimillian What do you mean 6.3 Astra is cooked.",
+      "summary": "Tibo 回复 @Dimillian。对方说 Afterlight 新场景烘焙完成，再次称 GPT-6.3 Astra “cooked”，并称现在能把概念做成几乎照片级真实的版本。Tibo 反问这是什么意思。这是玩笑式回复，不是官方发布。"
+    },
+    {
+      "id": "2134413765903069224",
+      "handle": "thsottiaux",
+      "published_at": "2026-12-19T22:21:11+00:00",
+      "text": "Back to 100%. What will you do this weekend?",
+      "summary": "Tibo 引用自己此前的重置预告，那条说重置将在明天太平洋时间下午 4 点前到来。他这次写道“Back to 100%”，并问大家这个周末打算做什么。结合被引用的预告，这是在说用量已回到 100%，属他本人的说法。"
+    },
+    {
       "id": "2134162240869916889",
       "handle": "thsottiaux",
       "published_at": "2026-12-19T05:41:43+00:00",
@@ -1867,5 +1881,5 @@
     }
   ],
   "source": "bot",
-  "checked_at": "2026-12-19T05:46:11+00:00"
+  "checked_at": "2026-12-20T02:02:38+00:00"
 }
