@@ -3,8 +3,8 @@
   "edition_url": "e/2026-12-20.html",
   "counts": {
     "daily": 3,
-    "builder": 8,
-    "deals": 1
+    "builder": 14,
+    "deals": 3
   },
   "builder_items": [
     {
@@ -41,6 +41,45 @@
       "playable_url": "https://sallee.design/nineties-room",
       "repo_url": null,
       "published_beijing": "2026-12-20 03:34 北京时间",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ]
+    },
+    {
+      "id": "builder:2134644885303292170",
+      "title": "Page Sketch：在浏览器里直接拖改网页元素，一键复制结构化修改指令喂给 Claude Code 或 Cursor",
+      "author": "@heerasheikh",
+      "source_url": "https://x.com/heerasheikh/status/2134644885303292170",
+      "playable_url": "https://heera.github.io/page-sketch/demo/",
+      "repo_url": null,
+      "published_beijing": "2026-12-20 21:39 北京时间",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ]
+    },
+    {
+      "id": "builder:hn-apple-first-offices-20261220",
+      "title": "Apple’s First Offices (1977–78)：按历史平面图重建的苹果库比蒂诺最早两间办公室网页 3D 漫游",
+      "author": "krm01 (Show HN)",
+      "source_url": "https://designshippers.com/apple/#walk",
+      "playable_url": "https://designshippers.com/apple/#walk",
+      "repo_url": null,
+      "published_beijing": "2026-12-20 19:46 北京时间",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ]
+    },
+    {
+      "id": "builder:hn-timber-peel-3d-20261220",
+      "title": "Timber Peel 3D：仅 456 KB、零 WASM 的 Three.js 3D 陶瓷漆器剥离解谜网页游戏",
+      "author": "kaiyilu (Show HN)",
+      "source_url": "https://kiteotter.com/games/timber-peel-3d/",
+      "playable_url": "https://kiteotter.com/games/timber-peel-3d/",
+      "repo_url": null,
+      "published_beijing": "2026-12-20 21:31 北京时间",
       "verification_tags": [
         "author_claim",
         "untested"
@@ -106,6 +145,45 @@
       "playable_url": "https://pain-game.com/game36teiden/",
       "repo_url": null,
       "published_beijing": "2026-12-20 08:57 北京时间",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ]
+    },
+    {
+      "id": "builder:2134616836713115703",
+      "title": "Travel Recap Video by Allo：扫描 X 帖子或旅行清单，几分钟生成 3D 地球航线年度回顾视频的免费模板",
+      "author": "@allodev",
+      "source_url": "https://x.com/allodev/status/2134616836713115703",
+      "playable_url": "https://x.ai/bot/YVnnkJhLMpMfrWLaFUXml",
+      "repo_url": null,
+      "published_beijing": "2026-12-20 19:48 北京时间",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ]
+    },
+    {
+      "id": "builder:2134635332260028550",
+      "title": "どれだけ割る？：甩臂手刀劈瓦片、连击过头直接劈穿地壳到地心的日系 3D 浏览器小游戏",
+      "author": "@ten_10_game",
+      "source_url": "https://x.com/ten_10_game/status/2134635332260028550",
+      "playable_url": "https://ten-webworkus.github.io/doredake-waru/",
+      "repo_url": null,
+      "published_beijing": "2026-12-20 21:01 北京时间",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ]
+    },
+    {
+      "id": "builder:hn-skiplight-20261220",
+      "title": "Skiplight：不连网线不靠蓝牙，靠笔记本屏幕反光打在墙上向手机摄像头传消息的离线网页工具",
+      "author": "1sairajbalaji (Show HN)",
+      "source_url": "https://sparkyniner.github.io/skiplight/",
+      "playable_url": "https://sparkyniner.github.io/skiplight/",
+      "repo_url": null,
+      "published_beijing": "2026-12-20 19:22 北京时间",
       "verification_tags": [
         "author_claim",
         "untested"

@@ -1,6 +1,6 @@
 {
   "edition_date": "2026-12-20",
-  "updated_at": "2026-12-20T02:14:44Z",
+  "updated_at": "2026-12-20T14:18:07Z",
   "channels": {
     "daily": {
       "items": [
@@ -177,6 +177,60 @@
           "verified_at": "2026-12-20T10:14:24+08:00"
         },
         {
+          "id": "builder:2134644885303292170",
+          "title": "Page Sketch：在浏览器里直接拖改网页元素，一键复制结构化修改指令喂给 Claude Code 或 Cursor",
+          "summary": "独立开发者 Sheikh Heera 开源并上线免费浏览器扩展 Page Sketch：觉得口头向 AI 编程助手描述界面改动太费劲，不如直接在实时网页上拖动卡片、改按钮样式，点一下即可把元素定位与前后对比复制成任务，粘贴给 Claude Code、Cursor 或 Copilot。",
+          "source_url": "https://x.com/heerasheikh/status/2134644885303292170",
+          "playable_url": "https://heera.github.io/page-sketch/demo/",
+          "author": "@heerasheikh",
+          "published_at": "2026-12-20T21:39:35+08:00",
+          "author_claim": "So I built Page Sketch: edit the live page in your browser, click \"Copy for AI agent\", and paste it into Claude Code, Cursor or Copilot. Free, no account, no tracking. It's on Chrome today.",
+          "verified_evidence": "本轮于北京时间 2026-12-20 晚打开在线演示页 https://heera.github.io/page-sketch/demo/ （HTTP 200，标题「Page Sketch demo: try it on this page」）与说明页 https://heera.it/page-sketch （HTTP 200）。未在 Chrome 实装扩展测试。",
+          "score": 8,
+          "notes": "直击 AI 前端微调痛点，免登录、带在线练习演示页，可直接体验并接入常用编程 Agent。",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "verified_at": "2026-12-20T22:17:57+08:00"
+        },
+        {
+          "id": "builder:hn-apple-first-offices-20261220",
+          "title": "Apple’s First Offices (1977–78)：按历史平面图重建的苹果库比蒂诺最早两间办公室网页 3D 漫游",
+          "summary": "独立开发者在 Show HN 分享互动网页作品，依据 Mark Johnson 与 Chris Espinosa 留下的历史平面图，还原 1977 至 1978 年苹果在库比蒂诺最早的两间办公室，包含短片导览与可自由漫步的 3D 空间体验，打开浏览器即可走进早期创业现场。",
+          "source_url": "https://designshippers.com/apple/#walk",
+          "playable_url": "https://designshippers.com/apple/#walk",
+          "author": "krm01 (Show HN)",
+          "published_at": "2026-12-20T19:46:26+08:00",
+          "author_claim": "Show HN: Walk through Apple's first office. A short film and a walk through the first two Apple offices in Cupertino, rebuilt from floor plans by Mark Johnson and Chris Espinosa.",
+          "verified_evidence": "本轮于北京时间 2026-12-20 晚打开 https://designshippers.com/apple/#walk （HTTP 200，标题「Apple’s First Offices · Cupertino, 1977–78」）。未在浏览器实机漫游。",
+          "score": 8,
+          "notes": "视觉与叙事都很出彩的创意网页案例，适合作为交互式历史空间与前端体验灵感。",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "verified_at": "2026-12-20T22:17:57+08:00"
+        },
+        {
+          "id": "builder:hn-timber-peel-3d-20261220",
+          "title": "Timber Peel 3D：仅 456 KB、零 WASM 的 Three.js 3D 陶瓷漆器剥离解谜网页游戏",
+          "summary": "独立开发者在 Show HN 发布浏览器 3D 解谜游戏 Timber Peel 3D，体积压缩后仅 456 KB 且不依赖 WASM：玩家可 360 度旋转 3D 陶瓷漆器雕塑、发射黄铜印章剥离表层，内置 100 道已验证关卡与每日挑战，打开网页即可免下载游玩。",
+          "source_url": "https://kiteotter.com/games/timber-peel-3d/",
+          "playable_url": "https://kiteotter.com/games/timber-peel-3d/",
+          "author": "kaiyilu (Show HN)",
+          "published_at": "2026-12-20T21:31:16+08:00",
+          "author_claim": "Show HN: Timber Peel 3D – A 456 KB gzipped zero-WASM Three.js peeling puzzle.",
+          "verified_evidence": "本轮于北京时间 2026-12-20 晚打开 https://kiteotter.com/games/timber-peel-3d/ （HTTP 200，标题「Timber Peel 3D: Play Free 3D Ceramic Peeling Puzzle Online | KiteOtter」，页内说明含 360 度旋转雕塑、100 关与每日挑战）。未在浏览器实际游玩。",
+          "score": 8,
+          "notes": "体积极轻的原生 Three.js 3D 解谜作品，即点即玩，创意与完成度高。",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "verified_at": "2026-12-20T22:17:57+08:00"
+        },
+        {
           "id": "builder:2134291211431329835",
           "title": "Moto Rush：26 分钟做出的 3D 摩托竞速游戏，4 辆可定制摩托、3 条赛道与 7 名 AI 对手",
           "summary": "作者称用 Factory 约 205 万 credits、耗时 26 分钟（含测试与优化）做出单 HTML 文件的 Three.js 3D 摩托竞速游戏 Moto Rush：可选 4 辆摩托并自定义外观，3 条赛道，与 7 名 AI 对手同场竞技，浏览器直接开跑。",
@@ -265,6 +319,60 @@
             "untested"
           ],
           "verified_at": "2026-12-20T10:14:24+08:00"
+        },
+        {
+          "id": "builder:2134616836713115703",
+          "title": "Travel Recap Video by Allo：扫描 X 帖子或旅行清单，几分钟生成 3D 地球航线年度回顾视频的免费模板",
+          "summary": "独立创作者 Allo 把自己爆火的 2026 旅行回顾视频工作流做成免费 Grok Bot 模板：输入 X 帖子或旅行城市清单后，自动高亮去过的国家并渲染带发光航线弧线与配乐的 9:16 竖屏 3D 地球动画视频，可直接套用复现。",
+          "source_url": "https://x.com/allodev/status/2134616836713115703",
+          "playable_url": "https://x.ai/bot/YVnnkJhLMpMfrWLaFUXml",
+          "author": "@allodev",
+          "published_at": "2026-12-20T19:48:07+08:00",
+          "author_claim": "A few people asked how I made my 2026 travel recap video. Turned it into a free Grok Bot template, scans your X posts or trip list and renders a 3D globe video with music in minutes.",
+          "verified_evidence": "本轮于北京时间 2026-12-20 晚打开 https://x.ai/bot/YVnnkJhLMpMfrWLaFUXml （HTTP 200，标题「Travel Recap Video by Allo」，页面说明支持生成 9:16 竖屏 3D 地球国家高亮与发光航线视频）。未实际运行生成视频。",
+          "score": 7,
+          "notes": "本轮窗口内发布（53 赞），年末强相关的创意可视化模板，拿来就能直接套用。",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "verified_at": "2026-12-20T22:17:57+08:00"
+        },
+        {
+          "id": "builder:2134635332260028550",
+          "title": "どれだけ割る？：甩臂手刀劈瓦片、连击过头直接劈穿地壳到地心的日系 3D 浏览器小游戏",
+          "summary": "日本独立游戏开发者发布手机与电脑浏览器即玩 3D 小游戏「どれだけ割る？」：玩家甩动手臂用手刀劈瓦片，连续打出 PERFECT 会让出招越来越快，劈过头甚至会把地面、地壳、地幔一路劈到地球中心，脑洞夸张且节奏爽快。",
+          "source_url": "https://x.com/ten_10_game/status/2134635332260028550",
+          "playable_url": "https://ten-webworkus.github.io/doredake-waru/",
+          "author": "@ten_10_game",
+          "published_at": "2026-12-20T21:01:37+08:00",
+          "author_claim": "新作ゲーム「どれだけ割る？」を作りました！スマホのブラウザですぐ遊べます。",
+          "verified_evidence": "本轮于北京时间 2026-12-20 晚打开 https://ten-webworkus.github.io/doredake-waru/ （HTTP 200，标题「どれだけ割る？」，页面描述明确为 3D 手刀劈瓦片浏览器游戏）。未在浏览器实机游玩。",
+          "score": 7,
+          "notes": "魔性搞笑的轻量 3D 网页小游戏，手机浏览器打开就能直接开玩。",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "verified_at": "2026-12-20T22:17:57+08:00"
+        },
+        {
+          "id": "builder:hn-skiplight-20261220",
+          "title": "Skiplight：不连网线不靠蓝牙，靠笔记本屏幕反光打在墙上向手机摄像头传消息的离线网页工具",
+          "summary": "独立开发者在 Show HN 发布开源离线网页实验 Skiplight：把短消息编码成笔记本屏幕闪烁光线，经墙壁反射后再由手机摄像头实时解码接收，网页加载完成后两台设备完全离线可用，把日常屏幕和相机变成极简光通信装置。",
+          "source_url": "https://sparkyniner.github.io/skiplight/",
+          "playable_url": "https://sparkyniner.github.io/skiplight/",
+          "author": "1sairajbalaji (Show HN)",
+          "published_at": "2026-12-20T19:22:42+08:00",
+          "author_claim": "Show HN: Skiplight – Send messages by bouncing screen light off a wall. Both devices work offline after the pages load.",
+          "verified_evidence": "本轮于北京时间 2026-12-20 晚打开 https://sparkyniner.github.io/skiplight/ （HTTP 200，标题「Skiplight · Light messenger」，页面说明支持加载后双端离线通过墙壁反光传输短消息）。未在双设备实测通信成功率。",
+          "score": 7,
+          "notes": "脑洞十足的纯浏览器硬件交互实验，适合照着玩和启发跨端离线玩法。",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "verified_at": "2026-12-20T22:17:57+08:00"
         }
       ],
       "sources": [
@@ -272,17 +380,24 @@
           "source": "halfday-script",
           "generated_at": "2026-12-20T10:14:24+08:00",
           "item_count": 8
+        },
+        {
+          "source": "halfday-script",
+          "generated_at": "2026-12-20T22:17:57+08:00",
+          "item_count": 14
         }
       ],
       "meta": {
         "source_meta": {
-          "window_start": "2026-12-19T22:02:59+08:00",
-          "window_end": "2026-12-20T10:02:22+08:00",
-          "slot": "morning",
+          "window_start": "2026-12-20T10:02:22+08:00",
+          "window_end": "2026-12-20T22:10:05+08:00",
+          "slot": "evening",
           "halfday_script": true,
           "morning_added": 8,
           "morning_item_count_before": 0,
-          "ingest_note": "morning append 2026-12-20: added 8 builder; kept prior 0 untouched."
+          "ingest_note": "evening append 2026-12-20: added 6 builder; kept prior 8 untouched.",
+          "evening_added": 6,
+          "evening_item_count_before": 8
         },
         "ingest_source": "halfday-script"
       }
@@ -312,6 +427,57 @@
             "restrictions": "非抽奖，按（点赞+1）× 创意分评选；仅限全新独立游戏，功能请求、扩展、更新、附加内容与换皮不计入；需自己撰写回复，被 Pangram 判定为 AI 生成的回复会被丢弃；内容需原创、适合所有年龄且不涉及版权素材。credits 发放方式与有效期待核验。"
           },
           "verified_at": "2026-12-20T10:14:24+08:00"
+        },
+        {
+          "id": "deal:chatgpt-business-plugin-credits-20261220",
+          "title": "ChatGPT Business 插件推广额度：Oracle QuickStart 全球每人 $50（工作区最高 $250），PayPal / Notion / Adobe 等美区可领",
+          "summary": "OpenAI 帮助中心更新 ChatGPT Business 插件推广额度说明：符合条件的工作区成员在插件目录看到横幅后先接受活动、再安装插件并于 7 天内完成一次有效任务，即可自动获赠工作区 Agent 额度，其中 Oracle QuickStart 全球开放，每人 $50、单工作区封顶 $250。",
+          "source_url": "https://help.openai.com/en/articles/20001514-chatgpt-business-plugin-credit-promotions",
+          "playable_url": "https://help.openai.com/en/articles/20001514-chatgpt-business-plugin-credit-promotions",
+          "author": "OpenAI Help Center（线索：@Jonnyhlkw）",
+          "published_at": "2026-12-20T15:00:02+08:00",
+          "author_claim": "ChatGPT Business 装 Oracle 插件每人再送 50 美元、工作区封顶 250 美元，额度 30 天过期。",
+          "verified_evidence": "本轮于北京时间 2026-12-20 晚核查 OpenAI 官方帮助文档 https://help.openai.com/en/articles/20001514-chatgpt-business-plugin-credit-promotions （显示 Updated: yesterday）：明确写出 Oracle QuickStart 面向全球符合条件的 ChatGPT Business（含 Standard、Premium、旧版 Codex 席位）开放，每人 $50、单工作区最多 5 人封顶 $250；PayPal（美区每人 $50 封顶 $150）、Notion（美区工作区 $50）、Adobe（美区每人 $20 封顶 $40）、Docusign（美区每人 $50 封顶 $100）等也列出细则。额度可用于 ChatGPT 任务、Codex、Excel/Sheets、PowerPoint 及 Workspace Agent，不可作 API 额度，到账后 30 天过期。未替用户领取。",
+          "score": 8,
+          "notes": "C 类：ChatGPT Business 现有订阅隐藏/新更新的高价值插件任务返现额度，官方帮助中心刚更新，往期未收录。",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "deal": {
+            "threshold": "需为符合条件的 ChatGPT Business 工作区成员，在网页端或桌面端插件目录看到活动横幅后先点接受，再安装对应插件并在 7 天内完成一次真实有效的插件任务调用（管理员需先启用插件）。",
+            "deadline": "送完即止（具体活动截止时间以工作区横幅显示为准；到账后 30 天过期）。",
+            "regions": [
+              "Global",
+              "US"
+            ],
+            "restrictions": "定向活动，仅页面显示横幅的工作区/成员可见；接受活动时已安装或已连接该插件的账号不符合资格；仅用于工作区 Agent 额度（含 Codex），不是 OpenAI API 额度，不可转让或提现。"
+          },
+          "verified_at": "2026-12-20T22:17:57+08:00"
+        },
+        {
+          "id": "deal:openrouter-intellect4-free-20261220",
+          "title": "OpenRouter 上线免费代理模型 INTELLECT-4（1M 上下文，Prime Intellect 托管 $0 调用）",
+          "summary": "Prime Intellect 刚于 12 月 19 日在 OpenRouter 上线免费端点 prime-intellect/intellect-4:free：284B MoE（激活 13B）基于 DeepSeek-V4-Flash-Base 面向长时程 Agent 后训练，支持 100 万上下文与多档推理强度，输入输出均标价 $0.00 免费调用。",
+          "source_url": "https://openrouter.ai/prime-intellect/intellect-4:free",
+          "playable_url": "https://openrouter.ai/prime-intellect/intellect-4:free",
+          "author": "Prime Intellect / OpenRouter（线索：@KevinWwwrz）",
+          "published_at": "2026-12-20T12:18:59+08:00",
+          "author_claim": "OpenRouter: INTELLECT-4 free (1M context, by Prime Intellect), ~50 req/day free tier (1,000/day with ≥$10 lifetime credits).",
+          "verified_evidence": "本轮于北京时间 2026-12-20 晚核查 OpenRouter 官方模型页 https://openrouter.ai/prime-intellect/intellect-4:free ：明确标注发布于 Dec 19, 2026，由 Prime Intellect 单一提供商托管，支持 1.0M 上下文，Input/Output 均为 $0.00 Free。免费档每日请求上限（无充值约 50 次/日、累计充值满 $10 约 1,000 次/日）为 OpenRouter 通用免费端点规则，且官方页未写明免费截止日期（待核验）。未替用户注册或调用。",
+          "score": 8,
+          "notes": "A 类：OpenRouter 新上线的高上下文（1M）免费编码/Agent 模型端点，12 月 19 日发布、往期未收录。",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "deal": {
+            "threshold": "注册并登录 OpenRouter 账号，在 API 或支持 OpenRouter 的编程工具中选用 prime-intellect/intellect-4:free。",
+            "deadline": "官方模型页未公布截止日期（待核验，免费端点随时可能下线或限流）。",
+            "regions": [],
+            "restrictions": "受 OpenRouter 免费端点速率与每日请求上限约束（具体配额以账户等级与官方规则为准）；免费端点可能存在数据留存策略，请勿传入敏感或专有代码。"
+          },
+          "verified_at": "2026-12-20T22:17:57+08:00"
         }
       ],
       "sources": [
@@ -319,20 +485,27 @@
           "source": "halfday-script",
           "generated_at": "2026-12-20T10:14:24+08:00",
           "item_count": 1
+        },
+        {
+          "source": "halfday-script",
+          "generated_at": "2026-12-20T22:17:57+08:00",
+          "item_count": 3
         }
       ],
       "meta": {
-        "empty_message": "本次未找到同时满足最近12小时新鲜度与可核验要求的新优惠（不等于全网无优惠）。",
         "source_meta": {
-          "window_start": "2026-12-19T22:02:59+08:00",
-          "window_end": "2026-12-20T10:02:22+08:00",
-          "slot": "morning",
+          "window_start": "2026-12-20T10:02:22+08:00",
+          "window_end": "2026-12-20T22:10:05+08:00",
+          "slot": "evening",
           "halfday_script": true,
           "morning_added": 1,
           "morning_item_count_before": 0,
-          "ingest_note": "morning append 2026-12-20: added 1 deals; kept prior 0 untouched."
+          "ingest_note": "evening append 2026-12-20: added 2 deals; kept prior 1 untouched.",
+          "evening_added": 2,
+          "evening_item_count_before": 1
         },
-        "ingest_source": "halfday-script"
+        "ingest_source": "halfday-script",
+        "empty_message": "本次未找到同时满足最近12小时新鲜度与可核验要求的新优惠（不等于全网无优惠）。"
       }
     }
   }

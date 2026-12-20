@@ -3,7 +3,7 @@
   "edition_date": "2026-12-20",
   "channel": "builder",
   "source": "halfday-script",
-  "generated_at": "2026-12-20T10:14:24+08:00",
+  "generated_at": "2026-12-20T22:17:57+08:00",
   "items": [
     {
       "id": "builder:2134371835013943407",
@@ -148,16 +148,126 @@
         "untested"
       ],
       "verified_at": "2026-12-20T10:14:24+08:00"
+    },
+    {
+      "id": "builder:2134644885303292170",
+      "title": "Page Sketch：在浏览器里直接拖改网页元素，一键复制结构化修改指令喂给 Claude Code 或 Cursor",
+      "summary": "独立开发者 Sheikh Heera 开源并上线免费浏览器扩展 Page Sketch：觉得口头向 AI 编程助手描述界面改动太费劲，不如直接在实时网页上拖动卡片、改按钮样式，点一下即可把元素定位与前后对比复制成任务，粘贴给 Claude Code、Cursor 或 Copilot。",
+      "source_url": "https://x.com/heerasheikh/status/2134644885303292170",
+      "playable_url": "https://heera.github.io/page-sketch/demo/",
+      "author": "@heerasheikh",
+      "published_at": "2026-12-20T21:39:35+08:00",
+      "author_claim": "So I built Page Sketch: edit the live page in your browser, click \"Copy for AI agent\", and paste it into Claude Code, Cursor or Copilot. Free, no account, no tracking. It's on Chrome today.",
+      "verified_evidence": "本轮于北京时间 2026-12-20 晚打开在线演示页 https://heera.github.io/page-sketch/demo/ （HTTP 200，标题「Page Sketch demo: try it on this page」）与说明页 https://heera.it/page-sketch （HTTP 200）。未在 Chrome 实装扩展测试。",
+      "score": 8,
+      "notes": "直击 AI 前端微调痛点，免登录、带在线练习演示页，可直接体验并接入常用编程 Agent。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "verified_at": "2026-12-20T22:17:57+08:00"
+    },
+    {
+      "id": "builder:hn-timber-peel-3d-20261220",
+      "title": "Timber Peel 3D：仅 456 KB、零 WASM 的 Three.js 3D 陶瓷漆器剥离解谜网页游戏",
+      "summary": "独立开发者在 Show HN 发布浏览器 3D 解谜游戏 Timber Peel 3D，体积压缩后仅 456 KB 且不依赖 WASM：玩家可 360 度旋转 3D 陶瓷漆器雕塑、发射黄铜印章剥离表层，内置 100 道已验证关卡与每日挑战，打开网页即可免下载游玩。",
+      "source_url": "https://kiteotter.com/games/timber-peel-3d/",
+      "playable_url": "https://kiteotter.com/games/timber-peel-3d/",
+      "author": "kaiyilu (Show HN)",
+      "published_at": "2026-12-20T21:31:16+08:00",
+      "author_claim": "Show HN: Timber Peel 3D – A 456 KB gzipped zero-WASM Three.js peeling puzzle.",
+      "verified_evidence": "本轮于北京时间 2026-12-20 晚打开 https://kiteotter.com/games/timber-peel-3d/ （HTTP 200，标题「Timber Peel 3D: Play Free 3D Ceramic Peeling Puzzle Online | KiteOtter」，页内说明含 360 度旋转雕塑、100 关与每日挑战）。未在浏览器实际游玩。",
+      "score": 8,
+      "notes": "体积极轻的原生 Three.js 3D 解谜作品，即点即玩，创意与完成度高。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "verified_at": "2026-12-20T22:17:57+08:00"
+    },
+    {
+      "id": "builder:hn-apple-first-offices-20261220",
+      "title": "Apple’s First Offices (1977–78)：按历史平面图重建的苹果库比蒂诺最早两间办公室网页 3D 漫游",
+      "summary": "独立开发者在 Show HN 分享互动网页作品，依据 Mark Johnson 与 Chris Espinosa 留下的历史平面图，还原 1977 至 1978 年苹果在库比蒂诺最早的两间办公室，包含短片导览与可自由漫步的 3D 空间体验，打开浏览器即可走进早期创业现场。",
+      "source_url": "https://designshippers.com/apple/#walk",
+      "playable_url": "https://designshippers.com/apple/#walk",
+      "author": "krm01 (Show HN)",
+      "published_at": "2026-12-20T19:46:26+08:00",
+      "author_claim": "Show HN: Walk through Apple's first office. A short film and a walk through the first two Apple offices in Cupertino, rebuilt from floor plans by Mark Johnson and Chris Espinosa.",
+      "verified_evidence": "本轮于北京时间 2026-12-20 晚打开 https://designshippers.com/apple/#walk （HTTP 200，标题「Apple’s First Offices · Cupertino, 1977–78」）。未在浏览器实机漫游。",
+      "score": 8,
+      "notes": "视觉与叙事都很出彩的创意网页案例，适合作为交互式历史空间与前端体验灵感。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "verified_at": "2026-12-20T22:17:57+08:00"
+    },
+    {
+      "id": "builder:2134635332260028550",
+      "title": "どれだけ割る？：甩臂手刀劈瓦片、连击过头直接劈穿地壳到地心的日系 3D 浏览器小游戏",
+      "summary": "日本独立游戏开发者发布手机与电脑浏览器即玩 3D 小游戏「どれだけ割る？」：玩家甩动手臂用手刀劈瓦片，连续打出 PERFECT 会让出招越来越快，劈过头甚至会把地面、地壳、地幔一路劈到地球中心，脑洞夸张且节奏爽快。",
+      "source_url": "https://x.com/ten_10_game/status/2134635332260028550",
+      "playable_url": "https://ten-webworkus.github.io/doredake-waru/",
+      "author": "@ten_10_game",
+      "published_at": "2026-12-20T21:01:37+08:00",
+      "author_claim": "新作ゲーム「どれだけ割る？」を作りました！スマホのブラウザですぐ遊べます。",
+      "verified_evidence": "本轮于北京时间 2026-12-20 晚打开 https://ten-webworkus.github.io/doredake-waru/ （HTTP 200，标题「どれだけ割る？」，页面描述明确为 3D 手刀劈瓦片浏览器游戏）。未在浏览器实机游玩。",
+      "score": 7,
+      "notes": "魔性搞笑的轻量 3D 网页小游戏，手机浏览器打开就能直接开玩。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "verified_at": "2026-12-20T22:17:57+08:00"
+    },
+    {
+      "id": "builder:hn-skiplight-20261220",
+      "title": "Skiplight：不连网线不靠蓝牙，靠笔记本屏幕反光打在墙上向手机摄像头传消息的离线网页工具",
+      "summary": "独立开发者在 Show HN 发布开源离线网页实验 Skiplight：把短消息编码成笔记本屏幕闪烁光线，经墙壁反射后再由手机摄像头实时解码接收，网页加载完成后两台设备完全离线可用，把日常屏幕和相机变成极简光通信装置。",
+      "source_url": "https://sparkyniner.github.io/skiplight/",
+      "playable_url": "https://sparkyniner.github.io/skiplight/",
+      "author": "1sairajbalaji (Show HN)",
+      "published_at": "2026-12-20T19:22:42+08:00",
+      "author_claim": "Show HN: Skiplight – Send messages by bouncing screen light off a wall. Both devices work offline after the pages load.",
+      "verified_evidence": "本轮于北京时间 2026-12-20 晚打开 https://sparkyniner.github.io/skiplight/ （HTTP 200，标题「Skiplight · Light messenger」，页面说明支持加载后双端离线通过墙壁反光传输短消息）。未在双设备实测通信成功率。",
+      "score": 7,
+      "notes": "脑洞十足的纯浏览器硬件交互实验，适合照着玩和启发跨端离线玩法。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "verified_at": "2026-12-20T22:17:57+08:00"
+    },
+    {
+      "id": "builder:2134616836713115703",
+      "title": "Travel Recap Video by Allo：扫描 X 帖子或旅行清单，几分钟生成 3D 地球航线年度回顾视频的免费模板",
+      "summary": "独立创作者 Allo 把自己爆火的 2026 旅行回顾视频工作流做成免费 Grok Bot 模板：输入 X 帖子或旅行城市清单后，自动高亮去过的国家并渲染带发光航线弧线与配乐的 9:16 竖屏 3D 地球动画视频，可直接套用复现。",
+      "source_url": "https://x.com/allodev/status/2134616836713115703",
+      "playable_url": "https://x.ai/bot/YVnnkJhLMpMfrWLaFUXml",
+      "author": "@allodev",
+      "published_at": "2026-12-20T19:48:07+08:00",
+      "author_claim": "A few people asked how I made my 2026 travel recap video. Turned it into a free Grok Bot template, scans your X posts or trip list and renders a 3D globe video with music in minutes.",
+      "verified_evidence": "本轮于北京时间 2026-12-20 晚打开 https://x.ai/bot/YVnnkJhLMpMfrWLaFUXml （HTTP 200，标题「Travel Recap Video by Allo」，页面说明支持生成 9:16 竖屏 3D 地球国家高亮与发光航线视频）。未实际运行生成视频。",
+      "score": 7,
+      "notes": "本轮窗口内发布（53 赞），年末强相关的创意可视化模板，拿来就能直接套用。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "verified_at": "2026-12-20T22:17:57+08:00"
     }
   ],
   "channel_meta": {},
   "source_meta": {
-    "window_start": "2026-12-19T22:02:59+08:00",
-    "window_end": "2026-12-20T10:02:22+08:00",
-    "slot": "morning",
+    "window_start": "2026-12-20T10:02:22+08:00",
+    "window_end": "2026-12-20T22:10:05+08:00",
+    "slot": "evening",
     "halfday_script": true,
     "morning_added": 8,
     "morning_item_count_before": 0,
-    "ingest_note": "morning append 2026-12-20: added 8 builder; kept prior 0 untouched."
+    "ingest_note": "evening append 2026-12-20: added 6 builder; kept prior 8 untouched.",
+    "evening_added": 6,
+    "evening_item_count_before": 8
   }
 }

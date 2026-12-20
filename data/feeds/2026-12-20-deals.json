@@ -3,7 +3,7 @@
   "edition_date": "2026-12-20",
   "channel": "deals",
   "source": "halfday-script",
-  "generated_at": "2026-12-20T10:14:24+08:00",
+  "generated_at": "2026-12-20T22:17:57+08:00",
   "items": [
     {
       "id": "deal:2134324657268682811",
@@ -28,18 +28,71 @@
         "restrictions": "非抽奖，按（点赞+1）× 创意分评选；仅限全新独立游戏，功能请求、扩展、更新、附加内容与换皮不计入；需自己撰写回复，被 Pangram 判定为 AI 生成的回复会被丢弃；内容需原创、适合所有年龄且不涉及版权素材。credits 发放方式与有效期待核验。"
       },
       "verified_at": "2026-12-20T10:14:24+08:00"
+    },
+    {
+      "id": "deal:openrouter-intellect4-free-20261220",
+      "title": "OpenRouter 上线免费代理模型 INTELLECT-4（1M 上下文，Prime Intellect 托管 $0 调用）",
+      "summary": "Prime Intellect 刚于 12 月 19 日在 OpenRouter 上线免费端点 prime-intellect/intellect-4:free：284B MoE（激活 13B）基于 DeepSeek-V4-Flash-Base 面向长时程 Agent 后训练，支持 100 万上下文与多档推理强度，输入输出均标价 $0.00 免费调用。",
+      "source_url": "https://openrouter.ai/prime-intellect/intellect-4:free",
+      "playable_url": "https://openrouter.ai/prime-intellect/intellect-4:free",
+      "author": "Prime Intellect / OpenRouter（线索：@KevinWwwrz）",
+      "published_at": "2026-12-20T12:18:59+08:00",
+      "author_claim": "OpenRouter: INTELLECT-4 free (1M context, by Prime Intellect), ~50 req/day free tier (1,000/day with ≥$10 lifetime credits).",
+      "verified_evidence": "本轮于北京时间 2026-12-20 晚核查 OpenRouter 官方模型页 https://openrouter.ai/prime-intellect/intellect-4:free ：明确标注发布于 Dec 19, 2026，由 Prime Intellect 单一提供商托管，支持 1.0M 上下文，Input/Output 均为 $0.00 Free。免费档每日请求上限（无充值约 50 次/日、累计充值满 $10 约 1,000 次/日）为 OpenRouter 通用免费端点规则，且官方页未写明免费截止日期（待核验）。未替用户注册或调用。",
+      "score": 8,
+      "notes": "A 类：OpenRouter 新上线的高上下文（1M）免费编码/Agent 模型端点，12 月 19 日发布、往期未收录。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "deal": {
+        "threshold": "注册并登录 OpenRouter 账号，在 API 或支持 OpenRouter 的编程工具中选用 prime-intellect/intellect-4:free。",
+        "deadline": "官方模型页未公布截止日期（待核验，免费端点随时可能下线或限流）。",
+        "regions": [],
+        "restrictions": "受 OpenRouter 免费端点速率与每日请求上限约束（具体配额以账户等级与官方规则为准）；免费端点可能存在数据留存策略，请勿传入敏感或专有代码。"
+      },
+      "verified_at": "2026-12-20T22:17:57+08:00"
+    },
+    {
+      "id": "deal:chatgpt-business-plugin-credits-20261220",
+      "title": "ChatGPT Business 插件推广额度：Oracle QuickStart 全球每人 $50（工作区最高 $250），PayPal / Notion / Adobe 等美区可领",
+      "summary": "OpenAI 帮助中心更新 ChatGPT Business 插件推广额度说明：符合条件的工作区成员在插件目录看到横幅后先接受活动、再安装插件并于 7 天内完成一次有效任务，即可自动获赠工作区 Agent 额度，其中 Oracle QuickStart 全球开放，每人 $50、单工作区封顶 $250。",
+      "source_url": "https://help.openai.com/en/articles/20001514-chatgpt-business-plugin-credit-promotions",
+      "playable_url": "https://help.openai.com/en/articles/20001514-chatgpt-business-plugin-credit-promotions",
+      "author": "OpenAI Help Center（线索：@Jonnyhlkw）",
+      "published_at": "2026-12-20T15:00:02+08:00",
+      "author_claim": "ChatGPT Business 装 Oracle 插件每人再送 50 美元、工作区封顶 250 美元，额度 30 天过期。",
+      "verified_evidence": "本轮于北京时间 2026-12-20 晚核查 OpenAI 官方帮助文档 https://help.openai.com/en/articles/20001514-chatgpt-business-plugin-credit-promotions （显示 Updated: yesterday）：明确写出 Oracle QuickStart 面向全球符合条件的 ChatGPT Business（含 Standard、Premium、旧版 Codex 席位）开放，每人 $50、单工作区最多 5 人封顶 $250；PayPal（美区每人 $50 封顶 $150）、Notion（美区工作区 $50）、Adobe（美区每人 $20 封顶 $40）、Docusign（美区每人 $50 封顶 $100）等也列出细则。额度可用于 ChatGPT 任务、Codex、Excel/Sheets、PowerPoint 及 Workspace Agent，不可作 API 额度，到账后 30 天过期。未替用户领取。",
+      "score": 8,
+      "notes": "C 类：ChatGPT Business 现有订阅隐藏/新更新的高价值插件任务返现额度，官方帮助中心刚更新，往期未收录。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "deal": {
+        "threshold": "需为符合条件的 ChatGPT Business 工作区成员，在网页端或桌面端插件目录看到活动横幅后先点接受，再安装对应插件并在 7 天内完成一次真实有效的插件任务调用（管理员需先启用插件）。",
+        "deadline": "送完即止（具体活动截止时间以工作区横幅显示为准；到账后 30 天过期）。",
+        "regions": [
+          "Global",
+          "US"
+        ],
+        "restrictions": "定向活动，仅页面显示横幅的工作区/成员可见；接受活动时已安装或已连接该插件的账号不符合资格；仅用于工作区 Agent 额度（含 Codex），不是 OpenAI API 额度，不可转让或提现。"
+      },
+      "verified_at": "2026-12-20T22:17:57+08:00"
     }
   ],
   "channel_meta": {
     "empty_message": "本次未找到同时满足最近12小时新鲜度与可核验要求的新优惠（不等于全网无优惠）。"
   },
   "source_meta": {
-    "window_start": "2026-12-19T22:02:59+08:00",
-    "window_end": "2026-12-20T10:02:22+08:00",
-    "slot": "morning",
+    "window_start": "2026-12-20T10:02:22+08:00",
+    "window_end": "2026-12-20T22:10:05+08:00",
+    "slot": "evening",
     "halfday_script": true,
     "morning_added": 1,
     "morning_item_count_before": 0,
-    "ingest_note": "morning append 2026-12-20: added 1 deals; kept prior 0 untouched."
+    "ingest_note": "evening append 2026-12-20: added 2 deals; kept prior 1 untouched.",
+    "evening_added": 2,
+    "evening_item_count_before": 1
   }
 }
