@@ -1,176 +1,111 @@
 {
-  "edition_date": "2026-12-19",
-  "edition_url": "e/2026-12-19.html",
+  "edition_date": "2026-12-20",
+  "edition_url": "e/2026-12-20.html",
   "counts": {
-    "daily": 12,
-    "builder": 13,
-    "deals": 7
+    "daily": 3,
+    "builder": 8,
+    "deals": 1
   },
   "builder_items": [
     {
-      "id": "builder:2134047844617138404",
-      "title": "WateryJS：基于 Three.js 的开源浏览器实时水体模拟（河流、湖泊、碎浪与冰面，MIT）",
-      "author": "@maxliebscher",
-      "source_url": "https://x.com/maxliebscher/status/2134047844617138404",
-      "playable_url": "https://maxliebscher.github.io/WateryJS/",
+      "id": "builder:2134350466536669375",
+      "title": "mote.gs：MIT 开源 WebGPU 引擎，把整个世界直接画成高斯泼溅，从轨道俯冲到一粒石子",
+      "author": "@3merillon",
+      "source_url": "https://x.com/3merillon/status/2134350466536669375",
+      "playable_url": "https://mote.gs",
       "repo_url": null,
-      "published_beijing": "2026-12-19 06:07 北京时间",
+      "published_beijing": "2026-12-20 02:09 北京时间",
       "verification_tags": [
         "author_claim",
         "untested"
       ]
     },
     {
-      "id": "builder:2134051665607090639",
-      "title": "Spellforge：手绘水墨风 Three.js 开放世界造法术网页游戏，6 元素组合 415 种法术",
-      "author": "@PeradzeVan58311",
-      "source_url": "https://x.com/PeradzeVan58311/status/2134051665607090639",
-      "playable_url": "https://spellforge.expo.app/",
+      "id": "builder:2134357836432097766",
+      "title": "Call of Duty: The Battle of Hogwarts：哈利波特 × 使命召唤的七章浏览器 FPS 同人游戏",
+      "author": "@jerryjliu0",
+      "source_url": "https://x.com/jerryjliu0/status/2134357836432097766",
+      "playable_url": "https://battle-of-hogwarts.jerryjliu0.chatgpt.site",
       "repo_url": null,
-      "published_beijing": "2026-12-19 06:22 北京时间",
+      "published_beijing": "2026-12-20 02:38 北京时间",
       "verification_tags": [
         "author_claim",
         "untested"
       ]
     },
     {
-      "id": "builder:2134253472212304010",
-      "title": "トロンボーン演奏小游戏：推拉长号滑管跟奏音高，千万别戳到前排人的脑袋",
-      "author": "@moya_vc",
-      "source_url": "https://x.com/moya_vc/status/2134253472212304010",
-      "playable_url": "https://kimyou-museum.com/trombone/",
+      "id": "builder:2134371835013943407",
+      "title": "Nineties Room：用 three.js 复刻 90 年代少年卧室，挑 CD 播放、投篮、敲老电脑",
+      "author": "@salleedesign",
+      "source_url": "https://x.com/salleedesign/status/2134371835013943407",
+      "playable_url": "https://sallee.design/nineties-room",
       "repo_url": null,
-      "published_beijing": "2026-12-19 19:44 北京时间",
+      "published_beijing": "2026-12-20 03:34 北京时间",
       "verification_tags": [
         "author_claim",
         "untested"
       ]
     },
     {
-      "id": "builder:2133952083183206713",
-      "title": "Dream Cat: Sky Swing：用红领带在城市屋顶间摆荡飞跃的独立网页小游戏",
-      "author": "@DreamCaseFiles",
-      "source_url": "https://x.com/DreamCaseFiles/status/2133952083183206713",
-      "playable_url": "https://dream-cat-sky-swing.dagato.chatgpt.site/",
+      "id": "builder:2134291211431329835",
+      "title": "Moto Rush：26 分钟做出的 3D 摩托竞速游戏，4 辆可定制摩托、3 条赛道与 7 名 AI 对手",
+      "author": "@beingsalluu",
+      "source_url": "https://x.com/beingsalluu/status/2134291211431329835",
+      "playable_url": "https://moto-rush-omega.vercel.app/",
       "repo_url": null,
-      "published_beijing": "2026-12-18 23:46 北京时间",
+      "published_beijing": "2026-12-19 22:14 北京时间",
       "verification_tags": [
         "author_claim",
         "untested"
       ]
     },
     {
-      "id": "builder:2133957404346003588",
-      "title": "Trouble Mountain：独立工作室 Second Nature 打造的音乐专辑互动网页游戏",
-      "author": "@AesopRockWins",
-      "source_url": "https://x.com/AesopRockWins/status/2133957404346003588",
-      "playable_url": "https://tmgame.aesoprock.com/",
+      "id": "builder:2134329430927720831",
+      "title": "Mochi Wash：把解压地毯清洗视频做成可玩小游戏，刷掉泥垢露出小猫图案",
+      "author": "@Adidotdev",
+      "source_url": "https://x.com/Adidotdev/status/2134329430927720831",
+      "playable_url": "https://mochi-wash.pages.dev/",
       "repo_url": null,
-      "published_beijing": "2026-12-19 00:07 北京时间",
+      "published_beijing": "2026-12-20 00:46 北京时间",
       "verification_tags": [
         "author_claim",
         "untested"
       ]
     },
     {
-      "id": "builder:2134012475691639056",
-      "title": "Daily Full Court：35 秒内说出最冷门符合条件 NBA 球员的每日篮球问答小游戏",
-      "author": "@Benhrsn",
-      "source_url": "https://x.com/Benhrsn/status/2134012475691639056",
-      "playable_url": "https://dailyfullcourt.com/",
+      "id": "builder:2134354726590488654",
+      "title": "羽田机场滑行起飞：在东京羽田推出、滑行、从 05 跑道起飞爬升的 Three.js 浏览器飞行小游戏",
+      "author": "@debiddogr67",
+      "source_url": "https://x.com/debiddogr67/status/2134354726590488654",
+      "playable_url": "https://haneda-taxi-takeoff.hiroshi7897892026.workers.dev/",
       "repo_url": null,
-      "published_beijing": "2026-12-19 03:46 北京时间",
+      "published_beijing": "2026-12-20 02:26 北京时间",
       "verification_tags": [
         "author_claim",
         "untested"
       ]
     },
     {
-      "id": "builder:2134037209665950178",
-      "title": "PDFMint：20 款纯浏览器本地运行的免费 PDF 工具箱，合并、压缩、签名与 OCR 零上传",
-      "author": "@aryan48849",
-      "source_url": "https://x.com/aryan48849/status/2134037209665950178",
-      "playable_url": "https://pdfmintt.pages.dev/",
+      "id": "builder:2134405827482055019",
+      "title": "Trail：让 Codex、Claude Code 等 AI 编程助手在 Mac 上测试 iOS 与 Android 应用的免费开源工具",
+      "author": "@ailton",
+      "source_url": "https://x.com/ailton/status/2134405827482055019",
+      "playable_url": "https://gettrail.dev",
       "repo_url": null,
-      "published_beijing": "2026-12-19 05:24 北京时间",
+      "published_beijing": "2026-12-20 05:49 北京时间",
       "verification_tags": [
         "author_claim",
         "untested"
       ]
     },
     {
-      "id": "builder:2134101446807470089",
-      "title": "ゆきだるまシミュレーター（雪人模拟器）：滚雪球拼装专属原创雪人的网页小游戏",
-      "author": "@sunohara_kos",
-      "source_url": "https://x.com/sunohara_kos/status/2134101446807470089",
-      "playable_url": "https://snowmansimulator.kosukuma.com/",
+      "id": "builder:2134452978585420129",
+      "title": "停電マンション：停电深夜只靠一只手电筒，从公寓 13 楼往下逃的第一人称恐怖游戏",
+      "author": "@2satsu3",
+      "source_url": "https://x.com/2satsu3/status/2134452978585420129",
+      "playable_url": "https://pain-game.com/game36teiden/",
       "repo_url": null,
-      "published_beijing": "2026-12-19 09:40 北京时间",
-      "verification_tags": [
-        "author_claim",
-        "untested"
-      ]
-    },
-    {
-      "id": "builder:2134164554427125916",
-      "title": "LocalFlow：开源免费的跨平台本地 AI 语音听写工具，替代 Wispr Flow 且支持 Mac 离线运行",
-      "author": "@AnuragTummapudi",
-      "source_url": "https://x.com/AnuragTummapudi/status/2134164554427125916",
-      "playable_url": "https://www.localflow.in/",
-      "repo_url": null,
-      "published_beijing": "2026-12-19 13:50 北京时间",
-      "verification_tags": [
-        "author_claim",
-        "untested"
-      ]
-    },
-    {
-      "id": "builder:2134254920509587804",
-      "title": "ねむねこ電車（瞌睡猫电车）：看清车票、在到站前摸醒打盹猫咪的治愈系浏览器小游戏",
-      "author": "@soncho_kitsune",
-      "source_url": "https://x.com/soncho_kitsune/status/2134254920509587804",
-      "playable_url": "https://sonchofox.com/nemuneko/",
-      "repo_url": null,
-      "published_beijing": "2026-12-19 19:50 北京时间",
-      "verification_tags": [
-        "author_claim",
-        "untested"
-      ]
-    },
-    {
-      "id": "builder:2134257445057024308",
-      "title": "理想メイクシミュレーター（理想化妆模拟器）：30 种彩妆与 5,200 种发型服饰组合，无评分自由上妆网页游戏",
-      "author": "@gunhana_games",
-      "source_url": "https://x.com/gunhana_games/status/2134257445057024308",
-      "playable_url": "https://gunhana.com/make-free/",
-      "repo_url": null,
-      "published_beijing": "2026-12-19 20:00 北京时间",
-      "verification_tags": [
-        "author_claim",
-        "untested"
-      ]
-    },
-    {
-      "id": "builder:2134268128381276664",
-      "title": "Barcelona Life Simulator：在浏览器里入住巴塞罗那街区、装扮小屋并与 AI NPC 聊天社交的模拟网页游戏",
-      "author": "@pau",
-      "source_url": "https://x.com/pau/status/2134268128381276664",
-      "playable_url": "https://barcelonasim.com/",
-      "repo_url": null,
-      "published_beijing": "2026-12-19 20:42 北京时间",
-      "verification_tags": [
-        "author_claim",
-        "untested"
-      ]
-    },
-    {
-      "id": "builder:2134113877474619536",
-      "title": "Hello Live（gpt-live-1.2 版）：支持 Instant Connect 与实时视频流的浏览器语音 Agent 演示",
-      "author": "@juberti",
-      "source_url": "https://x.com/juberti/status/2134113877474619536",
-      "playable_url": "https://hello-live.replit.app/",
-      "repo_url": null,
-      "published_beijing": "2026-12-19 10:29 北京时间",
+      "published_beijing": "2026-12-20 08:57 北京时间",
       "verification_tags": [
         "author_claim",
         "untested"
@@ -179,9 +114,9 @@
   ],
   "deals_empty_message": "本次未找到同时满足最近12小时新鲜度与可核验要求的新优惠（不等于全网无优惠）。",
   "daily_empty_message": "当日暂无 AI 动态生成结果。",
-  "legacy_daily_url": "2026-12-19.html",
-  "daily_source_date": "2026-12-19",
+  "legacy_daily_url": "2026-12-20.html",
+  "daily_source_date": "2026-12-20",
   "daily_ingest_source": "aihot-news-api-v1-dailies",
-  "daily_official_page": "https://aihot.news/daily/2026-12-19",
-  "note": "网站预览：完整结果在期次页。日报栏目日期=2026-12-19（AIHOT 第三方汇总转载，未独立核验）；官方页=https://aihot.news/daily/2026-12-19。统一飞书摘要发送与生产切流尚未启用。"
+  "daily_official_page": "https://aihot.news/daily/2026-12-20",
+  "note": "网站预览：完整结果在期次页。日报栏目日期=2026-12-20（AIHOT 第三方汇总转载，未独立核验）；官方页=https://aihot.news/daily/2026-12-20。统一飞书摘要发送与生产切流尚未启用。"
 }

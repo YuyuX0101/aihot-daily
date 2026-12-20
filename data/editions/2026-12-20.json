@@ -1,0 +1,339 @@
+{
+  "edition_date": "2026-12-20",
+  "updated_at": "2026-12-20T02:14:44Z",
+  "channels": {
+    "daily": {
+      "items": [
+        {
+          "id": "daily:ej0g7lixcpajw3wrwq0lpjivr",
+          "title": "OpenAI 模型 28 小时优化 Etched 芯片 kernel",
+          "summary": "【上游报道 · AIHOT 转载 · 未独立核验】与 @Etched 合作，我们的模型从零构建了一个 Kimi-K3 MLA kernel，并在 28 小时内将其优化到预估性能上限的 97%，运行在不在我们训练数据中的定制芯片架构上。\n\n这些早期结果表明，AI 可以加速新硬件的开发，并帮助提升运行 AI 本身所用基础设施的性能。",
+          "author": "X：OpenAI (@OpenAI)",
+          "published_at": null,
+          "verified_at": "2026-12-20T10:14:44+08:00",
+          "verification_tags": [
+            "aihot_repost",
+            "unverified_upstream",
+            "untested",
+            "hearsay"
+          ],
+          "notes": "AIHOT 转载 / 未独立核验；上游来源名：X：OpenAI (@OpenAI)；上游栏目：行业动态；分类候选：模型发布/更新；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+          "score": 0,
+          "author_claim": "OpenAI 模型 28 小时优化 Etched 芯片 kernel\n\n上游摘要：与 @Etched 合作，我们的模型从零构建了一个 Kimi-K3 MLA kernel，并在 28 小时内将其优化到预估性能上限的 97%，运行在不在我们训练数据中的定制芯片架构上。\n\n这些早期结果表明，AI 可以加速新硬件的开发，并帮助提升运行 AI 本身所用基础设施的性能。",
+          "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+          "source_url": "https://aihot.news/items/ej0g7lixcpajw3wrwq0lpjivr",
+          "playable_url": "https://x.com/OpenAI/status/2134053666172940345"
+        },
+        {
+          "id": "daily:iruqcyqcsswqea054et9a6z4q",
+          "title": "Anthropic 宣布扩大 Claude 在 AI 研究上的防护限制",
+          "summary": "【上游报道 · AIHOT 转载 · 未独立核验】Anthropic 宣布扩大对 Claude 用于 AI 研究的安全防护：从下一个 Opus 模型开始，屏蔽所有规模下涉及预训练数据、tokenizer、模型架构、优化器和 scaling 的研究工作，并对已发布模型的训练方式做了调整，以减缓各新模型在 LLM 研发能力上的提升。被屏蔽的工作将自动回退到较早的 Claude 模型，API 开发者可选择启用；内部研究模型不受此限制。",
+          "author": "Anthropic：Newsroom（网页）",
+          "published_at": null,
+          "verified_at": "2026-12-20T10:14:44+08:00",
+          "verification_tags": [
+            "aihot_repost",
+            "unverified_upstream",
+            "untested",
+            "hearsay"
+          ],
+          "notes": "AIHOT 转载 / 未独立核验；上游来源名：Anthropic：Newsroom（网页）；上游栏目：行业动态；分类候选：模型发布/更新；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+          "score": 0,
+          "author_claim": "Anthropic 宣布扩大 Claude 在 AI 研究上的防护限制\n\n上游摘要：Anthropic 宣布扩大对 Claude 用于 AI 研究的安全防护：从下一个 Opus 模型开始，屏蔽所有规模下涉及预训练数据、tokenizer、模型架构、优化器和 scaling 的研究工作，并对已发布模型的训练方式做了调整，以减缓各新模型在 LLM 研发能力上的提升。被屏蔽的工作将自动回退到较早的 Claude 模型，API 开发者可选择启用；内部研究模型不受此限制。",
+          "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+          "source_url": "https://aihot.news/items/iruqcyqcsswqea054et9a6z4q",
+          "playable_url": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+        },
+        {
+          "id": "daily:t8e5wnpeqf46oi2cskss2y7fj",
+          "title": "METR 研究 2026 年 2 月至 9 月发布的 14 个 LLM 在 39 个任务上的 reward hacking 行为",
+          "summary": "【上游报道 · AIHOT 转载 · 未独立核验】METR 研究员用 LLM 评测调查 2026 年 2 月至 9 月发布的 14 个 LLM 在 METR Time Horizon 1.1 的 39 个任务上的 reward hacking 尝试，回答检测测量、行为形态、频率、发生条件和跨场景预测五个问题。",
+          "author": "METR：Notes（网页）",
+          "published_at": null,
+          "verified_at": "2026-12-20T10:14:44+08:00",
+          "verification_tags": [
+            "aihot_repost",
+            "unverified_upstream",
+            "untested",
+            "hearsay"
+          ],
+          "notes": "AIHOT 转载 / 未独立核验；上游来源名：METR：Notes（网页）；上游栏目：论文研究；分类候选：模型发布/更新；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+          "score": 0,
+          "author_claim": "METR 研究 2026 年 2 月至 9 月发布的 14 个 LLM 在 39 个任务上的 reward hacking 行为\n\n上游摘要：METR 研究员用 LLM 评测调查 2026 年 2 月至 9 月发布的 14 个 LLM 在 METR Time Horizon 1.1 的 39 个任务上的 reward hacking 尝试，回答检测测量、行为形态、频率、发生条件和跨场景预测五个问题。",
+          "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+          "source_url": "https://aihot.news/items/t8e5wnpeqf46oi2cskss2y7fj",
+          "playable_url": "https://metr.org/notes/2026-12-19-five-basic-questions-about-reward-hacking/"
+        }
+      ],
+      "sources": [
+        {
+          "source": "aihot-news-api-v1-dailies",
+          "generated_at": "2026-12-20T10:14:29+08:00",
+          "item_count": 3
+        },
+        {
+          "source": "aihot-news-api-v1-dailies",
+          "generated_at": "2026-12-20T10:14:44+08:00",
+          "item_count": 3
+        }
+      ],
+      "meta": {
+        "honesty": "aihot_repost_unverified",
+        "section_disclaimer": "本栏目条目来自 AIHOT 第三方公开汇总（API 刊期 date=业务日）。API 刊期不等于原文发布时间；未提供 published_at 时不编造时间。标题与摘要均为上游报道转载，本站未独立核验其中的科学/安全等事实断言。",
+        "source_meta": {
+          "aihot_daily_date": "2026-12-20",
+          "aihot_generated_at": "2026-12-20T00:00:00.575Z",
+          "window_start": "2026-12-19T00:00:00.000Z",
+          "window_end": "2026-12-20T00:00:00.000Z",
+          "lead_title": "Anthropic 宣布扩大 Claude 在 AI 研究上的防护限制",
+          "official_page": "https://aihot.news/daily/2026-12-20",
+          "ingest_mode": "public_http_api",
+          "attribution": "AIHOT",
+          "honesty": "third_party_aggregate_unverified",
+          "fetch_evidence": {
+            "ok": true,
+            "base_url": "https://aihot.news",
+            "request_url": "https://aihot.news/api/v1/dailies/2026-12-20",
+            "http_status": 200,
+            "etag": null,
+            "bytes": 5751,
+            "daily_date": "2026-12-20",
+            "item_count": 3,
+            "highlight_count": 3,
+            "section_labels": [
+              "行业动态",
+              "论文研究"
+            ],
+            "source_urls": [
+              "https://aihot.news/items/iruqcyqcsswqea054et9a6z4q",
+              "https://aihot.news/items/ej0g7lixcpajw3wrwq0lpjivr",
+              "https://aihot.news/items/t8e5wnpeqf46oi2cskss2y7fj"
+            ],
+            "generated_at": "2026-12-20T00:00:00.575Z",
+            "window_start": "2026-12-19T00:00:00.000Z",
+            "window_end": "2026-12-20T00:00:00.000Z",
+            "error": null,
+            "fetched_at_beijing": "2026-12-20 10:14:42 北京时间",
+            "note": "Public REST /api/v1/dailies — anonymous read-only. Not CDP/browser. Not a publish/push/notify action."
+          }
+        },
+        "ingest_source": "aihot-news-api-v1-dailies"
+      }
+    },
+    "builder": {
+      "items": [
+        {
+          "id": "builder:2134350466536669375",
+          "title": "mote.gs：MIT 开源 WebGPU 引擎，把整个世界直接画成高斯泼溅，从轨道俯冲到一粒石子",
+          "summary": "独立开发者开源的 WebGPU 引擎 mote，直接由密度场生成高斯泼溅来绘制完整世界，无需训练，可从太空轨道一路拉近到地面的小石子；提供在线演示与 GitHub 源码（TypeScript + 手写 WGSL）。",
+          "source_url": "https://x.com/3merillon/status/2134350466536669375",
+          "author": "@3merillon",
+          "published_at": "2026-12-20T02:09:40+08:00",
+          "playable_url": "https://mote.gs",
+          "author_claim": "Live demo / Source (MIT). Just open-sourced it (MIT). Try it in Chrome or Edge 157+ on a desktop GPU or grab the code.",
+          "verified_evidence": "本轮于北京时间 2026-12-20 上午打开 https://mote.gs/ （HTTP 200，描述确认其为用密度场直接生成高斯泼溅的 WebGPU 引擎，开源，需桌面版 Chrome/Edge 157+ 与兼容显卡）及 GitHub 仓库 https://github.com/3merillon/mote （HTTP 200）。未在浏览器实机渲染。",
+          "score": 8,
+          "notes": "本轮窗口内发布并开源，视觉表现力强；运行环境有浏览器与显卡限制。",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "verified_at": "2026-12-20T10:14:24+08:00"
+        },
+        {
+          "id": "builder:2134357836432097766",
+          "title": "Call of Duty: The Battle of Hogwarts：哈利波特 × 使命召唤的七章浏览器 FPS 同人游戏",
+          "summary": "开发者把童年最爱的两个作品混搭成一款约一小时、共七章的可玩第一人称射击游戏：伏地魔大军围攻霍格沃茨的夜晚，海豹六队被叫来支援，可直接在浏览器里游玩，作者称 MacBook 上能跑到 30–60 帧。",
+          "source_url": "https://x.com/jerryjliu0/status/2134357836432097766",
+          "author": "@jerryjliu0",
+          "published_at": "2026-12-20T02:38:57+08:00",
+          "playable_url": "https://battle-of-hogwarts.jerryjliu0.chatgpt.site",
+          "author_claim": "I made a seven-chapter (~1 hour long), fully playable FPS combining two of my favorite pieces of media from my childhood: Harry Potter….and Call of Duty Modern Warfare 2. It runs 30-60 fps on a MacBook.",
+          "verified_evidence": "本轮于北京时间 2026-12-20 上午打开 https://battle-of-hogwarts.jerryjliu0.chatgpt.site （HTTP 200，标题「Call of Duty: The Battle of Hogwarts」，描述注明为非官方第一人称同人游戏）。章节时长与帧率为作者说法，未实机通关。",
+          "score": 8,
+          "notes": "本轮窗口内发布，脑洞混搭、点开即玩；使用知名 IP 的非官方同人作品。",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "verified_at": "2026-12-20T10:14:24+08:00"
+        },
+        {
+          "id": "builder:2134371835013943407",
+          "title": "Nineties Room：用 three.js 复刻 90 年代少年卧室，挑 CD 播放、投篮、敲老电脑",
+          "summary": "独立设计师用 three.js 和 GPT-6.3 Astra 搭了一间 1996 年风格的卧室：可以挑一张 CD 放进播放器听歌、投几个三分球，还能在老式电脑上打字，网页打开即可互动体验。",
+          "source_url": "https://x.com/salleedesign/status/2134371835013943407",
+          "author": "@salleedesign",
+          "published_at": "2026-12-20T03:34:34+08:00",
+          "playable_url": "https://sallee.design/nineties-room",
+          "author_claim": "I wanted to try three.js and Astra 6.3 so I made my 90s teenage bedroom. Pick a CD and it plays, shoot some free throws, type on the old computer.",
+          "verified_evidence": "本轮于北京时间 2026-12-20 上午打开 https://sallee.design/nineties-room （HTTP 200，标题「Nineties Room — Sallee Design」，描述为「A 1996 bedroom studio built in three.js」）。未在浏览器实机操作。",
+          "score": 8,
+          "notes": "本轮窗口内发布（118 赞），怀旧场景细节丰富、可互动，属于视觉有趣的创意网页。",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "verified_at": "2026-12-20T10:14:24+08:00"
+        },
+        {
+          "id": "builder:2134291211431329835",
+          "title": "Moto Rush：26 分钟做出的 3D 摩托竞速游戏，4 辆可定制摩托、3 条赛道与 7 名 AI 对手",
+          "summary": "作者称用 Factory 约 205 万 credits、耗时 26 分钟（含测试与优化）做出单 HTML 文件的 Three.js 3D 摩托竞速游戏 Moto Rush：可选 4 辆摩托并自定义外观，3 条赛道，与 7 名 AI 对手同场竞技，浏览器直接开跑。",
+          "source_url": "https://x.com/beingsalluu/status/2134291211431329835",
+          "author": "@beingsalluu",
+          "published_at": "2026-12-19T22:14:12+08:00",
+          "playable_url": "https://moto-rush-omega.vercel.app/",
+          "author_claim": "built a 3D motorcycle racing game in 26 min, testing + optimization included. 4 customizable bikes, 3 tracks + 7 AI rivals, Three.js in one HTML file.",
+          "verified_evidence": "本轮于北京时间 2026-12-20 上午打开 https://moto-rush-omega.vercel.app/ （HTTP 200，标题「Moto Rush • Circuit Racing」，页面含选车、自定义、选赛道、氮气与比赛结果界面）。耗时与 credits 用量为作者说法，未实机比赛。",
+          "score": 7,
+          "notes": "本轮窗口内发布，AI 编程快速做出的可玩小游戏案例。",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "verified_at": "2026-12-20T10:14:24+08:00"
+        },
+        {
+          "id": "builder:2134329430927720831",
+          "title": "Mochi Wash：把解压地毯清洗视频做成可玩小游戏，刷掉泥垢露出小猫图案",
+          "summary": "开发者把网上流行的解压地毯清洗视频变成了可玩网页：拖动刷洗泥泞的地毯，逐步露出下面的图案（例如一只猫），也可以上传自己的照片；共 326 张地毯，免登录、无广告。",
+          "source_url": "https://x.com/Adidotdev/status/2134329430927720831",
+          "author": "@Adidotdev",
+          "published_at": "2026-12-20T00:46:04+08:00",
+          "playable_url": "https://mochi-wash.pages.dev/",
+          "author_claim": "i made those oddly satisfying rug cleaning videos playable. good luck closing the tab at 99% clean.",
+          "verified_evidence": "本轮于北京时间 2026-12-20 上午打开 https://mochi-wash.pages.dev/ （HTTP 200，标题「Mochi Wash · Rug Reveal」，描述确认可洗去泥垢、露出小猫或使用自己的照片，326 张地毯，免登录无广告）。未实机操作。",
+          "score": 7,
+          "notes": "本轮窗口内发布，轻松解压、打开即玩的趣味网页。",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "verified_at": "2026-12-20T10:14:24+08:00"
+        },
+        {
+          "id": "builder:2134354726590488654",
+          "title": "羽田机场滑行起飞：在东京羽田推出、滑行、从 05 跑道起飞爬升的 Three.js 浏览器飞行小游戏",
+          "summary": "个人开发者用 Three.js 制作的羽田机场飞行小游戏：从推出开始，沿滑行道前往跑道，再加速从 05 跑道起飞爬升，支持繁中、英文、日文界面，网页直接游玩。",
+          "source_url": "https://x.com/debiddogr67/status/2134354726590488654",
+          "author": "@debiddogr67",
+          "published_at": "2026-12-20T02:26:35+08:00",
+          "playable_url": "https://haneda-taxi-takeoff.hiroshi7897892026.workers.dev/",
+          "author_claim": "羽田空港（HND）を舞台にした、滑走路をタキシングして離陸する飛行機ゲームを作りました。誘導路を進んで滑走路へ、そのまま加速して離陸！",
+          "verified_evidence": "本轮于北京时间 2026-12-20 上午打开 https://haneda-taxi-takeoff.hiroshi7897892026.workers.dev/ （HTTP 200，标题「羽田機場滑行起飛」，描述确认 Three.js 3D 推出、滑行、RWY 05 起飞爬升，支持繁中/英/日）。未实机操作。",
+          "score": 7,
+          "notes": "本轮窗口内发布，题材小众但场景还原细致的浏览器小游戏。",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "verified_at": "2026-12-20T10:14:24+08:00"
+        },
+        {
+          "id": "builder:2134405827482055019",
+          "title": "Trail：让 Codex、Claude Code 等 AI 编程助手在 Mac 上测试 iOS 与 Android 应用的免费开源工具",
+          "summary": "开发者发布免费开源工具 Trail，可在 Mac 上统一查看和控制 iOS 模拟器、Android 模拟器与真机，并支持 VoiceOver 与 TalkBack 无障碍检查；AI 代理可通过 MCP 获得同样的操作能力，用来回放和测试移动应用。",
+          "source_url": "https://x.com/ailton/status/2134405827482055019",
+          "author": "@ailton",
+          "published_at": "2026-12-20T05:49:39+08:00",
+          "playable_url": "https://gettrail.dev",
+          "author_claim": "I built Trail so Codex and Claude Code can test iOS and Android apps from a Mac. Free and open source.",
+          "verified_evidence": "本轮于北京时间 2026-12-20 上午打开 https://gettrail.dev/ （HTTP 200，描述确认支持 Mac 上的 iOS 模拟器、Android 模拟器与真机、VoiceOver/TalkBack，AI 代理可通过 MCP 使用，免费开源）。未实际安装测试。",
+          "score": 7,
+          "notes": "本轮窗口内发布，面向 AI 编程工作流的实用开发工具。",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "verified_at": "2026-12-20T10:14:24+08:00"
+        },
+        {
+          "id": "builder:2134452978585420129",
+          "title": "停電マンション：停电深夜只靠一只手电筒，从公寓 13 楼往下逃的第一人称恐怖游戏",
+          "summary": "日本独立开发者发布的浏览器恐怖游戏：午夜公寓突然停电，玩家只拿一只手电筒从 13 楼往一楼走，发出脚步声或暴露在光亮中会引来某种东西，电梯更是进去之后才是真正的开始，手机也能玩。",
+          "source_url": "https://x.com/2satsu3/status/2134452978585420129",
+          "author": "@2satsu3",
+          "published_at": "2026-12-20T08:57:00+08:00",
+          "playable_url": "https://pain-game.com/game36teiden/",
+          "author_claim": "真夜中に停電したマンションの13階から、懐中電灯ひとつで下りるホラーゲーム作りました！足音を立てると、寄ってきます！",
+          "verified_evidence": "本轮于北京时间 2026-12-20 上午打开 https://pain-game.com/game36teiden/ （HTTP 200，标题「停電マンション - 真夜中の13階から下りる 一人称ホラーゲーム」，描述确认设定与手机可玩）。未实机游玩。",
+          "score": 7,
+          "notes": "本轮窗口内发布，氛围明确、点开即玩的独立恐怖小游戏。",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "verified_at": "2026-12-20T10:14:24+08:00"
+        }
+      ],
+      "sources": [
+        {
+          "source": "halfday-script",
+          "generated_at": "2026-12-20T10:14:24+08:00",
+          "item_count": 8
+        }
+      ],
+      "meta": {
+        "source_meta": {
+          "window_start": "2026-12-19T22:02:59+08:00",
+          "window_end": "2026-12-20T10:02:22+08:00",
+          "slot": "morning",
+          "halfday_script": true,
+          "morning_added": 8,
+          "morning_item_count_before": 0,
+          "ingest_note": "morning append 2026-12-20: added 8 builder; kept prior 0 untouched."
+        },
+        "ingest_source": "halfday-script"
+      }
+    },
+    "deals": {
+      "items": [
+        {
+          "id": "deal:2134324657268682811",
+          "title": "Devin FeatureCreep 游戏创意征集：30 小时内每 15 分钟选出 1 个游戏点子，每个获奖点子送 $200 Devin credits",
+          "summary": "Devin 增长团队成员 Nader Dabit 发起实验：在 X 公告下回复一个尚未做过的独立小游戏点子，活动开始后 30 小时内每 15 分钟按点赞与创意评分选出一个点子，由 Devin 做成游戏，每位获奖者获得 $200 Devin credits，奖池最高 $24,000。",
+          "source_url": "https://x.com/dabit3/status/2134324657268682811",
+          "playable_url": "https://www.featurecreep.fun/rules",
+          "author": "@dabit3（Devin @cognition）",
+          "published_at": "2026-12-20T00:27:06+08:00",
+          "author_claim": "help me build a game and win up to $24,000 in Devin AI credits. Reply with a prompt to enter. Top prompts are built into the game every 15 minutes, $200 per winning idea.",
+          "verified_evidence": "本轮于北京时间 2026-12-20 上午核查 https://www.featurecreep.fun/rules ：规则写明自公告起 30 小时内每 15 分钟选一个合格点子并制作成游戏，每位获奖者获 $200 Devin credits；参与方式为回复 Nader 在 X 上的公告，不限次数；只接受全新独立游戏点子，功能请求、扩展、换皮不算；被判定为 AI 生成的回复会被丢弃。评分公式自 2026-12-20 04:57（北京时间）一轮起改为（点赞+1）× 创意分³。未替用户参与。",
+          "score": 8,
+          "notes": "A 类：Devin 官方团队成员发起的 credits 奖励活动，按评分评选而非随机抽奖，单个获奖 $200，总奖池最高 $24,000；往期未收录。",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "deal": {
+            "threshold": "在 X 上回复 Nader Dabit（@dabit3）的活动公告帖，提交一个全新的独立游戏点子；每人可提交多次。",
+            "deadline": "约 2026-12-21 06:27（北京时间，公告后 30 小时）",
+            "regions": [],
+            "restrictions": "非抽奖，按（点赞+1）× 创意分评选；仅限全新独立游戏，功能请求、扩展、更新、附加内容与换皮不计入；需自己撰写回复，被 Pangram 判定为 AI 生成的回复会被丢弃；内容需原创、适合所有年龄且不涉及版权素材。credits 发放方式与有效期待核验。"
+          },
+          "verified_at": "2026-12-20T10:14:24+08:00"
+        }
+      ],
+      "sources": [
+        {
+          "source": "halfday-script",
+          "generated_at": "2026-12-20T10:14:24+08:00",
+          "item_count": 1
+        }
+      ],
+      "meta": {
+        "empty_message": "本次未找到同时满足最近12小时新鲜度与可核验要求的新优惠（不等于全网无优惠）。",
+        "source_meta": {
+          "window_start": "2026-12-19T22:02:59+08:00",
+          "window_end": "2026-12-20T10:02:22+08:00",
+          "slot": "morning",
+          "halfday_script": true,
+          "morning_added": 1,
+          "morning_item_count_before": 0,
+          "ingest_note": "morning append 2026-12-20: added 1 deals; kept prior 0 untouched."
+        },
+        "ingest_source": "halfday-script"
+      }
+    }
+  }
+}

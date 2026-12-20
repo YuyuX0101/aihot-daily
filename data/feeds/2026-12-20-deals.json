@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "edition_date": "2026-12-20",
+  "channel": "deals",
+  "source": "halfday-script",
+  "generated_at": "2026-12-20T10:14:24+08:00",
+  "items": [
+    {
+      "id": "deal:2134324657268682811",
+      "title": "Devin FeatureCreep 游戏创意征集：30 小时内每 15 分钟选出 1 个游戏点子，每个获奖点子送 $200 Devin credits",
+      "summary": "Devin 增长团队成员 Nader Dabit 发起实验：在 X 公告下回复一个尚未做过的独立小游戏点子，活动开始后 30 小时内每 15 分钟按点赞与创意评分选出一个点子，由 Devin 做成游戏，每位获奖者获得 $200 Devin credits，奖池最高 $24,000。",
+      "source_url": "https://x.com/dabit3/status/2134324657268682811",
+      "playable_url": "https://www.featurecreep.fun/rules",
+      "author": "@dabit3（Devin @cognition）",
+      "published_at": "2026-12-20T00:27:06+08:00",
+      "author_claim": "help me build a game and win up to $24,000 in Devin AI credits. Reply with a prompt to enter. Top prompts are built into the game every 15 minutes, $200 per winning idea.",
+      "verified_evidence": "本轮于北京时间 2026-12-20 上午核查 https://www.featurecreep.fun/rules ：规则写明自公告起 30 小时内每 15 分钟选一个合格点子并制作成游戏，每位获奖者获 $200 Devin credits；参与方式为回复 Nader 在 X 上的公告，不限次数；只接受全新独立游戏点子，功能请求、扩展、换皮不算；被判定为 AI 生成的回复会被丢弃。评分公式自 2026-12-20 04:57（北京时间）一轮起改为（点赞+1）× 创意分³。未替用户参与。",
+      "score": 8,
+      "notes": "A 类：Devin 官方团队成员发起的 credits 奖励活动，按评分评选而非随机抽奖，单个获奖 $200，总奖池最高 $24,000；往期未收录。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "deal": {
+        "threshold": "在 X 上回复 Nader Dabit（@dabit3）的活动公告帖，提交一个全新的独立游戏点子；每人可提交多次。",
+        "deadline": "约 2026-12-21 06:27（北京时间，公告后 30 小时）",
+        "regions": [],
+        "restrictions": "非抽奖，按（点赞+1）× 创意分评选；仅限全新独立游戏，功能请求、扩展、更新、附加内容与换皮不计入；需自己撰写回复，被 Pangram 判定为 AI 生成的回复会被丢弃；内容需原创、适合所有年龄且不涉及版权素材。credits 发放方式与有效期待核验。"
+      },
+      "verified_at": "2026-12-20T10:14:24+08:00"
+    }
+  ],
+  "channel_meta": {
+    "empty_message": "本次未找到同时满足最近12小时新鲜度与可核验要求的新优惠（不等于全网无优惠）。"
+  },
+  "source_meta": {
+    "window_start": "2026-12-19T22:02:59+08:00",
+    "window_end": "2026-12-20T10:02:22+08:00",
+    "slot": "morning",
+    "halfday_script": true,
+    "morning_added": 1,
+    "morning_item_count_before": 0,
+    "ingest_note": "morning append 2026-12-20: added 1 deals; kept prior 0 untouched."
+  }
+}

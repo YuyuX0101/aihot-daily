@@ -1,0 +1,163 @@
+{
+  "schema_version": "1.0",
+  "edition_date": "2026-12-20",
+  "channel": "builder",
+  "source": "halfday-script",
+  "generated_at": "2026-12-20T10:14:24+08:00",
+  "items": [
+    {
+      "id": "builder:2134371835013943407",
+      "title": "Nineties Room：用 three.js 复刻 90 年代少年卧室，挑 CD 播放、投篮、敲老电脑",
+      "summary": "独立设计师用 three.js 和 GPT-6.3 Astra 搭了一间 1996 年风格的卧室：可以挑一张 CD 放进播放器听歌、投几个三分球，还能在老式电脑上打字，网页打开即可互动体验。",
+      "source_url": "https://x.com/salleedesign/status/2134371835013943407",
+      "author": "@salleedesign",
+      "published_at": "2026-12-20T03:34:34+08:00",
+      "playable_url": "https://sallee.design/nineties-room",
+      "author_claim": "I wanted to try three.js and Astra 6.3 so I made my 90s teenage bedroom. Pick a CD and it plays, shoot some free throws, type on the old computer.",
+      "verified_evidence": "本轮于北京时间 2026-12-20 上午打开 https://sallee.design/nineties-room （HTTP 200，标题「Nineties Room — Sallee Design」，描述为「A 1996 bedroom studio built in three.js」）。未在浏览器实机操作。",
+      "score": 8,
+      "notes": "本轮窗口内发布（118 赞），怀旧场景细节丰富、可互动，属于视觉有趣的创意网页。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "verified_at": "2026-12-20T10:14:24+08:00"
+    },
+    {
+      "id": "builder:2134357836432097766",
+      "title": "Call of Duty: The Battle of Hogwarts：哈利波特 × 使命召唤的七章浏览器 FPS 同人游戏",
+      "summary": "开发者把童年最爱的两个作品混搭成一款约一小时、共七章的可玩第一人称射击游戏：伏地魔大军围攻霍格沃茨的夜晚，海豹六队被叫来支援，可直接在浏览器里游玩，作者称 MacBook 上能跑到 30–60 帧。",
+      "source_url": "https://x.com/jerryjliu0/status/2134357836432097766",
+      "author": "@jerryjliu0",
+      "published_at": "2026-12-20T02:38:57+08:00",
+      "playable_url": "https://battle-of-hogwarts.jerryjliu0.chatgpt.site",
+      "author_claim": "I made a seven-chapter (~1 hour long), fully playable FPS combining two of my favorite pieces of media from my childhood: Harry Potter….and Call of Duty Modern Warfare 2. It runs 30-60 fps on a MacBook.",
+      "verified_evidence": "本轮于北京时间 2026-12-20 上午打开 https://battle-of-hogwarts.jerryjliu0.chatgpt.site （HTTP 200，标题「Call of Duty: The Battle of Hogwarts」，描述注明为非官方第一人称同人游戏）。章节时长与帧率为作者说法，未实机通关。",
+      "score": 8,
+      "notes": "本轮窗口内发布，脑洞混搭、点开即玩；使用知名 IP 的非官方同人作品。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "verified_at": "2026-12-20T10:14:24+08:00"
+    },
+    {
+      "id": "builder:2134350466536669375",
+      "title": "mote.gs：MIT 开源 WebGPU 引擎，把整个世界直接画成高斯泼溅，从轨道俯冲到一粒石子",
+      "summary": "独立开发者开源的 WebGPU 引擎 mote，直接由密度场生成高斯泼溅来绘制完整世界，无需训练，可从太空轨道一路拉近到地面的小石子；提供在线演示与 GitHub 源码（TypeScript + 手写 WGSL）。",
+      "source_url": "https://x.com/3merillon/status/2134350466536669375",
+      "author": "@3merillon",
+      "published_at": "2026-12-20T02:09:40+08:00",
+      "playable_url": "https://mote.gs",
+      "author_claim": "Live demo / Source (MIT). Just open-sourced it (MIT). Try it in Chrome or Edge 157+ on a desktop GPU or grab the code.",
+      "verified_evidence": "本轮于北京时间 2026-12-20 上午打开 https://mote.gs/ （HTTP 200，描述确认其为用密度场直接生成高斯泼溅的 WebGPU 引擎，开源，需桌面版 Chrome/Edge 157+ 与兼容显卡）及 GitHub 仓库 https://github.com/3merillon/mote （HTTP 200）。未在浏览器实机渲染。",
+      "score": 8,
+      "notes": "本轮窗口内发布并开源，视觉表现力强；运行环境有浏览器与显卡限制。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "verified_at": "2026-12-20T10:14:24+08:00"
+    },
+    {
+      "id": "builder:2134329430927720831",
+      "title": "Mochi Wash：把解压地毯清洗视频做成可玩小游戏，刷掉泥垢露出小猫图案",
+      "summary": "开发者把网上流行的解压地毯清洗视频变成了可玩网页：拖动刷洗泥泞的地毯，逐步露出下面的图案（例如一只猫），也可以上传自己的照片；共 326 张地毯，免登录、无广告。",
+      "source_url": "https://x.com/Adidotdev/status/2134329430927720831",
+      "author": "@Adidotdev",
+      "published_at": "2026-12-20T00:46:04+08:00",
+      "playable_url": "https://mochi-wash.pages.dev/",
+      "author_claim": "i made those oddly satisfying rug cleaning videos playable. good luck closing the tab at 99% clean.",
+      "verified_evidence": "本轮于北京时间 2026-12-20 上午打开 https://mochi-wash.pages.dev/ （HTTP 200，标题「Mochi Wash · Rug Reveal」，描述确认可洗去泥垢、露出小猫或使用自己的照片，326 张地毯，免登录无广告）。未实机操作。",
+      "score": 7,
+      "notes": "本轮窗口内发布，轻松解压、打开即玩的趣味网页。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "verified_at": "2026-12-20T10:14:24+08:00"
+    },
+    {
+      "id": "builder:2134291211431329835",
+      "title": "Moto Rush：26 分钟做出的 3D 摩托竞速游戏，4 辆可定制摩托、3 条赛道与 7 名 AI 对手",
+      "summary": "作者称用 Factory 约 205 万 credits、耗时 26 分钟（含测试与优化）做出单 HTML 文件的 Three.js 3D 摩托竞速游戏 Moto Rush：可选 4 辆摩托并自定义外观，3 条赛道，与 7 名 AI 对手同场竞技，浏览器直接开跑。",
+      "source_url": "https://x.com/beingsalluu/status/2134291211431329835",
+      "author": "@beingsalluu",
+      "published_at": "2026-12-19T22:14:12+08:00",
+      "playable_url": "https://moto-rush-omega.vercel.app/",
+      "author_claim": "built a 3D motorcycle racing game in 26 min, testing + optimization included. 4 customizable bikes, 3 tracks + 7 AI rivals, Three.js in one HTML file.",
+      "verified_evidence": "本轮于北京时间 2026-12-20 上午打开 https://moto-rush-omega.vercel.app/ （HTTP 200，标题「Moto Rush • Circuit Racing」，页面含选车、自定义、选赛道、氮气与比赛结果界面）。耗时与 credits 用量为作者说法，未实机比赛。",
+      "score": 7,
+      "notes": "本轮窗口内发布，AI 编程快速做出的可玩小游戏案例。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "verified_at": "2026-12-20T10:14:24+08:00"
+    },
+    {
+      "id": "builder:2134354726590488654",
+      "title": "羽田机场滑行起飞：在东京羽田推出、滑行、从 05 跑道起飞爬升的 Three.js 浏览器飞行小游戏",
+      "summary": "个人开发者用 Three.js 制作的羽田机场飞行小游戏：从推出开始，沿滑行道前往跑道，再加速从 05 跑道起飞爬升，支持繁中、英文、日文界面，网页直接游玩。",
+      "source_url": "https://x.com/debiddogr67/status/2134354726590488654",
+      "author": "@debiddogr67",
+      "published_at": "2026-12-20T02:26:35+08:00",
+      "playable_url": "https://haneda-taxi-takeoff.hiroshi7897892026.workers.dev/",
+      "author_claim": "羽田空港（HND）を舞台にした、滑走路をタキシングして離陸する飛行機ゲームを作りました。誘導路を進んで滑走路へ、そのまま加速して離陸！",
+      "verified_evidence": "本轮于北京时间 2026-12-20 上午打开 https://haneda-taxi-takeoff.hiroshi7897892026.workers.dev/ （HTTP 200，标题「羽田機場滑行起飛」，描述确认 Three.js 3D 推出、滑行、RWY 05 起飞爬升，支持繁中/英/日）。未实机操作。",
+      "score": 7,
+      "notes": "本轮窗口内发布，题材小众但场景还原细致的浏览器小游戏。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "verified_at": "2026-12-20T10:14:24+08:00"
+    },
+    {
+      "id": "builder:2134452978585420129",
+      "title": "停電マンション：停电深夜只靠一只手电筒，从公寓 13 楼往下逃的第一人称恐怖游戏",
+      "summary": "日本独立开发者发布的浏览器恐怖游戏：午夜公寓突然停电，玩家只拿一只手电筒从 13 楼往一楼走，发出脚步声或暴露在光亮中会引来某种东西，电梯更是进去之后才是真正的开始，手机也能玩。",
+      "source_url": "https://x.com/2satsu3/status/2134452978585420129",
+      "author": "@2satsu3",
+      "published_at": "2026-12-20T08:57:00+08:00",
+      "playable_url": "https://pain-game.com/game36teiden/",
+      "author_claim": "真夜中に停電したマンションの13階から、懐中電灯ひとつで下りるホラーゲーム作りました！足音を立てると、寄ってきます！",
+      "verified_evidence": "本轮于北京时间 2026-12-20 上午打开 https://pain-game.com/game36teiden/ （HTTP 200，标题「停電マンション - 真夜中の13階から下りる 一人称ホラーゲーム」，描述确认设定与手机可玩）。未实机游玩。",
+      "score": 7,
+      "notes": "本轮窗口内发布，氛围明确、点开即玩的独立恐怖小游戏。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "verified_at": "2026-12-20T10:14:24+08:00"
+    },
+    {
+      "id": "builder:2134405827482055019",
+      "title": "Trail：让 Codex、Claude Code 等 AI 编程助手在 Mac 上测试 iOS 与 Android 应用的免费开源工具",
+      "summary": "开发者发布免费开源工具 Trail，可在 Mac 上统一查看和控制 iOS 模拟器、Android 模拟器与真机，并支持 VoiceOver 与 TalkBack 无障碍检查；AI 代理可通过 MCP 获得同样的操作能力，用来回放和测试移动应用。",
+      "source_url": "https://x.com/ailton/status/2134405827482055019",
+      "author": "@ailton",
+      "published_at": "2026-12-20T05:49:39+08:00",
+      "playable_url": "https://gettrail.dev",
+      "author_claim": "I built Trail so Codex and Claude Code can test iOS and Android apps from a Mac. Free and open source.",
+      "verified_evidence": "本轮于北京时间 2026-12-20 上午打开 https://gettrail.dev/ （HTTP 200，描述确认支持 Mac 上的 iOS 模拟器、Android 模拟器与真机、VoiceOver/TalkBack，AI 代理可通过 MCP 使用，免费开源）。未实际安装测试。",
+      "score": 7,
+      "notes": "本轮窗口内发布，面向 AI 编程工作流的实用开发工具。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "verified_at": "2026-12-20T10:14:24+08:00"
+    }
+  ],
+  "channel_meta": {},
+  "source_meta": {
+    "window_start": "2026-12-19T22:02:59+08:00",
+    "window_end": "2026-12-20T10:02:22+08:00",
+    "slot": "morning",
+    "halfday_script": true,
+    "morning_added": 8,
+    "morning_item_count_before": 0,
+    "ingest_note": "morning append 2026-12-20: added 8 builder; kept prior 0 untouched."
+  }
+}
