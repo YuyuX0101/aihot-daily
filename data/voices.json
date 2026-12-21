@@ -11,6 +11,20 @@
   },
   "posts": [
     {
+      "id": "2134922280706945312",
+      "handle": "thsottiaux",
+      "published_at": "2026-12-21T08:01:51+00:00",
+      "text": "@Justrandomsfuff No. But we did become really really good at infrastructure and optimization our compute fleet. Model reasoning efforts or capabilities are not changed post-launch.",
+      "summary": "Tibo 回复 @Justrandomsfuff。对方在他关于 GPT-6.3 Astra 需求增长的帖子下问，是不是削弱了 6.3 Astra。Tibo 回答没有，并说团队在基础设施和算力集群优化上已经非常强，模型的推理强度或能力在上线后没有改变。这是他本人的回应。"
+    },
+    {
+      "id": "2134916389551132815",
+      "handle": "thsottiaux",
+      "published_at": "2026-12-21T07:38:26+00:00",
+      "text": "I’ve never seen demand grow as fast as it has for GPT-6.3 Astra. The infra teams are pulling off miracles to keep everything stable.\n\nI’ll share some graphs and stats later, but in a single week we added roughly as much TPM as all of ChatGPT was handling last July..",
+      "summary": "Tibo 发帖说，他从未见过需求增长像 GPT-6.3 Astra 这样快，基础设施团队为维持稳定正在创造奇迹。他表示稍后会分享图表和数据，并称仅一周内新增的 TPM，大约相当于去年 7 月整个 ChatGPT 所处理的量。这是他本人的说法。"
+    },
+    {
       "id": "2134450547923259663",
       "handle": "thsottiaux",
       "published_at": "2026-12-20T00:47:21+00:00",
@@ -1881,5 +1895,5 @@
     }
   ],
   "source": "bot",
-  "checked_at": "2026-12-20T02:02:38+00:00"
+  "checked_at": "2026-12-21T14:09:23+00:00"
 }
