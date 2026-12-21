@@ -1,189 +1,85 @@
 {
-  "edition_date": "2026-12-20",
-  "edition_url": "e/2026-12-20.html",
+  "edition_date": "2026-12-21",
+  "edition_url": "e/2026-12-21.html",
   "counts": {
-    "daily": 3,
-    "builder": 14,
+    "daily": 5,
+    "builder": 6,
     "deals": 3
   },
   "builder_items": [
     {
-      "id": "builder:2134350466536669375",
-      "title": "mote.gs：MIT 开源 WebGPU 引擎，把整个世界直接画成高斯泼溅，从轨道俯冲到一粒石子",
-      "author": "@3merillon",
-      "source_url": "https://x.com/3merillon/status/2134350466536669375",
-      "playable_url": "https://mote.gs",
+      "id": "builder:2134777203925917820",
+      "title": "Mimic Face Studio：受《黑色洛城》启发的 Three.js 实时 AI 面部动画演示",
+      "author": "@alexfredo87",
+      "source_url": "https://x.com/alexfredo87/status/2134777203925917820",
+      "playable_url": "https://mimic-face-studio.al3d.chatgpt.site/",
       "repo_url": null,
-      "published_beijing": "2026-12-20 02:09 北京时间",
+      "published_beijing": "2026-12-21 06:25 北京时间",
       "verification_tags": [
         "author_claim",
         "untested"
       ]
     },
     {
-      "id": "builder:2134357836432097766",
-      "title": "Call of Duty: The Battle of Hogwarts：哈利波特 × 使命召唤的七章浏览器 FPS 同人游戏",
-      "author": "@jerryjliu0",
-      "source_url": "https://x.com/jerryjliu0/status/2134357836432097766",
-      "playable_url": "https://battle-of-hogwarts.jerryjliu0.chatgpt.site",
+      "id": "builder:2134744769070838080",
+      "title": "Cloud Rider：穿越 100 个风格迥异世界的浏览器 3D 翼装飞行小游戏",
+      "author": "@ln_dev7",
+      "source_url": "https://x.com/ln_dev7/status/2134744769070838080",
+      "playable_url": "https://cloudrider.lndev.me/",
       "repo_url": null,
-      "published_beijing": "2026-12-20 02:38 北京时间",
+      "published_beijing": "2026-12-21 04:16 北京时间",
       "verification_tags": [
         "author_claim",
         "untested"
       ]
     },
     {
-      "id": "builder:2134371835013943407",
-      "title": "Nineties Room：用 three.js 复刻 90 年代少年卧室，挑 CD 播放、投篮、敲老电脑",
-      "author": "@salleedesign",
-      "source_url": "https://x.com/salleedesign/status/2134371835013943407",
-      "playable_url": "https://sallee.design/nineties-room",
+      "id": "builder:2134769170680074543",
+      "title": "Eclipse Vault：基于 WebGPU 的 3D 全息辐射级联实时全局光照演示",
+      "author": "@sulka",
+      "source_url": "https://x.com/sulka/status/2134769170680074543",
+      "playable_url": "https://radiance.sulka.net/",
       "repo_url": null,
-      "published_beijing": "2026-12-20 03:34 北京时间",
+      "published_beijing": "2026-12-21 05:53 北京时间",
       "verification_tags": [
         "author_claim",
         "untested"
       ]
     },
     {
-      "id": "builder:2134644885303292170",
-      "title": "Page Sketch：在浏览器里直接拖改网页元素，一键复制结构化修改指令喂给 Claude Code 或 Cursor",
-      "author": "@heerasheikh",
-      "source_url": "https://x.com/heerasheikh/status/2134644885303292170",
-      "playable_url": "https://heera.github.io/page-sketch/demo/",
+      "id": "builder:2134799608790286784",
+      "title": "Hopernova：浏览器直玩的 3D 多人太空跑酷游戏，从地球一路爬向黑洞",
+      "author": "@ImCharcher",
+      "source_url": "https://x.com/ImCharcher/status/2134799608790286784",
+      "playable_url": "https://hopernova.charcher.dev/",
       "repo_url": null,
-      "published_beijing": "2026-12-20 21:39 北京时间",
+      "published_beijing": "2026-12-21 07:54 北京时间",
       "verification_tags": [
         "author_claim",
         "untested"
       ]
     },
     {
-      "id": "builder:hn-apple-first-offices-20261220",
-      "title": "Apple’s First Offices (1977–78)：按历史平面图重建的苹果库比蒂诺最早两间办公室网页 3D 漫游",
-      "author": "krm01 (Show HN)",
-      "source_url": "https://designshippers.com/apple/#walk",
-      "playable_url": "https://designshippers.com/apple/#walk",
+      "id": "builder:2134737075291500843",
+      "title": "Airpilot：免费优先的开源 Android 语音视觉 AI Agent，免服务器直连免费模型",
+      "author": "@0peter_adel",
+      "source_url": "https://x.com/0peter_adel/status/2134737075291500843",
+      "playable_url": "https://github.com/0PeterAdel/airpilot",
       "repo_url": null,
-      "published_beijing": "2026-12-20 19:46 北京时间",
+      "published_beijing": "2026-12-21 03:45 北京时间",
       "verification_tags": [
         "author_claim",
         "untested"
       ]
     },
     {
-      "id": "builder:hn-timber-peel-3d-20261220",
-      "title": "Timber Peel 3D：仅 456 KB、零 WASM 的 Three.js 3D 陶瓷漆器剥离解谜网页游戏",
-      "author": "kaiyilu (Show HN)",
-      "source_url": "https://kiteotter.com/games/timber-peel-3d/",
-      "playable_url": "https://kiteotter.com/games/timber-peel-3d/",
+      "id": "builder:2134788257338794010",
+      "title": "Silvanimal ぴかぴか大作戦：画风可爱但节奏硬核的浏览器射击小游戏",
+      "author": "@tsukemaru_poly",
+      "source_url": "https://x.com/tsukemaru_poly/status/2134788257338794010",
+      "playable_url": "https://hidden-sun-679f.tsuketa-tsukemaru.workers.dev/",
       "repo_url": null,
-      "published_beijing": "2026-12-20 21:31 北京时间",
-      "verification_tags": [
-        "author_claim",
-        "untested"
-      ]
-    },
-    {
-      "id": "builder:2134291211431329835",
-      "title": "Moto Rush：26 分钟做出的 3D 摩托竞速游戏，4 辆可定制摩托、3 条赛道与 7 名 AI 对手",
-      "author": "@beingsalluu",
-      "source_url": "https://x.com/beingsalluu/status/2134291211431329835",
-      "playable_url": "https://moto-rush-omega.vercel.app/",
-      "repo_url": null,
-      "published_beijing": "2026-12-19 22:14 北京时间",
-      "verification_tags": [
-        "author_claim",
-        "untested"
-      ]
-    },
-    {
-      "id": "builder:2134329430927720831",
-      "title": "Mochi Wash：把解压地毯清洗视频做成可玩小游戏，刷掉泥垢露出小猫图案",
-      "author": "@Adidotdev",
-      "source_url": "https://x.com/Adidotdev/status/2134329430927720831",
-      "playable_url": "https://mochi-wash.pages.dev/",
-      "repo_url": null,
-      "published_beijing": "2026-12-20 00:46 北京时间",
-      "verification_tags": [
-        "author_claim",
-        "untested"
-      ]
-    },
-    {
-      "id": "builder:2134354726590488654",
-      "title": "羽田机场滑行起飞：在东京羽田推出、滑行、从 05 跑道起飞爬升的 Three.js 浏览器飞行小游戏",
-      "author": "@debiddogr67",
-      "source_url": "https://x.com/debiddogr67/status/2134354726590488654",
-      "playable_url": "https://haneda-taxi-takeoff.hiroshi7897892026.workers.dev/",
-      "repo_url": null,
-      "published_beijing": "2026-12-20 02:26 北京时间",
-      "verification_tags": [
-        "author_claim",
-        "untested"
-      ]
-    },
-    {
-      "id": "builder:2134405827482055019",
-      "title": "Trail：让 Codex、Claude Code 等 AI 编程助手在 Mac 上测试 iOS 与 Android 应用的免费开源工具",
-      "author": "@ailton",
-      "source_url": "https://x.com/ailton/status/2134405827482055019",
-      "playable_url": "https://gettrail.dev",
-      "repo_url": null,
-      "published_beijing": "2026-12-20 05:49 北京时间",
-      "verification_tags": [
-        "author_claim",
-        "untested"
-      ]
-    },
-    {
-      "id": "builder:2134452978585420129",
-      "title": "停電マンション：停电深夜只靠一只手电筒，从公寓 13 楼往下逃的第一人称恐怖游戏",
-      "author": "@2satsu3",
-      "source_url": "https://x.com/2satsu3/status/2134452978585420129",
-      "playable_url": "https://pain-game.com/game36teiden/",
-      "repo_url": null,
-      "published_beijing": "2026-12-20 08:57 北京时间",
-      "verification_tags": [
-        "author_claim",
-        "untested"
-      ]
-    },
-    {
-      "id": "builder:2134616836713115703",
-      "title": "Travel Recap Video by Allo：扫描 X 帖子或旅行清单，几分钟生成 3D 地球航线年度回顾视频的免费模板",
-      "author": "@allodev",
-      "source_url": "https://x.com/allodev/status/2134616836713115703",
-      "playable_url": "https://x.ai/bot/YVnnkJhLMpMfrWLaFUXml",
-      "repo_url": null,
-      "published_beijing": "2026-12-20 19:48 北京时间",
-      "verification_tags": [
-        "author_claim",
-        "untested"
-      ]
-    },
-    {
-      "id": "builder:2134635332260028550",
-      "title": "どれだけ割る？：甩臂手刀劈瓦片、连击过头直接劈穿地壳到地心的日系 3D 浏览器小游戏",
-      "author": "@ten_10_game",
-      "source_url": "https://x.com/ten_10_game/status/2134635332260028550",
-      "playable_url": "https://ten-webworkus.github.io/doredake-waru/",
-      "repo_url": null,
-      "published_beijing": "2026-12-20 21:01 北京时间",
-      "verification_tags": [
-        "author_claim",
-        "untested"
-      ]
-    },
-    {
-      "id": "builder:hn-skiplight-20261220",
-      "title": "Skiplight：不连网线不靠蓝牙，靠笔记本屏幕反光打在墙上向手机摄像头传消息的离线网页工具",
-      "author": "1sairajbalaji (Show HN)",
-      "source_url": "https://sparkyniner.github.io/skiplight/",
-      "playable_url": "https://sparkyniner.github.io/skiplight/",
-      "repo_url": null,
-      "published_beijing": "2026-12-20 19:22 北京时间",
+      "published_beijing": "2026-12-21 07:09 北京时间",
       "verification_tags": [
         "author_claim",
         "untested"
@@ -192,9 +88,9 @@
   ],
   "deals_empty_message": "本次未找到同时满足最近12小时新鲜度与可核验要求的新优惠（不等于全网无优惠）。",
   "daily_empty_message": "当日暂无 AI 动态生成结果。",
-  "legacy_daily_url": "2026-12-20.html",
-  "daily_source_date": "2026-12-20",
+  "legacy_daily_url": "2026-12-21.html",
+  "daily_source_date": "2026-12-21",
   "daily_ingest_source": "aihot-news-api-v1-dailies",
-  "daily_official_page": "https://aihot.news/daily/2026-12-20",
-  "note": "网站预览：完整结果在期次页。日报栏目日期=2026-12-20（AIHOT 第三方汇总转载，未独立核验）；官方页=https://aihot.news/daily/2026-12-20。统一飞书摘要发送与生产切流尚未启用。"
+  "daily_official_page": "https://aihot.news/daily/2026-12-21",
+  "note": "网站预览：完整结果在期次页。日报栏目日期=2026-12-21（AIHOT 第三方汇总转载，未独立核验）；官方页=https://aihot.news/daily/2026-12-21。统一飞书摘要发送与生产切流尚未启用。"
 }

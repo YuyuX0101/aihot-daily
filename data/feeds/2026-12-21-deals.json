@@ -1,0 +1,93 @@
+{
+  "schema_version": "1.0",
+  "edition_date": "2026-12-21",
+  "channel": "deals",
+  "source": "halfday-script",
+  "generated_at": "2026-12-21T10:16:41+08:00",
+  "items": [
+    {
+      "id": "deal:hubspot-christmas-ai-gtm-stack-2026",
+      "title": "HubSpot for Startups 圣诞 AI 创业礼包：ChatGPT Business 年付买一送一、ElevenLabs Scale 免费 1 年、AWS $5,000 额度等（12 月 31 日截止）",
+      "summary": "HubSpot for Startups 联合多家 AI 厂商推出圣诞初创礼包：含 ChatGPT Business 年付买一送一、ElevenLabs Scale 免费 12 个月共 3300 万字符、Higgsfield 免费 1 个月、Gamma 5 折、Lovable 8 折与 AWS 5000 美元额度，12 月 31 日截止。",
+      "source_url": "https://offers.hubspot.com/gtm-tech-stack-2026",
+      "playable_url": "https://offers.hubspot.com/gtm-tech-stack-2026",
+      "author": "HubSpot for Startups（线索来自 @Kaibahhh）",
+      "published_at": "2026-12-21T09:40:07+08:00",
+      "author_claim": "Venture-backed founders get 90% off HubSpot + up to 10,000 free credits, and exclusive offers from partners including OpenAI (Buy 1 Get 1 Free on annual ChatGPT Business), ElevenLabs (12 Months Free Scale, 33M chars), Higgsfield AI, Lovable, Gamma, AWS ($5,000 credits). Claim before 31 December 2026.",
+      "verified_evidence": "本轮于北京时间 2026-12-21 上午核查官方活动页 https://offers.hubspot.com/gtm-tech-stack-2026 （HTTP 200）：页面列明面向 venture-backed founders，须在 2026 年 12 月 31 日前填写申请表并加入 HubSpot for Startups 计划（无需消费或绑卡），包含 OpenAI ChatGPT Business 年付买一送一（12 个月）、ElevenLabs Scale 免费 12 个月（33M 字符）、Higgsfield Starter 1 个月免费（200 credits）、Lovable Business 8 折、Gamma Plus/Pro 5 折、AWS $5,000 credits 等合作优惠。未替用户提交申请，实际审核口径待核验。",
+      "score": 9,
+      "notes": "A/B 类高价值创业组合礼包，官方活动页已核实，往期未收录；面向风投背景初创公司，个人开发者不一定符合资格。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "deal": {
+        "threshold": "填写官方申请表并加入免费的 HubSpot for Startups 计划（无需购买或绑卡），页面标注面向获风投支持的初创公司创始人。",
+        "deadline": "2026-12-31（具体时区未标明）",
+        "regions": [],
+        "restrictions": "面向 venture-backed startups，需通过 HubSpot for Startups 资格审核；ChatGPT Business 买一送一限年付订阅（每购 1 席送 1 标准席，共 12 个月）；各合作方具体兑换条件、新老用户限制与地区要求以审核通过后的发放邮件为准，待核验。"
+      },
+      "verified_at": "2026-12-21T10:16:41+08:00"
+    },
+    {
+      "id": "deal:openhands-micro1-free-100-credits-202612",
+      "title": "OpenHands × micro1 开放申请 $100 免费 AI 编程额度（须同意 Agent 交互数据用于模型训练）",
+      "summary": "OpenHands 联合 micro1 推出免费编程额度计划：开发者填写表单说明个人背景与使用场景，审核通过后可获得 100 美元 OpenHands 额度用于运行 AI 编程代理，但交互数据会共享给合作方 micro1 用于模型训练。",
+      "source_url": "https://www.openhands.dev/freetokens",
+      "playable_url": "https://www.openhands.dev/freetokens",
+      "author": "OpenHands × micro1（线索来自 @Jonnyhlkw）",
+      "published_at": "2026-12-21T09:00:02+08:00",
+      "author_claim": "OpenHands and micro1 are teaming up to advance AI models for real-world software engineering. Approved participants receive $100 in free OpenHands credits; agent interaction data will be shared with micro1 for AI model training.",
+      "verified_evidence": "本轮于北京时间 2026-12-21 上午核查官方活动页 https://www.openhands.dev/freetokens （HTTP 200）：页面确认需填表申请并经审批发放 $100 OpenHands credits，且明确写明参与者的 Agent 交互数据会共享给 micro1 用于 AI 模型训练。未替用户申请，额度有效期与审批通过率待核验。",
+      "score": 8,
+      "notes": "A 类开发额度机会，官方文档明确披露数据共享条款，适合公开或非敏感项目测试；往期未收录。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "deal": {
+        "threshold": "在 https://www.openhands.dev/freetokens 填写表单说明个人背景与使用计划，等待人工审核通过后到账 $100 credits。",
+        "deadline": "官方页面未写明截止时间",
+        "regions": [],
+        "restrictions": "需人工审批，不保证通过；核心风险是 Agent 交互数据会共享给 micro1 用于 AI 模型训练，切勿用于私密、涉密或含商业机密的代码仓库；额度有效期及细则待核验。"
+      },
+      "verified_at": "2026-12-21T10:16:41+08:00"
+    },
+    {
+      "id": "deal:gemini-team-standard-30d-trial-202612",
+      "title": "Google Gemini Team Standard 自助注册享 30 天免费试用（1–5 席，到期自动转付费）",
+      "summary": "Google Cloud 官方文档写明，在线自助注册 Gemini Team Standard 可享 30 天免费试用，覆盖 1 至 5 名团队成员；注册时须绑定付款方式，试用期不扣费但期满次日自动转为所选月付或年付套餐，记得按需取消。",
+      "source_url": "https://docs.cloud.google.com/gemini-enterprise/client/team/admin/free-trial",
+      "playable_url": "https://docs.cloud.google.com/gemini-enterprise/client/team/admin/free-trial",
+      "author": "Google Cloud 文档（线索来自 @Jonnyhlkw）",
+      "published_at": "2026-12-21T09:00:02+08:00",
+      "author_claim": "Try the Gemini Team Standard plan with your team for 30 days at no cost before your paid subscription starts. 1 to 5 users, payment method required at sign-up, automatically converts to paid subscription when trial ends.",
+      "verified_evidence": "本轮于北京时间 2026-12-21 上午核查 Google Cloud 官方文档 https://docs.cloud.google.com/gemini-enterprise/client/team/admin/free-trial （HTTP 200）：确认仅限在线自助注册的 Gemini Team Standard 档（Premium 无试用），试用 30 天、1–5 用户、注册须绑卡、试用期免费，结束后次日自动转为结账时选定的月付或年付计费；且试用期间 Google Antigravity 维持 Starter Quota（除非组织已有付费 Google Workspace）。未替用户注册。",
+      "score": 7,
+      "notes": "A 类团队版免费试用，官方政策清晰但存在到期自动扣费与试用期 Antigravity 额度受限的注意事项；往期未收录。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "deal": {
+        "threshold": "在线自助注册 Google Gemini Team Standard 计划（1–5 名用户），注册时须绑定有效付款方式。",
+        "deadline": "官方未标注活动截止日期（常规自助试用政策）",
+        "regions": [],
+        "restrictions": "仅 Standard 档提供 30 天试用，Premium 档注册即计费；试用期满次日自动按月付或年付转正式扣费，须提前取消以免产生账单；试用期内 Google Antigravity 维持入门额度（Starter Quota），完整团队额度需付费后生效。"
+      },
+      "verified_at": "2026-12-21T10:16:41+08:00"
+    }
+  ],
+  "channel_meta": {
+    "empty_message": "本次未找到同时满足最近12小时新鲜度与可核验要求的新优惠（不等于全网无优惠）。"
+  },
+  "source_meta": {
+    "window_start": "2026-12-20T22:10:05+08:00",
+    "window_end": "2026-12-21T10:10:08+08:00",
+    "slot": "morning",
+    "halfday_script": true,
+    "morning_added": 3,
+    "morning_item_count_before": 0,
+    "ingest_note": "morning append 2026-12-21: added 3 deals; kept prior 0 untouched."
+  }
+}

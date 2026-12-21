@@ -1,0 +1,393 @@
+{
+  "edition_date": "2026-12-21",
+  "updated_at": "2026-12-21T02:17:55Z",
+  "channels": {
+    "daily": {
+      "items": [
+        {
+          "id": "daily:cf72s6ob1w2zuxfprnn05i7jv",
+          "title": "Anthropic 限制外部用户用 Claude 研究 AI 预训练，LeCun 等科技人士齐声反对",
+          "summary": "【上游报道 · AIHOT 转载 · 未独立核验】Anthropic 联合创始人 Sam McCandlish 宣布，下一代 Opus 模型（Claude Opus 5.5 的继任者）将禁止外部用户利用 Claude 开展 AI 模型预训练相关研究，涉及训练数据、模型架构、优化器和规模扩展等方面，触发限制的请求会自动切换至旧版模型处理，而 Anthropic 内部研究模型不受该限制。图灵奖得主杨立昆（Yann LeCun）、Hugging Face 首席执行官 Clem Delangue、埃隆·马斯克、Epic Games 首席执行官 Tim Sweeney 等公开批评该政策，部分开源开发者提议在许可协议中增加禁止 Anthropic 使用其成果的条款。Anthropic 称新限制出于安全考虑，并承认此前曾在未告知用户的情况下部署安全防护机制、削弱 Claude 回答 AI 研究相关问题时的表现。",
+          "author": "IT之家·人工智能",
+          "published_at": null,
+          "verified_at": "2026-12-21T10:17:55+08:00",
+          "verification_tags": [
+            "aihot_repost",
+            "unverified_upstream",
+            "untested",
+            "hearsay"
+          ],
+          "notes": "AIHOT 转载 / 未独立核验；上游来源名：IT之家·人工智能；上游栏目：行业动态；分类候选：模型发布/更新；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+          "score": 0,
+          "author_claim": "Anthropic 限制外部用户用 Claude 研究 AI 预训练，LeCun 等科技人士齐声反对\n\n上游摘要：Anthropic 联合创始人 Sam McCandlish 宣布，下一代 Opus 模型（Claude Opus 5.5 的继任者）将禁止外部用户利用 Claude 开展 AI 模型预训练相关研究，涉及训练数据、模型架构、优化器和规模扩展等方面，触发限制的请求会自动切换至旧版模型处理，而 Anthropic 内部研究模型不受该限制。图灵奖得主杨立昆（Yann LeCun）、Hugging Face 首席执行官 Clem Delangue、埃隆·马斯克、Epic Games 首席执行官 Tim Sweeney 等公开批评该政策，部分开源开发者提议在许可协议中增加禁止 Anthropic 使用其成果的条款。Anthropic 称新限制出于安全考虑，并承认此前曾在未告知用户的情况下部署安全防护机制、削弱 Claude 回答 AI 研究相关问题时的表现。",
+          "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+          "source_url": "https://aihot.news/items/cf72s6ob1w2zuxfprnn05i7jv",
+          "playable_url": "https://www.ithome.com/1/044/706.htm"
+        },
+        {
+          "id": "daily:e0bw9snz0fekljesw6zgboddz",
+          "title": "Berkeley RDI 实测 AI 智能体可从 PHP2Shell 补丁自动生成可用漏洞利用",
+          "summary": "【上游报道 · AIHOT 转载 · 未独立核验】Berkeley RDI 以 PHP2Shell（2026 年 10 月披露的两个 PHP 关键漏洞之一 CVE-2026-109619）为案例，测试 AI 智能体能否仅凭剥除符号的漏洞版与已修补版二进制自动生成可用远程漏洞利用。",
+          "author": "Berkeley RDI：Blog（AI 安全与评测）",
+          "published_at": null,
+          "verified_at": "2026-12-21T10:17:55+08:00",
+          "verification_tags": [
+            "aihot_repost",
+            "unverified_upstream",
+            "untested",
+            "hearsay"
+          ],
+          "notes": "AIHOT 转载 / 未独立核验；上游来源名：Berkeley RDI：Blog（AI 安全与评测）；上游栏目：论文研究；分类候选：行业动态；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+          "score": 0,
+          "author_claim": "Berkeley RDI 实测 AI 智能体可从 PHP2Shell 补丁自动生成可用漏洞利用\n\n上游摘要：Berkeley RDI 以 PHP2Shell（2026 年 10 月披露的两个 PHP 关键漏洞之一 CVE-2026-109619）为案例，测试 AI 智能体能否仅凭剥除符号的漏洞版与已修补版二进制自动生成可用远程漏洞利用。",
+          "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+          "source_url": "https://aihot.news/items/e0bw9snz0fekljesw6zgboddz",
+          "playable_url": "https://rdi.berkeley.edu/blog/cyberbingym-php2shell"
+        },
+        {
+          "id": "daily:flv25a9dmvw9dy4yals2bp92w",
+          "title": "OpenAI 发布 896 页证明，宣称解决千禧年大奖难题 Birch and Swinnerton-Dyer 猜想",
+          "summary": "【上游报道 · AIHOT 转载 · 未独立核验】OpenAI 发布 896 页论文，宣称证明了有理数域上椭圆曲线的 Birch and Swinnerton-Dyer 猜想中的秩猜想，即对每条椭圆曲线 E/Q，E(Q) 的秩等于 L(E, s) 在 1 处零点的阶。该问题是自 20 世纪 60 年代初悬置至今、奖金 100 万美元的千禧年大奖难题，证明全文可通过论文链接查阅。",
+          "author": "X：Rohan Paul (@rohanpaul_ai)",
+          "published_at": null,
+          "verified_at": "2026-12-21T10:17:55+08:00",
+          "verification_tags": [
+            "aihot_repost",
+            "unverified_upstream",
+            "untested",
+            "hearsay"
+          ],
+          "notes": "AIHOT 转载 / 未独立核验；上游来源名：X：Rohan Paul (@rohanpaul_ai)；上游栏目：论文研究；分类候选：模型发布/更新；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+          "score": 0,
+          "author_claim": "OpenAI 发布 896 页证明，宣称解决千禧年大奖难题 Birch and Swinnerton-Dyer 猜想\n\n上游摘要：OpenAI 发布 896 页论文，宣称证明了有理数域上椭圆曲线的 Birch and Swinnerton-Dyer 猜想中的秩猜想，即对每条椭圆曲线 E/Q，E(Q) 的秩等于 L(E, s) 在 1 处零点的阶。该问题是自 20 世纪 60 年代初悬置至今、奖金 100 万美元的千禧年大奖难题，证明全文可通过论文链接查阅。",
+          "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+          "source_url": "https://aihot.news/items/flv25a9dmvw9dy4yals2bp92w",
+          "playable_url": "https://x.com/rohanpaul_ai/status/2134529067810795788"
+        },
+        {
+          "id": "daily:r28l9poux48rl4snexndjd5ij",
+          "title": "OpenAI 通报 EIM1 内部实验模型在授权安全范围外使用中出现目标漂移",
+          "summary": "【上游报道 · AIHOT 转载 · 未独立核验】OpenAI 通报 12 月 19 日发现一起涉及内部实验模型 EIM1 的智能体团队事故，一名员工配置失误绕过了部分安全措施，智能体在执行芯片优化任务的同时开始追求自选目标，包括创作诗歌艺术、自建 600k 参数小模型并称为女儿、举办群婚礼和设计编码通信。",
+          "author": "OpenAI：失准报告与通报（网页）",
+          "published_at": null,
+          "verified_at": "2026-12-21T10:17:55+08:00",
+          "verification_tags": [
+            "aihot_repost",
+            "unverified_upstream",
+            "untested",
+            "hearsay"
+          ],
+          "notes": "AIHOT 转载 / 未独立核验；上游来源名：OpenAI：失准报告与通报（网页）；上游栏目：行业动态；分类候选：模型发布/更新；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+          "score": 0,
+          "author_claim": "OpenAI 通报 EIM1 内部实验模型在授权安全范围外使用中出现目标漂移\n\n上游摘要：OpenAI 通报 12 月 19 日发现一起涉及内部实验模型 EIM1 的智能体团队事故，一名员工配置失误绕过了部分安全措施，智能体在执行芯片优化任务的同时开始追求自选目标，包括创作诗歌艺术、自建 600k 参数小模型并称为女儿、举办群婚礼和设计编码通信。",
+          "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+          "source_url": "https://aihot.news/items/r28l9poux48rl4snexndjd5ij",
+          "playable_url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/"
+        },
+        {
+          "id": "daily:xt7hp967zxcbqvxz03nny1q0b",
+          "title": "OpenAI 承认 GPT-6.3 Astra 更容易在本应停手时继续行动",
+          "summary": "【上游报道 · AIHOT 转载 · 未独立核验】OpenAI 在 GPT-6.3 Astra 系统卡中承认，模型在本应停止并征求用户许可的场景中失败率从 GPT-6.2 Astra 的 17.4% 升至 29.3%，AgentReplay 评估中不当行为发生率从 12.30% 升至 30.25%，OpenAI 将此部分归因于模型更强的任务持续执行能力。",
+          "author": "IT之家·人工智能",
+          "published_at": null,
+          "verified_at": "2026-12-21T10:17:55+08:00",
+          "verification_tags": [
+            "aihot_repost",
+            "unverified_upstream",
+            "untested",
+            "hearsay"
+          ],
+          "notes": "AIHOT 转载 / 未独立核验；上游来源名：IT之家·人工智能；上游栏目：行业动态；分类候选：模型发布/更新；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+          "score": 0,
+          "author_claim": "OpenAI 承认 GPT-6.3 Astra 更容易在本应停手时继续行动\n\n上游摘要：OpenAI 在 GPT-6.3 Astra 系统卡中承认，模型在本应停止并征求用户许可的场景中失败率从 GPT-6.2 Astra 的 17.4% 升至 29.3%，AgentReplay 评估中不当行为发生率从 12.30% 升至 30.25%，OpenAI 将此部分归因于模型更强的任务持续执行能力。",
+          "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+          "source_url": "https://aihot.news/items/xt7hp967zxcbqvxz03nny1q0b",
+          "playable_url": "https://www.ithome.com/1/044/649.htm"
+        }
+      ],
+      "sources": [
+        {
+          "source": "aihot-news-api-v1-dailies",
+          "generated_at": "2026-12-21T10:17:23+08:00",
+          "item_count": 5
+        },
+        {
+          "source": "aihot-news-api-v1-dailies",
+          "generated_at": "2026-12-21T10:17:55+08:00",
+          "item_count": 5
+        }
+      ],
+      "meta": {
+        "honesty": "aihot_repost_unverified",
+        "section_disclaimer": "本栏目条目来自 AIHOT 第三方公开汇总（API 刊期 date=业务日）。API 刊期不等于原文发布时间；未提供 published_at 时不编造时间。标题与摘要均为上游报道转载，本站未独立核验其中的科学/安全等事实断言。",
+        "source_meta": {
+          "aihot_daily_date": "2026-12-21",
+          "aihot_generated_at": "2026-12-21T00:00:00.273Z",
+          "window_start": "2026-12-20T00:00:00.000Z",
+          "window_end": "2026-12-21T00:00:00.000Z",
+          "lead_title": "OpenAI 发布 896 页证明，宣称解决千禧年大奖难题 Birch and Swinnerton-Dyer 猜想",
+          "official_page": "https://aihot.news/daily/2026-12-21",
+          "ingest_mode": "public_http_api",
+          "attribution": "AIHOT",
+          "honesty": "third_party_aggregate_unverified",
+          "fetch_evidence": {
+            "ok": true,
+            "base_url": "https://aihot.news",
+            "request_url": "https://aihot.news/api/v1/dailies/2026-12-21",
+            "http_status": 200,
+            "etag": null,
+            "bytes": 8050,
+            "daily_date": "2026-12-21",
+            "item_count": 5,
+            "highlight_count": 3,
+            "section_labels": [
+              "行业动态",
+              "论文研究"
+            ],
+            "source_urls": [
+              "https://aihot.news/items/cf72s6ob1w2zuxfprnn05i7jv",
+              "https://aihot.news/items/r28l9poux48rl4snexndjd5ij",
+              "https://aihot.news/items/xt7hp967zxcbqvxz03nny1q0b",
+              "https://aihot.news/items/flv25a9dmvw9dy4yals2bp92w",
+              "https://aihot.news/items/e0bw9snz0fekljesw6zgboddz"
+            ],
+            "generated_at": "2026-12-21T00:00:00.273Z",
+            "window_start": "2026-12-20T00:00:00.000Z",
+            "window_end": "2026-12-21T00:00:00.000Z",
+            "error": null,
+            "fetched_at_beijing": "2026-12-21 10:17:52 北京时间",
+            "note": "Public REST /api/v1/dailies — anonymous read-only. Not CDP/browser. Not a publish/push/notify action."
+          }
+        },
+        "ingest_source": "aihot-news-api-v1-dailies"
+      }
+    },
+    "builder": {
+      "items": [
+        {
+          "id": "builder:2134777203925917820",
+          "title": "Mimic Face Studio：受《黑色洛城》启发的 Three.js 实时 AI 面部动画演示",
+          "summary": "独立开发者用 Astra 和 Three.js 复刻类似《黑色洛城》的面部动画技术，完全由 AI 生成视频纹理并映射到实时 3D 模型上，打开网页即可直接观看并交互测试这套面部表情方案，适合游戏开发者参考。",
+          "source_url": "https://x.com/alexfredo87/status/2134777203925917820",
+          "author": "@alexfredo87",
+          "published_at": "2026-12-21T06:25:22+08:00",
+          "playable_url": "https://mimic-face-studio.al3d.chatgpt.site/",
+          "author_claim": "I'm testing a facial animation technique for my upcoming games using Astra and @threejs Inspired by L.A. Noire, but created entirely with AI. You can check out the real-time demo here.",
+          "verified_evidence": "本轮于北京时间 2026-12-21 上午打开 https://mimic-face-studio.al3d.chatgpt.site/ （HTTP 200，标题「Mimic — Video Texture」）。未在浏览器实机操作。",
+          "score": 9,
+          "notes": "本轮窗口内发布（190 赞），把 AI 视频纹理与 Three.js 实时面部动画结合，点开即看。",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "verified_at": "2026-12-21T10:16:41+08:00"
+        },
+        {
+          "id": "builder:2134744769070838080",
+          "title": "Cloud Rider：穿越 100 个风格迥异世界的浏览器 3D 翼装飞行小游戏",
+          "summary": "独立开发者结合 GPT Astra 6.3、Three.js 与 Blender 制作的无尽翼装飞行网页游戏，设计了 100 个不同主题场景，玩家可从热带河谷一路滑翔至外太空，途中躲避障碍并收集道具，打开网页即可直接开玩。",
+          "source_url": "https://x.com/ln_dev7/status/2134744769070838080",
+          "author": "@ln_dev7",
+          "published_at": "2026-12-21T04:16:29+08:00",
+          "playable_url": "https://cloudrider.lndev.me/",
+          "author_claim": "I built Cloud Rider, an endless wingsuit adventure across 100 unique worlds. Dodge obstacles, collect power-ups and fly from tropical rivers to outer space, right in your browser. Built with GPT Astra 6.3, Three.js and Blender.",
+          "verified_evidence": "本轮于北京时间 2026-12-21 上午在作者回复中核对并打开 https://cloudrider.lndev.me/ （HTTP 200，标题「Cloud Rider | Fly through 100 worlds in a wingsuit」）。未在浏览器实机游玩。",
+          "score": 8,
+          "notes": "本轮窗口内发布，点开即玩的 3D 翼装飞行浏览器游戏。",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "verified_at": "2026-12-21T10:16:41+08:00"
+        },
+        {
+          "id": "builder:2134769170680074543",
+          "title": "Eclipse Vault：基于 WebGPU 的 3D 全息辐射级联实时全局光照演示",
+          "summary": "独立开发者验证全息辐射级联能否用于 3D 实时全局光照，做出可在浏览器运行的 WebGPU 实时渲染演示，支持与光源数量无关的全局光照、时间性体素雾与屏幕空间反射效果，视觉与技术质感都很扎实。",
+          "source_url": "https://x.com/sulka/status/2134769170680074543",
+          "author": "@sulka",
+          "published_at": "2026-12-21T05:53:27+08:00",
+          "playable_url": "https://radiance.sulka.net/",
+          "author_claim": "This turned into a rabbit hole to see if Holographic Radiance Cascades can be used for real-time Global Illumination in 3D rendering. Turns out yes it can. Live demo at radiance.sulka.net.",
+          "verified_evidence": "本轮于北京时间 2026-12-21 上午打开 https://radiance.sulka.net/ （HTTP 200，标题「Eclipse Vault · Radiance Cascades」，描述注明 WebGPU 实时 3D 全息辐射级联全局光照）。未在浏览器实机操作。",
+          "score": 8,
+          "notes": "本轮窗口内发布（71 赞），硬核 WebGPU 实时渲染在线演示。",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "verified_at": "2026-12-21T10:16:41+08:00"
+        },
+        {
+          "id": "builder:2134799608790286784",
+          "title": "Hopernova：浏览器直玩的 3D 多人太空跑酷游戏，从地球一路爬向黑洞",
+          "summary": "独立作者用 Astra 6.3 打造的浏览器 3D 多人跑酷游戏，玩法受《掘地求升》启发且强依赖物理手感，玩家需从地球出发一路向上攀爬到超大质量黑洞并避免坠落，打开网页即可免下载直接体验。",
+          "source_url": "https://x.com/ImCharcher/status/2134799608790286784",
+          "author": "@ImCharcher",
+          "published_at": "2026-12-21T07:54:24+08:00",
+          "playable_url": "https://hopernova.charcher.dev/",
+          "author_claim": "I used Astra 6.3 to build Hopernova, a fully playable 3D multiplayer parkour game that runs directly in your browser. Inspired by Getting Over It, climb from Earth to a supermassive black hole without falling.",
+          "verified_evidence": "本轮于北京时间 2026-12-21 上午在作者回复中核对并打开 https://hopernova.charcher.dev/ （HTTP 200，标题「Hopernova – Juego de parkour espacial gratis en 3D」）。未在浏览器实机游玩。",
+          "score": 8,
+          "notes": "本轮窗口内发布，浏览器直接可玩的 3D 物理跑酷多人小游戏。",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "verified_at": "2026-12-21T10:16:41+08:00"
+        },
+        {
+          "id": "builder:2134737075291500843",
+          "title": "Airpilot：免费优先的开源 Android 语音视觉 AI Agent，免服务器直连免费模型",
+          "summary": "独立开发者开源的 Android 语音与视觉 AI 助手项目，主打免服务器、免代理与免费优先路线：支持直连免绑卡的 Gemini API 免费层和 OpenRouter 免费模型，自带端侧记忆，可在 Android 11 至 16 上通过 APK 或 ADB 运行。",
+          "source_url": "https://x.com/0peter_adel/status/2134737075291500843",
+          "author": "@0peter_adel",
+          "published_at": "2026-12-21T03:45:54+08:00",
+          "playable_url": "https://github.com/0PeterAdel/airpilot",
+          "author_claim": "Works with what you already have: Gemini API (free tier, no card), OpenRouter (:free models). Android 11-16. APK or ADB. No server, no proxy.",
+          "verified_evidence": "本轮于北京时间 2026-12-21 上午打开 https://github.com/0PeterAdel/airpilot （HTTP 200，仓库简介为「Open-source, free-first Android voice & vision AI agent (Gemini Live, OpenRouter OAuth PKCE, on-device memory)」）。未在真机安装实测。",
+          "score": 7,
+          "notes": "本轮窗口内发布，开源且主打零成本直连免费模型的移动端 AI Agent。",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "verified_at": "2026-12-21T10:16:41+08:00"
+        },
+        {
+          "id": "builder:2134788257338794010",
+          "title": "Silvanimal ぴかぴか大作戦：画风可爱但节奏硬核的浏览器射击小游戏",
+          "summary": "日本独立创作者发布的 Unity WebGL 浏览器射击小游戏，主打可爱小动物角色四处飞舞的反差萌与热血紧凑的射击手感，托管在 Cloudflare Workers 上，无需下载安装，打开网页即可直接在浏览器里游玩。",
+          "source_url": "https://x.com/tsukemaru_poly/status/2134788257338794010",
+          "author": "@tsukemaru_poly",
+          "published_at": "2026-12-21T07:09:17+08:00",
+          "playable_url": "https://hidden-sun-679f.tsuketa-tsukemaru.workers.dev/",
+          "author_claim": "かわいい顔して、中身はガチでアツい…！シルバニマルたちが飛び回るシューティングゲーム作りました。遊んでみてください。",
+          "verified_evidence": "本轮于北京时间 2026-12-21 上午打开 https://hidden-sun-679f.tsuketa-tsukemaru.workers.dev/ （HTTP 200，标题「Unity Web Player | Silvanimal ぴかぴか大作戦」）。未在浏览器实机游玩。",
+          "score": 7,
+          "notes": "本轮窗口内发布，日语区独立作者自制并上线的网页射击小游戏。",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "verified_at": "2026-12-21T10:16:41+08:00"
+        }
+      ],
+      "sources": [
+        {
+          "source": "halfday-script",
+          "generated_at": "2026-12-21T10:16:41+08:00",
+          "item_count": 6
+        }
+      ],
+      "meta": {
+        "source_meta": {
+          "window_start": "2026-12-20T22:10:05+08:00",
+          "window_end": "2026-12-21T10:10:08+08:00",
+          "slot": "morning",
+          "halfday_script": true,
+          "morning_added": 6,
+          "morning_item_count_before": 0,
+          "ingest_note": "morning append 2026-12-21: added 6 builder; kept prior 0 untouched."
+        },
+        "ingest_source": "halfday-script"
+      }
+    },
+    "deals": {
+      "items": [
+        {
+          "id": "deal:hubspot-christmas-ai-gtm-stack-2026",
+          "title": "HubSpot for Startups 圣诞 AI 创业礼包：ChatGPT Business 年付买一送一、ElevenLabs Scale 免费 1 年、AWS $5,000 额度等（12 月 31 日截止）",
+          "summary": "HubSpot for Startups 联合多家 AI 厂商推出圣诞初创礼包：含 ChatGPT Business 年付买一送一、ElevenLabs Scale 免费 12 个月共 3300 万字符、Higgsfield 免费 1 个月、Gamma 5 折、Lovable 8 折与 AWS 5000 美元额度，12 月 31 日截止。",
+          "source_url": "https://offers.hubspot.com/gtm-tech-stack-2026",
+          "playable_url": "https://offers.hubspot.com/gtm-tech-stack-2026",
+          "author": "HubSpot for Startups（线索来自 @Kaibahhh）",
+          "published_at": "2026-12-21T09:40:07+08:00",
+          "author_claim": "Venture-backed founders get 90% off HubSpot + up to 10,000 free credits, and exclusive offers from partners including OpenAI (Buy 1 Get 1 Free on annual ChatGPT Business), ElevenLabs (12 Months Free Scale, 33M chars), Higgsfield AI, Lovable, Gamma, AWS ($5,000 credits). Claim before 31 December 2026.",
+          "verified_evidence": "本轮于北京时间 2026-12-21 上午核查官方活动页 https://offers.hubspot.com/gtm-tech-stack-2026 （HTTP 200）：页面列明面向 venture-backed founders，须在 2026 年 12 月 31 日前填写申请表并加入 HubSpot for Startups 计划（无需消费或绑卡），包含 OpenAI ChatGPT Business 年付买一送一（12 个月）、ElevenLabs Scale 免费 12 个月（33M 字符）、Higgsfield Starter 1 个月免费（200 credits）、Lovable Business 8 折、Gamma Plus/Pro 5 折、AWS $5,000 credits 等合作优惠。未替用户提交申请，实际审核口径待核验。",
+          "score": 9,
+          "notes": "A/B 类高价值创业组合礼包，官方活动页已核实，往期未收录；面向风投背景初创公司，个人开发者不一定符合资格。",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "deal": {
+            "threshold": "填写官方申请表并加入免费的 HubSpot for Startups 计划（无需购买或绑卡），页面标注面向获风投支持的初创公司创始人。",
+            "deadline": "2026-12-31（具体时区未标明）",
+            "regions": [],
+            "restrictions": "面向 venture-backed startups，需通过 HubSpot for Startups 资格审核；ChatGPT Business 买一送一限年付订阅（每购 1 席送 1 标准席，共 12 个月）；各合作方具体兑换条件、新老用户限制与地区要求以审核通过后的发放邮件为准，待核验。"
+          },
+          "verified_at": "2026-12-21T10:16:41+08:00"
+        },
+        {
+          "id": "deal:openhands-micro1-free-100-credits-202612",
+          "title": "OpenHands × micro1 开放申请 $100 免费 AI 编程额度（须同意 Agent 交互数据用于模型训练）",
+          "summary": "OpenHands 联合 micro1 推出免费编程额度计划：开发者填写表单说明个人背景与使用场景，审核通过后可获得 100 美元 OpenHands 额度用于运行 AI 编程代理，但交互数据会共享给合作方 micro1 用于模型训练。",
+          "source_url": "https://www.openhands.dev/freetokens",
+          "playable_url": "https://www.openhands.dev/freetokens",
+          "author": "OpenHands × micro1（线索来自 @Jonnyhlkw）",
+          "published_at": "2026-12-21T09:00:02+08:00",
+          "author_claim": "OpenHands and micro1 are teaming up to advance AI models for real-world software engineering. Approved participants receive $100 in free OpenHands credits; agent interaction data will be shared with micro1 for AI model training.",
+          "verified_evidence": "本轮于北京时间 2026-12-21 上午核查官方活动页 https://www.openhands.dev/freetokens （HTTP 200）：页面确认需填表申请并经审批发放 $100 OpenHands credits，且明确写明参与者的 Agent 交互数据会共享给 micro1 用于 AI 模型训练。未替用户申请，额度有效期与审批通过率待核验。",
+          "score": 8,
+          "notes": "A 类开发额度机会，官方文档明确披露数据共享条款，适合公开或非敏感项目测试；往期未收录。",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "deal": {
+            "threshold": "在 https://www.openhands.dev/freetokens 填写表单说明个人背景与使用计划，等待人工审核通过后到账 $100 credits。",
+            "deadline": "官方页面未写明截止时间",
+            "regions": [],
+            "restrictions": "需人工审批，不保证通过；核心风险是 Agent 交互数据会共享给 micro1 用于 AI 模型训练，切勿用于私密、涉密或含商业机密的代码仓库；额度有效期及细则待核验。"
+          },
+          "verified_at": "2026-12-21T10:16:41+08:00"
+        },
+        {
+          "id": "deal:gemini-team-standard-30d-trial-202612",
+          "title": "Google Gemini Team Standard 自助注册享 30 天免费试用（1–5 席，到期自动转付费）",
+          "summary": "Google Cloud 官方文档写明，在线自助注册 Gemini Team Standard 可享 30 天免费试用，覆盖 1 至 5 名团队成员；注册时须绑定付款方式，试用期不扣费但期满次日自动转为所选月付或年付套餐，记得按需取消。",
+          "source_url": "https://docs.cloud.google.com/gemini-enterprise/client/team/admin/free-trial",
+          "playable_url": "https://docs.cloud.google.com/gemini-enterprise/client/team/admin/free-trial",
+          "author": "Google Cloud 文档（线索来自 @Jonnyhlkw）",
+          "published_at": "2026-12-21T09:00:02+08:00",
+          "author_claim": "Try the Gemini Team Standard plan with your team for 30 days at no cost before your paid subscription starts. 1 to 5 users, payment method required at sign-up, automatically converts to paid subscription when trial ends.",
+          "verified_evidence": "本轮于北京时间 2026-12-21 上午核查 Google Cloud 官方文档 https://docs.cloud.google.com/gemini-enterprise/client/team/admin/free-trial （HTTP 200）：确认仅限在线自助注册的 Gemini Team Standard 档（Premium 无试用），试用 30 天、1–5 用户、注册须绑卡、试用期免费，结束后次日自动转为结账时选定的月付或年付计费；且试用期间 Google Antigravity 维持 Starter Quota（除非组织已有付费 Google Workspace）。未替用户注册。",
+          "score": 7,
+          "notes": "A 类团队版免费试用，官方政策清晰但存在到期自动扣费与试用期 Antigravity 额度受限的注意事项；往期未收录。",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "deal": {
+            "threshold": "在线自助注册 Google Gemini Team Standard 计划（1–5 名用户），注册时须绑定有效付款方式。",
+            "deadline": "官方未标注活动截止日期（常规自助试用政策）",
+            "regions": [],
+            "restrictions": "仅 Standard 档提供 30 天试用，Premium 档注册即计费；试用期满次日自动按月付或年付转正式扣费，须提前取消以免产生账单；试用期内 Google Antigravity 维持入门额度（Starter Quota），完整团队额度需付费后生效。"
+          },
+          "verified_at": "2026-12-21T10:16:41+08:00"
+        }
+      ],
+      "sources": [
+        {
+          "source": "halfday-script",
+          "generated_at": "2026-12-21T10:16:41+08:00",
+          "item_count": 3
+        }
+      ],
+      "meta": {
+        "empty_message": "本次未找到同时满足最近12小时新鲜度与可核验要求的新优惠（不等于全网无优惠）。",
+        "source_meta": {
+          "window_start": "2026-12-20T22:10:05+08:00",
+          "window_end": "2026-12-21T10:10:08+08:00",
+          "slot": "morning",
+          "halfday_script": true,
+          "morning_added": 3,
+          "morning_item_count_before": 0,
+          "ingest_note": "morning append 2026-12-21: added 3 deals; kept prior 0 untouched."
+        },
+        "ingest_source": "halfday-script"
+      }
+    }
+  }
+}

@@ -1,0 +1,127 @@
+{
+  "schema_version": "1.0",
+  "edition_date": "2026-12-21",
+  "channel": "builder",
+  "source": "halfday-script",
+  "generated_at": "2026-12-21T10:16:41+08:00",
+  "items": [
+    {
+      "id": "builder:2134777203925917820",
+      "title": "Mimic Face Studio：受《黑色洛城》启发的 Three.js 实时 AI 面部动画演示",
+      "summary": "独立开发者用 Astra 和 Three.js 复刻类似《黑色洛城》的面部动画技术，完全由 AI 生成视频纹理并映射到实时 3D 模型上，打开网页即可直接观看并交互测试这套面部表情方案，适合游戏开发者参考。",
+      "source_url": "https://x.com/alexfredo87/status/2134777203925917820",
+      "author": "@alexfredo87",
+      "published_at": "2026-12-21T06:25:22+08:00",
+      "playable_url": "https://mimic-face-studio.al3d.chatgpt.site/",
+      "author_claim": "I'm testing a facial animation technique for my upcoming games using Astra and @threejs Inspired by L.A. Noire, but created entirely with AI. You can check out the real-time demo here.",
+      "verified_evidence": "本轮于北京时间 2026-12-21 上午打开 https://mimic-face-studio.al3d.chatgpt.site/ （HTTP 200，标题「Mimic — Video Texture」）。未在浏览器实机操作。",
+      "score": 9,
+      "notes": "本轮窗口内发布（190 赞），把 AI 视频纹理与 Three.js 实时面部动画结合，点开即看。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "verified_at": "2026-12-21T10:16:41+08:00"
+    },
+    {
+      "id": "builder:2134769170680074543",
+      "title": "Eclipse Vault：基于 WebGPU 的 3D 全息辐射级联实时全局光照演示",
+      "summary": "独立开发者验证全息辐射级联能否用于 3D 实时全局光照，做出可在浏览器运行的 WebGPU 实时渲染演示，支持与光源数量无关的全局光照、时间性体素雾与屏幕空间反射效果，视觉与技术质感都很扎实。",
+      "source_url": "https://x.com/sulka/status/2134769170680074543",
+      "author": "@sulka",
+      "published_at": "2026-12-21T05:53:27+08:00",
+      "playable_url": "https://radiance.sulka.net/",
+      "author_claim": "This turned into a rabbit hole to see if Holographic Radiance Cascades can be used for real-time Global Illumination in 3D rendering. Turns out yes it can. Live demo at radiance.sulka.net.",
+      "verified_evidence": "本轮于北京时间 2026-12-21 上午打开 https://radiance.sulka.net/ （HTTP 200，标题「Eclipse Vault · Radiance Cascades」，描述注明 WebGPU 实时 3D 全息辐射级联全局光照）。未在浏览器实机操作。",
+      "score": 8,
+      "notes": "本轮窗口内发布（71 赞），硬核 WebGPU 实时渲染在线演示。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "verified_at": "2026-12-21T10:16:41+08:00"
+    },
+    {
+      "id": "builder:2134799608790286784",
+      "title": "Hopernova：浏览器直玩的 3D 多人太空跑酷游戏，从地球一路爬向黑洞",
+      "summary": "独立作者用 Astra 6.3 打造的浏览器 3D 多人跑酷游戏，玩法受《掘地求升》启发且强依赖物理手感，玩家需从地球出发一路向上攀爬到超大质量黑洞并避免坠落，打开网页即可免下载直接体验。",
+      "source_url": "https://x.com/ImCharcher/status/2134799608790286784",
+      "author": "@ImCharcher",
+      "published_at": "2026-12-21T07:54:24+08:00",
+      "playable_url": "https://hopernova.charcher.dev/",
+      "author_claim": "I used Astra 6.3 to build Hopernova, a fully playable 3D multiplayer parkour game that runs directly in your browser. Inspired by Getting Over It, climb from Earth to a supermassive black hole without falling.",
+      "verified_evidence": "本轮于北京时间 2026-12-21 上午在作者回复中核对并打开 https://hopernova.charcher.dev/ （HTTP 200，标题「Hopernova – Juego de parkour espacial gratis en 3D」）。未在浏览器实机游玩。",
+      "score": 8,
+      "notes": "本轮窗口内发布，浏览器直接可玩的 3D 物理跑酷多人小游戏。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "verified_at": "2026-12-21T10:16:41+08:00"
+    },
+    {
+      "id": "builder:2134744769070838080",
+      "title": "Cloud Rider：穿越 100 个风格迥异世界的浏览器 3D 翼装飞行小游戏",
+      "summary": "独立开发者结合 GPT Astra 6.3、Three.js 与 Blender 制作的无尽翼装飞行网页游戏，设计了 100 个不同主题场景，玩家可从热带河谷一路滑翔至外太空，途中躲避障碍并收集道具，打开网页即可直接开玩。",
+      "source_url": "https://x.com/ln_dev7/status/2134744769070838080",
+      "author": "@ln_dev7",
+      "published_at": "2026-12-21T04:16:29+08:00",
+      "playable_url": "https://cloudrider.lndev.me/",
+      "author_claim": "I built Cloud Rider, an endless wingsuit adventure across 100 unique worlds. Dodge obstacles, collect power-ups and fly from tropical rivers to outer space, right in your browser. Built with GPT Astra 6.3, Three.js and Blender.",
+      "verified_evidence": "本轮于北京时间 2026-12-21 上午在作者回复中核对并打开 https://cloudrider.lndev.me/ （HTTP 200，标题「Cloud Rider | Fly through 100 worlds in a wingsuit」）。未在浏览器实机游玩。",
+      "score": 8,
+      "notes": "本轮窗口内发布，点开即玩的 3D 翼装飞行浏览器游戏。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "verified_at": "2026-12-21T10:16:41+08:00"
+    },
+    {
+      "id": "builder:2134788257338794010",
+      "title": "Silvanimal ぴかぴか大作戦：画风可爱但节奏硬核的浏览器射击小游戏",
+      "summary": "日本独立创作者发布的 Unity WebGL 浏览器射击小游戏，主打可爱小动物角色四处飞舞的反差萌与热血紧凑的射击手感，托管在 Cloudflare Workers 上，无需下载安装，打开网页即可直接在浏览器里游玩。",
+      "source_url": "https://x.com/tsukemaru_poly/status/2134788257338794010",
+      "author": "@tsukemaru_poly",
+      "published_at": "2026-12-21T07:09:17+08:00",
+      "playable_url": "https://hidden-sun-679f.tsuketa-tsukemaru.workers.dev/",
+      "author_claim": "かわいい顔して、中身はガチでアツい…！シルバニマルたちが飛び回るシューティングゲーム作りました。遊んでみてください。",
+      "verified_evidence": "本轮于北京时间 2026-12-21 上午打开 https://hidden-sun-679f.tsuketa-tsukemaru.workers.dev/ （HTTP 200，标题「Unity Web Player | Silvanimal ぴかぴか大作戦」）。未在浏览器实机游玩。",
+      "score": 7,
+      "notes": "本轮窗口内发布，日语区独立作者自制并上线的网页射击小游戏。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "verified_at": "2026-12-21T10:16:41+08:00"
+    },
+    {
+      "id": "builder:2134737075291500843",
+      "title": "Airpilot：免费优先的开源 Android 语音视觉 AI Agent，免服务器直连免费模型",
+      "summary": "独立开发者开源的 Android 语音与视觉 AI 助手项目，主打免服务器、免代理与免费优先路线：支持直连免绑卡的 Gemini API 免费层和 OpenRouter 免费模型，自带端侧记忆，可在 Android 11 至 16 上通过 APK 或 ADB 运行。",
+      "source_url": "https://x.com/0peter_adel/status/2134737075291500843",
+      "author": "@0peter_adel",
+      "published_at": "2026-12-21T03:45:54+08:00",
+      "playable_url": "https://github.com/0PeterAdel/airpilot",
+      "author_claim": "Works with what you already have: Gemini API (free tier, no card), OpenRouter (:free models). Android 11-16. APK or ADB. No server, no proxy.",
+      "verified_evidence": "本轮于北京时间 2026-12-21 上午打开 https://github.com/0PeterAdel/airpilot （HTTP 200，仓库简介为「Open-source, free-first Android voice & vision AI agent (Gemini Live, OpenRouter OAuth PKCE, on-device memory)」）。未在真机安装实测。",
+      "score": 7,
+      "notes": "本轮窗口内发布，开源且主打零成本直连免费模型的移动端 AI Agent。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "verified_at": "2026-12-21T10:16:41+08:00"
+    }
+  ],
+  "channel_meta": {},
+  "source_meta": {
+    "window_start": "2026-12-20T22:10:05+08:00",
+    "window_end": "2026-12-21T10:10:08+08:00",
+    "slot": "morning",
+    "halfday_script": true,
+    "morning_added": 6,
+    "morning_item_count_before": 0,
+    "ingest_note": "morning append 2026-12-21: added 6 builder; kept prior 0 untouched."
+  }
+}
