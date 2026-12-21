@@ -1,6 +1,6 @@
 {
   "edition_date": "2026-12-21",
-  "updated_at": "2026-12-21T02:17:55Z",
+  "updated_at": "2026-12-21T14:17:02Z",
   "channels": {
     "daily": {
       "items": [
@@ -183,6 +183,42 @@
           "verified_at": "2026-12-21T10:16:41+08:00"
         },
         {
+          "id": "builder:2134901541471719747",
+          "title": "Mvidia：从晶体管起步手搓一颗 GPU 的浏览器硬核小游戏",
+          "summary": "独立开发者打造的浏览器硬件模拟游戏，开局以一份荒诞的 CEO 备忘录切入，让原本应聘软件工程师的你从晶体管开始一步步搭建 GPU 架构。无需下载安装，打开网页即可直接上手游玩，非常适合对芯片原理与硬核解谜感兴趣的开发者体验。",
+          "source_url": "https://x.com/BrokeAIDev/status/2134901541471719747",
+          "author": "@BrokeAIDev",
+          "published_at": "2026-12-21T14:39:26+08:00",
+          "playable_url": "https://jaso1024.com/mvidia/",
+          "author_claim": "A browser game where you build a GPU, starting from transistors. It opens with a CEO memo: 'your resume said software engineer, but we need someone on the hardware side.'",
+          "verified_evidence": "本轮于北京时间 2026-12-21 晚间打开 https://jaso1024.com/mvidia/ （HTTP 200，标题「Mvidia」）。未在浏览器实机通玩。",
+          "score": 9,
+          "notes": "本轮窗口内发布，创意切入点极佳，直接在浏览器里从晶体管拼 GPU，点开即玩。",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "verified_at": "2026-12-21T22:16:50+08:00"
+        },
+        {
+          "id": "builder:2135005314680262833",
+          "title": "FrankenSim Clarinet：纯抽象物理引擎模拟的可弹奏浏览器单簧管",
+          "summary": "作者基于 FrankenSim 通用物理积木模块，在浏览器中实时仿真并可视化一支单簧管的发声物理过程，同时支持键盘、鼠标、触屏乃至外接 MIDI 设备直接演奏，内置普契尼《托斯卡》选段演示。点开网页即可试听与实时弹奏。",
+          "source_url": "https://x.com/doodlestein/status/2135005314680262833",
+          "author": "@doodlestein",
+          "published_at": "2026-12-21T21:31:48+08:00",
+          "playable_url": "https://frankensim.org/clarinet/",
+          "author_claim": "Presenting my new clarinet simulation and visualization, made entirely from abstract, generic physics building blocks in FrankenSim. This one is also playable as a midi instrument!",
+          "verified_evidence": "本轮于北京时间 2026-12-21 晚间打开 https://frankensim.org/clarinet/ （HTTP 200，标题「Puccini · E lucevan le stelle — Clarinet | FrankenSim」，页面显示支持 Live synth / keyboard / mouse / touch）。未在浏览器实机发声测试。",
+          "score": 9,
+          "notes": "极客感与艺术感兼备的浏览器物理音频可视化项目，支持键盘与 MIDI 实时交互。",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "verified_at": "2026-12-21T22:16:50+08:00"
+        },
+        {
           "id": "builder:2134744769070838080",
           "title": "Cloud Rider：穿越 100 个风格迥异世界的浏览器 3D 翼装飞行小游戏",
           "summary": "独立开发者结合 GPT Astra 6.3、Three.js 与 Blender 制作的无尽翼装飞行网页游戏，设计了 100 个不同主题场景，玩家可从热带河谷一路滑翔至外太空，途中躲避障碍并收集道具，打开网页即可直接开玩。",
@@ -237,6 +273,60 @@
           "verified_at": "2026-12-21T10:16:41+08:00"
         },
         {
+          "id": "builder:2134941049994826187",
+          "title": "ECHO 29：Three.js 实时 3D 驾驶舱互动科幻动画（3 分钟浏览器可玩）",
+          "summary": "独立创作者用 Three.js 打造的 3 分钟互动式科幻动画体验，把玩家直接放进实时渲染的 3D 太空驾驶舱中，通过锁定目标与开火操作推进剧情并营救滞留飞行员。无需安装客户端，打开网页即可在浏览器中直接游玩。",
+          "source_url": "https://x.com/aidoga_lab/status/2134941049994826187",
+          "author": "@aidoga_lab",
+          "published_at": "2026-12-21T17:16:26+08:00",
+          "playable_url": "https://space-cockpit.pages.dev/",
+          "author_claim": "ECHO 29 is finally playable! A 3-minute interactive sci-fi anime featuring a real-time 3D cockpit I built with @threejs. One pilot is still out there. Their fate is in your hands.",
+          "verified_evidence": "本轮于北京时间 2026-12-21 晚间解析原帖外链并打开 https://space-cockpit.pages.dev/ （HTTP 200，标题「Space Cockpit — ECHO 29 | MINAMO」）。未在浏览器实机通关。",
+          "score": 8,
+          "notes": "短小精悍的 3D 驾驶舱互动科幻短片，氛围感出色，点开即玩。",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "verified_at": "2026-12-21T22:16:50+08:00"
+        },
+        {
+          "id": "builder:2134951565035528409",
+          "title": "Batman · Gotham After Dark：用 GPT-6.3 Astra 与 Three.js 打造的浏览器蝙蝠侠游戏",
+          "summary": "作者借助 GPT-6.3 Astra、Three.js 与 WebGL 2 在浏览器内完整构建了一款致敬蝙蝠侠的 3D 动作小游戏，主打哥谭暗夜氛围与纯网页端运行，免下载即可直接进入场景试玩，是近期 AI 辅助 3D 网页游戏开发的直观案例。",
+          "source_url": "https://x.com/zeeshan_utd/status/2134951565035528409",
+          "author": "@zeeshan_utd",
+          "published_at": "2026-12-21T17:58:13+08:00",
+          "playable_url": "https://gotham-after-dark-production.up.railway.app/#gotham",
+          "author_claim": "When astra 6.3 released, i made sure to create a game paying homage to my favourite superhero. Built completely on browser with @threejs + WebGL 2.",
+          "verified_evidence": "本轮于北京时间 2026-12-21 晚间解析原帖外链并打开 https://gotham-after-dark-production.up.railway.app/#gotham （HTTP 200，标题「Batman · Gotham After Dark」）。未在浏览器实机操控。",
+          "score": 8,
+          "notes": "基于 Three.js + WebGL 2 的直接可玩 3D 网页演示，展示近期新模型做 3D 场景的实操效果。",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "verified_at": "2026-12-21T22:16:50+08:00"
+        },
+        {
+          "id": "builder:2135003777505894501",
+          "title": "Gitotal：一站聚合 GitHub、GitLab、Codeberg 等六大平台提交统计的小工具",
+          "summary": "日本独立开发者推出的多平台 Git 活跃度聚合工具，支持把 GitHub、GitLab、Gitea、Forgejo、Codeberg 与 Bitbucket 的公开代码统计汇总到同一视图展示，适合在多个开源托管平台同时维护项目的开发者快速生成统一档案。",
+          "source_url": "https://x.com/ro80t_dev/status/2135003777505894501",
+          "author": "@ro80t_dev",
+          "published_at": "2026-12-21T21:25:41+08:00",
+          "playable_url": "https://gitotal.com/",
+          "author_claim": "複数のGit関係のプラットフォームの統計をまとめて見れる「Gitotal」を作りました～ GitHub GitLab Gitea Forgejo Codeberg Bitbucketに対応しています。",
+          "verified_evidence": "本轮于北京时间 2026-12-21 晚间打开 https://gitotal.com/ （HTTP 200，标题「gitotal — all your Git stats in one place」）。未绑定个人账号实测统计结果。",
+          "score": 8,
+          "notes": "痛点明确、界面清爽的开发者实用小工具，覆盖主流与小众开源托管平台。",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "verified_at": "2026-12-21T22:16:50+08:00"
+        },
+        {
           "id": "builder:2134737075291500843",
           "title": "Airpilot：免费优先的开源 Android 语音视觉 AI Agent，免服务器直连免费模型",
           "summary": "独立开发者开源的 Android 语音与视觉 AI 助手项目，主打免服务器、免代理与免费优先路线：支持直连免绑卡的 Gemini API 免费层和 OpenRouter 免费模型，自带端侧记忆，可在 Android 11 至 16 上通过 APK 或 ADB 运行。",
@@ -271,6 +361,24 @@
             "untested"
           ],
           "verified_at": "2026-12-21T10:16:41+08:00"
+        },
+        {
+          "id": "builder:2135004513740402991",
+          "title": "トイレマネージャー（Toilet Manager）：化身洗手间管理员拯救路人的魔性网页小游戏",
+          "summary": "独立游戏开发者发布的轻松脑洞向浏览器小游戏，玩家扮演洗手间管理员在限定节奏内调度隔间、拯救人有三急的路人，支持日语与英语界面切换，点开即可直接开局并分享战绩，很适合摸鱼体验的轻量化作品。",
+          "source_url": "https://x.com/inside_of_pasta/status/2135004513740402991",
+          "author": "@inside_of_pasta",
+          "published_at": "2026-12-21T21:28:37+08:00",
+          "playable_url": "https://taraba-games.pages.dev/games/toilet-manager/",
+          "author_claim": "トイレの管理人となって人々を救うゲームを公開しました #ゲーム制作 #個人開発",
+          "verified_evidence": "本轮于北京时间 2026-12-21 晚间打开 https://taraba-games.pages.dev/games/toilet-manager/ （HTTP 200，标题「トイレマネージャー | Taraba Games」，页面含日英双语切换与开始按钮）。未在浏览器实机游玩。",
+          "score": 7,
+          "notes": "题材魔性好玩、打开即玩的轻量级独立网页游戏。",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "verified_at": "2026-12-21T22:16:50+08:00"
         }
       ],
       "sources": [
@@ -278,23 +386,54 @@
           "source": "halfday-script",
           "generated_at": "2026-12-21T10:16:41+08:00",
           "item_count": 6
+        },
+        {
+          "source": "halfday-script",
+          "generated_at": "2026-12-21T22:16:50+08:00",
+          "item_count": 12
         }
       ],
       "meta": {
         "source_meta": {
-          "window_start": "2026-12-20T22:10:05+08:00",
-          "window_end": "2026-12-21T10:10:08+08:00",
-          "slot": "morning",
+          "window_start": "2026-12-21T10:10:08+08:00",
+          "window_end": "2026-12-21T22:07:43+08:00",
+          "slot": "evening",
           "halfday_script": true,
           "morning_added": 6,
           "morning_item_count_before": 0,
-          "ingest_note": "morning append 2026-12-21: added 6 builder; kept prior 0 untouched."
+          "ingest_note": "evening append 2026-12-21: added 6 builder; kept prior 6 untouched.",
+          "evening_added": 6,
+          "evening_item_count_before": 6
         },
         "ingest_source": "halfday-script"
       }
     },
     "deals": {
       "items": [
+        {
+          "id": "deal:chatgpt-pro-business-monthly-api-credits-202612",
+          "title": "ChatGPT Pro / Business 订阅新增高价值权益：每月免费领 $100–$500 OpenAI API 额度",
+          "summary": "OpenAI 官方帮助文档确认，付费满 7 天的 ChatGPT Pro（$100/$200/$500 档）及符合条件的 Business 工作区每月可领取等额 API 额度：Pro 分别送 $100/$200/$500，Business 标准席 $20、高级席 $100（月封顶 $500），专供 OpenAI API 开发调用。",
+          "source_url": "https://help.openai.com/en/articles/20001626-api-credits-benefit-for-eligible-chatgpt-subscriptions",
+          "playable_url": "https://help.openai.com/en/articles/20001626-api-credits-benefit-for-eligible-chatgpt-subscriptions",
+          "author": "OpenAI Help Center（线索来自 @JunPan712009）",
+          "published_at": "2026-12-21T19:49:28+08:00",
+          "author_claim": "Eligible paid ChatGPT Pro ($100/$200/$500) and Business subscribers active for at least 7 days can claim monthly free API credits ($100/$200/$500 for Pro; $20 Standard / $100 Premium pooled up to $500 for Business) for one linked API organization.",
+          "verified_evidence": "本轮于北京时间 2026-12-21 晚间核查 OpenAI 官方帮助页 https://help.openai.com/en/articles/20001626-api-credits-benefit-for-eligible-chatgpt-subscriptions （页面标注 Updated: yesterday）：明确列明 Pro 100/200/500 档位每账单月对应 $100/$200/$500 API 额度，Business 按标准席 $20、高级席 $100 汇总封顶 $500/月；须付费订阅满 7 天后在账单页激活绑定单个 API 组织，Plus/试用/Enterprise/Edu/旧版 Codex 席位不参与，且该额度不增加 ChatGPT 或已登录 Codex 额度。未替用户操作领取。",
+          "score": 9,
+          "notes": "C 类现有订阅高价值权益，OpenAI 官方帮助文档昨日刚更新，适合已购 Pro/Business 的开发者直接回血 API 成本。",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "deal": {
+            "threshold": "须持有付费生效满 7 天的 ChatGPT Pro（$100/$200/$500）或符合条件的 Business 付费席位，在设置账单页激活并关联单个 OpenAI API 组织。",
+            "deadline": "长期订阅权益（官方页未标截止日期，以 OpenAI 最新政策为准）",
+            "regions": [],
+            "restrictions": "Plus、免费试用、Enterprise、Edu 及旧版 Codex 席位不适用；仅限 OpenAI API 调用，不增加 ChatGPT 或已登录 Codex 用量；Pro 档位切换可能重新计算 7 天等待期；ChatGPT 与 API 计费独立且受组织 API 速率限制约束，具体周期折算与清零规则以账单页为准。"
+          },
+          "verified_at": "2026-12-21T22:16:50+08:00"
+        },
         {
           "id": "deal:hubspot-christmas-ai-gtm-stack-2026",
           "title": "HubSpot for Startups 圣诞 AI 创业礼包：ChatGPT Business 年付买一送一、ElevenLabs Scale 免费 1 年、AWS $5,000 额度等（12 月 31 日截止）",
@@ -344,6 +483,32 @@
           "verified_at": "2026-12-21T10:16:41+08:00"
         },
         {
+          "id": "deal:zhipu-glm-coding-plan-7d-trial-card-202612",
+          "title": "智谱 GLM Coding Plan 7 天体验卡：未订阅用户可领积分试用 GLM-5.4（支持 Claude Code / Codex 等）",
+          "summary": "智谱开放平台推出 GLM Coding Plan 7 天体验卡，支持在 Claude Code、Codex、OpenCode、Cursor、TRAE、ZCode 等 20 余款主流编程工具中调用 GLM-5.4 / 5.3 系列模型。活动免费卡与优享卡均为 7 天一次性积分，用后首购正式版还可享 1 万至 14 万加赠积分。",
+          "source_url": "https://bigmodel.cn/activity/trial-card/",
+          "playable_url": "https://docs.bigmodel.cn/cn/coding-plan/premium-trail-card",
+          "author": "智谱 BigModel 开放平台（线索来自 @dennis22137381、@jonny20221208）",
+          "published_at": "2026-12-21T16:17:19+08:00",
+          "author_claim": "未订阅用户可通过智谱官方活动页领取 GLM Coding Plan 7 天体验卡（活动页免费卡 2,000 积分 / 优享体验卡文档标 5,000 积分），支持 GLM-5.4/5.3/5.3-Flash 与 Claude Code/Codex/Cursor/TRAE 等 20+ 工具。",
+          "verified_evidence": "本轮于北京时间 2026-12-21 晚间核查智谱官方活动页 https://bigmodel.cn/activity/trial-card/ （HTTP 200）与官方开放文档 https://docs.bigmodel.cn/cn/coding-plan/premium-trail-card ：文档确认体验卡有效期 7 天、支持 GLM-5.4/GLM-5.3/GLM-5.3-Flash 及 Anthropic/OpenAI 协议接入 20+ 工具，须新建 Coding Plan 专用 API Key（不抵扣标准模型 API 调用），到期未使用积分失效；文档同时提及优享体验卡 5,000 积分及用量页 2,000 积分口径，且使用体验卡后 7 天内首购 Lite/Pro/Max 正式套餐分别加赠 10,000/60,000/140,000 积分（有效期 1 个月）。未替用户登录领取，具体免费名额与截止时间待核验。",
+          "score": 8,
+          "notes": "A 类编程模型试用福利，官方文档与活动页均已核对；注意须建专用 Key 且 7 天自领取起算。",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "deal": {
+            "threshold": "登录智谱 BigModel 开放平台活动页领取（限未订阅过 GLM Coding Plan 的账号，每账号 1 次），并在个人编程套餐页新建专用 API Key。",
+            "deadline": "官方页未公布领取截止日（按领取/激活起 7 天有效，社区称限量发放，待核验）",
+            "regions": [
+              "CN"
+            ],
+            "restrictions": "仅限在指定编程工具中通过 Coding Plan 专用 API Key 使用，不可抵扣标准模型 API 账单；额度为一次性发放且 7 天到期自动失效；若有效期内购买正式套餐，体验卡立即失效且剩余积分不保留；免费卡 2,000 积分与优享卡 5,000 积分的具体获取差异以登录活动页展示为准，待核验。"
+          },
+          "verified_at": "2026-12-21T22:16:50+08:00"
+        },
+        {
           "id": "deal:gemini-team-standard-30d-trial-202612",
           "title": "Google Gemini Team Standard 自助注册享 30 天免费试用（1–5 席，到期自动转付费）",
           "summary": "Google Cloud 官方文档写明，在线自助注册 Gemini Team Standard 可享 30 天免费试用，覆盖 1 至 5 名团队成员；注册时须绑定付款方式，试用期不扣费但期满次日自动转为所选月付或年付套餐，记得按需取消。",
@@ -373,20 +538,27 @@
           "source": "halfday-script",
           "generated_at": "2026-12-21T10:16:41+08:00",
           "item_count": 3
+        },
+        {
+          "source": "halfday-script",
+          "generated_at": "2026-12-21T22:16:50+08:00",
+          "item_count": 5
         }
       ],
       "meta": {
-        "empty_message": "本次未找到同时满足最近12小时新鲜度与可核验要求的新优惠（不等于全网无优惠）。",
         "source_meta": {
-          "window_start": "2026-12-20T22:10:05+08:00",
-          "window_end": "2026-12-21T10:10:08+08:00",
-          "slot": "morning",
+          "window_start": "2026-12-21T10:10:08+08:00",
+          "window_end": "2026-12-21T22:07:43+08:00",
+          "slot": "evening",
           "halfday_script": true,
           "morning_added": 3,
           "morning_item_count_before": 0,
-          "ingest_note": "morning append 2026-12-21: added 3 deals; kept prior 0 untouched."
+          "ingest_note": "evening append 2026-12-21: added 2 deals; kept prior 3 untouched.",
+          "evening_added": 2,
+          "evening_item_count_before": 3
         },
-        "ingest_source": "halfday-script"
+        "ingest_source": "halfday-script",
+        "empty_message": "本次未找到同时满足最近12小时新鲜度与可核验要求的新优惠（不等于全网无优惠）。"
       }
     }
   }

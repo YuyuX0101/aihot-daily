@@ -3,7 +3,7 @@
   "edition_date": "2026-12-21",
   "channel": "deals",
   "source": "halfday-script",
-  "generated_at": "2026-12-21T10:16:41+08:00",
+  "generated_at": "2026-12-21T22:16:50+08:00",
   "items": [
     {
       "id": "deal:hubspot-christmas-ai-gtm-stack-2026",
@@ -76,18 +76,70 @@
         "restrictions": "仅 Standard 档提供 30 天试用，Premium 档注册即计费；试用期满次日自动按月付或年付转正式扣费，须提前取消以免产生账单；试用期内 Google Antigravity 维持入门额度（Starter Quota），完整团队额度需付费后生效。"
       },
       "verified_at": "2026-12-21T10:16:41+08:00"
+    },
+    {
+      "id": "deal:chatgpt-pro-business-monthly-api-credits-202612",
+      "title": "ChatGPT Pro / Business 订阅新增高价值权益：每月免费领 $100–$500 OpenAI API 额度",
+      "summary": "OpenAI 官方帮助文档确认，付费满 7 天的 ChatGPT Pro（$100/$200/$500 档）及符合条件的 Business 工作区每月可领取等额 API 额度：Pro 分别送 $100/$200/$500，Business 标准席 $20、高级席 $100（月封顶 $500），专供 OpenAI API 开发调用。",
+      "source_url": "https://help.openai.com/en/articles/20001626-api-credits-benefit-for-eligible-chatgpt-subscriptions",
+      "playable_url": "https://help.openai.com/en/articles/20001626-api-credits-benefit-for-eligible-chatgpt-subscriptions",
+      "author": "OpenAI Help Center（线索来自 @JunPan712009）",
+      "published_at": "2026-12-21T19:49:28+08:00",
+      "author_claim": "Eligible paid ChatGPT Pro ($100/$200/$500) and Business subscribers active for at least 7 days can claim monthly free API credits ($100/$200/$500 for Pro; $20 Standard / $100 Premium pooled up to $500 for Business) for one linked API organization.",
+      "verified_evidence": "本轮于北京时间 2026-12-21 晚间核查 OpenAI 官方帮助页 https://help.openai.com/en/articles/20001626-api-credits-benefit-for-eligible-chatgpt-subscriptions （页面标注 Updated: yesterday）：明确列明 Pro 100/200/500 档位每账单月对应 $100/$200/$500 API 额度，Business 按标准席 $20、高级席 $100 汇总封顶 $500/月；须付费订阅满 7 天后在账单页激活绑定单个 API 组织，Plus/试用/Enterprise/Edu/旧版 Codex 席位不参与，且该额度不增加 ChatGPT 或已登录 Codex 额度。未替用户操作领取。",
+      "score": 9,
+      "notes": "C 类现有订阅高价值权益，OpenAI 官方帮助文档昨日刚更新，适合已购 Pro/Business 的开发者直接回血 API 成本。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "deal": {
+        "threshold": "须持有付费生效满 7 天的 ChatGPT Pro（$100/$200/$500）或符合条件的 Business 付费席位，在设置账单页激活并关联单个 OpenAI API 组织。",
+        "deadline": "长期订阅权益（官方页未标截止日期，以 OpenAI 最新政策为准）",
+        "regions": [],
+        "restrictions": "Plus、免费试用、Enterprise、Edu 及旧版 Codex 席位不适用；仅限 OpenAI API 调用，不增加 ChatGPT 或已登录 Codex 用量；Pro 档位切换可能重新计算 7 天等待期；ChatGPT 与 API 计费独立且受组织 API 速率限制约束，具体周期折算与清零规则以账单页为准。"
+      },
+      "verified_at": "2026-12-21T22:16:50+08:00"
+    },
+    {
+      "id": "deal:zhipu-glm-coding-plan-7d-trial-card-202612",
+      "title": "智谱 GLM Coding Plan 7 天体验卡：未订阅用户可领积分试用 GLM-5.4（支持 Claude Code / Codex 等）",
+      "summary": "智谱开放平台推出 GLM Coding Plan 7 天体验卡，支持在 Claude Code、Codex、OpenCode、Cursor、TRAE、ZCode 等 20 余款主流编程工具中调用 GLM-5.4 / 5.3 系列模型。活动免费卡与优享卡均为 7 天一次性积分，用后首购正式版还可享 1 万至 14 万加赠积分。",
+      "source_url": "https://bigmodel.cn/activity/trial-card/",
+      "playable_url": "https://docs.bigmodel.cn/cn/coding-plan/premium-trail-card",
+      "author": "智谱 BigModel 开放平台（线索来自 @dennis22137381、@jonny20221208）",
+      "published_at": "2026-12-21T16:17:19+08:00",
+      "author_claim": "未订阅用户可通过智谱官方活动页领取 GLM Coding Plan 7 天体验卡（活动页免费卡 2,000 积分 / 优享体验卡文档标 5,000 积分），支持 GLM-5.4/5.3/5.3-Flash 与 Claude Code/Codex/Cursor/TRAE 等 20+ 工具。",
+      "verified_evidence": "本轮于北京时间 2026-12-21 晚间核查智谱官方活动页 https://bigmodel.cn/activity/trial-card/ （HTTP 200）与官方开放文档 https://docs.bigmodel.cn/cn/coding-plan/premium-trail-card ：文档确认体验卡有效期 7 天、支持 GLM-5.4/GLM-5.3/GLM-5.3-Flash 及 Anthropic/OpenAI 协议接入 20+ 工具，须新建 Coding Plan 专用 API Key（不抵扣标准模型 API 调用），到期未使用积分失效；文档同时提及优享体验卡 5,000 积分及用量页 2,000 积分口径，且使用体验卡后 7 天内首购 Lite/Pro/Max 正式套餐分别加赠 10,000/60,000/140,000 积分（有效期 1 个月）。未替用户登录领取，具体免费名额与截止时间待核验。",
+      "score": 8,
+      "notes": "A 类编程模型试用福利，官方文档与活动页均已核对；注意须建专用 Key 且 7 天自领取起算。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "deal": {
+        "threshold": "登录智谱 BigModel 开放平台活动页领取（限未订阅过 GLM Coding Plan 的账号，每账号 1 次），并在个人编程套餐页新建专用 API Key。",
+        "deadline": "官方页未公布领取截止日（按领取/激活起 7 天有效，社区称限量发放，待核验）",
+        "regions": [
+          "CN"
+        ],
+        "restrictions": "仅限在指定编程工具中通过 Coding Plan 专用 API Key 使用，不可抵扣标准模型 API 账单；额度为一次性发放且 7 天到期自动失效；若有效期内购买正式套餐，体验卡立即失效且剩余积分不保留；免费卡 2,000 积分与优享卡 5,000 积分的具体获取差异以登录活动页展示为准，待核验。"
+      },
+      "verified_at": "2026-12-21T22:16:50+08:00"
     }
   ],
   "channel_meta": {
     "empty_message": "本次未找到同时满足最近12小时新鲜度与可核验要求的新优惠（不等于全网无优惠）。"
   },
   "source_meta": {
-    "window_start": "2026-12-20T22:10:05+08:00",
-    "window_end": "2026-12-21T10:10:08+08:00",
-    "slot": "morning",
+    "window_start": "2026-12-21T10:10:08+08:00",
+    "window_end": "2026-12-21T22:07:43+08:00",
+    "slot": "evening",
     "halfday_script": true,
     "morning_added": 3,
     "morning_item_count_before": 0,
-    "ingest_note": "morning append 2026-12-21: added 3 deals; kept prior 0 untouched."
+    "ingest_note": "evening append 2026-12-21: added 2 deals; kept prior 3 untouched.",
+    "evening_added": 2,
+    "evening_item_count_before": 3
   }
 }

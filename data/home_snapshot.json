@@ -3,8 +3,8 @@
   "edition_url": "e/2026-12-21.html",
   "counts": {
     "daily": 5,
-    "builder": 6,
-    "deals": 3
+    "builder": 12,
+    "deals": 5
   },
   "builder_items": [
     {
@@ -15,6 +15,32 @@
       "playable_url": "https://mimic-face-studio.al3d.chatgpt.site/",
       "repo_url": null,
       "published_beijing": "2026-12-21 06:25 北京时间",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ]
+    },
+    {
+      "id": "builder:2134901541471719747",
+      "title": "Mvidia：从晶体管起步手搓一颗 GPU 的浏览器硬核小游戏",
+      "author": "@BrokeAIDev",
+      "source_url": "https://x.com/BrokeAIDev/status/2134901541471719747",
+      "playable_url": "https://jaso1024.com/mvidia/",
+      "repo_url": null,
+      "published_beijing": "2026-12-21 14:39 北京时间",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ]
+    },
+    {
+      "id": "builder:2135005314680262833",
+      "title": "FrankenSim Clarinet：纯抽象物理引擎模拟的可弹奏浏览器单簧管",
+      "author": "@doodlestein",
+      "source_url": "https://x.com/doodlestein/status/2135005314680262833",
+      "playable_url": "https://frankensim.org/clarinet/",
+      "repo_url": null,
+      "published_beijing": "2026-12-21 21:31 北京时间",
       "verification_tags": [
         "author_claim",
         "untested"
@@ -60,6 +86,45 @@
       ]
     },
     {
+      "id": "builder:2134941049994826187",
+      "title": "ECHO 29：Three.js 实时 3D 驾驶舱互动科幻动画（3 分钟浏览器可玩）",
+      "author": "@aidoga_lab",
+      "source_url": "https://x.com/aidoga_lab/status/2134941049994826187",
+      "playable_url": "https://space-cockpit.pages.dev/",
+      "repo_url": null,
+      "published_beijing": "2026-12-21 17:16 北京时间",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ]
+    },
+    {
+      "id": "builder:2134951565035528409",
+      "title": "Batman · Gotham After Dark：用 GPT-6.3 Astra 与 Three.js 打造的浏览器蝙蝠侠游戏",
+      "author": "@zeeshan_utd",
+      "source_url": "https://x.com/zeeshan_utd/status/2134951565035528409",
+      "playable_url": "https://gotham-after-dark-production.up.railway.app/#gotham",
+      "repo_url": null,
+      "published_beijing": "2026-12-21 17:58 北京时间",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ]
+    },
+    {
+      "id": "builder:2135003777505894501",
+      "title": "Gitotal：一站聚合 GitHub、GitLab、Codeberg 等六大平台提交统计的小工具",
+      "author": "@ro80t_dev",
+      "source_url": "https://x.com/ro80t_dev/status/2135003777505894501",
+      "playable_url": "https://gitotal.com/",
+      "repo_url": null,
+      "published_beijing": "2026-12-21 21:25 北京时间",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ]
+    },
+    {
       "id": "builder:2134737075291500843",
       "title": "Airpilot：免费优先的开源 Android 语音视觉 AI Agent，免服务器直连免费模型",
       "author": "@0peter_adel",
@@ -80,6 +145,19 @@
       "playable_url": "https://hidden-sun-679f.tsuketa-tsukemaru.workers.dev/",
       "repo_url": null,
       "published_beijing": "2026-12-21 07:09 北京时间",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ]
+    },
+    {
+      "id": "builder:2135004513740402991",
+      "title": "トイレマネージャー（Toilet Manager）：化身洗手间管理员拯救路人的魔性网页小游戏",
+      "author": "@inside_of_pasta",
+      "source_url": "https://x.com/inside_of_pasta/status/2135004513740402991",
+      "playable_url": "https://taraba-games.pages.dev/games/toilet-manager/",
+      "repo_url": null,
+      "published_beijing": "2026-12-21 21:28 北京时间",
       "verification_tags": [
         "author_claim",
         "untested"

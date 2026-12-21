@@ -3,7 +3,7 @@
   "edition_date": "2026-12-21",
   "channel": "builder",
   "source": "halfday-script",
-  "generated_at": "2026-12-21T10:16:41+08:00",
+  "generated_at": "2026-12-21T22:16:50+08:00",
   "items": [
     {
       "id": "builder:2134777203925917820",
@@ -112,16 +112,126 @@
         "untested"
       ],
       "verified_at": "2026-12-21T10:16:41+08:00"
+    },
+    {
+      "id": "builder:2134901541471719747",
+      "title": "Mvidia：从晶体管起步手搓一颗 GPU 的浏览器硬核小游戏",
+      "summary": "独立开发者打造的浏览器硬件模拟游戏，开局以一份荒诞的 CEO 备忘录切入，让原本应聘软件工程师的你从晶体管开始一步步搭建 GPU 架构。无需下载安装，打开网页即可直接上手游玩，非常适合对芯片原理与硬核解谜感兴趣的开发者体验。",
+      "source_url": "https://x.com/BrokeAIDev/status/2134901541471719747",
+      "author": "@BrokeAIDev",
+      "published_at": "2026-12-21T14:39:26+08:00",
+      "playable_url": "https://jaso1024.com/mvidia/",
+      "author_claim": "A browser game where you build a GPU, starting from transistors. It opens with a CEO memo: 'your resume said software engineer, but we need someone on the hardware side.'",
+      "verified_evidence": "本轮于北京时间 2026-12-21 晚间打开 https://jaso1024.com/mvidia/ （HTTP 200，标题「Mvidia」）。未在浏览器实机通玩。",
+      "score": 9,
+      "notes": "本轮窗口内发布，创意切入点极佳，直接在浏览器里从晶体管拼 GPU，点开即玩。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "verified_at": "2026-12-21T22:16:50+08:00"
+    },
+    {
+      "id": "builder:2135005314680262833",
+      "title": "FrankenSim Clarinet：纯抽象物理引擎模拟的可弹奏浏览器单簧管",
+      "summary": "作者基于 FrankenSim 通用物理积木模块，在浏览器中实时仿真并可视化一支单簧管的发声物理过程，同时支持键盘、鼠标、触屏乃至外接 MIDI 设备直接演奏，内置普契尼《托斯卡》选段演示。点开网页即可试听与实时弹奏。",
+      "source_url": "https://x.com/doodlestein/status/2135005314680262833",
+      "author": "@doodlestein",
+      "published_at": "2026-12-21T21:31:48+08:00",
+      "playable_url": "https://frankensim.org/clarinet/",
+      "author_claim": "Presenting my new clarinet simulation and visualization, made entirely from abstract, generic physics building blocks in FrankenSim. This one is also playable as a midi instrument!",
+      "verified_evidence": "本轮于北京时间 2026-12-21 晚间打开 https://frankensim.org/clarinet/ （HTTP 200，标题「Puccini · E lucevan le stelle — Clarinet | FrankenSim」，页面显示支持 Live synth / keyboard / mouse / touch）。未在浏览器实机发声测试。",
+      "score": 9,
+      "notes": "极客感与艺术感兼备的浏览器物理音频可视化项目，支持键盘与 MIDI 实时交互。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "verified_at": "2026-12-21T22:16:50+08:00"
+    },
+    {
+      "id": "builder:2134941049994826187",
+      "title": "ECHO 29：Three.js 实时 3D 驾驶舱互动科幻动画（3 分钟浏览器可玩）",
+      "summary": "独立创作者用 Three.js 打造的 3 分钟互动式科幻动画体验，把玩家直接放进实时渲染的 3D 太空驾驶舱中，通过锁定目标与开火操作推进剧情并营救滞留飞行员。无需安装客户端，打开网页即可在浏览器中直接游玩。",
+      "source_url": "https://x.com/aidoga_lab/status/2134941049994826187",
+      "author": "@aidoga_lab",
+      "published_at": "2026-12-21T17:16:26+08:00",
+      "playable_url": "https://space-cockpit.pages.dev/",
+      "author_claim": "ECHO 29 is finally playable! A 3-minute interactive sci-fi anime featuring a real-time 3D cockpit I built with @threejs. One pilot is still out there. Their fate is in your hands.",
+      "verified_evidence": "本轮于北京时间 2026-12-21 晚间解析原帖外链并打开 https://space-cockpit.pages.dev/ （HTTP 200，标题「Space Cockpit — ECHO 29 | MINAMO」）。未在浏览器实机通关。",
+      "score": 8,
+      "notes": "短小精悍的 3D 驾驶舱互动科幻短片，氛围感出色，点开即玩。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "verified_at": "2026-12-21T22:16:50+08:00"
+    },
+    {
+      "id": "builder:2134951565035528409",
+      "title": "Batman · Gotham After Dark：用 GPT-6.3 Astra 与 Three.js 打造的浏览器蝙蝠侠游戏",
+      "summary": "作者借助 GPT-6.3 Astra、Three.js 与 WebGL 2 在浏览器内完整构建了一款致敬蝙蝠侠的 3D 动作小游戏，主打哥谭暗夜氛围与纯网页端运行，免下载即可直接进入场景试玩，是近期 AI 辅助 3D 网页游戏开发的直观案例。",
+      "source_url": "https://x.com/zeeshan_utd/status/2134951565035528409",
+      "author": "@zeeshan_utd",
+      "published_at": "2026-12-21T17:58:13+08:00",
+      "playable_url": "https://gotham-after-dark-production.up.railway.app/#gotham",
+      "author_claim": "When astra 6.3 released, i made sure to create a game paying homage to my favourite superhero. Built completely on browser with @threejs + WebGL 2.",
+      "verified_evidence": "本轮于北京时间 2026-12-21 晚间解析原帖外链并打开 https://gotham-after-dark-production.up.railway.app/#gotham （HTTP 200，标题「Batman · Gotham After Dark」）。未在浏览器实机操控。",
+      "score": 8,
+      "notes": "基于 Three.js + WebGL 2 的直接可玩 3D 网页演示，展示近期新模型做 3D 场景的实操效果。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "verified_at": "2026-12-21T22:16:50+08:00"
+    },
+    {
+      "id": "builder:2135003777505894501",
+      "title": "Gitotal：一站聚合 GitHub、GitLab、Codeberg 等六大平台提交统计的小工具",
+      "summary": "日本独立开发者推出的多平台 Git 活跃度聚合工具，支持把 GitHub、GitLab、Gitea、Forgejo、Codeberg 与 Bitbucket 的公开代码统计汇总到同一视图展示，适合在多个开源托管平台同时维护项目的开发者快速生成统一档案。",
+      "source_url": "https://x.com/ro80t_dev/status/2135003777505894501",
+      "author": "@ro80t_dev",
+      "published_at": "2026-12-21T21:25:41+08:00",
+      "playable_url": "https://gitotal.com/",
+      "author_claim": "複数のGit関係のプラットフォームの統計をまとめて見れる「Gitotal」を作りました～ GitHub GitLab Gitea Forgejo Codeberg Bitbucketに対応しています。",
+      "verified_evidence": "本轮于北京时间 2026-12-21 晚间打开 https://gitotal.com/ （HTTP 200，标题「gitotal — all your Git stats in one place」）。未绑定个人账号实测统计结果。",
+      "score": 8,
+      "notes": "痛点明确、界面清爽的开发者实用小工具，覆盖主流与小众开源托管平台。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "verified_at": "2026-12-21T22:16:50+08:00"
+    },
+    {
+      "id": "builder:2135004513740402991",
+      "title": "トイレマネージャー（Toilet Manager）：化身洗手间管理员拯救路人的魔性网页小游戏",
+      "summary": "独立游戏开发者发布的轻松脑洞向浏览器小游戏，玩家扮演洗手间管理员在限定节奏内调度隔间、拯救人有三急的路人，支持日语与英语界面切换，点开即可直接开局并分享战绩，很适合摸鱼体验的轻量化作品。",
+      "source_url": "https://x.com/inside_of_pasta/status/2135004513740402991",
+      "author": "@inside_of_pasta",
+      "published_at": "2026-12-21T21:28:37+08:00",
+      "playable_url": "https://taraba-games.pages.dev/games/toilet-manager/",
+      "author_claim": "トイレの管理人となって人々を救うゲームを公開しました #ゲーム制作 #個人開発",
+      "verified_evidence": "本轮于北京时间 2026-12-21 晚间打开 https://taraba-games.pages.dev/games/toilet-manager/ （HTTP 200，标题「トイレマネージャー | Taraba Games」，页面含日英双语切换与开始按钮）。未在浏览器实机游玩。",
+      "score": 7,
+      "notes": "题材魔性好玩、打开即玩的轻量级独立网页游戏。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "verified_at": "2026-12-21T22:16:50+08:00"
     }
   ],
   "channel_meta": {},
   "source_meta": {
-    "window_start": "2026-12-20T22:10:05+08:00",
-    "window_end": "2026-12-21T10:10:08+08:00",
-    "slot": "morning",
+    "window_start": "2026-12-21T10:10:08+08:00",
+    "window_end": "2026-12-21T22:07:43+08:00",
+    "slot": "evening",
     "halfday_script": true,
     "morning_added": 6,
     "morning_item_count_before": 0,
-    "ingest_note": "morning append 2026-12-21: added 6 builder; kept prior 0 untouched."
+    "ingest_note": "evening append 2026-12-21: added 6 builder; kept prior 6 untouched.",
+    "evening_added": 6,
+    "evening_item_count_before": 6
   }
 }
