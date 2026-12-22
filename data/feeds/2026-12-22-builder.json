@@ -3,7 +3,7 @@
   "edition_date": "2026-12-22",
   "channel": "builder",
   "source": "halfday-script",
-  "generated_at": "2026-12-22T10:16:11+08:00",
+  "generated_at": "2026-12-22T22:06:53+08:00",
   "items": [
     {
       "id": "builder:2135153341860610055",
@@ -130,16 +130,126 @@
         "untested"
       ],
       "verified_at": "2026-12-22T10:15:50+08:00"
+    },
+    {
+      "id": "builder:v2ex-1266748",
+      "title": "Unbloat：用 Rust + Tauri 做的开源 Mac 清理工具，专查 Cursor / Codex / Claude 硬盘占用",
+      "summary": "独立开发者在 V2EX 开源了基于 Rust 与 Tauri 的 macOS 磁盘清理工具 Unbloat，专门为 Cursor、Codex、Claude、Windsurf、Antigravity 与本地模型目录编写识别规则，区分可安全移入废纸篓的渲染缓存与只读保护的会话数据，避免误删工作记录。",
+      "source_url": "https://www.v2ex.com/t/1266748",
+      "playable_url": "https://github.com/ljinkai/unbloat",
+      "author": "ljinkai",
+      "published_at": "2026-12-22T20:02:01+08:00",
+      "author_claim": "用 Rust 和 Tauri 写了个 Mac 小工具 Unbloat，给 Cursor、Codex、Orca、Claude、Antigravity、Windsurf 与本地模型目录逐个写了识别规则，支持区分渲染缓存与会话数据。",
+      "verified_evidence": "本轮于北京时间 2026-12-22 晚间核查 GitHub 仓库 https://github.com/ljinkai/unbloat （HTTP 200，简介为基于 Tauri & Rust 的 AI 客户端、本地大模型与开发缓存 Trash-first 桌面磁盘清理工具）及 V2EX 原帖 https://www.v2ex.com/t/1266748 。未在 macOS 实机安装运行。",
+      "score": 9,
+      "notes": "切中 AI 编程工具重度用户的真实痛点，源码开源且默认先移入废纸篓。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "verified_at": "2026-12-22T22:06:53+08:00"
+    },
+    {
+      "id": "builder:2135368229308748031",
+      "title": "Glyph Workshop：纯浏览器 WebGPU/WASM 推理的生成式 AI 矢量字体工作台",
+      "summary": "日本独立开发者上线了一款在浏览器本地直接推理的生成式 AI 矢量字体工作台，基于 WebGPU 与 WASM 运行，无需后端服务器即可根据参考风格生成字形轮廓、在线微调编辑，并直接导出为 OTF 或 WOFF 字体文件。",
+      "source_url": "https://x.com/4ba_ba_baba/status/2135368229308748031",
+      "playable_url": "https://glyph-workshop.shibadogcap.com/ui/",
+      "author": "@4ba_ba_baba",
+      "published_at": "2026-12-22T21:33:53+08:00",
+      "author_claim": "生成AIによるフォント生成のデモを作りました！ブラウザで直接推論します。",
+      "verified_evidence": "本轮于北京时间 2026-12-22 晚间核查在线页 https://glyph-workshop.shibadogcap.com/ui/ （HTTP 200，标题「字形生成」，页面说明为仅靠浏览器运行的 WebGPU/WASM 矢量字体生成与编辑工作室，支持参考风格生成轮廓并导出 OTF/WOFF）。未在浏览器实机推理测试。",
+      "score": 9,
+      "notes": "端侧 WebGPU AI 应用的扎实案例，打开网页即可直接体验字体生成与导出。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "verified_at": "2026-12-22T22:06:53+08:00"
+    },
+    {
+      "id": "builder:2135362874814124178",
+      "title": "「くしゃみ、がまん。」：考试时拼命忍住打喷嚏的日本独立浏览器小游戏",
+      "summary": "日本独立开发者做了一款脑洞清奇的免费免登录浏览器小游戏：考场上突然想打喷嚏，需要长按把喷嚏死死憋住，但憋得越久喷嚏威力越大，稍有松懈就会在安静考场瞬间社死，打开网页就能直接试玩。",
+      "source_url": "https://x.com/baga_king0/status/2135362874814124178",
+      "playable_url": "https://kushami.hitorikoubou.com/",
+      "author": "@baga_king0",
+      "published_at": "2026-12-22T21:12:37+08:00",
+      "author_claim": "ただ、くしゃみを我慢してテストを受けるゲームを作りました。",
+      "verified_evidence": "本轮于北京时间 2026-12-22 晚间核查在线页 https://kushami.hitorikoubou.com/ （HTTP 200，标题「くしゃみ、がまん。｜試験中にくしゃみをこらえるゲーム」，注明免费免注册浏览器游玩）。未在浏览器实机试玩。",
+      "score": 8,
+      "notes": "机制极简但反差感极强的日式休闲网页小游戏，零门槛上手。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "verified_at": "2026-12-22T22:06:53+08:00"
+    },
+    {
+      "id": "builder:2135342047934439530",
+      "title": "Meep Mesh Simplification：浏览器内实时压缩 27.8 万三角面 3D 斯坦福兔子的网格简化演示",
+      "summary": "开发者展示了在浏览器端实时运行的高精度 3D 网格简化在线演示，将 278,656 个三角面的封闭斯坦福兔子模型与 BinaryTopology 运行时简化副本并排对比，适合图形学与 WebGL 开发者直观体验端侧减面效果。",
+      "source_url": "https://x.com/SoftEngineer/status/2135342047934439530",
+      "playable_url": "https://meep.company-named.com/examples/mesh-simplification/",
+      "author": "@SoftEngineer",
+      "published_at": "2026-12-22T19:49:51+08:00",
+      "author_claim": "best in class mesh simplification, running in browser live demo.",
+      "verified_evidence": "本轮于北京时间 2026-12-22 晚间核查在线演示页 https://meep.company-named.com/examples/mesh-simplification/ （HTTP 200，标题「Mesh simplification · Meep」，页面说明展示 278,656 三角面斯坦福兔子及 BinaryTopology 运行时简化副本）。未在浏览器实机压测。",
+      "score": 8,
+      "notes": "硬核浏览器图形学实时演示，适合 3D 与游戏开发参考。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "verified_at": "2026-12-22T22:06:53+08:00"
+    },
+    {
+      "id": "builder:2135353837548609951",
+      "title": "Starfinder：可拖动时间轴的 SpaceX 星舰第 16 次试飞实时 3D 模拟与倒计时网页",
+      "summary": "独立开发者制作了 SpaceX 星舰第 16 次试飞（Flight 16）实时 3D 模拟与发射追踪网页，支持按本地时区查看倒计时、任务目标与历史发射窗口，并可拖动时间轴回看发射过程及水面着陆等异常状态推演。",
+      "source_url": "https://x.com/TrizzeLol/status/2135353837548609951",
+      "playable_url": "https://trizze.tv/starfinder/",
+      "author": "@TrizzeLol",
+      "published_at": "2026-12-22T20:36:42+08:00",
+      "author_claim": "I built a real-time 3D simulation of Starship Flight 16. It should react to any anomalies delivered on SpaceX stream like water landings and more. Go back in the timeline to see the launch and more.",
+      "verified_evidence": "本轮于北京时间 2026-12-22 晚间核查在线页 https://trizze.tv/starfinder/ （HTTP 200，标题「Starfinder | Next Starship launch and countdown」，提供本地时区倒计时与任务目标追踪）。未在浏览器实机操作时间轴。",
+      "score": 8,
+      "notes": "兼具数据可视化与 3D 交互体验的独立航天主题网页作品。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "verified_at": "2026-12-22T22:06:53+08:00"
+    },
+    {
+      "id": "builder:2135352151874392498",
+      "title": "3D Christmas Card：免登录、支持 11 种语言的 3D 拆礼物圣诞贺卡生成器",
+      "summary": "独立开发者做了款免注册、支持 11 种语言的 3D 互动圣诞贺卡网页，输入收件人名字和祝福语即可生成分享链接，对方打开后需要逐个拆开礼物盒找到隐藏星星，触发名字在夜空中点亮的惊喜动画。",
+      "source_url": "https://x.com/xvoyager_x/status/2135352151874392498",
+      "playable_url": "https://xmas.aether-reactor.com/",
+      "author": "@xvoyager_x",
+      "published_at": "2026-12-22T20:30:18+08:00",
+      "author_claim": "I made a little 3D Christmas card you can send to anyone. Add a name, pick a wish, share the link. They open presents until they find the surprise. Free, no sign-up, 11 languages.",
+      "verified_evidence": "本轮于北京时间 2026-12-22 晚间核查在线页 https://xmas.aether-reactor.com/ （HTTP 200，标题「A gift for you: make a 3D Christmas card」，说明可免费填写姓名生成分享链接，拆礼物找隐藏星星并在夜空点亮姓名）。未在浏览器实机生成贺卡。",
+      "score": 8,
+      "notes": "圣诞前夕非常应景的 Three.js 轻量互动贺卡，零门槛可直接使用。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "verified_at": "2026-12-22T22:06:53+08:00"
     }
   ],
   "channel_meta": {},
   "source_meta": {
-    "window_start": "2026-12-21T22:07:43+08:00",
-    "window_end": "2026-12-22T10:09:00+08:00",
-    "slot": "morning",
+    "window_start": "2026-12-22T10:09:00+08:00",
+    "window_end": "2026-12-22T22:02:25+08:00",
+    "slot": "evening",
     "halfday_script": true,
     "morning_added": 0,
     "morning_item_count_before": 7,
-    "ingest_note": "morning append 2026-12-22: added 0 builder; kept prior 7 untouched."
+    "ingest_note": "evening append 2026-12-22: added 6 builder; kept prior 7 untouched.",
+    "evening_added": 6,
+    "evening_item_count_before": 7
   }
 }

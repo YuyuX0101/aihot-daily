@@ -3,7 +3,7 @@
   "edition_date": "2026-12-22",
   "channel": "deals",
   "source": "halfday-script",
-  "generated_at": "2026-12-22T10:16:11+08:00",
+  "generated_at": "2026-12-22T22:06:53+08:00",
   "items": [
     {
       "id": "deal:claude-holiday-2x-reset-2026",
@@ -124,18 +124,44 @@
         "restrictions": "仅限线下到场参赛且需主办方审批名额；单人免费额度具体数额未在页面明写，以审核通过后的兑换说明为准，待核验。"
       },
       "verified_at": "2026-12-22T10:16:11+08:00"
+    },
+    {
+      "id": "deal:megaseek-100m-deepseek-v4-1-flash-free",
+      "title": "MegaSeek 免绑卡白送每日 1 亿 Token：DeepSeek V4.1 Flash（200K 上下文）OpenAI 兼容免费 API",
+      "summary": "第三方 API 服务 MegaSeek 推出零元免绑卡免费档，邮箱注册并通过人机验证后，每日提供 1 亿 Token 的 DeepSeek V4.1 Flash（200K 上下文）OpenAI 兼容接口额度，每天北京时间 08:00 重置，支持直连 Claude Code、Cursor、Cline 与 OpenCode。",
+      "source_url": "https://megaseek.dev/",
+      "playable_url": "https://megaseek.dev/",
+      "author": "MegaSeek 官方（线索 @NkaNkOMG）",
+      "published_at": "2026-12-22T17:43:40+08:00",
+      "author_claim": "100M tokens a day. Free. An OpenAI-compatible API. deepseek-v4.1-flash (200K context), $0 no card, 10 RPM, 3 requests at once, reset every day at 00:00 UTC.",
+      "verified_evidence": "本轮于北京时间 2026-12-22 晚间核查官方首页 https://megaseek.dev/ （HTTP 200）：页面明示免费档为 $0 no card、每日 100M tokens（仅计 deepseek-v4.1-flash 输入与输出 token）、200K 上下文、10 RPM、3 并发、每日 00:00 UTC（北京时间 08:00）重置，Base URL 为 https://api.megaseek.dev/v1，一邮箱限一账号；官方 FAQ 声称提示词与回复不落盘。未实测注册与调用。",
+      "score": 8,
+      "notes": "A 类大额免费 API 额度，注意属于第三方中转服务而非 DeepSeek 官方，切勿发送敏感或私有代码。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "deal": {
+        "threshold": "仅需邮箱注册（每邮箱限 1 个账号）并通过人机验证，无需绑定银行卡。",
+        "deadline": "长期免费档（每日 08:00 重置，官方未标注截止日）",
+        "regions": [],
+        "restrictions": "限速 10 RPM、3 并发，每日 1 亿 Token 仅限 deepseek-v4.1-flash；属第三方 API 代理服务（付费 Pass 仅支持加密货币结算），虽页面声称不落盘提示词，仍建议仅作非敏感场景备用额度，切勿提交私有或敏感代码。"
+      },
+      "verified_at": "2026-12-22T22:06:53+08:00"
     }
   ],
   "channel_meta": {
     "empty_message": "本次未找到同时满足最近12小时新鲜度与可核验要求的新优惠（不等于全网无优惠）。"
   },
   "source_meta": {
-    "window_start": "2026-12-21T22:07:43+08:00",
-    "window_end": "2026-12-22T10:09:00+08:00",
-    "slot": "morning",
+    "window_start": "2026-12-22T10:09:00+08:00",
+    "window_end": "2026-12-22T22:02:25+08:00",
+    "slot": "evening",
     "halfday_script": true,
     "morning_added": 5,
     "morning_item_count_before": 0,
-    "ingest_note": "morning append 2026-12-22: added 5 deals; kept prior 0 untouched."
+    "ingest_note": "evening append 2026-12-22: added 1 deals; kept prior 5 untouched.",
+    "evening_added": 1,
+    "evening_item_count_before": 5
   }
 }

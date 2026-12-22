@@ -3,8 +3,8 @@
   "edition_url": "e/2026-12-22.html",
   "counts": {
     "daily": 12,
-    "builder": 7,
-    "deals": 5
+    "builder": 13,
+    "deals": 6
   },
   "builder_items": [
     {
@@ -28,6 +28,32 @@
       "playable_url": "https://gicp.fun/s/6hm1hw/",
       "repo_url": null,
       "published_beijing": "2026-12-22 09:53 北京时间",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ]
+    },
+    {
+      "id": "builder:2135368229308748031",
+      "title": "Glyph Workshop：纯浏览器 WebGPU/WASM 推理的生成式 AI 矢量字体工作台",
+      "author": "@4ba_ba_baba",
+      "source_url": "https://x.com/4ba_ba_baba/status/2135368229308748031",
+      "playable_url": "https://glyph-workshop.shibadogcap.com/ui/",
+      "repo_url": null,
+      "published_beijing": "2026-12-22 21:33 北京时间",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ]
+    },
+    {
+      "id": "builder:v2ex-1266748",
+      "title": "Unbloat：用 Rust + Tauri 做的开源 Mac 清理工具，专查 Cursor / Codex / Claude 硬盘占用",
+      "author": "ljinkai",
+      "source_url": "https://www.v2ex.com/t/1266748",
+      "playable_url": "https://github.com/ljinkai/unbloat",
+      "repo_url": null,
+      "published_beijing": "2026-12-22 20:02 北京时间",
       "verification_tags": [
         "author_claim",
         "untested"
@@ -93,6 +119,58 @@
       "playable_url": "https://github.com/realTaki/cua-mcp-server",
       "repo_url": null,
       "published_beijing": "2026-12-22 09:48 北京时间",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ]
+    },
+    {
+      "id": "builder:2135342047934439530",
+      "title": "Meep Mesh Simplification：浏览器内实时压缩 27.8 万三角面 3D 斯坦福兔子的网格简化演示",
+      "author": "@SoftEngineer",
+      "source_url": "https://x.com/SoftEngineer/status/2135342047934439530",
+      "playable_url": "https://meep.company-named.com/examples/mesh-simplification/",
+      "repo_url": null,
+      "published_beijing": "2026-12-22 19:49 北京时间",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ]
+    },
+    {
+      "id": "builder:2135352151874392498",
+      "title": "3D Christmas Card：免登录、支持 11 种语言的 3D 拆礼物圣诞贺卡生成器",
+      "author": "@xvoyager_x",
+      "source_url": "https://x.com/xvoyager_x/status/2135352151874392498",
+      "playable_url": "https://xmas.aether-reactor.com/",
+      "repo_url": null,
+      "published_beijing": "2026-12-22 20:30 北京时间",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ]
+    },
+    {
+      "id": "builder:2135353837548609951",
+      "title": "Starfinder：可拖动时间轴的 SpaceX 星舰第 16 次试飞实时 3D 模拟与倒计时网页",
+      "author": "@TrizzeLol",
+      "source_url": "https://x.com/TrizzeLol/status/2135353837548609951",
+      "playable_url": "https://trizze.tv/starfinder/",
+      "repo_url": null,
+      "published_beijing": "2026-12-22 20:36 北京时间",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ]
+    },
+    {
+      "id": "builder:2135362874814124178",
+      "title": "「くしゃみ、がまん。」：考试时拼命忍住打喷嚏的日本独立浏览器小游戏",
+      "author": "@baga_king0",
+      "source_url": "https://x.com/baga_king0/status/2135362874814124178",
+      "playable_url": "https://kushami.hitorikoubou.com/",
+      "repo_url": null,
+      "published_beijing": "2026-12-22 21:12 北京时间",
       "verification_tags": [
         "author_claim",
         "untested"
