@@ -11,6 +11,13 @@
   },
   "posts": [
     {
+      "id": "2135116346262430156",
+      "handle": "thsottiaux",
+      "published_at": "2026-12-21T20:53:00+00:00",
+      "text": "Big day for cyber defenders. We're bringing new frontier capabilities to Daybreak Blue & Red.",
+      "summary": "Tibo 引用 OpenAI 发布 GPT-6.2 Cyber 的帖子，称今天对网络安全防御者是重要的一天，他们正在把新的前沿能力带到 Daybreak Blue 和 Daybreak Red。被引用的 OpenAI 原帖称，GPT-6.2 Cyber 是其在发现漏洞、编写补丁并在发布前对修复做红队测试方面最好的模型，同时扩大 Daybreak Blue alpha 对 GPT-6 Astra 和 GPT-6.1 Sol 的范围，并计划明年把更多网络安全关键模型更广泛地提供给防御者。这是 Tibo 对官方发布的转发评论。"
+    },
+    {
       "id": "2134922280706945312",
       "handle": "thsottiaux",
       "published_at": "2026-12-21T08:01:51+00:00",
@@ -1895,5 +1902,5 @@
     }
   ],
   "source": "bot",
-  "checked_at": "2026-12-21T14:09:23+00:00"
+  "checked_at": "2026-12-22T02:15:49+00:00"
 }
