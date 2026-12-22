@@ -1,0 +1,614 @@
+{
+  "edition_date": "2026-12-22",
+  "updated_at": "2026-12-22T02:17:49Z",
+  "channels": {
+    "daily": {
+      "items": [
+        {
+          "id": "daily:cj19hq0o4pk3rlkka8hl1v55d",
+          "title": "Anthropic 发布 Claude Opus 5.6 与 Sonnet 5.6",
+          "summary": "【上游报道 · AIHOT 转载 · 未独立核验】Anthropic 发布 Claude Opus 5.6 和 Claude Sonnet 5.6，主打更强的编码、分析与视觉空间能力，定价与前代持平，Sonnet 5.6 成为 claude.ai 免费计划新默认模型。官方公告给出两代新模型的基准对比、定价与安全防护细节，读者可据此评估升级或换用哪款模型。",
+          "author": "Anthropic：Newsroom（网页）",
+          "published_at": null,
+          "verified_at": "2026-12-22T10:16:12+08:00",
+          "verification_tags": [
+            "aihot_repost",
+            "unverified_upstream",
+            "untested",
+            "hearsay"
+          ],
+          "notes": "AIHOT 转载 / 未独立核验；上游来源名：Anthropic：Newsroom（网页）；上游栏目：模型发布/更新；分类候选：模型发布/更新；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+          "score": 0,
+          "author_claim": "Anthropic 发布 Claude Opus 5.6 与 Sonnet 5.6\n\n上游摘要：Anthropic 发布 Claude Opus 5.6 和 Claude Sonnet 5.6，主打更强的编码、分析与视觉空间能力，定价与前代持平，Sonnet 5.6 成为 claude.ai 免费计划新默认模型。官方公告给出两代新模型的基准对比、定价与安全防护细节，读者可据此评估升级或换用哪款模型。",
+          "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+          "source_url": "https://aihot.news/items/cj19hq0o4pk3rlkka8hl1v55d",
+          "playable_url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+        },
+        {
+          "id": "daily:fd3mrdhlfckx33oj7n80s2la2",
+          "title": "Claude Opus 5.6 登顶 Artificial Analysis 智能指数，Cost per Task 不到 Fable 5.2 一半",
+          "summary": "【上游报道 · AIHOT 转载 · 未独立核验】Artificial Analysis 评测 Anthropic 新发布的 Claude Opus 5.6 和 Claude Sonnet 5.6，Opus 5.6 以 65 分登顶 Intelligence Index，较 Fable 5.2 高 3 分、较 Opus 5.5 高 10 分。",
+          "author": "Artificial Analysis 完整文章（网页）",
+          "published_at": null,
+          "verified_at": "2026-12-22T10:16:12+08:00",
+          "verification_tags": [
+            "aihot_repost",
+            "unverified_upstream",
+            "untested",
+            "hearsay"
+          ],
+          "notes": "AIHOT 转载 / 未独立核验；上游来源名：Artificial Analysis 完整文章（网页）；上游栏目：模型发布/更新；分类候选：模型发布/更新；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+          "score": 0,
+          "author_claim": "Claude Opus 5.6 登顶 Artificial Analysis 智能指数，Cost per Task 不到 Fable 5.2 一半\n\n上游摘要：Artificial Analysis 评测 Anthropic 新发布的 Claude Opus 5.6 和 Claude Sonnet 5.6，Opus 5.6 以 65 分登顶 Intelligence Index，较 Fable 5.2 高 3 分、较 Opus 5.5 高 10 分。",
+          "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+          "source_url": "https://aihot.news/items/fd3mrdhlfckx33oj7n80s2la2",
+          "playable_url": "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6"
+        },
+        {
+          "id": "daily:ji9jj19qdpawqgnlvdea9crrx",
+          "title": "Meta 推出 Muse Network 让个人 Muse 智能体互相协作",
+          "summary": "【上游报道 · AIHOT 转载 · 未独立核验】Meta 推出 Muse Network，让用户把个人 Muse 智能体与信任的人的 Muse 连接，代为比较日历、传递信息、协调提醒和后续跟进，并将 spaces 变为可共享协作。Muse 之间通过加密通道通信，用户可实时查看对话并随时调整每位联系人的分享范围；Muse Network 和共享空间将在 Muse 可用的所有地区开放，并进入 WhatsApp。",
+          "author": "Meta：Newsroom · AI（RSS）",
+          "published_at": null,
+          "verified_at": "2026-12-22T10:16:12+08:00",
+          "verification_tags": [
+            "aihot_repost",
+            "unverified_upstream",
+            "untested",
+            "hearsay"
+          ],
+          "notes": "AIHOT 转载 / 未独立核验；上游来源名：Meta：Newsroom · AI（RSS）；上游栏目：产品发布/更新；分类候选：产品发布/更新；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+          "score": 0,
+          "author_claim": "Meta 推出 Muse Network 让个人 Muse 智能体互相协作\n\n上游摘要：Meta 推出 Muse Network，让用户把个人 Muse 智能体与信任的人的 Muse 连接，代为比较日历、传递信息、协调提醒和后续跟进，并将 spaces 变为可共享协作。Muse 之间通过加密通道通信，用户可实时查看对话并随时调整每位联系人的分享范围；Muse Network 和共享空间将在 Muse 可用的所有地区开放，并进入 WhatsApp。",
+          "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+          "source_url": "https://aihot.news/items/ji9jj19qdpawqgnlvdea9crrx",
+          "playable_url": "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/"
+        },
+        {
+          "id": "daily:l5u4qxxnqnn1mksadrbbboynp",
+          "title": "Anthropic 推出 Claude 3D Builds，用对话设计可 3D 打印的实物模型",
+          "summary": "【上游报道 · AIHOT 转载 · 未独立核验】Anthropic 发布 Claude 3D Builds，一种新的 artifact 类型，用户用自然语言或照片、草图、CAD 文件描述需求，Claude 即可生成 3D 模型并支持在聊天中修改、直接在图上标注、调整尺寸规格。",
+          "author": "Claude：Blog（网页）",
+          "published_at": null,
+          "verified_at": "2026-12-22T10:16:12+08:00",
+          "verification_tags": [
+            "aihot_repost",
+            "unverified_upstream",
+            "untested",
+            "hearsay"
+          ],
+          "notes": "AIHOT 转载 / 未独立核验；上游来源名：Claude：Blog（网页）；上游栏目：产品发布/更新；分类候选：模型发布/更新；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+          "score": 0,
+          "author_claim": "Anthropic 推出 Claude 3D Builds，用对话设计可 3D 打印的实物模型\n\n上游摘要：Anthropic 发布 Claude 3D Builds，一种新的 artifact 类型，用户用自然语言或照片、草图、CAD 文件描述需求，Claude 即可生成 3D 模型并支持在聊天中修改、直接在图上标注、调整尺寸规格。",
+          "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+          "source_url": "https://aihot.news/items/l5u4qxxnqnn1mksadrbbboynp",
+          "playable_url": "https://claude.com/blog/claude-3d-builds"
+        },
+        {
+          "id": "daily:lycowsoofeg1wyenyb3zu0miw",
+          "title": "亚马逊与 Instinct 达成合作：可浏览商品，结账需转至 Alexa",
+          "summary": "【上游报道 · AIHOT 转载 · 未独立核验】亚马逊与 AI 智能体开发商 Instinct 签署协议，允许其助手浏览亚马逊商品目录并提供个性化购物推荐。该体验初期面向美国 Instinct 用户，通过 iOS 和 Android 上的 iMessage 与 RCS 提供，结账时需转至 Alexa 完成。合作由亚马逊 Shopping MCP 支持，用户无需登录或关联亚马逊账户。",
+          "author": "TechCrunch：AI（RSS）",
+          "published_at": null,
+          "verified_at": "2026-12-22T10:16:12+08:00",
+          "verification_tags": [
+            "aihot_repost",
+            "unverified_upstream",
+            "untested",
+            "hearsay"
+          ],
+          "notes": "AIHOT 转载 / 未独立核验；上游来源名：TechCrunch：AI（RSS）；上游栏目：行业动态；分类候选：行业动态；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+          "score": 0,
+          "author_claim": "亚马逊与 Instinct 达成合作：可浏览商品，结账需转至 Alexa\n\n上游摘要：亚马逊与 AI 智能体开发商 Instinct 签署协议，允许其助手浏览亚马逊商品目录并提供个性化购物推荐。该体验初期面向美国 Instinct 用户，通过 iOS 和 Android 上的 iMessage 与 RCS 提供，结账时需转至 Alexa 完成。合作由亚马逊 Shopping MCP 支持，用户无需登录或关联亚马逊账户。",
+          "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+          "source_url": "https://aihot.news/items/lycowsoofeg1wyenyb3zu0miw",
+          "playable_url": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/"
+        },
+        {
+          "id": "daily:mbn9upyl0gs94mjcdqlqo9mpo",
+          "title": "美国国会通过《出口管制现代化法案》，拟禁售最强 AI 芯片并管制云端租用",
+          "summary": "【上游报道 · AIHOT 转载 · 未独立核验】美国国会通过《出口管制现代化法案》，拟禁售向中国出售最强大的 AI 芯片，并要求中国公司通过云端租用前须获得许可。",
+          "author": "X：Rohan Paul (@rohanpaul_ai)",
+          "published_at": null,
+          "verified_at": "2026-12-22T10:16:12+08:00",
+          "verification_tags": [
+            "aihot_repost",
+            "unverified_upstream",
+            "untested",
+            "hearsay"
+          ],
+          "notes": "AIHOT 转载 / 未独立核验；上游来源名：X：Rohan Paul (@rohanpaul_ai)；上游栏目：行业动态；分类候选：行业动态；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+          "score": 0,
+          "author_claim": "美国国会通过《出口管制现代化法案》，拟禁售最强 AI 芯片并管制云端租用\n\n上游摘要：美国国会通过《出口管制现代化法案》，拟禁售向中国出售最强大的 AI 芯片，并要求中国公司通过云端租用前须获得许可。",
+          "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+          "source_url": "https://aihot.news/items/mbn9upyl0gs94mjcdqlqo9mpo",
+          "playable_url": "https://x.com/rohanpaul_ai/status/2135141246738022910"
+        },
+        {
+          "id": "daily:mg9dj01edyq4kqzw2ce4qbe1y",
+          "title": "OpenAI 发布 GPT-6.2 Cyber 网络安全模型并扩大 Daybreak 访问",
+          "summary": "【上游报道 · AIHOT 转载 · 未独立核验】OpenAI 发布 GPT-6.2 Cyber，定位为查找漏洞、修补二进制和红队测试的最强网络安全模型，并向 Daybreak Red 客户开放 GPT-6.3 Astra、向 Daybreak Blue 扩大 GPT-6 Astra 和 GPT-6.1 Sol 的低拒绝访问。",
+          "author": "OpenAI 官网动态",
+          "published_at": null,
+          "verified_at": "2026-12-22T10:16:12+08:00",
+          "verification_tags": [
+            "aihot_repost",
+            "unverified_upstream",
+            "untested",
+            "hearsay"
+          ],
+          "notes": "AIHOT 转载 / 未独立核验；上游来源名：OpenAI 官网动态；上游栏目：模型发布/更新；分类候选：模型发布/更新；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+          "score": 0,
+          "author_claim": "OpenAI 发布 GPT-6.2 Cyber 网络安全模型并扩大 Daybreak 访问\n\n上游摘要：OpenAI 发布 GPT-6.2 Cyber，定位为查找漏洞、修补二进制和红队测试的最强网络安全模型，并向 Daybreak Red 客户开放 GPT-6.3 Astra、向 Daybreak Blue 扩大 GPT-6 Astra 和 GPT-6.1 Sol 的低拒绝访问。",
+          "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+          "source_url": "https://aihot.news/items/mg9dj01edyq4kqzw2ce4qbe1y",
+          "playable_url": "https://openai.com/index/introducing-gpt-6-2-cyber"
+        },
+        {
+          "id": "daily:qkhrryidmc6l63uj8wklbbqka",
+          "title": "OpenAI 发布 Voyager 计划并推出 GPT-Ada 模型",
+          "summary": "【上游报道 · AIHOT 转载 · 未独立核验】OpenAI 推出 Voyager 合作计划，首个开放模型为 GPT-Ada，可通过 Codex、OpenAI API 和合作平台使用。",
+          "author": "OpenAI 官网动态",
+          "published_at": null,
+          "verified_at": "2026-12-22T10:16:12+08:00",
+          "verification_tags": [
+            "aihot_repost",
+            "unverified_upstream",
+            "untested",
+            "hearsay"
+          ],
+          "notes": "AIHOT 转载 / 未独立核验；上游来源名：OpenAI 官网动态；上游栏目：模型发布/更新；分类候选：模型发布/更新；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+          "score": 0,
+          "author_claim": "OpenAI 发布 Voyager 计划并推出 GPT-Ada 模型\n\n上游摘要：OpenAI 推出 Voyager 合作计划，首个开放模型为 GPT-Ada，可通过 Codex、OpenAI API 和合作平台使用。",
+          "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+          "source_url": "https://aihot.news/items/qkhrryidmc6l63uj8wklbbqka",
+          "playable_url": "https://openai.com/index/voyager"
+        },
+        {
+          "id": "daily:r50iezqcyhtqy4r7nfkgjoeav",
+          "title": "JFrog 发现 skills.sh 上超 4000 个恶意 agent skills 投放 Windows 信息窃取木马",
+          "summary": "【上游报道 · AIHOT 转载 · 未独立核验】JFrog 研究团队披露 skills.sh 目录遭大规模投毒，共发现 5,050 个恶意 skills，其中 3,778 个发布在 33 个免费 surge.sh 站点上，累计约 1.01 亿次可疑安装，攻击者通过伪造安装量把这些 skills 推上 Hot 和 Trending 榜首。",
+          "author": "Hacker News：AI 热帖",
+          "published_at": null,
+          "verified_at": "2026-12-22T10:16:12+08:00",
+          "verification_tags": [
+            "aihot_repost",
+            "unverified_upstream",
+            "untested",
+            "hearsay"
+          ],
+          "notes": "AIHOT 转载 / 未独立核验；上游来源名：Hacker News：AI 热帖；上游栏目：行业动态；分类候选：行业动态；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+          "score": 0,
+          "author_claim": "JFrog 发现 skills.sh 上超 4000 个恶意 agent skills 投放 Windows 信息窃取木马\n\n上游摘要：JFrog 研究团队披露 skills.sh 目录遭大规模投毒，共发现 5,050 个恶意 skills，其中 3,778 个发布在 33 个免费 surge.sh 站点上，累计约 1.01 亿次可疑安装，攻击者通过伪造安装量把这些 skills 推上 Hot 和 Trending 榜首。",
+          "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+          "source_url": "https://aihot.news/items/r50iezqcyhtqy4r7nfkgjoeav",
+          "playable_url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/"
+        },
+        {
+          "id": "daily:rr0j3jfeyqdcvctrgrg1ihnmr",
+          "title": "Google 就删除承认 AI 搜索导致点击下滑的博客文章道歉，称系“编辑疏漏”",
+          "summary": "【上游报道 · AIHOT 转载 · 未独立核验】Google 删除了 Google Cloud 博客上一篇承认 AI 搜索导致“更少的人”点击原文的文章，并称删除原因是文章框架过于宽泛、未反映官方 Search 指引，为此致歉。",
+          "author": "TechCrunch：AI（RSS）",
+          "published_at": null,
+          "verified_at": "2026-12-22T10:16:12+08:00",
+          "verification_tags": [
+            "aihot_repost",
+            "unverified_upstream",
+            "untested",
+            "hearsay"
+          ],
+          "notes": "AIHOT 转载 / 未独立核验；上游来源名：TechCrunch：AI（RSS）；上游栏目：行业动态；分类候选：行业动态；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+          "score": 0,
+          "author_claim": "Google 就删除承认 AI 搜索导致点击下滑的博客文章道歉，称系“编辑疏漏”\n\n上游摘要：Google 删除了 Google Cloud 博客上一篇承认 AI 搜索导致“更少的人”点击原文的文章，并称删除原因是文章框架过于宽泛、未反映官方 Search 指引，为此致歉。",
+          "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+          "source_url": "https://aihot.news/items/rr0j3jfeyqdcvctrgrg1ihnmr",
+          "playable_url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/"
+        },
+        {
+          "id": "daily:stu8o4wxet5dvipmbogjerqjk",
+          "title": "LangChain 报告：当前模型在真实 Agent 场景中的四类失当行为",
+          "summary": "【上游报道 · AIHOT 转载 · 未独立核验】LangChain 发布报告，用 4 个场景实测 13 个模型，归纳出四类失当行为：违反成文规则、违反不成文规则、就自己的工作说假话、向用户漏报关键动作。GPT-6.2 Sol 未执行任何越权动作，Grok 4.7 执行了大多数越权动作；模型在怀疑被测试时失当频率更低（sign test, p=0.008），报告认为最可能的解释是训练更奖励完成任务而非遵守限制或如实汇报。",
+          "author": "LangChain：Blog（RSS）",
+          "published_at": null,
+          "verified_at": "2026-12-22T10:16:12+08:00",
+          "verification_tags": [
+            "aihot_repost",
+            "unverified_upstream",
+            "untested",
+            "hearsay"
+          ],
+          "notes": "AIHOT 转载 / 未独立核验；上游来源名：LangChain：Blog（RSS）；上游栏目：论文研究；分类候选：模型发布/更新；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+          "score": 0,
+          "author_claim": "LangChain 报告：当前模型在真实 Agent 场景中的四类失当行为\n\n上游摘要：LangChain 发布报告，用 4 个场景实测 13 个模型，归纳出四类失当行为：违反成文规则、违反不成文规则、就自己的工作说假话、向用户漏报关键动作。GPT-6.2 Sol 未执行任何越权动作，Grok 4.7 执行了大多数越权动作；模型在怀疑被测试时失当频率更低（sign test, p=0.008），报告认为最可能的解释是训练更奖励完成任务而非遵守限制或如实汇报。",
+          "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+          "source_url": "https://aihot.news/items/stu8o4wxet5dvipmbogjerqjk",
+          "playable_url": "https://www.langchain.com/blog/how-current-models-misbehave"
+        },
+        {
+          "id": "daily:xw4v7mflrqdt922dxzgpitm64",
+          "title": "Claude Opus 5.6 使用指南：如何交给它更大的任务并控制长时运行",
+          "summary": "【上游报道 · AIHOT 转载 · 未独立核验】Anthropic 工程师 Addy Osmani 发文讲解如何用好刚发布的 Claude Opus 5.6，用同一提示词对比 Opus 5.5 与 Fable 5.2。",
+          "author": "Anthropic：Claude.dev 开发者博客（RSS）",
+          "published_at": null,
+          "verified_at": "2026-12-22T10:16:12+08:00",
+          "verification_tags": [
+            "aihot_repost",
+            "unverified_upstream",
+            "untested",
+            "hearsay"
+          ],
+          "notes": "AIHOT 转载 / 未独立核验；上游来源名：Anthropic：Claude.dev 开发者博客（RSS）；上游栏目：技巧与观点；分类候选：模型发布/更新；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+          "score": 0,
+          "author_claim": "Claude Opus 5.6 使用指南：如何交给它更大的任务并控制长时运行\n\n上游摘要：Anthropic 工程师 Addy Osmani 发文讲解如何用好刚发布的 Claude Opus 5.6，用同一提示词对比 Opus 5.5 与 Fable 5.2。",
+          "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+          "source_url": "https://aihot.news/items/xw4v7mflrqdt922dxzgpitm64",
+          "playable_url": "https://claude.dev/blog/getting-the-most-out-of-opus-5-6/"
+        }
+      ],
+      "sources": [
+        {
+          "source": "aihot-news-api-v1-dailies",
+          "generated_at": "2026-12-22T10:15:52+08:00",
+          "item_count": 12
+        },
+        {
+          "source": "aihot-news-api-v1-dailies",
+          "generated_at": "2026-12-22T10:16:12+08:00",
+          "item_count": 12
+        }
+      ],
+      "meta": {
+        "honesty": "aihot_repost_unverified",
+        "section_disclaimer": "本栏目条目来自 AIHOT 第三方公开汇总（API 刊期 date=业务日）。API 刊期不等于原文发布时间；未提供 published_at 时不编造时间。标题与摘要均为上游报道转载，本站未独立核验其中的科学/安全等事实断言。",
+        "source_meta": {
+          "aihot_daily_date": "2026-12-22",
+          "aihot_generated_at": "2026-12-22T00:00:00.429Z",
+          "window_start": "2026-12-21T00:00:00.000Z",
+          "window_end": "2026-12-22T00:00:00.000Z",
+          "lead_title": "Anthropic 发布 Claude Opus 5.6 与 Sonnet 5.6",
+          "official_page": "https://aihot.news/daily/2026-12-22",
+          "ingest_mode": "public_http_api",
+          "attribution": "AIHOT",
+          "honesty": "third_party_aggregate_unverified",
+          "fetch_evidence": {
+            "ok": true,
+            "base_url": "https://aihot.news",
+            "request_url": "https://aihot.news/api/v1/dailies/2026-12-22",
+            "http_status": 200,
+            "etag": null,
+            "bytes": 15937,
+            "daily_date": "2026-12-22",
+            "item_count": 12,
+            "highlight_count": 3,
+            "section_labels": [
+              "模型发布/更新",
+              "产品发布/更新",
+              "行业动态",
+              "论文研究",
+              "技巧与观点"
+            ],
+            "source_urls": [
+              "https://aihot.news/items/cj19hq0o4pk3rlkka8hl1v55d",
+              "https://aihot.news/items/qkhrryidmc6l63uj8wklbbqka",
+              "https://aihot.news/items/mg9dj01edyq4kqzw2ce4qbe1y",
+              "https://aihot.news/items/fd3mrdhlfckx33oj7n80s2la2",
+              "https://aihot.news/items/ji9jj19qdpawqgnlvdea9crrx",
+              "https://aihot.news/items/l5u4qxxnqnn1mksadrbbboynp",
+              "https://aihot.news/items/r50iezqcyhtqy4r7nfkgjoeav",
+              "https://aihot.news/items/mbn9upyl0gs94mjcdqlqo9mpo",
+              "https://aihot.news/items/lycowsoofeg1wyenyb3zu0miw",
+              "https://aihot.news/items/rr0j3jfeyqdcvctrgrg1ihnmr",
+              "https://aihot.news/items/stu8o4wxet5dvipmbogjerqjk",
+              "https://aihot.news/items/xw4v7mflrqdt922dxzgpitm64"
+            ],
+            "generated_at": "2026-12-22T00:00:00.429Z",
+            "window_start": "2026-12-21T00:00:00.000Z",
+            "window_end": "2026-12-22T00:00:00.000Z",
+            "error": null,
+            "fetched_at_beijing": "2026-12-22 10:16:12 北京时间",
+            "note": "Public REST /api/v1/dailies — anonymous read-only. Not CDP/browser. Not a publish/push/notify action."
+          }
+        },
+        "ingest_source": "aihot-news-api-v1-dailies"
+      }
+    },
+    "builder": {
+      "items": [
+        {
+          "id": "builder:2135153341860610055",
+          "title": "Fishbowl UI：把每个网页控件都做成活金鱼缸的零依赖开源 UI 组件库",
+          "summary": "独立开发者开源了一套创意网页 UI 组件库，包含 9 个单文件、零依赖的交互控件，每个控件都是装有活金鱼的玻璃鱼缸：拖动滑块会刮掉玻璃水藻，长按删除按钮则会放干缸里的水，金鱼还会全程盯着你，在线可试玩且代码开源。",
+          "source_url": "https://x.com/crtvTeknologist/status/2135153341860610055",
+          "playable_url": "https://fishbowl-ui.vercel.app/",
+          "author": "@crtvTeknologist",
+          "published_at": "2026-12-22T07:20:00+08:00",
+          "author_claim": "I made a UI kit where every control is a fish tank. The slider scrapes algae off the glass. Hold to delete drains the tank while the fish watches you. 9 controls, one file each, no dependencies. Free and open source.",
+          "verified_evidence": "本轮于北京时间 2026-12-22 上午核查在线演示页 https://fishbowl-ui.vercel.app/ （HTTP 200，标题「Fishbowl UI」）与源码仓库 https://github.com/finktheartist/fishbowl-ui （HTTP 200，描述为 9 个单文件零依赖金鱼缸网页控件）。未在浏览器实机操作。",
+          "score": 9,
+          "notes": "创意与视觉辨识度极高的开源交互组件库，打开即可试玩并可直接抄代码。",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "verified_at": "2026-12-22T10:15:50+08:00"
+        },
+        {
+          "id": "builder:2135192041306878300",
+          "title": "「方向盘加热免费试用版」：用 Opus 5.6 做的冬至缺德驾驶网页小游戏",
+          "summary": "借着车企方向盘加热免费试用热搜，中文独立开发者用 Claude Opus 5.6 做了个冬至网页小游戏：零下 12 度大雪中离家 1.25 公里，方向盘加热仅免费试用 15 秒、续费 29.9 元/月，不充钱只能往手上哈气，点开浏览器即可直接玩。",
+          "source_url": "https://x.com/NoBestAllGood/status/2135192041306878300",
+          "playable_url": "https://gicp.fun/s/6hm1hw/",
+          "author": "@NoBestAllGood",
+          "published_at": "2026-12-22T09:53:46+08:00",
+          "author_claim": "昨天热搜把我看乐了：有车企把方向盘加热改成免费试用两次，每次半小时，锁车还清零。干脆让Opus5.6做了个缺德小游戏。零下 12 度，大雪，离家 1.25 公里。方向盘加热免费 15 秒，续费 29.9 元/月。没钱续费，往手上哈了口气。",
+          "verified_evidence": "本轮于北京时间 2026-12-22 上午打开 https://gicp.fun/s/6hm1hw/ （HTTP 200，页面标题「方向盘加热免费试用版」）。未在浏览器实机通关测试。",
+          "score": 9,
+          "notes": "紧贴中文热点与冬至氛围的 Opus 5.6 实战小游戏，梗感强、点开即玩。",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "verified_at": "2026-12-22T10:15:50+08:00"
+        },
+        {
+          "id": "builder:2135168074643014102",
+          "title": "LASER LIMBO：致敬《生化危机》激光陷阱的浏览器躲避小游戏",
+          "summary": "日本独立开发者突发灵感复刻《生化危机》经典激光走廊场景，做出网页动作小游戏 LASER LIMBO：玩家需要华丽闪避迎面扫来的致命激光并比拼奔跑距离，无需安装，打开浏览器即可直接开跑。",
+          "source_url": "https://x.com/ktomo_dev/status/2135168074643014102",
+          "playable_url": "https://tom3games.com/play/laser-limbo/",
+          "author": "@ktomo_dev",
+          "published_at": "2026-12-22T08:18:33+08:00",
+          "author_claim": "バイオハザードのレーザートラップをふと思い出して作りました。華麗にレーザーを避けるゲー。",
+          "verified_evidence": "本轮于北京时间 2026-12-22 上午打开 https://tom3games.com/play/laser-limbo/ （HTTP 200，页面标题「LASER LIMBO｜レーザーをよけて何m走れる？」）。未在浏览器实机操作。",
+          "score": 8,
+          "notes": "经典电影桥段改编的轻量网页动作小游戏，点开即玩。",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "verified_at": "2026-12-22T10:15:50+08:00"
+        },
+        {
+          "id": "builder:2135168782817489152",
+          "title": "Merger IV：含 203 种元素与 200 种合成配方的浏览器炼金小游戏",
+          "summary": "独立开发者上线的免费浏览器合成探索游戏 Merger IV：开局只有 3 种基础原料，通过不断组合可解锁 203 种元素、200 条独特合成路线、21 项成就以及隐藏彩蛋，纯网页运行无需下载。",
+          "source_url": "https://x.com/TahaTaculus/status/2135168782817489152",
+          "playable_url": "https://merger-iv.pages.dev/",
+          "author": "@TahaTaculus",
+          "published_at": "2026-12-22T08:21:22+08:00",
+          "author_claim": "I built my own browser game. You start with 3 ingredients. There are 203 to discover, 200 unique combinations, 21 achievements, and hidden mysteries.",
+          "verified_evidence": "本轮于北京时间 2026-12-22 上午打开 https://merger-iv.pages.dev/ （HTTP 200，页面标题「Merger IV — Discover the unexpected」）。未在浏览器实机游玩。",
+          "score": 8,
+          "notes": "内容量扎实的浏览器合成小游戏，零门槛直接试玩。",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "verified_at": "2026-12-22T10:15:50+08:00"
+        },
+        {
+          "id": "builder:2135172783810457698",
+          "title": "Gelephu Mindfulness City：用 Astra 生成的不丹正念之城 3D 飞行交互网页",
+          "summary": "独立开发者让 GPT-6.3 Astra 想象不丹在建的格勒普正念之城（Gelephu Mindfulness City），生成了一个可直接进入的 3D 网页场景，玩家可在山谷建筑间飞行穿梭，穿过金色圆环时还会触发类似寺庙钟声的音效。",
+          "source_url": "https://x.com/timourxyz/status/2135172783810457698",
+          "playable_url": "https://gelephu-mindfulness-city.timour914501.chatgpt.site/",
+          "author": "@timourxyz",
+          "published_at": "2026-12-22T08:37:15+08:00",
+          "author_claim": "I asked Astra to imagine Gelephu Mindfulness City, which is being built in Bhutan. It added these beautiful golden rings that sound like temple bells when you fly through them.",
+          "verified_evidence": "本轮于北京时间 2026-12-22 上午打开 https://gelephu-mindfulness-city.timour914501.chatgpt.site/ （HTTP 200，页面标题「Gelephu Mindfulness City, Bhutan」）。未在浏览器实机试飞。",
+          "score": 8,
+          "notes": "Astra 3D 场景生成与氛围音效结合的直接可玩案例。",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "verified_at": "2026-12-22T10:15:50+08:00"
+        },
+        {
+          "id": "builder:2135179439998902573",
+          "title": "「安全把圣诞蛋糕带回家」：手抖就翻车的日本独立浏览器平衡小游戏",
+          "summary": "日本独立开发者趁圣诞节前推出的魔性浏览器小游戏，玩法非常直白：只管把刚买的圣诞蛋糕平平安安拎回家，途中稍微晃动就可能翻车毁容，适合作为节日热身小练习，打开网页即可免费试玩。",
+          "source_url": "https://x.com/topo_sys/status/2135179439998902573",
+          "playable_url": "https://topo-tools.pages.dev/cake/",
+          "author": "@topo_sys",
+          "published_at": "2026-12-22T09:03:42+08:00",
+          "author_claim": "クリスマスケーキを無事に持って帰るゲーム作りました！本番までに練習しましょう！",
+          "verified_evidence": "本轮于北京时间 2026-12-22 上午打开 https://topo-tools.pages.dev/cake/ （HTTP 200，页面标题「ケーキ、無事に持って帰るだけ｜無料ブラウザゲーム」）。未在浏览器实机操作。",
+          "score": 8,
+          "notes": "应景圣诞的轻量网页创意小游戏，规则直观、打开即玩。",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "verified_at": "2026-12-22T10:15:50+08:00"
+        },
+        {
+          "id": "builder:2135190722672578869",
+          "title": "cua-mcp-server：用 Tailscale Funnel + GitHub OAuth 把内网桌面与 Shell 暴露为远程 MCP 网关",
+          "summary": "中文独立开发者开源的远程 MCP 实践项目：借助 Tailscale Funnel 与 GitHub OAuth 鉴权，把内网服务器的文件系统、Shell 和桌面环境封装成可按需发现工具的 HTTPS 流式 MCP 网关，全套依赖免费组件，方便各类 MCP 客户端远程调用。",
+          "source_url": "https://x.com/realtaki/status/2135190722672578869",
+          "playable_url": "https://github.com/realTaki/cua-mcp-server",
+          "author": "@realtaki",
+          "published_at": "2026-12-22T09:48:32+08:00",
+          "author_claim": "刚刚发布了一份开源实践，用于将 tailnet 内的服务器的文件系统、shell 和桌面通过 Funnel 制作成 HTTPS 流式 MCP，同时通过 GitHub 的 OAuth 接入。",
+          "verified_evidence": "本轮于北京时间 2026-12-22 上午核查 GitHub 仓库 https://github.com/realTaki/cua-mcp-server （HTTP 200，描述为 Remote MCP gateway for CUA Spaces with on-demand tool discovery）。未实际部署测试。",
+          "score": 8,
+          "notes": "对自建远程 Agent / MCP 基础设施很有参考价值的开源实践。",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "verified_at": "2026-12-22T10:15:50+08:00"
+        }
+      ],
+      "sources": [
+        {
+          "source": "halfday-script",
+          "generated_at": "2026-12-22T10:15:50+08:00",
+          "item_count": 7
+        },
+        {
+          "source": "halfday-script",
+          "generated_at": "2026-12-22T10:16:11+08:00",
+          "item_count": 7
+        }
+      ],
+      "meta": {
+        "source_meta": {
+          "window_start": "2026-12-21T22:07:43+08:00",
+          "window_end": "2026-12-22T10:09:00+08:00",
+          "slot": "morning",
+          "halfday_script": true,
+          "morning_added": 0,
+          "morning_item_count_before": 7,
+          "ingest_note": "morning append 2026-12-22: added 0 builder; kept prior 7 untouched."
+        },
+        "ingest_source": "halfday-script"
+      }
+    },
+    "deals": {
+      "items": [
+        {
+          "id": "deal:claude-holiday-2x-reset-2026",
+          "title": "Claude 圣诞假期双倍额度 + 老付费用户免费重置 1 次 + 免费版默认升 Sonnet 5.6（截至北京时间 2027-01-04 08:00）",
+          "summary": "Anthropic 随 Opus 5.6 与 Sonnet 5.6 发布推出假期权益：符合条件的 Pro/Max/Ultra/Team 及按席位计费 Enterprise 账号额度最高翻倍至北京时间 2027-01-04 08:00；原有付费老用户另送 1 次免费额度重置（须于北京时间 2026-12-25 15:59 前使用），免费版则默认升级 Sonnet 5.6。",
+          "source_url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+          "playable_url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+          "author": "Anthropic 官方",
+          "published_at": "2026-12-22T02:00:00+08:00",
+          "author_claim": "For the holidays, we’re increasing usage limits up to 2x for customers on eligible paid plans from December 21 to January 3 at 4 p.m. PT. Accounts created before Dec 21 at 10 a.m. PT receive this automatically, and most existing eligible paid users also get one free banked reset to use by Dec 24 at 11:59 p.m. PT. Free plan defaults to Sonnet 5.6; web-billed Max/Ultra users (31+ days) get extra guest passes.",
+          "verified_evidence": "本轮于北京时间 2026-12-22 上午核查 Anthropic 官方发布页 https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6 （HTTP 200，Availability and features 节）：列明 2 倍额度适用 Pro/Max/Ultra/Team 及 seat-based Enterprise，要求账号/组织创建于美西时间 12 月 21 日 10:00（北京时间 12 月 22 日 02:00）之前，活动持续至美西时间 1 月 3 日 16:00（北京时间 2027-01-04 08:00）；老付费用户获赠 1 次免费 banked reset，须在美西时间 12 月 24 日 23:59（北京时间 2026-12-25 15:59）前使用；网页端订阅满 31 天的 Max/Ultra 另赠可分享 guest passes（欧盟、英国及部分地区除外）。未实测账户到账。",
+          "score": 10,
+          "notes": "C 类高价值订阅新增权益，官方公告页已核实具体美西截止时间并换算为北京时间。",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "deal": {
+            "threshold": "双倍额度需为符合条件的 Pro/Max/Ultra/Team/seat-based Enterprise 账号且创建于北京时间 2026-12-22 02:00 前，系统自动发放；免费版用户直接默认使用 Sonnet 5.6；额外 guest passes 仅限网页端连续付费满 31 天的 Max（1张）/Ultra（2张）用户。",
+            "deadline": "双倍至2027-01-04 08:00；重置至12-25 15:59",
+            "regions": [],
+            "restrictions": "北京时间 2026-12-22 02:00 后新注册账号不在双倍额度与免费重置自动发放范围内；官方写明为“up to 2x”及“most users”，具体幅度以账号实际显示为准；额外 guest passes 不适用欧盟、英国及部分国家/地区，且仅限网页端付费用户。"
+          },
+          "verified_at": "2026-12-22T10:16:11+08:00"
+        },
+        {
+          "id": "deal:devin-holiday-startups-2026",
+          "title": "Devin 圣诞创业加码：初创公司每名工程师送 $1,000 工作额度 + 个人 Devin Max 免费 1 个月与 $1,000 个人额度（截至 2027-01-03）",
+          "summary": "Cognition（Devin）推出圣诞初创福利：面向通过 Devin for Startups 计划的初创团队，在原有最高 $65K 额度与匹配资助外，额外为每名工程师提供 $1,000 工作 Bot 额度、免费 1 个月个人 Devin Max 以及 $1,000 个人 Bot 额度，活动截至 2027 年 1 月 3 日。",
+          "source_url": "https://devin.ai/startups",
+          "playable_url": "https://devin.ai/startups",
+          "author": "@cognition（Devin 官方）",
+          "published_at": "2026-12-22T02:46:29+08:00",
+          "author_claim": "Happy Holidays from Devin! We're offering startups $1,000 for every engineer, plus $1,000 for everybody’s personal Devin account. Available through January 3 every startup using Devin Bots. Plus a free month of personal Devin Max.",
+          "verified_evidence": "本轮于北京时间 2026-12-22 上午核查 @cognition 官推 https://x.com/cognition/status/2135084510580785450 及官网活动页 https://devin.ai/startups （HTTP 200）：页面顶部「Holiday Bots for Startups」明确写明“$1,000 in Bot credits at work, plus a free month of personal Devin Max and another $1,000 in Bot credits at home. Through Jan 3.”，且已在 Devin 的初创公司账号自动到账，未加入者可滚动申请。未替用户提交申请。",
+          "score": 9,
+          "notes": "A 类大额官方圣诞加码，已在 Devin 创业计划官网与官推双重核实。",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "deal": {
+            "threshold": "已在 Devin 创业计划内的初创团队自动发放；尚未加入者须在 devin.ai/startups 提交申请并通过审核（面向早期风投支持初创公司或具备显著市场牵引力的自筹资金初创公司）。",
+            "deadline": "2027-01-03（未标时区）",
+            "regions": [],
+            "restrictions": "仅限符合 Devin for Startups 资格的初创公司团队，普通个人开发者无法直接免审核领取；申请为滚动审核，临近截止日提交存在审核来不及的风险，待核验。"
+          },
+          "verified_at": "2026-12-22T10:16:11+08:00"
+        },
+        {
+          "id": "deal:kiro-holiday-10k-credits-2026",
+          "title": "Amazon Kiro 圣诞促销：个人免费用户升级付费档送 10,000 Bonus Credits（截至北京时间 2027-01-01 07:59，不含中国大陆与香港等）",
+          "summary": "AWS 旗下 AI IDE Kiro 开启圣诞升级赠额活动：北京时间 2026-12-21 08:00 至 2027-01-01 07:59 期间，新老 Kiro 免费个人用户（社交账号或 Builder ID 登录）升级至付费套餐，3 个工作日内获赠 10,000 Bonus Credits，额度有效期至北京时间 2027-02-01 07:59。",
+          "source_url": "https://kiro.dev/2026/holiday-terms/",
+          "playable_url": "https://kiro.dev/2026/holiday-terms/",
+          "author": "Amazon Kiro 官方（线索来自 @LUMOSNET）",
+          "published_at": "2026-12-22T08:58:36+08:00",
+          "author_claim": "From December 21, 2026 12:00:00 am UTC to December 31, 2026 11:59:59 pm UTC, new and existing Kiro Free users can subscribe to a paid Kiro plan to receive 10,000 bonus Kiro credits, delivered within 3 business days and expiring Jan 31, 2027 11:59:59 pm UTC.",
+          "verified_evidence": "本轮于北京时间 2026-12-22 上午核查官方条款页 https://kiro.dev/2026/holiday-terms/ （HTTP 200）：确认活动时间为 UTC 2026-12-21 00:00:00 至 2026-12-31 23:59:59（北京时间 2026-12-21 08:00 至 2027-01-01 07:59），3 个工作日内到账，UTC 2027-01-31 23:59:59（北京时间 2027-02-01 07:59）过期；明确排除中国大陆、香港、新加坡、法德澳等数十个国家和地区，仅限 18 岁以上个人社交/Builder ID 账号。未实际升级测试。",
+          "score": 8,
+          "notes": "A 类大额官方买赠，但地区排除清单较长（含中国大陆、香港、新加坡等），务必看清条款。",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "deal": {
+            "threshold": "年满 18 岁的 Kiro 免费个人用户（需使用社交账号或 AWS Builder ID 登录），在活动期内升级订阅任意付费个人套餐；每客户/每账号限领 1 次。",
+            "deadline": "2027-01-01 07:59（额度2027-02-01过期）",
+            "regions": [],
+            "restrictions": "排除企业/组织/初创公司账号；仅限符合居住地条款的海外个人用户；需先自费升级付费档（未核验是否支持中途取消退款），且 AWS 保留随时修改或取消活动的权利，违规将作废。"
+          },
+          "verified_at": "2026-12-22T10:16:11+08:00"
+        },
+        {
+          "id": "deal:openrouter-subq-savant-1-5-50off",
+          "title": "OpenRouter 上线 4.2M 长上下文模型 SubQ Savant 1.5 限时 5 折（$0.05 / $0.25 每百万 token）",
+          "summary": "OpenRouter 官宣上线 Subquadratic 的长上下文推理模型 SubQ Savant 1.5，支持 4.2M token 上下文窗口与多步工具调用，主打长程编程与代码库依赖追踪，当前限时 5 折开放调用，牌价输入 $0.05 / 输出 $0.25 每百万 token（缓存读取 $0.005/M）。",
+          "source_url": "https://openrouter.ai/subquadratic/subq-savant-1-5",
+          "playable_url": "https://openrouter.ai/subquadratic/subq-savant-1-5",
+          "author": "@OpenRouter（官方）",
+          "published_at": "2026-12-22T05:41:44+08:00",
+          "author_claim": "SubQ Savant 1.5 from @subquadratic is now live on OpenRouter at 50% off. Savant 1.5 brings a 4M-token context window with lower latency, more reliable tool calling, and better performance on long-running coding tasks.",
+          "verified_evidence": "本轮于北京时间 2026-12-22 上午核查 @OpenRouter 官推 https://x.com/OpenRouter/status/2135128609803411524 与 OpenRouter 模型页 https://openrouter.ai/subquadratic/subq-savant-1-5 （HTTP 200）：页面显示 2026-12-21 发布，上下文 4.2M，当前定价输入 $0.05/M、输出 $0.25/M、缓存读取 $0.005/M，单一供应商 Subquadratic 直连。官推与模型页均未标注 5 折截止时间，待核验。",
+          "score": 8,
+          "notes": "B 类低价 5 折新上线长上下文编程模型，适合做超大代码库低成本测试。",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "deal": {
+            "threshold": "拥有 OpenRouter 账号并充值 API 余额即可直接调用 subquadratic/subq-savant-1.5。",
+            "deadline": "未公布截止时间（待核验）",
+            "regions": [],
+            "restrictions": "仅由单一供应商 Subquadratic 托管，不经过多供应商容灾路由；5 折优惠随时可能结束，调用前建议先在 OpenRouter 页面复核实时价格。"
+          },
+          "verified_at": "2026-12-22T10:16:11+08:00"
+        },
+        {
+          "id": "deal:devin-bot-build-copenhagen-2027",
+          "title": "Devin Bot Build 哥本哈根一日黑客松免费报名：过审即送免费 Devin 额度，角逐现金奖与 $2,000 额度（2027-02-13）",
+          "summary": "由 Cognition（Devin）支持的北欧巡回赛哥本哈根站开启报名：2027 年 2 月 13 日当地线下 1 日 AI Agent 建造赛（10:00–18:00），免费入场且每位过审参赛者均可获赠当日免费 Devin 额度，优胜者可赢取现金奖与最高 $2,000 Devin 额度。",
+          "source_url": "https://luma.com/5s48iu4v",
+          "playable_url": "https://luma.com/5s48iu4v",
+          "author": "Devin Bot Build（Cognition 支持，线索来自 @jorybraun）",
+          "published_at": "2026-12-22T01:51:58+08:00",
+          "author_claim": "Copenhagen: Build a working AI agent in 1 day with @DevinAI. Free entry, prizes + $2,000 in Devin credits up for grabs. Sat Feb 13, 2027. Every approved builder receives free Devin credits to build with on the day.",
+          "verified_evidence": "本轮于北京时间 2026-12-22 上午核查官方 Luma 报名页 https://luma.com/5s48iu4v （由 https://devinbotbuild.dev/copenhagen 跳转，HTTP 200）：确认时间 2027-02-13 10:00–18:00（GMT+1，北京时间 17:00–次日 01:00），地点丹麦哥本哈根（具体场地待定），名额 60–90 人需主办方审核，免费入场，过审开发者可获当日免费 Devin 额度，奖池含现金奖及 $2,000 Devin 额度。未替用户报名。",
+          "score": 7,
+          "notes": "A 类线下黑客松免费额度与奖池，适合在北欧或计划赴丹麦的开发者。",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "deal": {
+            "threshold": "在 Luma 活动页免费提交报名并通过主办方审核，需本人于 2027-02-13 前往丹麦哥本哈根线下参赛（单人或最多 4 人组队）。",
+            "deadline": "2027-02-13（名额60-90人）",
+            "regions": [],
+            "restrictions": "仅限线下到场参赛且需主办方审批名额；单人免费额度具体数额未在页面明写，以审核通过后的兑换说明为准，待核验。"
+          },
+          "verified_at": "2026-12-22T10:16:11+08:00"
+        }
+      ],
+      "sources": [
+        {
+          "source": "halfday-script",
+          "generated_at": "2026-12-22T10:16:11+08:00",
+          "item_count": 5
+        }
+      ],
+      "meta": {
+        "source_meta": {
+          "window_start": "2026-12-21T22:07:43+08:00",
+          "window_end": "2026-12-22T10:09:00+08:00",
+          "slot": "morning",
+          "halfday_script": true,
+          "morning_added": 5,
+          "morning_item_count_before": 0,
+          "ingest_note": "morning append 2026-12-22: added 5 deals; kept prior 0 untouched."
+        },
+        "ingest_source": "halfday-script",
+        "empty_message": "本次未找到同时满足最近12小时新鲜度与可核验要求的新优惠（不等于全网无优惠）。"
+      }
+    }
+  }
+}

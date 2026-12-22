@@ -1,0 +1,145 @@
+{
+  "schema_version": "1.0",
+  "edition_date": "2026-12-22",
+  "channel": "builder",
+  "source": "halfday-script",
+  "generated_at": "2026-12-22T10:16:11+08:00",
+  "items": [
+    {
+      "id": "builder:2135153341860610055",
+      "title": "Fishbowl UI：把每个网页控件都做成活金鱼缸的零依赖开源 UI 组件库",
+      "summary": "独立开发者开源了一套创意网页 UI 组件库，包含 9 个单文件、零依赖的交互控件，每个控件都是装有活金鱼的玻璃鱼缸：拖动滑块会刮掉玻璃水藻，长按删除按钮则会放干缸里的水，金鱼还会全程盯着你，在线可试玩且代码开源。",
+      "source_url": "https://x.com/crtvTeknologist/status/2135153341860610055",
+      "playable_url": "https://fishbowl-ui.vercel.app/",
+      "author": "@crtvTeknologist",
+      "published_at": "2026-12-22T07:20:00+08:00",
+      "author_claim": "I made a UI kit where every control is a fish tank. The slider scrapes algae off the glass. Hold to delete drains the tank while the fish watches you. 9 controls, one file each, no dependencies. Free and open source.",
+      "verified_evidence": "本轮于北京时间 2026-12-22 上午核查在线演示页 https://fishbowl-ui.vercel.app/ （HTTP 200，标题「Fishbowl UI」）与源码仓库 https://github.com/finktheartist/fishbowl-ui （HTTP 200，描述为 9 个单文件零依赖金鱼缸网页控件）。未在浏览器实机操作。",
+      "score": 9,
+      "notes": "创意与视觉辨识度极高的开源交互组件库，打开即可试玩并可直接抄代码。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "verified_at": "2026-12-22T10:15:50+08:00"
+    },
+    {
+      "id": "builder:2135192041306878300",
+      "title": "「方向盘加热免费试用版」：用 Opus 5.6 做的冬至缺德驾驶网页小游戏",
+      "summary": "借着车企方向盘加热免费试用热搜，中文独立开发者用 Claude Opus 5.6 做了个冬至网页小游戏：零下 12 度大雪中离家 1.25 公里，方向盘加热仅免费试用 15 秒、续费 29.9 元/月，不充钱只能往手上哈气，点开浏览器即可直接玩。",
+      "source_url": "https://x.com/NoBestAllGood/status/2135192041306878300",
+      "playable_url": "https://gicp.fun/s/6hm1hw/",
+      "author": "@NoBestAllGood",
+      "published_at": "2026-12-22T09:53:46+08:00",
+      "author_claim": "昨天热搜把我看乐了：有车企把方向盘加热改成免费试用两次，每次半小时，锁车还清零。干脆让Opus5.6做了个缺德小游戏。零下 12 度，大雪，离家 1.25 公里。方向盘加热免费 15 秒，续费 29.9 元/月。没钱续费，往手上哈了口气。",
+      "verified_evidence": "本轮于北京时间 2026-12-22 上午打开 https://gicp.fun/s/6hm1hw/ （HTTP 200，页面标题「方向盘加热免费试用版」）。未在浏览器实机通关测试。",
+      "score": 9,
+      "notes": "紧贴中文热点与冬至氛围的 Opus 5.6 实战小游戏，梗感强、点开即玩。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "verified_at": "2026-12-22T10:15:50+08:00"
+    },
+    {
+      "id": "builder:2135172783810457698",
+      "title": "Gelephu Mindfulness City：用 Astra 生成的不丹正念之城 3D 飞行交互网页",
+      "summary": "独立开发者让 GPT-6.3 Astra 想象不丹在建的格勒普正念之城（Gelephu Mindfulness City），生成了一个可直接进入的 3D 网页场景，玩家可在山谷建筑间飞行穿梭，穿过金色圆环时还会触发类似寺庙钟声的音效。",
+      "source_url": "https://x.com/timourxyz/status/2135172783810457698",
+      "playable_url": "https://gelephu-mindfulness-city.timour914501.chatgpt.site/",
+      "author": "@timourxyz",
+      "published_at": "2026-12-22T08:37:15+08:00",
+      "author_claim": "I asked Astra to imagine Gelephu Mindfulness City, which is being built in Bhutan. It added these beautiful golden rings that sound like temple bells when you fly through them.",
+      "verified_evidence": "本轮于北京时间 2026-12-22 上午打开 https://gelephu-mindfulness-city.timour914501.chatgpt.site/ （HTTP 200，页面标题「Gelephu Mindfulness City, Bhutan」）。未在浏览器实机试飞。",
+      "score": 8,
+      "notes": "Astra 3D 场景生成与氛围音效结合的直接可玩案例。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "verified_at": "2026-12-22T10:15:50+08:00"
+    },
+    {
+      "id": "builder:2135168074643014102",
+      "title": "LASER LIMBO：致敬《生化危机》激光陷阱的浏览器躲避小游戏",
+      "summary": "日本独立开发者突发灵感复刻《生化危机》经典激光走廊场景，做出网页动作小游戏 LASER LIMBO：玩家需要华丽闪避迎面扫来的致命激光并比拼奔跑距离，无需安装，打开浏览器即可直接开跑。",
+      "source_url": "https://x.com/ktomo_dev/status/2135168074643014102",
+      "playable_url": "https://tom3games.com/play/laser-limbo/",
+      "author": "@ktomo_dev",
+      "published_at": "2026-12-22T08:18:33+08:00",
+      "author_claim": "バイオハザードのレーザートラップをふと思い出して作りました。華麗にレーザーを避けるゲー。",
+      "verified_evidence": "本轮于北京时间 2026-12-22 上午打开 https://tom3games.com/play/laser-limbo/ （HTTP 200，页面标题「LASER LIMBO｜レーザーをよけて何m走れる？」）。未在浏览器实机操作。",
+      "score": 8,
+      "notes": "经典电影桥段改编的轻量网页动作小游戏，点开即玩。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "verified_at": "2026-12-22T10:15:50+08:00"
+    },
+    {
+      "id": "builder:2135179439998902573",
+      "title": "「安全把圣诞蛋糕带回家」：手抖就翻车的日本独立浏览器平衡小游戏",
+      "summary": "日本独立开发者趁圣诞节前推出的魔性浏览器小游戏，玩法非常直白：只管把刚买的圣诞蛋糕平平安安拎回家，途中稍微晃动就可能翻车毁容，适合作为节日热身小练习，打开网页即可免费试玩。",
+      "source_url": "https://x.com/topo_sys/status/2135179439998902573",
+      "playable_url": "https://topo-tools.pages.dev/cake/",
+      "author": "@topo_sys",
+      "published_at": "2026-12-22T09:03:42+08:00",
+      "author_claim": "クリスマスケーキを無事に持って帰るゲーム作りました！本番までに練習しましょう！",
+      "verified_evidence": "本轮于北京时间 2026-12-22 上午打开 https://topo-tools.pages.dev/cake/ （HTTP 200，页面标题「ケーキ、無事に持って帰るだけ｜無料ブラウザゲーム」）。未在浏览器实机操作。",
+      "score": 8,
+      "notes": "应景圣诞的轻量网页创意小游戏，规则直观、打开即玩。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "verified_at": "2026-12-22T10:15:50+08:00"
+    },
+    {
+      "id": "builder:2135168782817489152",
+      "title": "Merger IV：含 203 种元素与 200 种合成配方的浏览器炼金小游戏",
+      "summary": "独立开发者上线的免费浏览器合成探索游戏 Merger IV：开局只有 3 种基础原料，通过不断组合可解锁 203 种元素、200 条独特合成路线、21 项成就以及隐藏彩蛋，纯网页运行无需下载。",
+      "source_url": "https://x.com/TahaTaculus/status/2135168782817489152",
+      "playable_url": "https://merger-iv.pages.dev/",
+      "author": "@TahaTaculus",
+      "published_at": "2026-12-22T08:21:22+08:00",
+      "author_claim": "I built my own browser game. You start with 3 ingredients. There are 203 to discover, 200 unique combinations, 21 achievements, and hidden mysteries.",
+      "verified_evidence": "本轮于北京时间 2026-12-22 上午打开 https://merger-iv.pages.dev/ （HTTP 200，页面标题「Merger IV — Discover the unexpected」）。未在浏览器实机游玩。",
+      "score": 8,
+      "notes": "内容量扎实的浏览器合成小游戏，零门槛直接试玩。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "verified_at": "2026-12-22T10:15:50+08:00"
+    },
+    {
+      "id": "builder:2135190722672578869",
+      "title": "cua-mcp-server：用 Tailscale Funnel + GitHub OAuth 把内网桌面与 Shell 暴露为远程 MCP 网关",
+      "summary": "中文独立开发者开源的远程 MCP 实践项目：借助 Tailscale Funnel 与 GitHub OAuth 鉴权，把内网服务器的文件系统、Shell 和桌面环境封装成可按需发现工具的 HTTPS 流式 MCP 网关，全套依赖免费组件，方便各类 MCP 客户端远程调用。",
+      "source_url": "https://x.com/realtaki/status/2135190722672578869",
+      "playable_url": "https://github.com/realTaki/cua-mcp-server",
+      "author": "@realtaki",
+      "published_at": "2026-12-22T09:48:32+08:00",
+      "author_claim": "刚刚发布了一份开源实践，用于将 tailnet 内的服务器的文件系统、shell 和桌面通过 Funnel 制作成 HTTPS 流式 MCP，同时通过 GitHub 的 OAuth 接入。",
+      "verified_evidence": "本轮于北京时间 2026-12-22 上午核查 GitHub 仓库 https://github.com/realTaki/cua-mcp-server （HTTP 200，描述为 Remote MCP gateway for CUA Spaces with on-demand tool discovery）。未实际部署测试。",
+      "score": 8,
+      "notes": "对自建远程 Agent / MCP 基础设施很有参考价值的开源实践。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "verified_at": "2026-12-22T10:15:50+08:00"
+    }
+  ],
+  "channel_meta": {},
+  "source_meta": {
+    "window_start": "2026-12-21T22:07:43+08:00",
+    "window_end": "2026-12-22T10:09:00+08:00",
+    "slot": "morning",
+    "halfday_script": true,
+    "morning_added": 0,
+    "morning_item_count_before": 7,
+    "ingest_note": "morning append 2026-12-22: added 0 builder; kept prior 7 untouched."
+  }
+}

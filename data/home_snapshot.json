@@ -1,163 +1,98 @@
 {
-  "edition_date": "2026-12-21",
-  "edition_url": "e/2026-12-21.html",
+  "edition_date": "2026-12-22",
+  "edition_url": "e/2026-12-22.html",
   "counts": {
-    "daily": 5,
-    "builder": 12,
+    "daily": 12,
+    "builder": 7,
     "deals": 5
   },
   "builder_items": [
     {
-      "id": "builder:2134777203925917820",
-      "title": "Mimic Face Studio：受《黑色洛城》启发的 Three.js 实时 AI 面部动画演示",
-      "author": "@alexfredo87",
-      "source_url": "https://x.com/alexfredo87/status/2134777203925917820",
-      "playable_url": "https://mimic-face-studio.al3d.chatgpt.site/",
+      "id": "builder:2135153341860610055",
+      "title": "Fishbowl UI：把每个网页控件都做成活金鱼缸的零依赖开源 UI 组件库",
+      "author": "@crtvTeknologist",
+      "source_url": "https://x.com/crtvTeknologist/status/2135153341860610055",
+      "playable_url": "https://fishbowl-ui.vercel.app/",
       "repo_url": null,
-      "published_beijing": "2026-12-21 06:25 北京时间",
+      "published_beijing": "2026-12-22 07:20 北京时间",
       "verification_tags": [
         "author_claim",
         "untested"
       ]
     },
     {
-      "id": "builder:2134901541471719747",
-      "title": "Mvidia：从晶体管起步手搓一颗 GPU 的浏览器硬核小游戏",
-      "author": "@BrokeAIDev",
-      "source_url": "https://x.com/BrokeAIDev/status/2134901541471719747",
-      "playable_url": "https://jaso1024.com/mvidia/",
+      "id": "builder:2135192041306878300",
+      "title": "「方向盘加热免费试用版」：用 Opus 5.6 做的冬至缺德驾驶网页小游戏",
+      "author": "@NoBestAllGood",
+      "source_url": "https://x.com/NoBestAllGood/status/2135192041306878300",
+      "playable_url": "https://gicp.fun/s/6hm1hw/",
       "repo_url": null,
-      "published_beijing": "2026-12-21 14:39 北京时间",
+      "published_beijing": "2026-12-22 09:53 北京时间",
       "verification_tags": [
         "author_claim",
         "untested"
       ]
     },
     {
-      "id": "builder:2135005314680262833",
-      "title": "FrankenSim Clarinet：纯抽象物理引擎模拟的可弹奏浏览器单簧管",
-      "author": "@doodlestein",
-      "source_url": "https://x.com/doodlestein/status/2135005314680262833",
-      "playable_url": "https://frankensim.org/clarinet/",
+      "id": "builder:2135168074643014102",
+      "title": "LASER LIMBO：致敬《生化危机》激光陷阱的浏览器躲避小游戏",
+      "author": "@ktomo_dev",
+      "source_url": "https://x.com/ktomo_dev/status/2135168074643014102",
+      "playable_url": "https://tom3games.com/play/laser-limbo/",
       "repo_url": null,
-      "published_beijing": "2026-12-21 21:31 北京时间",
+      "published_beijing": "2026-12-22 08:18 北京时间",
       "verification_tags": [
         "author_claim",
         "untested"
       ]
     },
     {
-      "id": "builder:2134744769070838080",
-      "title": "Cloud Rider：穿越 100 个风格迥异世界的浏览器 3D 翼装飞行小游戏",
-      "author": "@ln_dev7",
-      "source_url": "https://x.com/ln_dev7/status/2134744769070838080",
-      "playable_url": "https://cloudrider.lndev.me/",
+      "id": "builder:2135168782817489152",
+      "title": "Merger IV：含 203 种元素与 200 种合成配方的浏览器炼金小游戏",
+      "author": "@TahaTaculus",
+      "source_url": "https://x.com/TahaTaculus/status/2135168782817489152",
+      "playable_url": "https://merger-iv.pages.dev/",
       "repo_url": null,
-      "published_beijing": "2026-12-21 04:16 北京时间",
+      "published_beijing": "2026-12-22 08:21 北京时间",
       "verification_tags": [
         "author_claim",
         "untested"
       ]
     },
     {
-      "id": "builder:2134769170680074543",
-      "title": "Eclipse Vault：基于 WebGPU 的 3D 全息辐射级联实时全局光照演示",
-      "author": "@sulka",
-      "source_url": "https://x.com/sulka/status/2134769170680074543",
-      "playable_url": "https://radiance.sulka.net/",
+      "id": "builder:2135172783810457698",
+      "title": "Gelephu Mindfulness City：用 Astra 生成的不丹正念之城 3D 飞行交互网页",
+      "author": "@timourxyz",
+      "source_url": "https://x.com/timourxyz/status/2135172783810457698",
+      "playable_url": "https://gelephu-mindfulness-city.timour914501.chatgpt.site/",
       "repo_url": null,
-      "published_beijing": "2026-12-21 05:53 北京时间",
+      "published_beijing": "2026-12-22 08:37 北京时间",
       "verification_tags": [
         "author_claim",
         "untested"
       ]
     },
     {
-      "id": "builder:2134799608790286784",
-      "title": "Hopernova：浏览器直玩的 3D 多人太空跑酷游戏，从地球一路爬向黑洞",
-      "author": "@ImCharcher",
-      "source_url": "https://x.com/ImCharcher/status/2134799608790286784",
-      "playable_url": "https://hopernova.charcher.dev/",
+      "id": "builder:2135179439998902573",
+      "title": "「安全把圣诞蛋糕带回家」：手抖就翻车的日本独立浏览器平衡小游戏",
+      "author": "@topo_sys",
+      "source_url": "https://x.com/topo_sys/status/2135179439998902573",
+      "playable_url": "https://topo-tools.pages.dev/cake/",
       "repo_url": null,
-      "published_beijing": "2026-12-21 07:54 北京时间",
+      "published_beijing": "2026-12-22 09:03 北京时间",
       "verification_tags": [
         "author_claim",
         "untested"
       ]
     },
     {
-      "id": "builder:2134941049994826187",
-      "title": "ECHO 29：Three.js 实时 3D 驾驶舱互动科幻动画（3 分钟浏览器可玩）",
-      "author": "@aidoga_lab",
-      "source_url": "https://x.com/aidoga_lab/status/2134941049994826187",
-      "playable_url": "https://space-cockpit.pages.dev/",
+      "id": "builder:2135190722672578869",
+      "title": "cua-mcp-server：用 Tailscale Funnel + GitHub OAuth 把内网桌面与 Shell 暴露为远程 MCP 网关",
+      "author": "@realtaki",
+      "source_url": "https://x.com/realtaki/status/2135190722672578869",
+      "playable_url": "https://github.com/realTaki/cua-mcp-server",
       "repo_url": null,
-      "published_beijing": "2026-12-21 17:16 北京时间",
-      "verification_tags": [
-        "author_claim",
-        "untested"
-      ]
-    },
-    {
-      "id": "builder:2134951565035528409",
-      "title": "Batman · Gotham After Dark：用 GPT-6.3 Astra 与 Three.js 打造的浏览器蝙蝠侠游戏",
-      "author": "@zeeshan_utd",
-      "source_url": "https://x.com/zeeshan_utd/status/2134951565035528409",
-      "playable_url": "https://gotham-after-dark-production.up.railway.app/#gotham",
-      "repo_url": null,
-      "published_beijing": "2026-12-21 17:58 北京时间",
-      "verification_tags": [
-        "author_claim",
-        "untested"
-      ]
-    },
-    {
-      "id": "builder:2135003777505894501",
-      "title": "Gitotal：一站聚合 GitHub、GitLab、Codeberg 等六大平台提交统计的小工具",
-      "author": "@ro80t_dev",
-      "source_url": "https://x.com/ro80t_dev/status/2135003777505894501",
-      "playable_url": "https://gitotal.com/",
-      "repo_url": null,
-      "published_beijing": "2026-12-21 21:25 北京时间",
-      "verification_tags": [
-        "author_claim",
-        "untested"
-      ]
-    },
-    {
-      "id": "builder:2134737075291500843",
-      "title": "Airpilot：免费优先的开源 Android 语音视觉 AI Agent，免服务器直连免费模型",
-      "author": "@0peter_adel",
-      "source_url": "https://x.com/0peter_adel/status/2134737075291500843",
-      "playable_url": "https://github.com/0PeterAdel/airpilot",
-      "repo_url": null,
-      "published_beijing": "2026-12-21 03:45 北京时间",
-      "verification_tags": [
-        "author_claim",
-        "untested"
-      ]
-    },
-    {
-      "id": "builder:2134788257338794010",
-      "title": "Silvanimal ぴかぴか大作戦：画风可爱但节奏硬核的浏览器射击小游戏",
-      "author": "@tsukemaru_poly",
-      "source_url": "https://x.com/tsukemaru_poly/status/2134788257338794010",
-      "playable_url": "https://hidden-sun-679f.tsuketa-tsukemaru.workers.dev/",
-      "repo_url": null,
-      "published_beijing": "2026-12-21 07:09 北京时间",
-      "verification_tags": [
-        "author_claim",
-        "untested"
-      ]
-    },
-    {
-      "id": "builder:2135004513740402991",
-      "title": "トイレマネージャー（Toilet Manager）：化身洗手间管理员拯救路人的魔性网页小游戏",
-      "author": "@inside_of_pasta",
-      "source_url": "https://x.com/inside_of_pasta/status/2135004513740402991",
-      "playable_url": "https://taraba-games.pages.dev/games/toilet-manager/",
-      "repo_url": null,
-      "published_beijing": "2026-12-21 21:28 北京时间",
+      "published_beijing": "2026-12-22 09:48 北京时间",
       "verification_tags": [
         "author_claim",
         "untested"
@@ -166,9 +101,9 @@
   ],
   "deals_empty_message": "本次未找到同时满足最近12小时新鲜度与可核验要求的新优惠（不等于全网无优惠）。",
   "daily_empty_message": "当日暂无 AI 动态生成结果。",
-  "legacy_daily_url": "2026-12-21.html",
-  "daily_source_date": "2026-12-21",
+  "legacy_daily_url": "2026-12-22.html",
+  "daily_source_date": "2026-12-22",
   "daily_ingest_source": "aihot-news-api-v1-dailies",
-  "daily_official_page": "https://aihot.news/daily/2026-12-21",
-  "note": "网站预览：完整结果在期次页。日报栏目日期=2026-12-21（AIHOT 第三方汇总转载，未独立核验）；官方页=https://aihot.news/daily/2026-12-21。统一飞书摘要发送与生产切流尚未启用。"
+  "daily_official_page": "https://aihot.news/daily/2026-12-22",
+  "note": "网站预览：完整结果在期次页。日报栏目日期=2026-12-22（AIHOT 第三方汇总转载，未独立核验）；官方页=https://aihot.news/daily/2026-12-22。统一飞书摘要发送与生产切流尚未启用。"
 }
