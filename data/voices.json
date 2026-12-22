@@ -11,6 +11,13 @@
   },
   "posts": [
     {
+      "id": "2135265881873690766",
+      "handle": "thsottiaux",
+      "published_at": "2026-12-22T06:47:12+00:00",
+      "text": "Agree 6.3 Astra did a good job here, but there is a big difference that I want to highlight. It is *much* easier to recreate than to do something from scratch.\n\nThe first example is generated entirely from nothing, just through the imagination of GPT-Ada. The second one is a reproduction, a bit like decalcomania. It is much easier, yet it still looks worse.",
+      "summary": "Tibo 回复 @UniverseIce 对雨天拉力赛车视频的对比：对方用 GPT-6.3 Astra 复刻了 GPT-Ada 用代码和 Blender 做的视频。Tibo 同意 6.3 Astra 做得不错，但强调从零创作比复刻难得多：上面那个是 GPT-Ada 完全凭空生成的，下面那个是复刻，容易得多，效果却仍然更差。这是他的个人观点。"
+    },
+    {
       "id": "2135243751832363451",
       "handle": "thsottiaux",
       "published_at": "2026-12-22T05:19:16+00:00",
@@ -1909,5 +1916,5 @@
     }
   ],
   "source": "bot",
-  "checked_at": "2026-12-22T06:09:46+00:00"
+  "checked_at": "2026-12-22T09:27:01+00:00"
 }
