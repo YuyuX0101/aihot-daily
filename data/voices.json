@@ -11,6 +11,13 @@
   },
   "posts": [
     {
+      "id": "2135597714704670741",
+      "handle": "thsottiaux",
+      "published_at": "2026-12-23T04:45:47+00:00",
+      "text": "Imagine not having tried 6.3 Astra yet",
+      "summary": "Tibo 发帖写道“Imagine not having tried 6.3 Astra yet”，调侃还没试过 6.3 Astra 的人。这是他本人对 GPT-6.3 Astra 的轻松推荐，不是官方发布，帖中没有新功能、价格或额度信息。"
+    },
+    {
       "id": "2135265881873690766",
       "handle": "thsottiaux",
       "published_at": "2026-12-22T06:47:12+00:00",
@@ -1916,5 +1923,5 @@
     }
   ],
   "source": "bot",
-  "checked_at": "2026-12-22T09:27:01+00:00"
+  "checked_at": "2026-12-23T14:06:25+00:00"
 }
