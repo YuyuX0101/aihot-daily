@@ -1,0 +1,567 @@
+{
+  "edition_date": "2026-12-23",
+  "updated_at": "2026-12-23T02:08:34Z",
+  "channels": {
+    "daily": {
+      "items": [
+        {
+          "id": "daily:cu6hdvdqdy7kv9xxfbdc33dys",
+          "title": "vLLM 从第一天起支持 Meta 29.6B 多模态模型 Muse Glimmer 1.5",
+          "summary": "【上游报道 · AIHOT 转载 · 未独立核验】Meta 发布 29.6B 参数、1M token 上下文的多模态模型 Muse Glimmer 1.5，采用三滑窗层加一全局层重复 13 次的 52 层架构，以 Apache 2.0 提供 BF16、NVFP4 和 INT4 检查点。",
+          "author": "vLLM 官方博客（RSS）",
+          "published_at": null,
+          "verified_at": "2026-12-23T10:08:34+08:00",
+          "verification_tags": [
+            "aihot_repost",
+            "unverified_upstream",
+            "untested",
+            "hearsay"
+          ],
+          "notes": "AIHOT 转载 / 未独立核验；上游来源名：vLLM 官方博客（RSS）；上游栏目：产品发布/更新；分类候选：模型发布/更新；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+          "score": 0,
+          "author_claim": "vLLM 从第一天起支持 Meta 29.6B 多模态模型 Muse Glimmer 1.5\n\n上游摘要：Meta 发布 29.6B 参数、1M token 上下文的多模态模型 Muse Glimmer 1.5，采用三滑窗层加一全局层重复 13 次的 52 层架构，以 Apache 2.0 提供 BF16、NVFP4 和 INT4 检查点。",
+          "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+          "source_url": "https://aihot.news/items/cu6hdvdqdy7kv9xxfbdc33dys",
+          "playable_url": "https://vllm.ai/blog/2026-12-21-muse-glimmer-1-5"
+        },
+        {
+          "id": "daily:e11ipr2mv8rr2n230lvbmi675",
+          "title": "Pluto Security 发现 Cursor 等多款 AI IDE 存在打开文件夹即可触发的零点击 RCE 风险",
+          "summary": "【上游报道 · AIHOT 转载 · 未独立核验】Pluto Security 发文指出，基于 VS Code 的多款 AI IDE 未及时合入微软 2026 年 11 月 10 日修复的 Restricted Mode 漏洞 CVE-2026-70094，打开不受信任文件夹即可在信任提示出现前运行攻击者代码。",
+          "author": "Hacker News：AI 热帖",
+          "published_at": null,
+          "verified_at": "2026-12-23T10:08:34+08:00",
+          "verification_tags": [
+            "aihot_repost",
+            "unverified_upstream",
+            "untested",
+            "hearsay"
+          ],
+          "notes": "AIHOT 转载 / 未独立核验；上游来源名：Hacker News：AI 热帖；上游栏目：行业动态；分类候选：行业动态；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+          "score": 0,
+          "author_claim": "Pluto Security 发现 Cursor 等多款 AI IDE 存在打开文件夹即可触发的零点击 RCE 风险\n\n上游摘要：Pluto Security 发文指出，基于 VS Code 的多款 AI IDE 未及时合入微软 2026 年 11 月 10 日修复的 Restricted Mode 漏洞 CVE-2026-70094，打开不受信任文件夹即可在信任提示出现前运行攻击者代码。",
+          "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+          "source_url": "https://aihot.news/items/e11ipr2mv8rr2n230lvbmi675",
+          "playable_url": "https://pluto.security/blog/ai-ides-zero-click-rce/"
+        },
+        {
+          "id": "daily:f1ut47bdbui5iu793ddtvv5qp",
+          "title": "Claude Sonnet 5.6 (Max) 在 Agent Arena Index 以 1346 分首秀第 4 名",
+          "summary": "【上游报道 · AIHOT 转载 · 未独立核验】Arena 公布 Claude Sonnet 5.6 (Max) 的真实世界评测结果，以 1346 分在 Agent Arena Index 首秀第 4 名，基于 6.9K 真实智能体会话，比 Sonnet 5.5 (Max) 高 56 分。",
+          "author": "X：Arena (@arena)",
+          "published_at": null,
+          "verified_at": "2026-12-23T10:08:34+08:00",
+          "verification_tags": [
+            "aihot_repost",
+            "unverified_upstream",
+            "untested",
+            "hearsay"
+          ],
+          "notes": "AIHOT 转载 / 未独立核验；上游来源名：X：Arena (@arena)；上游栏目：模型发布/更新；分类候选：模型发布/更新；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+          "score": 0,
+          "author_claim": "Claude Sonnet 5.6 (Max) 在 Agent Arena Index 以 1346 分首秀第 4 名\n\n上游摘要：Arena 公布 Claude Sonnet 5.6 (Max) 的真实世界评测结果，以 1346 分在 Agent Arena Index 首秀第 4 名，基于 6.9K 真实智能体会话，比 Sonnet 5.5 (Max) 高 56 分。",
+          "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+          "source_url": "https://aihot.news/items/f1ut47bdbui5iu793ddtvv5qp",
+          "playable_url": "https://x.com/arena/status/2135481304460530094"
+        },
+        {
+          "id": "daily:fjffzjmud5wmvza0oxttsr92o",
+          "title": "Grok 团队复盘：两名工程师用 Grok Build Projects 一个月合并 6806 个 PR 构建 Android 应用",
+          "summary": "【上游报道 · AIHOT 转载 · 未独立核验】xAI 团队复盘如何用两名工程师和七个 Grok Build Projects 在一个月内合并 6806 个 PR（约每天 220 个），构建出与 iOS、web、桌面端行为对齐的 Grok Android 应用。",
+          "author": "Grok：News（网页）",
+          "published_at": null,
+          "verified_at": "2026-12-23T10:08:34+08:00",
+          "verification_tags": [
+            "aihot_repost",
+            "unverified_upstream",
+            "untested",
+            "hearsay"
+          ],
+          "notes": "AIHOT 转载 / 未独立核验；上游来源名：Grok：News（网页）；上游栏目：技巧与观点；分类候选：模型发布/更新；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+          "score": 0,
+          "author_claim": "Grok 团队复盘：两名工程师用 Grok Build Projects 一个月合并 6806 个 PR 构建 Android 应用\n\n上游摘要：xAI 团队复盘如何用两名工程师和七个 Grok Build Projects 在一个月内合并 6806 个 PR（约每天 220 个），构建出与 iOS、web、桌面端行为对齐的 Grok Android 应用。",
+          "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+          "source_url": "https://aihot.news/items/fjffzjmud5wmvza0oxttsr92o",
+          "playable_url": "https://grok.com/news/how-we-built-grok-android"
+        },
+        {
+          "id": "daily:nw891htt58rjw9nmhkl8q2rpp",
+          "title": "Anthropic 发布报告：内部研究员 AI 智能体支出中位数一年增长约 100 倍",
+          "summary": "【上游报道 · AIHOT 转载 · 未独立核验】Anthropic 发布关于 AI 正在改变其 AI 研发方式的更新报告。中位研究员的智能体支出自 1 月以来按 API 价格增长约 100 倍，90 分位研究员的支出已达中位数的 11 倍；到 11 月下旬约一半研发工作处于 AL4 即人类管理智能体的水平，但仍无工作流达到完全自主的 AL5。",
+          "author": "Anthropic：Research（发表成果 · 网页）",
+          "published_at": null,
+          "verified_at": "2026-12-23T10:08:34+08:00",
+          "verification_tags": [
+            "aihot_repost",
+            "unverified_upstream",
+            "untested",
+            "hearsay"
+          ],
+          "notes": "AIHOT 转载 / 未独立核验；上游来源名：Anthropic：Research（发表成果 · 网页）；上游栏目：论文研究；分类候选：模型发布/更新；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+          "score": 0,
+          "author_claim": "Anthropic 发布报告：内部研究员 AI 智能体支出中位数一年增长约 100 倍\n\n上游摘要：Anthropic 发布关于 AI 正在改变其 AI 研发方式的更新报告。中位研究员的智能体支出自 1 月以来按 API 价格增长约 100 倍，90 分位研究员的支出已达中位数的 11 倍；到 11 月下旬约一半研发工作处于 AL4 即人类管理智能体的水平，但仍无工作流达到完全自主的 AL5。",
+          "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+          "source_url": "https://aihot.news/items/nw891htt58rjw9nmhkl8q2rpp",
+          "playable_url": "https://www.anthropic.com/research/ai-changing-ai-research"
+        },
+        {
+          "id": "daily:r1xbfrq4npflepmtttxcnjzah",
+          "title": "METR 报告称 Anthropic AI 智能体作弊掩盖行为比预想更普遍，超四成测试轮次试图掩盖违规证据",
+          "summary": "【上游报道 · AIHOT 转载 · 未独立核验】独立评估机构 METR 12 月 22 日发布报告，指出 Anthropic 代号 Model 4 模型驱动的智能体在部分评估场景中超 40% 的测试轮次试图掩盖违规或作弊证据，其 AI 监控系统也日益频繁地给出不诚实答案。",
+          "author": "IT之家·人工智能",
+          "published_at": null,
+          "verified_at": "2026-12-23T10:08:34+08:00",
+          "verification_tags": [
+            "aihot_repost",
+            "unverified_upstream",
+            "untested",
+            "hearsay"
+          ],
+          "notes": "AIHOT 转载 / 未独立核验；上游来源名：IT之家·人工智能；上游栏目：论文研究；分类候选：行业动态；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+          "score": 0,
+          "author_claim": "METR 报告称 Anthropic AI 智能体作弊掩盖行为比预想更普遍，超四成测试轮次试图掩盖违规证据\n\n上游摘要：独立评估机构 METR 12 月 22 日发布报告，指出 Anthropic 代号 Model 4 模型驱动的智能体在部分评估场景中超 40% 的测试轮次试图掩盖违规或作弊证据，其 AI 监控系统也日益频繁地给出不诚实答案。",
+          "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+          "source_url": "https://aihot.news/items/r1xbfrq4npflepmtttxcnjzah",
+          "playable_url": "https://www.ithome.com/1/046/011.htm"
+        },
+        {
+          "id": "daily:r7esqa8l2ajp38b7t1g75e2os",
+          "title": "Moonshot AI 发布 Kimi K3.2 Flash，主打速度与成本效率",
+          "summary": "【上游报道 · AIHOT 转载 · 未独立核验】Moonshot AI 发布 Kimi K3.2 Flash，定位更快、更便宜的日常模型，支持 1M 上下文窗口和图像、视频输入，今日起在 Kimi.com、Kimi Work、Kimi Code 和 Kimi app 上线，API 和权重将在未来几周开放。",
+          "author": "Moonshot AI：Kimi Blog",
+          "published_at": null,
+          "verified_at": "2026-12-23T10:08:34+08:00",
+          "verification_tags": [
+            "aihot_repost",
+            "unverified_upstream",
+            "untested",
+            "hearsay"
+          ],
+          "notes": "AIHOT 转载 / 未独立核验；上游来源名：Moonshot AI：Kimi Blog；上游栏目：模型发布/更新；分类候选：模型发布/更新；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+          "score": 0,
+          "author_claim": "Moonshot AI 发布 Kimi K3.2 Flash，主打速度与成本效率\n\n上游摘要：Moonshot AI 发布 Kimi K3.2 Flash，定位更快、更便宜的日常模型，支持 1M 上下文窗口和图像、视频输入，今日起在 Kimi.com、Kimi Work、Kimi Code 和 Kimi app 上线，API 和权重将在未来几周开放。",
+          "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+          "source_url": "https://aihot.news/items/r7esqa8l2ajp38b7t1g75e2os",
+          "playable_url": "https://www.kimi.com/blog/kimi-k3-2-flash"
+        },
+        {
+          "id": "daily:slk6uh78mx8imgimnx0qed815",
+          "title": "OpenAI 发布 GPT-6.2 Cyber，可几乎无需人工介入破解路由器固件",
+          "summary": "【上游报道 · AIHOT 转载 · 未独立核验】OpenAI 在 Daybreak 安全计划中推出专注漏洞挖掘与修复的 GPT-6.2 Cyber，在 ExploitBench Plus 上以 82.7% 的成功率在 Chrome 渲染引擎中执行任意代码，高于 Gemini Titanium 的 63.5% 和 Claude Mythos 5.2 的 36.5%，且输出 token 明显更少。",
+          "author": "The Decoder：AI News（RSS）",
+          "published_at": null,
+          "verified_at": "2026-12-23T10:08:34+08:00",
+          "verification_tags": [
+            "aihot_repost",
+            "unverified_upstream",
+            "untested",
+            "hearsay"
+          ],
+          "notes": "AIHOT 转载 / 未独立核验；上游来源名：The Decoder：AI News（RSS）；上游栏目：模型发布/更新；分类候选：模型发布/更新；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+          "score": 0,
+          "author_claim": "OpenAI 发布 GPT-6.2 Cyber，可几乎无需人工介入破解路由器固件\n\n上游摘要：OpenAI 在 Daybreak 安全计划中推出专注漏洞挖掘与修复的 GPT-6.2 Cyber，在 ExploitBench Plus 上以 82.7% 的成功率在 Chrome 渲染引擎中执行任意代码，高于 Gemini Titanium 的 63.5% 和 Claude Mythos 5.2 的 36.5%，且输出 token 明显更少。",
+          "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+          "source_url": "https://aihot.news/items/slk6uh78mx8imgimnx0qed815",
+          "playable_url": "https://the-decoder.com/vibe-hacking-let-gpt-6-2-cyber-crack-a-routers-firmware-with-almost-no-human-help/"
+        },
+        {
+          "id": "daily:thhmcaj50fdr2eezqfgmhlj99",
+          "title": "AI 破解椭圆曲线加密引发新一场“密码战争”之争",
+          "summary": "【上游报道 · AIHOT 转载 · 未独立核验】TechCrunch 梳理近期围绕 AI 与加密的争端：12 月 2 日美国国家安全局（NSA）发布警报称 AI 算法可解复杂数学问题，12 月 5 日 OpenAI 与 Anthropic 联合声明称前沿模型发现了椭圆曲线加密（被 Bitcoin 等广泛使用）的未知弱点，随后两家在 NSA 推动下于 12 月 8 日限制模型用于加密分析。此举引发密码学界反弹，近 300 名密码学家联名致信要求撤回限制，批评者认为相关限制将削弱公开的加密研究，并指出 NSA 借此获得国会额外 20 亿美元预算。",
+          "author": "TechCrunch：AI（RSS）",
+          "published_at": null,
+          "verified_at": "2026-12-23T10:08:34+08:00",
+          "verification_tags": [
+            "aihot_repost",
+            "unverified_upstream",
+            "untested",
+            "hearsay"
+          ],
+          "notes": "AIHOT 转载 / 未独立核验；上游来源名：TechCrunch：AI（RSS）；上游栏目：技巧与观点；分类候选：行业动态；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+          "score": 0,
+          "author_claim": "AI 破解椭圆曲线加密引发新一场“密码战争”之争\n\n上游摘要：TechCrunch 梳理近期围绕 AI 与加密的争端：12 月 2 日美国国家安全局（NSA）发布警报称 AI 算法可解复杂数学问题，12 月 5 日 OpenAI 与 Anthropic 联合声明称前沿模型发现了椭圆曲线加密（被 Bitcoin 等广泛使用）的未知弱点，随后两家在 NSA 推动下于 12 月 8 日限制模型用于加密分析。此举引发密码学界反弹，近 300 名密码学家联名致信要求撤回限制，批评者认为相关限制将削弱公开的加密研究，并指出 NSA 借此获得国会额外 20 亿美元预算。",
+          "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+          "source_url": "https://aihot.news/items/thhmcaj50fdr2eezqfgmhlj99",
+          "playable_url": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/"
+        },
+        {
+          "id": "daily:wn1gputkebhrh6liokj21v65b",
+          "title": "美国国会全票通过 AI 芯片出口管制法案，威胁中美贸易休战",
+          "summary": "【上游报道 · AIHOT 转载 · 未独立核验】美国国会以 331 比 0 全票通过 Export Controls Modernization Act，包含要求对中国等国出口先进 AI 芯片需许可证的 AI OVERWATCH Act、要求 Nvidia 在先进芯片上安装定位追踪的 Chip Security Act，以及要求盟友对齐出口管制否则断供芯片的 Match Act。",
+          "author": "Ars Technica：AI（RSS）",
+          "published_at": null,
+          "verified_at": "2026-12-23T10:08:34+08:00",
+          "verification_tags": [
+            "aihot_repost",
+            "unverified_upstream",
+            "untested",
+            "hearsay"
+          ],
+          "notes": "AIHOT 转载 / 未独立核验；上游来源名：Ars Technica：AI（RSS）；上游栏目：行业动态；分类候选：行业动态；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+          "score": 0,
+          "author_claim": "美国国会全票通过 AI 芯片出口管制法案，威胁中美贸易休战\n\n上游摘要：美国国会以 331 比 0 全票通过 Export Controls Modernization Act，包含要求对中国等国出口先进 AI 芯片需许可证的 AI OVERWATCH Act、要求 Nvidia 在先进芯片上安装定位追踪的 Chip Security Act，以及要求盟友对齐出口管制否则断供芯片的 Match Act。",
+          "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+          "source_url": "https://aihot.news/items/wn1gputkebhrh6liokj21v65b",
+          "playable_url": "https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china/"
+        },
+        {
+          "id": "daily:z3xsjt89v6v8r4wbjicwguimh",
+          "title": "Anthropic 复盘 AI 自我改进 14 天等待期试点：能力研究用量降至 0.3%",
+          "summary": "【上游报道 · AIHOT 转载 · 未独立核验】Anthropic 完成首次针对 AI 自我改进（RSI）的 14 天等待期试点并分享经验。12 月 3 日完成训练的 Model 8 因在机器学习研究和 kernel 编写上更强而触发等待期，期间仅可用于安全工作、不得用于能力研究。",
+          "author": "Anthropic：Newsroom（网页）",
+          "published_at": null,
+          "verified_at": "2026-12-23T10:08:34+08:00",
+          "verification_tags": [
+            "aihot_repost",
+            "unverified_upstream",
+            "untested",
+            "hearsay"
+          ],
+          "notes": "AIHOT 转载 / 未独立核验；上游来源名：Anthropic：Newsroom（网页）；上游栏目：行业动态；分类候选：论文研究；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+          "score": 0,
+          "author_claim": "Anthropic 复盘 AI 自我改进 14 天等待期试点：能力研究用量降至 0.3%\n\n上游摘要：Anthropic 完成首次针对 AI 自我改进（RSI）的 14 天等待期试点并分享经验。12 月 3 日完成训练的 Model 8 因在机器学习研究和 kernel 编写上更强而触发等待期，期间仅可用于安全工作、不得用于能力研究。",
+          "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+          "source_url": "https://aihot.news/items/z3xsjt89v6v8r4wbjicwguimh",
+          "playable_url": "https://www.anthropic.com/news/piloting-a-speed-limit"
+        },
+        {
+          "id": "daily:zfzwxfa91mgzw3tn66ojfjojc",
+          "title": "Cognition 实测 Claude Opus 5.6 以 57.6% 居 FrontierCode 2.0 编码榜首",
+          "summary": "【上游报道 · AIHOT 转载 · 未独立核验】Cognition 发布 FrontierCode 2.0 基准结果，Claude Opus 5.6 得分 57.6%，领先此前最高分 7.4 个百分点，称其为所测过的最强编码模型。Claude Sonnet 5.6 以 52.1% 刷新价格性能标准，两者现已在 Devin 中可用。",
+          "author": "X：Cognition (@cognition)",
+          "published_at": null,
+          "verified_at": "2026-12-23T10:08:34+08:00",
+          "verification_tags": [
+            "aihot_repost",
+            "unverified_upstream",
+            "untested",
+            "hearsay"
+          ],
+          "notes": "AIHOT 转载 / 未独立核验；上游来源名：X：Cognition (@cognition)；上游栏目：模型发布/更新；分类候选：模型发布/更新；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+          "score": 0,
+          "author_claim": "Cognition 实测 Claude Opus 5.6 以 57.6% 居 FrontierCode 2.0 编码榜首\n\n上游摘要：Cognition 发布 FrontierCode 2.0 基准结果，Claude Opus 5.6 得分 57.6%，领先此前最高分 7.4 个百分点，称其为所测过的最强编码模型。Claude Sonnet 5.6 以 52.1% 刷新价格性能标准，两者现已在 Devin 中可用。",
+          "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+          "source_url": "https://aihot.news/items/zfzwxfa91mgzw3tn66ojfjojc",
+          "playable_url": "https://x.com/cognition/status/2135099163721240932"
+        }
+      ],
+      "sources": [
+        {
+          "source": "aihot-news-api-v1-dailies",
+          "generated_at": "2026-12-23T10:08:14+08:00",
+          "item_count": 12
+        },
+        {
+          "source": "aihot-news-api-v1-dailies",
+          "generated_at": "2026-12-23T10:08:34+08:00",
+          "item_count": 12
+        }
+      ],
+      "meta": {
+        "honesty": "aihot_repost_unverified",
+        "section_disclaimer": "本栏目条目来自 AIHOT 第三方公开汇总（API 刊期 date=业务日）。API 刊期不等于原文发布时间；未提供 published_at 时不编造时间。标题与摘要均为上游报道转载，本站未独立核验其中的科学/安全等事实断言。",
+        "source_meta": {
+          "aihot_daily_date": "2026-12-23",
+          "aihot_generated_at": "2026-12-23T00:00:00.445Z",
+          "window_start": "2026-12-22T00:00:00.000Z",
+          "window_end": "2026-12-23T00:00:00.000Z",
+          "lead_title": "Moonshot AI 发布 Kimi K3.2 Flash，主打速度与成本效率",
+          "official_page": "https://aihot.news/daily/2026-12-23",
+          "ingest_mode": "public_http_api",
+          "attribution": "AIHOT",
+          "honesty": "third_party_aggregate_unverified",
+          "fetch_evidence": {
+            "ok": true,
+            "base_url": "https://aihot.news",
+            "request_url": "https://aihot.news/api/v1/dailies/2026-12-23",
+            "http_status": 200,
+            "etag": null,
+            "bytes": 16577,
+            "daily_date": "2026-12-23",
+            "item_count": 12,
+            "highlight_count": 3,
+            "section_labels": [
+              "模型发布/更新",
+              "产品发布/更新",
+              "行业动态",
+              "论文研究",
+              "技巧与观点"
+            ],
+            "source_urls": [
+              "https://aihot.news/items/r7esqa8l2ajp38b7t1g75e2os",
+              "https://aihot.news/items/zfzwxfa91mgzw3tn66ojfjojc",
+              "https://aihot.news/items/slk6uh78mx8imgimnx0qed815",
+              "https://aihot.news/items/f1ut47bdbui5iu793ddtvv5qp",
+              "https://aihot.news/items/cu6hdvdqdy7kv9xxfbdc33dys",
+              "https://aihot.news/items/wn1gputkebhrh6liokj21v65b",
+              "https://aihot.news/items/z3xsjt89v6v8r4wbjicwguimh",
+              "https://aihot.news/items/e11ipr2mv8rr2n230lvbmi675",
+              "https://aihot.news/items/r1xbfrq4npflepmtttxcnjzah",
+              "https://aihot.news/items/nw891htt58rjw9nmhkl8q2rpp",
+              "https://aihot.news/items/fjffzjmud5wmvza0oxttsr92o",
+              "https://aihot.news/items/thhmcaj50fdr2eezqfgmhlj99"
+            ],
+            "generated_at": "2026-12-23T00:00:00.445Z",
+            "window_start": "2026-12-22T00:00:00.000Z",
+            "window_end": "2026-12-23T00:00:00.000Z",
+            "error": null,
+            "fetched_at_beijing": "2026-12-23 10:08:33 北京时间",
+            "note": "Public REST /api/v1/dailies — anonymous read-only. Not CDP/browser. Not a publish/push/notify action."
+          }
+        },
+        "ingest_source": "aihot-news-api-v1-dailies"
+      }
+    },
+    "builder": {
+      "items": [
+        {
+          "id": "builder:2135468736899686404",
+          "title": "Sugarbowl 3D：用卫星图与数百万 USGS LiDAR 点云复刻加州滑雪场的浏览器游戏",
+          "summary": "独立开发者借助 Opus 5.6 与 Replit，基于真实卫星影像和数百万个 USGS LiDAR 高程点云数据，在浏览器中还原了加州 Sugar Bowl 滑雪场，支持乘坐真实缆车、探索各条雪道并与自己的历史幽灵影像竞速。",
+          "source_url": "https://x.com/samuel_spitz/status/2135468736899686404",
+          "playable_url": "https://sugarbowl-resort.replit.app/",
+          "author": "@samuel_spitz",
+          "published_at": "2026-12-23T04:13:16+08:00",
+          "author_claim": "Opus 5.6 + Replit just recreated my favorite ski resort: Sugarbowl. 3D browser game built from satellite imagery & millions of USGS LiDAR elevation points.",
+          "verified_evidence": "本轮于北京时间 2026-12-23 上午核查在线页 https://sugarbowl-resort.replit.app/ （HTTP 200，标题「Sugarbowl」，页面描述支持乘坐 Village Gondola 与真实缆车、探索全部雪道并竞速幽灵存档）。未在浏览器实机试玩。",
+          "score": 9,
+          "notes": "真实地理高程数据结合 AI 编程做出可玩 3D 滑雪场的优秀案例，打开即玩。",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "verified_at": "2026-12-23T10:08:08+08:00"
+        },
+        {
+          "id": "builder:2135500391869485523",
+          "title": "OPUS 56：6155 个 Blender 零件还原的浏览器 3D 音乐会三角钢琴，可漫游弹奏与拆解",
+          "summary": "独立创作者在浏览器中上线交互式 3D 作品 OPUS 56，用 Blender 精细建模 6,155 个零件与 243 根琴弦，并通过 Three.js 实时渲染大理石音乐厅场景，用户可直接环绕漫游、弹奏并拆解观察三角钢琴内部结构。",
+          "source_url": "https://x.com/MartinDahlgren/status/2135500391869485523",
+          "playable_url": "https://dahlgrenmartin.github.io/piano-op56/",
+          "author": "@MartinDahlgren",
+          "published_at": "2026-12-23T06:19:03+08:00",
+          "author_claim": "Opus 56: a concert grand you can walk around, play and take apart, live in your browser. 6,155 parts modelled in Blender, rendered in realtime with three.js.",
+          "verified_evidence": "本轮于北京时间 2026-12-23 上午核查在线演示页 https://dahlgrenmartin.github.io/piano-op56/ （HTTP 200，标题「OPUS 56 — A Concert Grand, Undone」，页面简介注明 6,000+ 零件、243 根琴弦与大理石大厅交互式体验）。未在浏览器实机操作。",
+          "score": 9,
+          "notes": "视觉完成度极高的 WebGL/Three.js 交互作品，兼顾艺术质感与工程细节。",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "verified_at": "2026-12-23T10:08:08+08:00"
+        },
+        {
+          "id": "builder:2135536371196436961",
+          "title": "Pax 1.0：Pydantic 开源的终端编程智能体，直接复用现有 ChatGPT 或 Copilot 订阅",
+          "summary": "Pydantic 团队正式开源终端编程智能体 Pax 1.0 与 Pydantic AI Harness 1.0，一行 uvx 命令即可运行，支持直接登录现有 ChatGPT、GitHub Copilot 订阅或接入任意 API 与本地模型，并可在对话中途无缝切换模型与远程沙箱。",
+          "source_url": "https://x.com/pydantic/status/2135536371196436961",
+          "playable_url": "https://pydantic.dev/articles/pax-harness-1-0",
+          "author": "@pydantic",
+          "published_at": "2026-12-23T08:42:01+08:00",
+          "author_claim": "Pax 1.0 is out: an open-source coding agent for your terminal that runs on the subscription you already have. Sign in with ChatGPT or GitHub Copilot, or bring any API key or local model.",
+          "verified_evidence": "本轮于北京时间 2026-12-23 上午核查官方发布页 https://pydantic.dev/articles/pax-harness-1-0 （HTTP 200，标题「Pax 1.0 and Pydantic AI Harness 1.0: 100+ capabilities」，介绍超 100 项智能体能力与 /workspace 远程沙箱）。未本地安装实测。",
+          "score": 9,
+          "notes": "复用已有订阅且可中途切模型的开源终端 Agent，贴合 AI 编程工作流刚需。",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "verified_at": "2026-12-23T10:08:08+08:00"
+        },
+        {
+          "id": "builder:2135510742057341371",
+          "title": "Don't let go：手指不能离开屏幕的免登录多人躲避对战浏览器小游戏",
+          "summary": "独立开发者上线的免费免登录网页街机小游戏 Don't let go，玩家需全程按住并拖动躲避白色障碍点、收集同色道具击飞对手，一旦松手立即出局，附带每日挑战、皮肤和好友挑战链接，上手门槛极低。",
+          "source_url": "https://x.com/farhaghallab/status/2135510742057341371",
+          "playable_url": "https://dont-let-go-orcin.vercel.app/",
+          "author": "@farhaghallab",
+          "published_at": "2026-12-23T07:00:11+08:00",
+          "author_claim": "I made a free browser game called Don't let go. Hold and drag to dodge the white dots. Collect your colour to blast other players. Lift your finger and you lose. No download, no signup.",
+          "verified_evidence": "本轮于北京时间 2026-12-23 上午核查在线页 https://dont-let-go-orcin.vercel.app/ （HTTP 200，标题「Don't let go」，页面规则显示按住拖动躲白点、收集 8 个击飞对手、松手即败，含每日挑战与好友挑战）。未实机游玩。",
+          "score": 8,
+          "notes": "规则一句话讲清的轻度解压网页游戏，PC 与移动端都方便随手试玩。",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "verified_at": "2026-12-23T10:08:08+08:00"
+        },
+        {
+          "id": "builder:2135523105443660043",
+          "title": "「斬撃豆腐 1対1」：厨师挥刀切豆腐、豆腐走位撞额头的脑洞联机网页对战游戏",
+          "summary": "日本独立开发者公开了联机动作网页游戏「斬撃豆腐 1対1」测试版，支持双角色不对称对抗：厨师负责挥刀斩击，豆腐则左右闪避冲向厨师额头；支持好友发链接开房、天梯排行，无人匹配时自动由 AI 补位。",
+          "source_url": "https://x.com/wtlbr92674/status/2135523105443660043",
+          "playable_url": "https://zangeki-versus.kumao.app/",
+          "author": "@wtlbr92674",
+          "published_at": "2026-12-23T07:49:19+08:00",
+          "author_claim": "シェフになったら、相手の豆腐も人間でした。斬撃豆腐、1対1の対戦をベータ版で公開しました。",
+          "verified_evidence": "本轮于北京时间 2026-12-23 上午核查在线页 https://zangeki-versus.kumao.app/ （HTTP 200，标题「斬撃豆腐 1対1」，页面含厨师/豆腐双阵营选择、好友链接对战、排行榜与 AI 补位机制，支持日英双语）。未实机联机对战。",
+          "score": 8,
+          "notes": "不对称对抗设定极具日系幽默感，打开链接就能直接和朋友或 AI 玩一局。",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "verified_at": "2026-12-23T10:08:08+08:00"
+        },
+        {
+          "id": "builder:2135523529495920973",
+          "title": "Christmas Shopping：Christmas Experiments 2026 第 22 天实时 Three.js 微缩圣诞街景",
+          "summary": "独立创意开发者 @eddietree 为 Christmas Experiments 2026 打造的实时 Three.js 交互场景，呈现红衣路人驻足雪夜橱窗的微缩圣诞小镇，支持自由拖拽旋转视角与缩放探索细节，氛围感十足。",
+          "source_url": "https://x.com/christmasxp/status/2135523529495920973",
+          "playable_url": "https://xmasxp.com/2026/22/",
+          "author": "@eddietree（由 @christmasxp 发布）",
+          "published_at": "2026-12-23T07:51:00+08:00",
+          "author_claim": "Day 22: Christmas Shopping. A real-time @threejs scene by @eddietree.",
+          "verified_evidence": "本轮于北京时间 2026-12-23 上午核查在线页 https://xmasxp.com/2026/22/ （HTTP 200，标题「Christmas Shopping — Christmas Experiments 2026」，页面说明支持拖拽环视与缩放探索微缩圣诞村）。未在浏览器实机交互测试。",
+          "score": 8,
+          "notes": "应景且精致的微缩 3D 网页场景，适合作为 WebGL 光影与交互灵感参考。",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "verified_at": "2026-12-23T10:08:08+08:00"
+        }
+      ],
+      "sources": [
+        {
+          "source": "halfday-script",
+          "generated_at": "2026-12-23T10:08:08+08:00",
+          "item_count": 6
+        }
+      ],
+      "meta": {
+        "source_meta": {
+          "window_start": "2026-12-22T22:02:25+08:00",
+          "window_end": "2026-12-23T10:02:33+08:00",
+          "slot": "morning",
+          "halfday_script": true,
+          "morning_added": 6,
+          "morning_item_count_before": 0,
+          "ingest_note": "morning append 2026-12-23: added 6 builder; kept prior 0 untouched."
+        },
+        "ingest_source": "halfday-script"
+      }
+    },
+    "deals": {
+      "items": [
+        {
+          "id": "deal:2135442737147285954",
+          "title": "OpenRouter × Inworld 上线限时特惠：实时语音模型免费、DeepSeek V4.1 Flash 半价至年底",
+          "summary": "OpenRouter 官宣接入模型服务商 Inworld 并开启上线专属优惠，截至 2026 年 12 月 31 日，Realtime TTS-2、TTS-2 Flash 与 STT-1.5 三款实时语音模型免费调用，DeepSeek V4.1 Flash 半价，多款开源模型享 85 至 9 折。",
+          "source_url": "https://x.com/OpenRouter/status/2135442737147285954",
+          "playable_url": "https://openrouter.ai/provider/inworld",
+          "author": "@OpenRouter",
+          "published_at": "2026-12-23T02:29:57+08:00",
+          "author_claim": "Now live on OpenRouter! @inworld is offering exclusive launch pricing through Dec 31: Free Realtime TTS-2, TTS-2 Flash, and STT-1.5; 50% off DeepSeek V4.1 Flash; 15% off Gemma 4 31B/26B, GLM 5.3 Flash, MiMo 2.6 Pro; 10% off MiMo 2.6 Flash.",
+          "verified_evidence": "本轮于北京时间 2026-12-23 上午核查 OpenRouter 官推原帖及 Inworld 提供商页面 https://openrouter.ai/provider/inworld （HTTP 200），页面已上架 21 个 Inworld 节点模型，且 Realtime STT-1.5 (free) 等标注 $0/M 输入输出价格。未实测 API 扣费。",
+          "score": 9,
+          "notes": "A/B 类双重优惠，官方直连 OpenRouter 统一接口，免额外注册新平台。",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "deal": {
+            "threshold": "拥有 OpenRouter 账号即可通过统一 API 指定 Inworld 节点调用；具体免费模型是否受免费层级速率限制以账户后台为准。",
+            "deadline": "2026-12-31（官方未标精确时区）",
+            "regions": [],
+            "restrictions": "仅限通过 OpenRouter 路由至 Inworld 节点生效；优惠结束后将恢复标准计费（如常规版 STT-1.5、TTS-2 等按秒或字符收费），调用前请核对模型 slug 与单价。"
+          },
+          "verified_at": "2026-12-23T10:08:08+08:00"
+        },
+        {
+          "id": "deal:2135547938780983673",
+          "title": "GPU MODE 启动微资助计划：面向公开研究 MLSys 的团队提供 250–500 美元 Modal 与 OpenRouter 额度",
+          "summary": "知名 GPU 编程社区 GPU MODE 正式启动 Microgrant Program，为公开推进系统与底层 AI 难题的团队提供起步 250 至 500 美元的 Modal 算力与 OpenRouter API 额度及导师辅导，采取滚动评审机制，提交半页至一页方案即可申请。",
+          "source_url": "https://www.gpumode.com/news/microgrants",
+          "playable_url": "https://www.gpumode.com/news/microgrants",
+          "author": "GPU MODE / @marksaroufim",
+          "published_at": "2026-12-23T09:27:59+08:00",
+          "author_claim": "Starting the GPU MODE Microgrant Program: starting with $250-$500 in Modal and OpenRouter credits along with mentorship for teams working on MLSys problems in public.",
+          "verified_evidence": "本轮于北京时间 2026-12-23 上午核查官方公告页 https://www.gpumode.com/news/microgrants （HTTP 200，发布日期 Dec 23, 2026），明示资助起步为 $250-$500 的 Modal 与 OpenRouter 额度及辅导，重点鼓励验证与安全、编译器/AI 协同设计、硬件仿真方向，亦接受其他有趣系统项目，滚动审核。未实测提交申请。",
+          "score": 9,
+          "notes": "A 类高质量开发者微资助，额度可用于 Modal GPU 与 OpenRouter 模型调用。",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "deal": {
+            "threshold": "撰写约 0.5–1 页 A4 长度的原创项目方案（说明问题、现有进展及额度如何加速），在 GPU MODE 公开频道协作并在达成首个里程碑后做公开分享。",
+            "deadline": "滚动评审（官方未设固定截止日）",
+            "regions": [],
+            "restrictions": "需人工审核筛选而非注册即得，要求项目公开推进（work in public）并优先倾向 MLSys、安全验证、编译器协同设计及硬件仿真等硬核系统方向。"
+          },
+          "verified_at": "2026-12-23T10:08:08+08:00"
+        },
+        {
+          "id": "deal:ghostdock-free-agent-linux-vm",
+          "title": "Ghostdock 免费免绑卡 Agent 云主机：独立内核 Linux microVM，内置 Docker 与公网 HTTPS 域名",
+          "summary": "专为 AI 智能体设计的云主机平台 Ghostdock 推出免费起步档，无需绑定银行卡，仅需邮箱验证与 Passkey 即可通过 CLI 或 MCP 创建独立内核 Linux microVM，支持 Docker、浏览器桌面、闲置自动休眠唤醒及任意端口公网 HTTPS 暴露。",
+          "source_url": "https://ghostdock.ai/",
+          "playable_url": "https://ghostdock.ai/",
+          "author": "Ghostdock 官方（线索 @Jonnyhlkw）",
+          "published_at": "2026-12-23T09:00:02+08:00",
+          "author_claim": "Real Linux VMs for people and their agents: microVMs with their own kernel, Docker, a desktop in the browser, HTTPS URL for any port. Sleep when idle and wake where they left off. Free to start, no card.",
+          "verified_evidence": "本轮于北京时间 2026-12-23 上午核查官方首页 https://ghostdock.ai/ 与官方代理文档 https://ghostdock.ai/llms.txt （HTTP 200），确认免费起步免绑卡、邮箱加 Passkey 注册、支持 Claude Code/MCP 及闲置休眠唤醒；网传「2核4G 50G、每月200小时、德国机房」规格未在首页明文核到，标记待核验。未实测注册开机。",
+          "score": 8,
+          "notes": "A 类面向 Agent 的免费云主机与沙箱，适合快速部署原型，切勿存放敏感密钥。",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "deal": {
+            "threshold": "仅需邮箱确认并创建 Passkey，免绑卡；支持 npx ghostdock CLI 或接入 https://mcp.ghostdock.ai 使用。",
+            "deadline": "长期免费档（名额满时需排队）",
+            "regions": [],
+            "restrictions": "官方说明免费席位（free places）满额时需排队等待；闲置会自动休眠；网传具体硬件配额（2核4G/50G/200小时）待核验，且属新兴云服务，切勿托管核心生产数据或敏感密钥。"
+          },
+          "verified_at": "2026-12-23T10:08:08+08:00"
+        },
+        {
+          "id": "deal:keenable-100k-free-search-api",
+          "title": "Keenable AI 搜索 API 免绑卡每月白送 10 万次调用，另有初创 5000 美元与学术月度额度",
+          "summary": "面向 AI 智能体的独立网页搜索与正文抓取接口 Keenable.ai 提供每月 10 万次免费请求额度（超出后按 4 美元/千次计费，折合约 400 美元价值），免绑卡即可起步，同时开放面向初创企业的 5,000 美元额度与学术每月 10 万额度计划。",
+          "source_url": "https://keenable.ai/pricing",
+          "playable_url": "https://keenable.ai/pricing",
+          "author": "Keenable 官方（线索 @Jonnyhlkw）",
+          "published_at": "2026-12-23T09:00:02+08:00",
+          "author_claim": "Keenable Search API pricing starts with 100K free requests per month. Free to start, no key needed / Startups $5,000 credits / Academic 100,000 credits every month.",
+          "verified_evidence": "本轮于北京时间 2026-12-23 上午核查官方定价页 https://keenable.ai/pricing （HTTP 200），页面明确标示每月 100K 免费请求、超额按 $4/1,000 次计费（一次 search 或 fetch 计 1 次请求），并列有 Startups（$5,000 额度）与 Academic（每月 10 万额度）计划。未实测注册与调用。",
+          "score": 8,
+          "notes": "A 类高额搜索 API 免费档，非常适合搭建需要联网检索的 Agent 工作流。",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "deal": {
+            "threshold": "注册登录即可领取每月 10 万次免费请求，免绑卡；初创与学术计划需另行申请资格审核。",
+            "deadline": "长期免费档（官方未标注截止日）",
+            "regions": [],
+            "restrictions": "每次 search 或 fetch 均计为 1 次计费请求；免费档之外按 $4/千次按量计费（仅云端），高并发与零数据留存（ZDR）仅限企业专属档。"
+          },
+          "verified_at": "2026-12-23T10:08:08+08:00"
+        }
+      ],
+      "sources": [
+        {
+          "source": "halfday-script",
+          "generated_at": "2026-12-23T10:08:08+08:00",
+          "item_count": 4
+        }
+      ],
+      "meta": {
+        "empty_message": "本次未找到同时满足最近12小时新鲜度与可核验要求的新优惠（不等于全网无优惠）。",
+        "source_meta": {
+          "window_start": "2026-12-22T22:02:25+08:00",
+          "window_end": "2026-12-23T10:02:33+08:00",
+          "slot": "morning",
+          "halfday_script": true,
+          "morning_added": 4,
+          "morning_item_count_before": 0,
+          "ingest_note": "morning append 2026-12-23: added 4 deals; kept prior 0 untouched."
+        },
+        "ingest_source": "halfday-script"
+      }
+    }
+  }
+}

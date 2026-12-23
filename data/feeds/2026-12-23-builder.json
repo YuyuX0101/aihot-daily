@@ -1,0 +1,127 @@
+{
+  "schema_version": "1.0",
+  "edition_date": "2026-12-23",
+  "channel": "builder",
+  "source": "halfday-script",
+  "generated_at": "2026-12-23T10:08:08+08:00",
+  "items": [
+    {
+      "id": "builder:2135500391869485523",
+      "title": "OPUS 56：6155 个 Blender 零件还原的浏览器 3D 音乐会三角钢琴，可漫游弹奏与拆解",
+      "summary": "独立创作者在浏览器中上线交互式 3D 作品 OPUS 56，用 Blender 精细建模 6,155 个零件与 243 根琴弦，并通过 Three.js 实时渲染大理石音乐厅场景，用户可直接环绕漫游、弹奏并拆解观察三角钢琴内部结构。",
+      "source_url": "https://x.com/MartinDahlgren/status/2135500391869485523",
+      "playable_url": "https://dahlgrenmartin.github.io/piano-op56/",
+      "author": "@MartinDahlgren",
+      "published_at": "2026-12-23T06:19:03+08:00",
+      "author_claim": "Opus 56: a concert grand you can walk around, play and take apart, live in your browser. 6,155 parts modelled in Blender, rendered in realtime with three.js.",
+      "verified_evidence": "本轮于北京时间 2026-12-23 上午核查在线演示页 https://dahlgrenmartin.github.io/piano-op56/ （HTTP 200，标题「OPUS 56 — A Concert Grand, Undone」，页面简介注明 6,000+ 零件、243 根琴弦与大理石大厅交互式体验）。未在浏览器实机操作。",
+      "score": 9,
+      "notes": "视觉完成度极高的 WebGL/Three.js 交互作品，兼顾艺术质感与工程细节。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "verified_at": "2026-12-23T10:08:08+08:00"
+    },
+    {
+      "id": "builder:2135468736899686404",
+      "title": "Sugarbowl 3D：用卫星图与数百万 USGS LiDAR 点云复刻加州滑雪场的浏览器游戏",
+      "summary": "独立开发者借助 Opus 5.6 与 Replit，基于真实卫星影像和数百万个 USGS LiDAR 高程点云数据，在浏览器中还原了加州 Sugar Bowl 滑雪场，支持乘坐真实缆车、探索各条雪道并与自己的历史幽灵影像竞速。",
+      "source_url": "https://x.com/samuel_spitz/status/2135468736899686404",
+      "playable_url": "https://sugarbowl-resort.replit.app/",
+      "author": "@samuel_spitz",
+      "published_at": "2026-12-23T04:13:16+08:00",
+      "author_claim": "Opus 5.6 + Replit just recreated my favorite ski resort: Sugarbowl. 3D browser game built from satellite imagery & millions of USGS LiDAR elevation points.",
+      "verified_evidence": "本轮于北京时间 2026-12-23 上午核查在线页 https://sugarbowl-resort.replit.app/ （HTTP 200，标题「Sugarbowl」，页面描述支持乘坐 Village Gondola 与真实缆车、探索全部雪道并竞速幽灵存档）。未在浏览器实机试玩。",
+      "score": 9,
+      "notes": "真实地理高程数据结合 AI 编程做出可玩 3D 滑雪场的优秀案例，打开即玩。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "verified_at": "2026-12-23T10:08:08+08:00"
+    },
+    {
+      "id": "builder:2135523529495920973",
+      "title": "Christmas Shopping：Christmas Experiments 2026 第 22 天实时 Three.js 微缩圣诞街景",
+      "summary": "独立创意开发者 @eddietree 为 Christmas Experiments 2026 打造的实时 Three.js 交互场景，呈现红衣路人驻足雪夜橱窗的微缩圣诞小镇，支持自由拖拽旋转视角与缩放探索细节，氛围感十足。",
+      "source_url": "https://x.com/christmasxp/status/2135523529495920973",
+      "playable_url": "https://xmasxp.com/2026/22/",
+      "author": "@eddietree（由 @christmasxp 发布）",
+      "published_at": "2026-12-23T07:51:00+08:00",
+      "author_claim": "Day 22: Christmas Shopping. A real-time @threejs scene by @eddietree.",
+      "verified_evidence": "本轮于北京时间 2026-12-23 上午核查在线页 https://xmasxp.com/2026/22/ （HTTP 200，标题「Christmas Shopping — Christmas Experiments 2026」，页面说明支持拖拽环视与缩放探索微缩圣诞村）。未在浏览器实机交互测试。",
+      "score": 8,
+      "notes": "应景且精致的微缩 3D 网页场景，适合作为 WebGL 光影与交互灵感参考。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "verified_at": "2026-12-23T10:08:08+08:00"
+    },
+    {
+      "id": "builder:2135523105443660043",
+      "title": "「斬撃豆腐 1対1」：厨师挥刀切豆腐、豆腐走位撞额头的脑洞联机网页对战游戏",
+      "summary": "日本独立开发者公开了联机动作网页游戏「斬撃豆腐 1対1」测试版，支持双角色不对称对抗：厨师负责挥刀斩击，豆腐则左右闪避冲向厨师额头；支持好友发链接开房、天梯排行，无人匹配时自动由 AI 补位。",
+      "source_url": "https://x.com/wtlbr92674/status/2135523105443660043",
+      "playable_url": "https://zangeki-versus.kumao.app/",
+      "author": "@wtlbr92674",
+      "published_at": "2026-12-23T07:49:19+08:00",
+      "author_claim": "シェフになったら、相手の豆腐も人間でした。斬撃豆腐、1対1の対戦をベータ版で公開しました。",
+      "verified_evidence": "本轮于北京时间 2026-12-23 上午核查在线页 https://zangeki-versus.kumao.app/ （HTTP 200，标题「斬撃豆腐 1対1」，页面含厨师/豆腐双阵营选择、好友链接对战、排行榜与 AI 补位机制，支持日英双语）。未实机联机对战。",
+      "score": 8,
+      "notes": "不对称对抗设定极具日系幽默感，打开链接就能直接和朋友或 AI 玩一局。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "verified_at": "2026-12-23T10:08:08+08:00"
+    },
+    {
+      "id": "builder:2135510742057341371",
+      "title": "Don't let go：手指不能离开屏幕的免登录多人躲避对战浏览器小游戏",
+      "summary": "独立开发者上线的免费免登录网页街机小游戏 Don't let go，玩家需全程按住并拖动躲避白色障碍点、收集同色道具击飞对手，一旦松手立即出局，附带每日挑战、皮肤和好友挑战链接，上手门槛极低。",
+      "source_url": "https://x.com/farhaghallab/status/2135510742057341371",
+      "playable_url": "https://dont-let-go-orcin.vercel.app/",
+      "author": "@farhaghallab",
+      "published_at": "2026-12-23T07:00:11+08:00",
+      "author_claim": "I made a free browser game called Don't let go. Hold and drag to dodge the white dots. Collect your colour to blast other players. Lift your finger and you lose. No download, no signup.",
+      "verified_evidence": "本轮于北京时间 2026-12-23 上午核查在线页 https://dont-let-go-orcin.vercel.app/ （HTTP 200，标题「Don't let go」，页面规则显示按住拖动躲白点、收集 8 个击飞对手、松手即败，含每日挑战与好友挑战）。未实机游玩。",
+      "score": 8,
+      "notes": "规则一句话讲清的轻度解压网页游戏，PC 与移动端都方便随手试玩。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "verified_at": "2026-12-23T10:08:08+08:00"
+    },
+    {
+      "id": "builder:2135536371196436961",
+      "title": "Pax 1.0：Pydantic 开源的终端编程智能体，直接复用现有 ChatGPT 或 Copilot 订阅",
+      "summary": "Pydantic 团队正式开源终端编程智能体 Pax 1.0 与 Pydantic AI Harness 1.0，一行 uvx 命令即可运行，支持直接登录现有 ChatGPT、GitHub Copilot 订阅或接入任意 API 与本地模型，并可在对话中途无缝切换模型与远程沙箱。",
+      "source_url": "https://x.com/pydantic/status/2135536371196436961",
+      "playable_url": "https://pydantic.dev/articles/pax-harness-1-0",
+      "author": "@pydantic",
+      "published_at": "2026-12-23T08:42:01+08:00",
+      "author_claim": "Pax 1.0 is out: an open-source coding agent for your terminal that runs on the subscription you already have. Sign in with ChatGPT or GitHub Copilot, or bring any API key or local model.",
+      "verified_evidence": "本轮于北京时间 2026-12-23 上午核查官方发布页 https://pydantic.dev/articles/pax-harness-1-0 （HTTP 200，标题「Pax 1.0 and Pydantic AI Harness 1.0: 100+ capabilities」，介绍超 100 项智能体能力与 /workspace 远程沙箱）。未本地安装实测。",
+      "score": 9,
+      "notes": "复用已有订阅且可中途切模型的开源终端 Agent，贴合 AI 编程工作流刚需。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "verified_at": "2026-12-23T10:08:08+08:00"
+    }
+  ],
+  "channel_meta": {},
+  "source_meta": {
+    "window_start": "2026-12-22T22:02:25+08:00",
+    "window_end": "2026-12-23T10:02:33+08:00",
+    "slot": "morning",
+    "halfday_script": true,
+    "morning_added": 6,
+    "morning_item_count_before": 0,
+    "ingest_note": "morning append 2026-12-23: added 6 builder; kept prior 0 untouched."
+  }
+}

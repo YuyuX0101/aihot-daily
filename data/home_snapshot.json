@@ -1,176 +1,85 @@
 {
-  "edition_date": "2026-12-22",
-  "edition_url": "e/2026-12-22.html",
+  "edition_date": "2026-12-23",
+  "edition_url": "e/2026-12-23.html",
   "counts": {
     "daily": 12,
-    "builder": 13,
-    "deals": 6
+    "builder": 6,
+    "deals": 4
   },
   "builder_items": [
     {
-      "id": "builder:2135153341860610055",
-      "title": "Fishbowl UI：把每个网页控件都做成活金鱼缸的零依赖开源 UI 组件库",
-      "author": "@crtvTeknologist",
-      "source_url": "https://x.com/crtvTeknologist/status/2135153341860610055",
-      "playable_url": "https://fishbowl-ui.vercel.app/",
+      "id": "builder:2135468736899686404",
+      "title": "Sugarbowl 3D：用卫星图与数百万 USGS LiDAR 点云复刻加州滑雪场的浏览器游戏",
+      "author": "@samuel_spitz",
+      "source_url": "https://x.com/samuel_spitz/status/2135468736899686404",
+      "playable_url": "https://sugarbowl-resort.replit.app/",
       "repo_url": null,
-      "published_beijing": "2026-12-22 07:20 北京时间",
+      "published_beijing": "2026-12-23 04:13 北京时间",
       "verification_tags": [
         "author_claim",
         "untested"
       ]
     },
     {
-      "id": "builder:2135192041306878300",
-      "title": "「方向盘加热免费试用版」：用 Opus 5.6 做的冬至缺德驾驶网页小游戏",
-      "author": "@NoBestAllGood",
-      "source_url": "https://x.com/NoBestAllGood/status/2135192041306878300",
-      "playable_url": "https://gicp.fun/s/6hm1hw/",
+      "id": "builder:2135500391869485523",
+      "title": "OPUS 56：6155 个 Blender 零件还原的浏览器 3D 音乐会三角钢琴，可漫游弹奏与拆解",
+      "author": "@MartinDahlgren",
+      "source_url": "https://x.com/MartinDahlgren/status/2135500391869485523",
+      "playable_url": "https://dahlgrenmartin.github.io/piano-op56/",
       "repo_url": null,
-      "published_beijing": "2026-12-22 09:53 北京时间",
+      "published_beijing": "2026-12-23 06:19 北京时间",
       "verification_tags": [
         "author_claim",
         "untested"
       ]
     },
     {
-      "id": "builder:2135368229308748031",
-      "title": "Glyph Workshop：纯浏览器 WebGPU/WASM 推理的生成式 AI 矢量字体工作台",
-      "author": "@4ba_ba_baba",
-      "source_url": "https://x.com/4ba_ba_baba/status/2135368229308748031",
-      "playable_url": "https://glyph-workshop.shibadogcap.com/ui/",
+      "id": "builder:2135536371196436961",
+      "title": "Pax 1.0：Pydantic 开源的终端编程智能体，直接复用现有 ChatGPT 或 Copilot 订阅",
+      "author": "@pydantic",
+      "source_url": "https://x.com/pydantic/status/2135536371196436961",
+      "playable_url": "https://pydantic.dev/articles/pax-harness-1-0",
       "repo_url": null,
-      "published_beijing": "2026-12-22 21:33 北京时间",
+      "published_beijing": "2026-12-23 08:42 北京时间",
       "verification_tags": [
         "author_claim",
         "untested"
       ]
     },
     {
-      "id": "builder:v2ex-1266748",
-      "title": "Unbloat：用 Rust + Tauri 做的开源 Mac 清理工具，专查 Cursor / Codex / Claude 硬盘占用",
-      "author": "ljinkai",
-      "source_url": "https://www.v2ex.com/t/1266748",
-      "playable_url": "https://github.com/ljinkai/unbloat",
+      "id": "builder:2135510742057341371",
+      "title": "Don't let go：手指不能离开屏幕的免登录多人躲避对战浏览器小游戏",
+      "author": "@farhaghallab",
+      "source_url": "https://x.com/farhaghallab/status/2135510742057341371",
+      "playable_url": "https://dont-let-go-orcin.vercel.app/",
       "repo_url": null,
-      "published_beijing": "2026-12-22 20:02 北京时间",
+      "published_beijing": "2026-12-23 07:00 北京时间",
       "verification_tags": [
         "author_claim",
         "untested"
       ]
     },
     {
-      "id": "builder:2135168074643014102",
-      "title": "LASER LIMBO：致敬《生化危机》激光陷阱的浏览器躲避小游戏",
-      "author": "@ktomo_dev",
-      "source_url": "https://x.com/ktomo_dev/status/2135168074643014102",
-      "playable_url": "https://tom3games.com/play/laser-limbo/",
+      "id": "builder:2135523105443660043",
+      "title": "「斬撃豆腐 1対1」：厨师挥刀切豆腐、豆腐走位撞额头的脑洞联机网页对战游戏",
+      "author": "@wtlbr92674",
+      "source_url": "https://x.com/wtlbr92674/status/2135523105443660043",
+      "playable_url": "https://zangeki-versus.kumao.app/",
       "repo_url": null,
-      "published_beijing": "2026-12-22 08:18 北京时间",
+      "published_beijing": "2026-12-23 07:49 北京时间",
       "verification_tags": [
         "author_claim",
         "untested"
       ]
     },
     {
-      "id": "builder:2135168782817489152",
-      "title": "Merger IV：含 203 种元素与 200 种合成配方的浏览器炼金小游戏",
-      "author": "@TahaTaculus",
-      "source_url": "https://x.com/TahaTaculus/status/2135168782817489152",
-      "playable_url": "https://merger-iv.pages.dev/",
+      "id": "builder:2135523529495920973",
+      "title": "Christmas Shopping：Christmas Experiments 2026 第 22 天实时 Three.js 微缩圣诞街景",
+      "author": "@eddietree（由 @christmasxp 发布）",
+      "source_url": "https://x.com/christmasxp/status/2135523529495920973",
+      "playable_url": "https://xmasxp.com/2026/22/",
       "repo_url": null,
-      "published_beijing": "2026-12-22 08:21 北京时间",
-      "verification_tags": [
-        "author_claim",
-        "untested"
-      ]
-    },
-    {
-      "id": "builder:2135172783810457698",
-      "title": "Gelephu Mindfulness City：用 Astra 生成的不丹正念之城 3D 飞行交互网页",
-      "author": "@timourxyz",
-      "source_url": "https://x.com/timourxyz/status/2135172783810457698",
-      "playable_url": "https://gelephu-mindfulness-city.timour914501.chatgpt.site/",
-      "repo_url": null,
-      "published_beijing": "2026-12-22 08:37 北京时间",
-      "verification_tags": [
-        "author_claim",
-        "untested"
-      ]
-    },
-    {
-      "id": "builder:2135179439998902573",
-      "title": "「安全把圣诞蛋糕带回家」：手抖就翻车的日本独立浏览器平衡小游戏",
-      "author": "@topo_sys",
-      "source_url": "https://x.com/topo_sys/status/2135179439998902573",
-      "playable_url": "https://topo-tools.pages.dev/cake/",
-      "repo_url": null,
-      "published_beijing": "2026-12-22 09:03 北京时间",
-      "verification_tags": [
-        "author_claim",
-        "untested"
-      ]
-    },
-    {
-      "id": "builder:2135190722672578869",
-      "title": "cua-mcp-server：用 Tailscale Funnel + GitHub OAuth 把内网桌面与 Shell 暴露为远程 MCP 网关",
-      "author": "@realtaki",
-      "source_url": "https://x.com/realtaki/status/2135190722672578869",
-      "playable_url": "https://github.com/realTaki/cua-mcp-server",
-      "repo_url": null,
-      "published_beijing": "2026-12-22 09:48 北京时间",
-      "verification_tags": [
-        "author_claim",
-        "untested"
-      ]
-    },
-    {
-      "id": "builder:2135342047934439530",
-      "title": "Meep Mesh Simplification：浏览器内实时压缩 27.8 万三角面 3D 斯坦福兔子的网格简化演示",
-      "author": "@SoftEngineer",
-      "source_url": "https://x.com/SoftEngineer/status/2135342047934439530",
-      "playable_url": "https://meep.company-named.com/examples/mesh-simplification/",
-      "repo_url": null,
-      "published_beijing": "2026-12-22 19:49 北京时间",
-      "verification_tags": [
-        "author_claim",
-        "untested"
-      ]
-    },
-    {
-      "id": "builder:2135352151874392498",
-      "title": "3D Christmas Card：免登录、支持 11 种语言的 3D 拆礼物圣诞贺卡生成器",
-      "author": "@xvoyager_x",
-      "source_url": "https://x.com/xvoyager_x/status/2135352151874392498",
-      "playable_url": "https://xmas.aether-reactor.com/",
-      "repo_url": null,
-      "published_beijing": "2026-12-22 20:30 北京时间",
-      "verification_tags": [
-        "author_claim",
-        "untested"
-      ]
-    },
-    {
-      "id": "builder:2135353837548609951",
-      "title": "Starfinder：可拖动时间轴的 SpaceX 星舰第 16 次试飞实时 3D 模拟与倒计时网页",
-      "author": "@TrizzeLol",
-      "source_url": "https://x.com/TrizzeLol/status/2135353837548609951",
-      "playable_url": "https://trizze.tv/starfinder/",
-      "repo_url": null,
-      "published_beijing": "2026-12-22 20:36 北京时间",
-      "verification_tags": [
-        "author_claim",
-        "untested"
-      ]
-    },
-    {
-      "id": "builder:2135362874814124178",
-      "title": "「くしゃみ、がまん。」：考试时拼命忍住打喷嚏的日本独立浏览器小游戏",
-      "author": "@baga_king0",
-      "source_url": "https://x.com/baga_king0/status/2135362874814124178",
-      "playable_url": "https://kushami.hitorikoubou.com/",
-      "repo_url": null,
-      "published_beijing": "2026-12-22 21:12 北京时间",
+      "published_beijing": "2026-12-23 07:51 北京时间",
       "verification_tags": [
         "author_claim",
         "untested"
@@ -179,9 +88,9 @@
   ],
   "deals_empty_message": "本次未找到同时满足最近12小时新鲜度与可核验要求的新优惠（不等于全网无优惠）。",
   "daily_empty_message": "当日暂无 AI 动态生成结果。",
-  "legacy_daily_url": "2026-12-22.html",
-  "daily_source_date": "2026-12-22",
+  "legacy_daily_url": "2026-12-23.html",
+  "daily_source_date": "2026-12-23",
   "daily_ingest_source": "aihot-news-api-v1-dailies",
-  "daily_official_page": "https://aihot.news/daily/2026-12-22",
-  "note": "网站预览：完整结果在期次页。日报栏目日期=2026-12-22（AIHOT 第三方汇总转载，未独立核验）；官方页=https://aihot.news/daily/2026-12-22。统一飞书摘要发送与生产切流尚未启用。"
+  "daily_official_page": "https://aihot.news/daily/2026-12-23",
+  "note": "网站预览：完整结果在期次页。日报栏目日期=2026-12-23（AIHOT 第三方汇总转载，未独立核验）；官方页=https://aihot.news/daily/2026-12-23。统一飞书摘要发送与生产切流尚未启用。"
 }

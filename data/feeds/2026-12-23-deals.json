@@ -1,0 +1,117 @@
+{
+  "schema_version": "1.0",
+  "edition_date": "2026-12-23",
+  "channel": "deals",
+  "source": "halfday-script",
+  "generated_at": "2026-12-23T10:08:08+08:00",
+  "items": [
+    {
+      "id": "deal:2135442737147285954",
+      "title": "OpenRouter × Inworld 上线限时特惠：实时语音模型免费、DeepSeek V4.1 Flash 半价至年底",
+      "summary": "OpenRouter 官宣接入模型服务商 Inworld 并开启上线专属优惠，截至 2026 年 12 月 31 日，Realtime TTS-2、TTS-2 Flash 与 STT-1.5 三款实时语音模型免费调用，DeepSeek V4.1 Flash 半价，多款开源模型享 85 至 9 折。",
+      "source_url": "https://x.com/OpenRouter/status/2135442737147285954",
+      "playable_url": "https://openrouter.ai/provider/inworld",
+      "author": "@OpenRouter",
+      "published_at": "2026-12-23T02:29:57+08:00",
+      "author_claim": "Now live on OpenRouter! @inworld is offering exclusive launch pricing through Dec 31: Free Realtime TTS-2, TTS-2 Flash, and STT-1.5; 50% off DeepSeek V4.1 Flash; 15% off Gemma 4 31B/26B, GLM 5.3 Flash, MiMo 2.6 Pro; 10% off MiMo 2.6 Flash.",
+      "verified_evidence": "本轮于北京时间 2026-12-23 上午核查 OpenRouter 官推原帖及 Inworld 提供商页面 https://openrouter.ai/provider/inworld （HTTP 200），页面已上架 21 个 Inworld 节点模型，且 Realtime STT-1.5 (free) 等标注 $0/M 输入输出价格。未实测 API 扣费。",
+      "score": 9,
+      "notes": "A/B 类双重优惠，官方直连 OpenRouter 统一接口，免额外注册新平台。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "deal": {
+        "threshold": "拥有 OpenRouter 账号即可通过统一 API 指定 Inworld 节点调用；具体免费模型是否受免费层级速率限制以账户后台为准。",
+        "deadline": "2026-12-31（官方未标精确时区）",
+        "regions": [],
+        "restrictions": "仅限通过 OpenRouter 路由至 Inworld 节点生效；优惠结束后将恢复标准计费（如常规版 STT-1.5、TTS-2 等按秒或字符收费），调用前请核对模型 slug 与单价。"
+      },
+      "verified_at": "2026-12-23T10:08:08+08:00"
+    },
+    {
+      "id": "deal:2135547938780983673",
+      "title": "GPU MODE 启动微资助计划：面向公开研究 MLSys 的团队提供 250–500 美元 Modal 与 OpenRouter 额度",
+      "summary": "知名 GPU 编程社区 GPU MODE 正式启动 Microgrant Program，为公开推进系统与底层 AI 难题的团队提供起步 250 至 500 美元的 Modal 算力与 OpenRouter API 额度及导师辅导，采取滚动评审机制，提交半页至一页方案即可申请。",
+      "source_url": "https://www.gpumode.com/news/microgrants",
+      "playable_url": "https://www.gpumode.com/news/microgrants",
+      "author": "GPU MODE / @marksaroufim",
+      "published_at": "2026-12-23T09:27:59+08:00",
+      "author_claim": "Starting the GPU MODE Microgrant Program: starting with $250-$500 in Modal and OpenRouter credits along with mentorship for teams working on MLSys problems in public.",
+      "verified_evidence": "本轮于北京时间 2026-12-23 上午核查官方公告页 https://www.gpumode.com/news/microgrants （HTTP 200，发布日期 Dec 23, 2026），明示资助起步为 $250-$500 的 Modal 与 OpenRouter 额度及辅导，重点鼓励验证与安全、编译器/AI 协同设计、硬件仿真方向，亦接受其他有趣系统项目，滚动审核。未实测提交申请。",
+      "score": 9,
+      "notes": "A 类高质量开发者微资助，额度可用于 Modal GPU 与 OpenRouter 模型调用。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "deal": {
+        "threshold": "撰写约 0.5–1 页 A4 长度的原创项目方案（说明问题、现有进展及额度如何加速），在 GPU MODE 公开频道协作并在达成首个里程碑后做公开分享。",
+        "deadline": "滚动评审（官方未设固定截止日）",
+        "regions": [],
+        "restrictions": "需人工审核筛选而非注册即得，要求项目公开推进（work in public）并优先倾向 MLSys、安全验证、编译器协同设计及硬件仿真等硬核系统方向。"
+      },
+      "verified_at": "2026-12-23T10:08:08+08:00"
+    },
+    {
+      "id": "deal:keenable-100k-free-search-api",
+      "title": "Keenable AI 搜索 API 免绑卡每月白送 10 万次调用，另有初创 5000 美元与学术月度额度",
+      "summary": "面向 AI 智能体的独立网页搜索与正文抓取接口 Keenable.ai 提供每月 10 万次免费请求额度（超出后按 4 美元/千次计费，折合约 400 美元价值），免绑卡即可起步，同时开放面向初创企业的 5,000 美元额度与学术每月 10 万额度计划。",
+      "source_url": "https://keenable.ai/pricing",
+      "playable_url": "https://keenable.ai/pricing",
+      "author": "Keenable 官方（线索 @Jonnyhlkw）",
+      "published_at": "2026-12-23T09:00:02+08:00",
+      "author_claim": "Keenable Search API pricing starts with 100K free requests per month. Free to start, no key needed / Startups $5,000 credits / Academic 100,000 credits every month.",
+      "verified_evidence": "本轮于北京时间 2026-12-23 上午核查官方定价页 https://keenable.ai/pricing （HTTP 200），页面明确标示每月 100K 免费请求、超额按 $4/1,000 次计费（一次 search 或 fetch 计 1 次请求），并列有 Startups（$5,000 额度）与 Academic（每月 10 万额度）计划。未实测注册与调用。",
+      "score": 8,
+      "notes": "A 类高额搜索 API 免费档，非常适合搭建需要联网检索的 Agent 工作流。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "deal": {
+        "threshold": "注册登录即可领取每月 10 万次免费请求，免绑卡；初创与学术计划需另行申请资格审核。",
+        "deadline": "长期免费档（官方未标注截止日）",
+        "regions": [],
+        "restrictions": "每次 search 或 fetch 均计为 1 次计费请求；免费档之外按 $4/千次按量计费（仅云端），高并发与零数据留存（ZDR）仅限企业专属档。"
+      },
+      "verified_at": "2026-12-23T10:08:08+08:00"
+    },
+    {
+      "id": "deal:ghostdock-free-agent-linux-vm",
+      "title": "Ghostdock 免费免绑卡 Agent 云主机：独立内核 Linux microVM，内置 Docker 与公网 HTTPS 域名",
+      "summary": "专为 AI 智能体设计的云主机平台 Ghostdock 推出免费起步档，无需绑定银行卡，仅需邮箱验证与 Passkey 即可通过 CLI 或 MCP 创建独立内核 Linux microVM，支持 Docker、浏览器桌面、闲置自动休眠唤醒及任意端口公网 HTTPS 暴露。",
+      "source_url": "https://ghostdock.ai/",
+      "playable_url": "https://ghostdock.ai/",
+      "author": "Ghostdock 官方（线索 @Jonnyhlkw）",
+      "published_at": "2026-12-23T09:00:02+08:00",
+      "author_claim": "Real Linux VMs for people and their agents: microVMs with their own kernel, Docker, a desktop in the browser, HTTPS URL for any port. Sleep when idle and wake where they left off. Free to start, no card.",
+      "verified_evidence": "本轮于北京时间 2026-12-23 上午核查官方首页 https://ghostdock.ai/ 与官方代理文档 https://ghostdock.ai/llms.txt （HTTP 200），确认免费起步免绑卡、邮箱加 Passkey 注册、支持 Claude Code/MCP 及闲置休眠唤醒；网传「2核4G 50G、每月200小时、德国机房」规格未在首页明文核到，标记待核验。未实测注册开机。",
+      "score": 8,
+      "notes": "A 类面向 Agent 的免费云主机与沙箱，适合快速部署原型，切勿存放敏感密钥。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "deal": {
+        "threshold": "仅需邮箱确认并创建 Passkey，免绑卡；支持 npx ghostdock CLI 或接入 https://mcp.ghostdock.ai 使用。",
+        "deadline": "长期免费档（名额满时需排队）",
+        "regions": [],
+        "restrictions": "官方说明免费席位（free places）满额时需排队等待；闲置会自动休眠；网传具体硬件配额（2核4G/50G/200小时）待核验，且属新兴云服务，切勿托管核心生产数据或敏感密钥。"
+      },
+      "verified_at": "2026-12-23T10:08:08+08:00"
+    }
+  ],
+  "channel_meta": {
+    "empty_message": "本次未找到同时满足最近12小时新鲜度与可核验要求的新优惠（不等于全网无优惠）。"
+  },
+  "source_meta": {
+    "window_start": "2026-12-22T22:02:25+08:00",
+    "window_end": "2026-12-23T10:02:33+08:00",
+    "slot": "morning",
+    "halfday_script": true,
+    "morning_added": 4,
+    "morning_item_count_before": 0,
+    "ingest_note": "morning append 2026-12-23: added 4 deals; kept prior 0 untouched."
+  }
+}
