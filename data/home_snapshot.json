@@ -3,8 +3,8 @@
   "edition_url": "e/2026-12-23.html",
   "counts": {
     "daily": 12,
-    "builder": 6,
-    "deals": 4
+    "builder": 12,
+    "deals": 7
   },
   "builder_items": [
     {
@@ -47,6 +47,19 @@
       ]
     },
     {
+      "id": "builder:2135723886469927141",
+      "title": "電気魔法クリスマス：指尖放电点亮圣诞灯饰的 9 关 Three.js 网页解谜游戏",
+      "author": "@ymori_tw",
+      "source_url": "https://x.com/ymori_tw/status/2135723886469927141",
+      "playable_url": "https://electricchristmas.ymori-cbf.workers.dev/",
+      "repo_url": null,
+      "published_beijing": "2026-12-23 21:07 北京时间",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ]
+    },
+    {
       "id": "builder:2135510742057341371",
       "title": "Don't let go：手指不能离开屏幕的免登录多人躲避对战浏览器小游戏",
       "author": "@farhaghallab",
@@ -80,6 +93,71 @@
       "playable_url": "https://xmasxp.com/2026/22/",
       "repo_url": null,
       "published_beijing": "2026-12-23 07:51 北京时间",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ]
+    },
+    {
+      "id": "builder:2135716088889380928",
+      "title": "Jelly Fruit Jar：软弹果冻版合成大西瓜，带关卡目标与道具配音的网页小游戏",
+      "author": "@ziw216",
+      "source_url": "https://x.com/ziw216/status/2135716088889380928",
+      "playable_url": "https://jelly-fruit-jar.aniwaffle.com/",
+      "repo_url": null,
+      "published_beijing": "2026-12-23 20:36 北京时间",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ]
+    },
+    {
+      "id": "builder:2135720540627435789",
+      "title": "Decorate My Tree：手势操控 5600 颗粒子的浏览器 3D 圣诞树，支持拆好友秘密便签",
+      "author": "@WayneShen1024",
+      "source_url": "https://x.com/WayneShen1024/status/2135720540627435789",
+      "playable_url": "https://midnightjar.app/decorate-my-tree?reveal=1",
+      "repo_url": null,
+      "published_beijing": "2026-12-23 20:53 北京时间",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ]
+    },
+    {
+      "id": "builder:2135724815948620217",
+      "title": "空鯨の唄：骑虎鲸穿越五片天空寻母的 AI 协作完整版网页冒险游戏",
+      "author": "@shachi_internet",
+      "source_url": "https://x.com/shachi_internet/status/2135724815948620217",
+      "playable_url": "https://sorakujira-demo.pages.dev/",
+      "repo_url": null,
+      "published_beijing": "2026-12-23 21:10 北京时间",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ]
+    },
+    {
+      "id": "builder:2135648115965513774",
+      "title": "Chimera Clash：合成英雄与元素炼金连携的免费策略网页游戏（支持 PWA）",
+      "author": "@WatersChie",
+      "source_url": "https://x.com/WatersChie/status/2135648115965513774",
+      "playable_url": "https://chimeraclash.waterschie.com/",
+      "repo_url": null,
+      "published_beijing": "2026-12-23 16:06 北京时间",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ]
+    },
+    {
+      "id": "builder:2135718954479792193",
+      "title": "Chimney Trick Shot：屋顶反弹投礼进烟囱的圣诞 3D 网页小游戏",
+      "author": "@0xTemp3st",
+      "source_url": "https://x.com/0xTemp3st/status/2135718954479792193",
+      "playable_url": "https://studio.holymolly.ai/share/33686a13-2a1d-4902-b216-07eeba1da38b",
+      "repo_url": null,
+      "published_beijing": "2026-12-23 20:47 北京时间",
       "verification_tags": [
         "author_claim",
         "untested"

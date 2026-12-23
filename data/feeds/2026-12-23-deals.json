@@ -3,7 +3,7 @@
   "edition_date": "2026-12-23",
   "channel": "deals",
   "source": "halfday-script",
-  "generated_at": "2026-12-23T10:08:08+08:00",
+  "generated_at": "2026-12-23T22:07:42+08:00",
   "items": [
     {
       "id": "deal:2135442737147285954",
@@ -100,18 +100,92 @@
         "restrictions": "官方说明免费席位（free places）满额时需排队等待；闲置会自动休眠；网传具体硬件配额（2核4G/50G/200小时）待核验，且属新兴云服务，切勿托管核心生产数据或敏感密钥。"
       },
       "verified_at": "2026-12-23T10:08:08+08:00"
+    },
+    {
+      "id": "deal:2135689444707516553",
+      "title": "Inferaft 免绑卡每日白送 500 万 Token：DeepSeek V4.1 Flash 支持编程 Agent 接口",
+      "summary": "面向编程 Agent 的推理平台 Inferaft 在官方定价页提供免费层级：使用 Google 账号登录且无需绑卡，即可每天免费调用 500 万 Token 的 DeepSeek V4.1 Flash，任意 5 小时上限 200 万，兼容 OpenAI 与 Anthropic 格式。",
+      "source_url": "https://x.com/danhai05/status/2135689444707516553",
+      "playable_url": "https://inferaft.com/pricing",
+      "author": "@danhai05",
+      "published_at": "2026-12-23T18:50:17+08:00",
+      "author_claim": "Inferaft 官方定价页提供不用套餐、不用绑卡的 DeepSeek V4.1 Flash 每天免费 500 万 Token，任意 5 小时最多用 200 万，每日 00:00 UTC（北京时间 08:00）重置，兼容 OpenAI 与 Claude Code。",
+      "verified_evidence": "本轮于北京时间 2026-12-23 晚间核查 Inferaft 官方定价页 https://inferaft.com/pricing （HTTP 200），页面明示「Free: 5M free tokens every day On DeepSeek V4.1 Flash with Google sign-in. No card needed. Up to 2M tokens in any 5 hours.」。未实测注册与调用。",
+      "score": 8,
+      "notes": "A 类免费额度，免绑卡适合作为日常轻中度编码 Agent 备用接口。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "deal": {
+        "threshold": "使用 Google 账号登录即可获得免费层级，无需绑定信用卡。",
+        "deadline": "官方定价页标注当前有效（帖子称条款以控制台显示结束时间为准，具体截止日待核验）",
+        "regions": [],
+        "restrictions": "仅限 DeepSeek V4.1 Flash 单模型；任意 5 小时上限 200 万 Token；免费并发与优先级低于付费套餐，且第三方 API 网关请勿传输敏感源码或隐私数据。"
+      },
+      "verified_at": "2026-12-23T22:07:42+08:00"
+    },
+    {
+      "id": "deal:2135663290416062843",
+      "title": "AetherComputee 免绑卡每月白送 5000 万 Token：每日领 500 万，支持 200K 上下文多模型",
+      "summary": "OpenAI 兼容 API 网关 AetherComputee 在官网开放免费层级：Google 登录免绑卡即可开通，免费档支持每日在控制台领取 500 万 Token（月度免费上限 5000 万），可接入 Cursor 与 Cline 调用多款 200K 上下文模型。",
+      "source_url": "https://x.com/xianqing06/status/2135663290416062843",
+      "playable_url": "https://aethercomputee.com/",
+      "author": "@xianqing06",
+      "published_at": "2026-12-23T17:06:21+08:00",
+      "author_claim": "AetherComputee Google 登录注册免绑卡，控制台每天领 500 万 Token，每月最高 5000 万，支持 5 个 200K 上下文模型，可直接填进 Cursor 和 Cline 使用。",
+      "verified_evidence": "本轮于北京时间 2026-12-23 晚间核查官网 https://aethercomputee.com/ （HTTP 200），页面明确标注「50M Free Tokens / Mo」「200k Context Window」「Free Tier claims 5M tokens daily」，列出 GLM 5.3 Flash、GLM 5.4、DeepSeek V4.1 Flash、MiMo 2.6 Flash、Claude Fable 5.2 等模型。未实测注册与稳定性。",
+      "score": 8,
+      "notes": "A 类免费 API 额度，支持多款 200K 长上下文模型切换。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "deal": {
+        "threshold": "使用 Google 账号注册登录，免绑卡即可获取 API Key（https://api.aethercomputee.com/v1）。",
+        "deadline": "官网未标注截止日期（长期免费档，随时可能调整）",
+        "regions": [],
+        "restrictions": "免费档需每日在控制台手动领取 500 万 Token（月度总额上限 5000 万）；属新兴第三方 API 网关，速率稳定性与数据隐私策略需自行评估，敏感代码慎用。"
+      },
+      "verified_at": "2026-12-23T22:07:42+08:00"
+    },
+    {
+      "id": "deal:2135618248939110596",
+      "title": "TRAE 中国版新用户限免体验 Kimi-K3.2-Flash：支持百万上下文与图视频输入，截至 12 月 26 日 0 点",
+      "summary": "TRAE 官方中文社区公告，TRAE 中国版已同步接入刚发布的 Kimi-K3.2-Flash 模型（支持百万级上下文及图片视频输入），即日起至北京时间 2026 年 12 月 26 日 00:00，新注册用户升级客户端后可免费体验。",
+      "source_url": "https://x.com/MUMUAI66/status/2135618248939110596",
+      "playable_url": "https://forum.trae.cn/t/topic/616490",
+      "author": "@MUMUAI66",
+      "published_at": "2026-12-23T14:07:23+08:00",
+      "author_claim": "TRAE 中国版把 Kimi-K3.2-Flash 接进来了，12 月 26 日 0 点前新注册用户在客户端里免费体验，不用绑卡，升级到最新版即可选择。",
+      "verified_evidence": "本轮于北京时间 2026-12-23 晚间核查 TRAE 官方中文社区原帖 https://forum.trae.cn/t/topic/616490 （HTTP 200，官方账号发布于 2026-12-22 12:44），原文写明「新用户福利：即日起至 2026.12.26 00:00，TRAE 中国版新注册用户可免费体验该模型」。未实测客户端内额度上限。",
+      "score": 8,
+      "notes": "A 类临期限时免费体验，仅剩两天多窗口期。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "deal": {
+        "threshold": "仅限 TRAE 中国版新注册用户，需将客户端升级至最新版本后在模型列表中选用。",
+        "deadline": "2026-12-26 00:00（北京时间）",
+        "regions": [],
+        "restrictions": "仅限客户端内使用（非独立 API 额度）；老用户不享受本次新用户限免；限免结束后计费规则官方尚未公布。"
+      },
+      "verified_at": "2026-12-23T22:07:42+08:00"
     }
   ],
   "channel_meta": {
     "empty_message": "本次未找到同时满足最近12小时新鲜度与可核验要求的新优惠（不等于全网无优惠）。"
   },
   "source_meta": {
-    "window_start": "2026-12-22T22:02:25+08:00",
-    "window_end": "2026-12-23T10:02:33+08:00",
-    "slot": "morning",
+    "window_start": "2026-12-23T10:02:33+08:00",
+    "window_end": "2026-12-23T22:01:02+08:00",
+    "slot": "evening",
     "halfday_script": true,
     "morning_added": 4,
     "morning_item_count_before": 0,
-    "ingest_note": "morning append 2026-12-23: added 4 deals; kept prior 0 untouched."
+    "ingest_note": "evening append 2026-12-23: added 3 deals; kept prior 4 untouched.",
+    "evening_added": 3,
+    "evening_item_count_before": 4
   }
 }

@@ -1,6 +1,6 @@
 {
   "edition_date": "2026-12-23",
-  "updated_at": "2026-12-23T02:08:34Z",
+  "updated_at": "2026-12-23T14:07:52Z",
   "channels": {
     "daily": {
       "items": [
@@ -369,6 +369,24 @@
           "verified_at": "2026-12-23T10:08:08+08:00"
         },
         {
+          "id": "builder:2135723886469927141",
+          "title": "電気魔法クリスマス：指尖放电点亮圣诞灯饰的 9 关 Three.js 网页解谜游戏",
+          "summary": "独立创作者与 AI 合作使用 Three.js 打造了 9 关浏览器解谜小游戏「電気魔法クリスマス」。玩家用指尖触碰屏幕释放电弧，隔着玻璃板依次点亮蜡烛、小灯泡与圣诞树彩灯，较远目标需巧妙借助金属物体导电通关。",
+          "source_url": "https://x.com/ymori_tw/status/2135723886469927141",
+          "playable_url": "https://electricchristmas.ymori-cbf.workers.dev/",
+          "author": "@ymori_tw",
+          "published_at": "2026-12-23T21:07:09+08:00",
+          "author_claim": "指先から電気が出る「電気魔法クリスマス」をAIと作りました。タッチで出る放電で、キャンドル、豆電球、ツリーの電飾を灯します。遠くへとどかせるには、金属製のものを利用しましょう。",
+          "verified_evidence": "本轮于北京时间 2026-12-23 晚间核查在线试玩页 https://electricchristmas.ymori-cbf.workers.dev/ （HTTP 200，标题「電気魔法クリスマス」，页面元信息注明 Three.js 制作、共 9 关）。未在浏览器实机操作。",
+          "score": 9,
+          "notes": "创意互动机制清晰，打开链接即可在浏览器体验。",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "verified_at": "2026-12-23T22:07:42+08:00"
+        },
+        {
           "id": "builder:2135510742057341371",
           "title": "Don't let go：手指不能离开屏幕的免登录多人躲避对战浏览器小游戏",
           "summary": "独立开发者上线的免费免登录网页街机小游戏 Don't let go，玩家需全程按住并拖动躲避白色障碍点、收集同色道具击飞对手，一旦松手立即出局，附带每日挑战、皮肤和好友挑战链接，上手门槛极低。",
@@ -421,6 +439,96 @@
             "untested"
           ],
           "verified_at": "2026-12-23T10:08:08+08:00"
+        },
+        {
+          "id": "builder:2135716088889380928",
+          "title": "Jelly Fruit Jar：软弹果冻版合成大西瓜，带关卡目标与道具配音的网页小游戏",
+          "summary": "创作者与 GPT-6.3 Astra 协作开发了海边果冻罐主题的合成大西瓜网页小游戏，把传统水果改成软弹晃动的果冻材质，新增关卡目标以及摇晃、消除、升级三类道具，并加入角色语音配音，打开页面即可放松试玩。",
+          "source_url": "https://x.com/ziw216/status/2135716088889380928",
+          "playable_url": "https://jelly-fruit-jar.aniwaffle.com/",
+          "author": "@ziw216",
+          "published_at": "2026-12-23T20:36:09+08:00",
+          "author_claim": "I've always loved Suika Game, and kept wondering: what if the fruits were soft, jiggly jellies—and there were a few extra tricks to play with? So I made a little seaside jelly fruit jar game with level goals, power-ups (Shake, Remove, Upgrade). Code & Game design & Art— Me & GPT-6.3 Astra.",
+          "verified_evidence": "本轮于北京时间 2026-12-23 晚间核查在线试玩页 https://jelly-fruit-jar.aniwaffle.com/ （HTTP 200，标题「Jelly Fruit Jar」，页面简介为合并相同果冻一路合成大西瓜）。未在浏览器实机操作。",
+          "score": 8,
+          "notes": "物理软体手感与道具机制结合自然，支持移动端与桌面浏览器。",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "verified_at": "2026-12-23T22:07:42+08:00"
+        },
+        {
+          "id": "builder:2135720540627435789",
+          "title": "Decorate My Tree：手势操控 5600 颗粒子的浏览器 3D 圣诞树，支持拆好友秘密便签",
+          "summary": "开发者基于 Three.js 与 MediaPipe 制作了免登录浏览器 3D 粒子圣诞树，支持桌面与手机端直接体验。开启手势后张开手掌可炸开成星空、握拳聚拢 5600 颗粒子成树、移动旋转视角，捏合还可拆开好友留下的秘密圣诞便签。",
+          "source_url": "https://x.com/WayneShen1024/status/2135720540627435789",
+          "playable_url": "https://midnightjar.app/decorate-my-tree?reveal=1",
+          "author": "@WayneShen1024",
+          "published_at": "2026-12-23T20:53:51+08:00",
+          "author_claim": "Built a 3D particle Christmas tree you can control with your hand right in the browser. Open palm explodes into a starry galaxy, fist pulls 5,600 particles back into a tree, move hand spins the sky, pinch unwraps a friend's secret Christmas note. Three.js + MediaPipe, zero login.",
+          "verified_evidence": "本轮于北京时间 2026-12-23 晚间核查作者回复中的在线演示页 https://midnightjar.app/decorate-my-tree?reveal=1 （HTTP 200，标题「Decorate My Tree — Free Online Christmas Tree With Friends | Midnight Jar」）。未在浏览器开启摄像头实测。",
+          "score": 8,
+          "notes": "Three.js 粒子特效结合 MediaPipe 实时手势识别，节日互动感强。",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "verified_at": "2026-12-23T22:07:42+08:00"
+        },
+        {
+          "id": "builder:2135724815948620217",
+          "title": "空鯨の唄：骑虎鲸穿越五片天空寻母的 AI 协作完整版网页冒险游戏",
+          "summary": "个人开发者公开了与 GPT-6.3 Astra 协作完成的完整版网页游戏《空鯨の唄》。作者全程几乎只提「想做什么」与修改意见而不写具体实现，消耗约两周半 Plus 额度迭代出骑虎鲸穿越五片天空寻母的完整冒险流程。",
+          "source_url": "https://x.com/shachi_internet/status/2135724815948620217",
+          "playable_url": "https://sorakujira-demo.pages.dev/",
+          "author": "@shachi_internet",
+          "published_at": "2026-12-23T21:10:50+08:00",
+          "author_claim": "以前6.3Astraに無茶振りから作ってもらったゲームのフルバージョンを公開しました。「何を作りたいか」だけ伝え、「どうやって作るか」はほぼ指定しない形で改修した全編になります。消費トークンはPlusの週間制限2周半くらい。",
+          "verified_evidence": "本轮于北京时间 2026-12-23 晚间核查在线试玩页 https://sorakujira-demo.pages.dev/ （HTTP 200，标题「空鯨の唄 ｜ Song of the Sky Whale」，页面简介为骑虎鲸穿越五片天空寻找母亲）。未在浏览器实机操作。",
+          "score": 8,
+          "notes": "完整展示非程序员通过自然语言反馈驱动 AI 做出完整网页游戏的真实成本与成品。",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "verified_at": "2026-12-23T22:07:42+08:00"
+        },
+        {
+          "id": "builder:2135648115965513774",
+          "title": "Chimera Clash：合成英雄与元素炼金连携的免费策略网页游戏（支持 PWA）",
+          "summary": "独立开发者上线的免费策略炼金塔防网页游戏 Chimera Clash，兼容桌面与移动端并支持安装为 PWA。玩家可通过合并英雄触发元素炼金连携，在四大领域中锻造 32 种传奇与神话级奇美拉展开对局。",
+          "source_url": "https://x.com/WatersChie/status/2135648115965513774",
+          "playable_url": "https://chimeraclash.waterschie.com/",
+          "author": "@WatersChie",
+          "published_at": "2026-12-23T16:06:03+08:00",
+          "author_claim": "Just launched my indie browser game Chimera Clash! Merge heroes, trigger Elemental Alchemy combos, and forge 32 Legendary & Mythic Chimeras across 4 realms. Free to play on desktop & mobile (installable PWA).",
+          "verified_evidence": "本轮于北京时间 2026-12-23 晚间核查在线游戏页 https://chimeraclash.waterschie.com/ （HTTP 200，标题「Chimera Clash — Tactical Alchemy Defense」）。未在浏览器实机操作。",
+          "score": 7,
+          "notes": "完成度较高的独立策略网页游戏，免下载即可试玩。",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "verified_at": "2026-12-23T22:07:42+08:00"
+        },
+        {
+          "id": "builder:2135718954479792193",
+          "title": "Chimney Trick Shot：屋顶反弹投礼进烟囱的圣诞 3D 网页小游戏",
+          "summary": "独立创作者为 HolyMolly Playable Jam 打造的轻量圣诞 3D 网页游戏，用简单提示词零重度编码完成。玩家利用屋顶障碍物把礼物反弹投进烟囱，连续命中两次或打出反弹进球即可解锁金色精准瞄准线，上手即玩。",
+          "source_url": "https://x.com/0xTemp3st/status/2135718954479792193",
+          "playable_url": "https://studio.holymolly.ai/share/33686a13-2a1d-4902-b216-07eeba1da38b",
+          "author": "@0xTemp3st",
+          "published_at": "2026-12-23T20:47:33+08:00",
+          "author_claim": "Built Chimney Trick Shot for the HolyMolly Playable Jam. Bounce presents off rooftop obstacles into chimneys, and hit 2 deliveries in a row (or a bank shot) to unlock the golden Precision Aim line for clean trick shots.",
+          "verified_evidence": "本轮于北京时间 2026-12-23 晚间核查在线分享页 https://studio.holymolly.ai/share/33686a13-2a1d-4902-b216-07eeba1da38b （HTTP 200，HolyMolly Studio 3D 试玩页正常返回）。未在浏览器实机操作。",
+          "score": 7,
+          "notes": "玩法简洁明快的 3D 物理反弹投掷小游戏。",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "verified_at": "2026-12-23T22:07:42+08:00"
         }
       ],
       "sources": [
@@ -428,17 +536,24 @@
           "source": "halfday-script",
           "generated_at": "2026-12-23T10:08:08+08:00",
           "item_count": 6
+        },
+        {
+          "source": "halfday-script",
+          "generated_at": "2026-12-23T22:07:42+08:00",
+          "item_count": 12
         }
       ],
       "meta": {
         "source_meta": {
-          "window_start": "2026-12-22T22:02:25+08:00",
-          "window_end": "2026-12-23T10:02:33+08:00",
-          "slot": "morning",
+          "window_start": "2026-12-23T10:02:33+08:00",
+          "window_end": "2026-12-23T22:01:02+08:00",
+          "slot": "evening",
           "halfday_script": true,
           "morning_added": 6,
           "morning_item_count_before": 0,
-          "ingest_note": "morning append 2026-12-23: added 6 builder; kept prior 0 untouched."
+          "ingest_note": "evening append 2026-12-23: added 6 builder; kept prior 6 untouched.",
+          "evening_added": 6,
+          "evening_item_count_before": 6
         },
         "ingest_source": "halfday-script"
       }
@@ -494,6 +609,78 @@
           "verified_at": "2026-12-23T10:08:08+08:00"
         },
         {
+          "id": "deal:2135618248939110596",
+          "title": "TRAE 中国版新用户限免体验 Kimi-K3.2-Flash：支持百万上下文与图视频输入，截至 12 月 26 日 0 点",
+          "summary": "TRAE 官方中文社区公告，TRAE 中国版已同步接入刚发布的 Kimi-K3.2-Flash 模型（支持百万级上下文及图片视频输入），即日起至北京时间 2026 年 12 月 26 日 00:00，新注册用户升级客户端后可免费体验。",
+          "source_url": "https://x.com/MUMUAI66/status/2135618248939110596",
+          "playable_url": "https://forum.trae.cn/t/topic/616490",
+          "author": "@MUMUAI66",
+          "published_at": "2026-12-23T14:07:23+08:00",
+          "author_claim": "TRAE 中国版把 Kimi-K3.2-Flash 接进来了，12 月 26 日 0 点前新注册用户在客户端里免费体验，不用绑卡，升级到最新版即可选择。",
+          "verified_evidence": "本轮于北京时间 2026-12-23 晚间核查 TRAE 官方中文社区原帖 https://forum.trae.cn/t/topic/616490 （HTTP 200，官方账号发布于 2026-12-22 12:44），原文写明「新用户福利：即日起至 2026.12.26 00:00，TRAE 中国版新注册用户可免费体验该模型」。未实测客户端内额度上限。",
+          "score": 8,
+          "notes": "A 类临期限时免费体验，仅剩两天多窗口期。",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "deal": {
+            "threshold": "仅限 TRAE 中国版新注册用户，需将客户端升级至最新版本后在模型列表中选用。",
+            "deadline": "2026-12-26 00:00（北京时间）",
+            "regions": [],
+            "restrictions": "仅限客户端内使用（非独立 API 额度）；老用户不享受本次新用户限免；限免结束后计费规则官方尚未公布。"
+          },
+          "verified_at": "2026-12-23T22:07:42+08:00"
+        },
+        {
+          "id": "deal:2135663290416062843",
+          "title": "AetherComputee 免绑卡每月白送 5000 万 Token：每日领 500 万，支持 200K 上下文多模型",
+          "summary": "OpenAI 兼容 API 网关 AetherComputee 在官网开放免费层级：Google 登录免绑卡即可开通，免费档支持每日在控制台领取 500 万 Token（月度免费上限 5000 万），可接入 Cursor 与 Cline 调用多款 200K 上下文模型。",
+          "source_url": "https://x.com/xianqing06/status/2135663290416062843",
+          "playable_url": "https://aethercomputee.com/",
+          "author": "@xianqing06",
+          "published_at": "2026-12-23T17:06:21+08:00",
+          "author_claim": "AetherComputee Google 登录注册免绑卡，控制台每天领 500 万 Token，每月最高 5000 万，支持 5 个 200K 上下文模型，可直接填进 Cursor 和 Cline 使用。",
+          "verified_evidence": "本轮于北京时间 2026-12-23 晚间核查官网 https://aethercomputee.com/ （HTTP 200），页面明确标注「50M Free Tokens / Mo」「200k Context Window」「Free Tier claims 5M tokens daily」，列出 GLM 5.3 Flash、GLM 5.4、DeepSeek V4.1 Flash、MiMo 2.6 Flash、Claude Fable 5.2 等模型。未实测注册与稳定性。",
+          "score": 8,
+          "notes": "A 类免费 API 额度，支持多款 200K 长上下文模型切换。",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "deal": {
+            "threshold": "使用 Google 账号注册登录，免绑卡即可获取 API Key（https://api.aethercomputee.com/v1）。",
+            "deadline": "官网未标注截止日期（长期免费档，随时可能调整）",
+            "regions": [],
+            "restrictions": "免费档需每日在控制台手动领取 500 万 Token（月度总额上限 5000 万）；属新兴第三方 API 网关，速率稳定性与数据隐私策略需自行评估，敏感代码慎用。"
+          },
+          "verified_at": "2026-12-23T22:07:42+08:00"
+        },
+        {
+          "id": "deal:2135689444707516553",
+          "title": "Inferaft 免绑卡每日白送 500 万 Token：DeepSeek V4.1 Flash 支持编程 Agent 接口",
+          "summary": "面向编程 Agent 的推理平台 Inferaft 在官方定价页提供免费层级：使用 Google 账号登录且无需绑卡，即可每天免费调用 500 万 Token 的 DeepSeek V4.1 Flash，任意 5 小时上限 200 万，兼容 OpenAI 与 Anthropic 格式。",
+          "source_url": "https://x.com/danhai05/status/2135689444707516553",
+          "playable_url": "https://inferaft.com/pricing",
+          "author": "@danhai05",
+          "published_at": "2026-12-23T18:50:17+08:00",
+          "author_claim": "Inferaft 官方定价页提供不用套餐、不用绑卡的 DeepSeek V4.1 Flash 每天免费 500 万 Token，任意 5 小时最多用 200 万，每日 00:00 UTC（北京时间 08:00）重置，兼容 OpenAI 与 Claude Code。",
+          "verified_evidence": "本轮于北京时间 2026-12-23 晚间核查 Inferaft 官方定价页 https://inferaft.com/pricing （HTTP 200），页面明示「Free: 5M free tokens every day On DeepSeek V4.1 Flash with Google sign-in. No card needed. Up to 2M tokens in any 5 hours.」。未实测注册与调用。",
+          "score": 8,
+          "notes": "A 类免费额度，免绑卡适合作为日常轻中度编码 Agent 备用接口。",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "deal": {
+            "threshold": "使用 Google 账号登录即可获得免费层级，无需绑定信用卡。",
+            "deadline": "官方定价页标注当前有效（帖子称条款以控制台显示结束时间为准，具体截止日待核验）",
+            "regions": [],
+            "restrictions": "仅限 DeepSeek V4.1 Flash 单模型；任意 5 小时上限 200 万 Token；免费并发与优先级低于付费套餐，且第三方 API 网关请勿传输敏感源码或隐私数据。"
+          },
+          "verified_at": "2026-12-23T22:07:42+08:00"
+        },
+        {
           "id": "deal:ghostdock-free-agent-linux-vm",
           "title": "Ghostdock 免费免绑卡 Agent 云主机：独立内核 Linux microVM，内置 Docker 与公网 HTTPS 域名",
           "summary": "专为 AI 智能体设计的云主机平台 Ghostdock 推出免费起步档，无需绑定银行卡，仅需邮箱验证与 Passkey 即可通过 CLI 或 MCP 创建独立内核 Linux microVM，支持 Docker、浏览器桌面、闲置自动休眠唤醒及任意端口公网 HTTPS 暴露。",
@@ -547,20 +734,27 @@
           "source": "halfday-script",
           "generated_at": "2026-12-23T10:08:08+08:00",
           "item_count": 4
+        },
+        {
+          "source": "halfday-script",
+          "generated_at": "2026-12-23T22:07:42+08:00",
+          "item_count": 7
         }
       ],
       "meta": {
-        "empty_message": "本次未找到同时满足最近12小时新鲜度与可核验要求的新优惠（不等于全网无优惠）。",
         "source_meta": {
-          "window_start": "2026-12-22T22:02:25+08:00",
-          "window_end": "2026-12-23T10:02:33+08:00",
-          "slot": "morning",
+          "window_start": "2026-12-23T10:02:33+08:00",
+          "window_end": "2026-12-23T22:01:02+08:00",
+          "slot": "evening",
           "halfday_script": true,
           "morning_added": 4,
           "morning_item_count_before": 0,
-          "ingest_note": "morning append 2026-12-23: added 4 deals; kept prior 0 untouched."
+          "ingest_note": "evening append 2026-12-23: added 3 deals; kept prior 4 untouched.",
+          "evening_added": 3,
+          "evening_item_count_before": 4
         },
-        "ingest_source": "halfday-script"
+        "ingest_source": "halfday-script",
+        "empty_message": "本次未找到同时满足最近12小时新鲜度与可核验要求的新优惠（不等于全网无优惠）。"
       }
     }
   }
