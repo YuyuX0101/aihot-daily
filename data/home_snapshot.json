@@ -1,163 +1,85 @@
 {
-  "edition_date": "2026-12-23",
-  "edition_url": "e/2026-12-23.html",
+  "edition_date": "2026-12-24",
+  "edition_url": "e/2026-12-24.html",
   "counts": {
     "daily": 12,
-    "builder": 12,
-    "deals": 7
+    "builder": 6,
+    "deals": 3
   },
   "builder_items": [
     {
-      "id": "builder:2135468736899686404",
-      "title": "Sugarbowl 3D：用卫星图与数百万 USGS LiDAR 点云复刻加州滑雪场的浏览器游戏",
-      "author": "@samuel_spitz",
-      "source_url": "https://x.com/samuel_spitz/status/2135468736899686404",
-      "playable_url": "https://sugarbowl-resort.replit.app/",
+      "id": "builder:2135862755718828092",
+      "title": "Vault：可被 AI Agent 通过 MCP 检索的 Mac 设计灵感收藏库",
+      "author": "@ignaprados",
+      "source_url": "https://x.com/ignaprados/status/2135862755718828092",
+      "playable_url": "https://addtovault.com/",
       "repo_url": null,
-      "published_beijing": "2026-12-23 04:13 北京时间",
+      "published_beijing": "2026-12-24 06:18 北京时间",
       "verification_tags": [
         "author_claim",
         "untested"
       ]
     },
     {
-      "id": "builder:2135500391869485523",
-      "title": "OPUS 56：6155 个 Blender 零件还原的浏览器 3D 音乐会三角钢琴，可漫游弹奏与拆解",
-      "author": "@MartinDahlgren",
-      "source_url": "https://x.com/MartinDahlgren/status/2135500391869485523",
-      "playable_url": "https://dahlgrenmartin.github.io/piano-op56/",
+      "id": "builder:2135893215014539274",
+      "title": "ラーメンの湯切りを極めろ：零外部库纯 WebGL2 的拉面甩水浏览器小游戏",
+      "author": "@toride_life",
+      "source_url": "https://x.com/toride_life/status/2135893215014539274",
+      "playable_url": "https://ramen.toride-life.workers.dev/",
       "repo_url": null,
-      "published_beijing": "2026-12-23 06:19 北京时间",
+      "published_beijing": "2026-12-24 08:20 北京时间",
       "verification_tags": [
         "author_claim",
         "untested"
       ]
     },
     {
-      "id": "builder:2135536371196436961",
-      "title": "Pax 1.0：Pydantic 开源的终端编程智能体，直接复用现有 ChatGPT 或 Copilot 订阅",
-      "author": "@pydantic",
-      "source_url": "https://x.com/pydantic/status/2135536371196436961",
-      "playable_url": "https://pydantic.dev/articles/pax-harness-1-0",
+      "id": "builder:2135750115222757378",
+      "title": "/dopedesign：一行命令消除 AI 生成网站模板感的开源设计 Skill",
+      "author": "@AyanEvenKnow",
+      "source_url": "https://x.com/AyanEvenKnow/status/2135750115222757378",
+      "playable_url": "https://github.com/cheesesocrates/dopedesign",
       "repo_url": null,
-      "published_beijing": "2026-12-23 08:42 北京时间",
+      "published_beijing": "2026-12-23 22:51 北京时间",
       "verification_tags": [
         "author_claim",
         "untested"
       ]
     },
     {
-      "id": "builder:2135723886469927141",
-      "title": "電気魔法クリスマス：指尖放电点亮圣诞灯饰的 9 关 Three.js 网页解谜游戏",
-      "author": "@ymori_tw",
-      "source_url": "https://x.com/ymori_tw/status/2135723886469927141",
-      "playable_url": "https://electricchristmas.ymori-cbf.workers.dev/",
+      "id": "builder:2135856090591932829",
+      "title": "Heron：先自我复核再发评论的低噪点 AI 代码审查工具",
+      "author": "@TayCode",
+      "source_url": "https://x.com/TayCode/status/2135856090591932829",
+      "playable_url": "https://useheron.dev/",
       "repo_url": null,
-      "published_beijing": "2026-12-23 21:07 北京时间",
+      "published_beijing": "2026-12-24 05:52 北京时间",
       "verification_tags": [
         "author_claim",
         "untested"
       ]
     },
     {
-      "id": "builder:2135510742057341371",
-      "title": "Don't let go：手指不能离开屏幕的免登录多人躲避对战浏览器小游戏",
-      "author": "@farhaghallab",
-      "source_url": "https://x.com/farhaghallab/status/2135510742057341371",
-      "playable_url": "https://dont-let-go-orcin.vercel.app/",
+      "id": "builder:2135917283906334726",
+      "title": "ピントを保て：把焦点稳在金色合焦区的魔性浏览器对焦小游戏",
+      "author": "@randikadr",
+      "source_url": "https://x.com/randikadr/status/2135917283906334726",
+      "playable_url": "https://lnk-to.com/p/pinto",
       "repo_url": null,
-      "published_beijing": "2026-12-23 07:00 北京时间",
+      "published_beijing": "2026-12-24 09:55 北京时间",
       "verification_tags": [
         "author_claim",
         "untested"
       ]
     },
     {
-      "id": "builder:2135523105443660043",
-      "title": "「斬撃豆腐 1対1」：厨师挥刀切豆腐、豆腐走位撞额头的脑洞联机网页对战游戏",
-      "author": "@wtlbr92674",
-      "source_url": "https://x.com/wtlbr92674/status/2135523105443660043",
-      "playable_url": "https://zangeki-versus.kumao.app/",
+      "id": "builder:2135792507770311030",
+      "title": "Pizza Delivery Drift：免下载即玩的 20 城 3D 漂移送披萨浏览器游戏",
+      "author": "@undercoveredtv",
+      "source_url": "https://x.com/undercoveredtv/status/2135792507770311030",
+      "playable_url": "https://playgama.ai/play/hqx5bcwsg6jpks",
       "repo_url": null,
-      "published_beijing": "2026-12-23 07:49 北京时间",
-      "verification_tags": [
-        "author_claim",
-        "untested"
-      ]
-    },
-    {
-      "id": "builder:2135523529495920973",
-      "title": "Christmas Shopping：Christmas Experiments 2026 第 22 天实时 Three.js 微缩圣诞街景",
-      "author": "@eddietree（由 @christmasxp 发布）",
-      "source_url": "https://x.com/christmasxp/status/2135523529495920973",
-      "playable_url": "https://xmasxp.com/2026/22/",
-      "repo_url": null,
-      "published_beijing": "2026-12-23 07:51 北京时间",
-      "verification_tags": [
-        "author_claim",
-        "untested"
-      ]
-    },
-    {
-      "id": "builder:2135716088889380928",
-      "title": "Jelly Fruit Jar：软弹果冻版合成大西瓜，带关卡目标与道具配音的网页小游戏",
-      "author": "@ziw216",
-      "source_url": "https://x.com/ziw216/status/2135716088889380928",
-      "playable_url": "https://jelly-fruit-jar.aniwaffle.com/",
-      "repo_url": null,
-      "published_beijing": "2026-12-23 20:36 北京时间",
-      "verification_tags": [
-        "author_claim",
-        "untested"
-      ]
-    },
-    {
-      "id": "builder:2135720540627435789",
-      "title": "Decorate My Tree：手势操控 5600 颗粒子的浏览器 3D 圣诞树，支持拆好友秘密便签",
-      "author": "@WayneShen1024",
-      "source_url": "https://x.com/WayneShen1024/status/2135720540627435789",
-      "playable_url": "https://midnightjar.app/decorate-my-tree?reveal=1",
-      "repo_url": null,
-      "published_beijing": "2026-12-23 20:53 北京时间",
-      "verification_tags": [
-        "author_claim",
-        "untested"
-      ]
-    },
-    {
-      "id": "builder:2135724815948620217",
-      "title": "空鯨の唄：骑虎鲸穿越五片天空寻母的 AI 协作完整版网页冒险游戏",
-      "author": "@shachi_internet",
-      "source_url": "https://x.com/shachi_internet/status/2135724815948620217",
-      "playable_url": "https://sorakujira-demo.pages.dev/",
-      "repo_url": null,
-      "published_beijing": "2026-12-23 21:10 北京时间",
-      "verification_tags": [
-        "author_claim",
-        "untested"
-      ]
-    },
-    {
-      "id": "builder:2135648115965513774",
-      "title": "Chimera Clash：合成英雄与元素炼金连携的免费策略网页游戏（支持 PWA）",
-      "author": "@WatersChie",
-      "source_url": "https://x.com/WatersChie/status/2135648115965513774",
-      "playable_url": "https://chimeraclash.waterschie.com/",
-      "repo_url": null,
-      "published_beijing": "2026-12-23 16:06 北京时间",
-      "verification_tags": [
-        "author_claim",
-        "untested"
-      ]
-    },
-    {
-      "id": "builder:2135718954479792193",
-      "title": "Chimney Trick Shot：屋顶反弹投礼进烟囱的圣诞 3D 网页小游戏",
-      "author": "@0xTemp3st",
-      "source_url": "https://x.com/0xTemp3st/status/2135718954479792193",
-      "playable_url": "https://studio.holymolly.ai/share/33686a13-2a1d-4902-b216-07eeba1da38b",
-      "repo_url": null,
-      "published_beijing": "2026-12-23 20:47 北京时间",
+      "published_beijing": "2026-12-24 01:39 北京时间",
       "verification_tags": [
         "author_claim",
         "untested"
@@ -166,9 +88,9 @@
   ],
   "deals_empty_message": "本次未找到同时满足最近12小时新鲜度与可核验要求的新优惠（不等于全网无优惠）。",
   "daily_empty_message": "当日暂无 AI 动态生成结果。",
-  "legacy_daily_url": "2026-12-23.html",
-  "daily_source_date": "2026-12-23",
+  "legacy_daily_url": "2026-12-24.html",
+  "daily_source_date": "2026-12-24",
   "daily_ingest_source": "aihot-news-api-v1-dailies",
-  "daily_official_page": "https://aihot.news/daily/2026-12-23",
-  "note": "网站预览：完整结果在期次页。日报栏目日期=2026-12-23（AIHOT 第三方汇总转载，未独立核验）；官方页=https://aihot.news/daily/2026-12-23。统一飞书摘要发送与生产切流尚未启用。"
+  "daily_official_page": "https://aihot.news/daily/2026-12-24",
+  "note": "网站预览：完整结果在期次页。日报栏目日期=2026-12-24（AIHOT 第三方汇总转载，未独立核验）；官方页=https://aihot.news/daily/2026-12-24。统一飞书摘要发送与生产切流尚未启用。"
 }

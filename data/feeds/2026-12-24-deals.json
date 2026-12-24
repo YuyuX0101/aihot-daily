@@ -1,0 +1,90 @@
+{
+  "schema_version": "1.0",
+  "edition_date": "2026-12-24",
+  "channel": "deals",
+  "source": "halfday-script",
+  "generated_at": "2026-12-24T10:13:36+08:00",
+  "items": [
+    {
+      "id": "deal:2135827449904861296",
+      "title": "Devin 圣诞福利：绑定付费 ChatGPT 免绑卡领 $200 云端额度（用满 30 天，截至 2027-01-03）",
+      "summary": "Cognition（Devin）推出圣诞活动，面向 Devin 免费版与新用户，绑定付费 ChatGPT 账号免绑卡送 $200 Devin 云端额度，自兑换起 30 天内有效。需注意 GPT 模型调用仍消耗你自己的 ChatGPT 套餐额度。",
+      "source_url": "https://x.com/cognition/status/2135827449904861296",
+      "playable_url": "https://app.devin.ai/chatgpt",
+      "author": "@cognition（Devin 官方）",
+      "published_at": "2026-12-24T03:58:40+08:00",
+      "author_claim": "Today we’re offering free Devin for ChatGPT users: connect your ChatGPT account and get up to a Devin Max plan's worth of usage, powered by GPT models. 30 days of usage from when you redeem, redeem by Jan 3. How it works: connect your ChatGPT account, Devin uses your ChatGPT quota for the model, and we cover $200 in Devin credits for everything else.",
+      "verified_evidence": "本轮于北京时间 2026-12-24 上午核查 @cognition 官推原帖及补充说明 https://x.com/cognition/status/2135895697253884096 、领取入口 https://app.devin.ai/chatgpt （HTTP 200）与官方文档 https://docs.devin.ai/admin/billing/chatgpt （HTTP 200，注明支持 Go/Plus/Pro/Business 套餐 Token 共享）。未实测兑换流程。",
+      "score": 9,
+      "notes": "A 类官方圣诞大额云端额度活动，免绑卡；但务必看清模型额度仍走个人 ChatGPT 订阅。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "deal": {
+        "threshold": "仅限 Devin 免费版用户或新注册用户，且须绑定付费 ChatGPT 套餐（Go / Plus / Pro 或管理员开启共享的 Business）；免绑信用卡。",
+        "deadline": "2027-01-03（兑换后 30 天有效）",
+        "restrictions": "ChatGPT 免费版不可用；官方已明确说明 $200 仅覆盖 Devin 云端环境等非模型费用，GPT 模型调用仍计入个人 ChatGPT 套餐配额，重度使用可能快速耗尽原有额度。"
+      },
+      "verified_at": "2026-12-24T10:13:36+08:00"
+    },
+    {
+      "id": "deal:2135885418356674931",
+      "title": "Devin × Return Offer 浏览器小游戏积分赛：前 25 名赢 Devin Max，冠军送 $5,000 额度 + 6 个月 Max",
+      "summary": "Devin 团队成员 Nader Dabit 上线旧金山科技创业题材浏览器游戏 Return Offer 并开启高分赛，冠军获 $5,000 额度加 6 个月 Devin Max，亚季军分获 $2,500/$1,500 加 6 个月 Max，第 4 至 25 名各得 1 个月 Max。",
+      "source_url": "https://x.com/dabit3/status/2135885418356674931",
+      "playable_url": "https://www.returnoffergame.com/",
+      "author": "@dabit3（Devin 团队）",
+      "published_at": "2026-12-24T07:49:01+08:00",
+      "author_claim": "1st place $5,000 credits + 6 months Devin Max plan; 2nd $2,500 + 6 months; 3rd $1,500 + 6 months; 4th through 25th 1 month free Devin Max plan. Contest ends 11:59pm PT December 30.",
+      "verified_evidence": "本轮于北京时间 2026-12-24 上午核查 @dabit3 原帖及规则帖与游戏主页 https://www.returnoffergame.com/ （HTTP 200，标题「Return Offer — San Francisco」，可正常进入界面）。未实机通关提交成绩。",
+      "score": 8,
+      "notes": "A 类官方团队成员发起的竞赛活动（按排行榜名次颁奖，非随机抽奖），前 25 名均有 Devin Max 奖励。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "deal": {
+        "threshold": "转发活动原帖、通关 Return Offer 浏览器小游戏，并在原帖下回复经过验证的分数链接；每个 X 账号限参赛一次。",
+        "deadline": "2026-12-31 15:59 北京时间",
+        "restrictions": "按最高分排名发奖而非保底赠送，前 25 名获奖；需公开 X 账号参与并由主办方核验分数链接。"
+      },
+      "verified_at": "2026-12-24T10:13:36+08:00"
+    },
+    {
+      "id": "deal:2135873087702810981",
+      "title": "Anthropic 合作伙伴 Claude SMB 线上免费工作坊：过审参会送 1 个月 Claude Max（限 Max 新用户）",
+      "summary": "Anthropic 认证合作方 Lotos AI Labs 在官方 Claude Workshops 日历上线免费线上中小企业工作坊，通过工作邮箱审核并参会的 Claude Max 新用户可获赠 1 个月免费 Claude Max 兑换码。",
+      "source_url": "https://luma.com/elt7174s",
+      "playable_url": "https://luma.com/elt7174s",
+      "author": "Claude Workshops / Lotos AI Labs（线索来自 @Jonnyhlkw）",
+      "published_at": "2026-12-24T07:00:01+08:00",
+      "author_claim": "Official calendar for Claude Workshops hosted globally with Anthropic partners. This event is free to attend. One free month of Claude Max (for people new to Claude Max).",
+      "verified_evidence": "本轮于北京时间 2026-12-24 上午核查官方 Luma 报名页 https://luma.com/elt7174s （HTTP 200，归属 Claude Workshops 官方日历，页面明确写明免费参加、过审制、须填工作邮箱及赠送 1 个月 Claude Max 给 Max 新用户）。未提交报名实测。",
+      "score": 8,
+      "notes": "A 类官方合作培训赠码活动，适合符合条件且有企业邮箱的新用户提前申请占座。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "deal": {
+        "threshold": "免费报名，须使用拟绑定 Claude Max 的企业/工作邮箱注册，并通过主办方人工审核（席位有限）。",
+        "deadline": "2027-01-08 03:00 北京时间（名额满即止）",
+        "restrictions": "仅限此前未订阅过 Claude Max 的新用户，每人限领 1 码；往期 Claude SMB 工作坊已领过者不可重复领取，人工审核存在拒审风险。"
+      },
+      "verified_at": "2026-12-24T10:13:36+08:00"
+    }
+  ],
+  "channel_meta": {
+    "empty_message": "本次未找到同时满足最近12小时新鲜度与可核验要求的新优惠（不等于全网无优惠）。"
+  },
+  "source_meta": {
+    "window_start": "2026-12-23T22:01:02+08:00",
+    "window_end": "2026-12-24T10:06:22+08:00",
+    "slot": "morning",
+    "halfday_script": true,
+    "morning_added": 3,
+    "morning_item_count_before": 0,
+    "ingest_note": "morning append 2026-12-24: added 3 deals; kept prior 0 untouched."
+  }
+}

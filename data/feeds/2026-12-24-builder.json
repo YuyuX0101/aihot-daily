@@ -1,0 +1,127 @@
+{
+  "schema_version": "1.0",
+  "edition_date": "2026-12-24",
+  "channel": "builder",
+  "source": "halfday-script",
+  "generated_at": "2026-12-24T10:13:36+08:00",
+  "items": [
+    {
+      "id": "builder:2135862755718828092",
+      "title": "Vault：可被 AI Agent 通过 MCP 检索的 Mac 设计灵感收藏库",
+      "summary": "独立开发者打造 Mac 设计参考管理工具 Vault，支持从浏览器一键收藏界面灵感，按颜色、图内文字与视觉相似度检索，并提供 MCP 接口让 AI 编程助手在写前端时直接查阅个人审美库，减少千篇一律的模板感。",
+      "source_url": "https://x.com/ignaprados/status/2135862755718828092",
+      "playable_url": "https://addtovault.com/",
+      "author": "@ignaprados",
+      "published_at": "2026-12-24T06:18:58+08:00",
+      "author_claim": "Your AI designs look generic because it has never seen what you like. So I built Vault: a home for your design references that your AI agent can search too.",
+      "verified_evidence": "本轮于北京时间 2026-12-24 上午核查官网 https://addtovault.com/ （HTTP 200，标题「Vault: Mac app to save and search design references」，页面明确列出浏览器保存、按色/图内文字/相似搜索及 MCP for your agent）。未安装实机测试。",
+      "score": 9,
+      "notes": "直击 AI 前端审美同质化痛点，把个人设计参考库通过 MCP 接进 Agent 工作流。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "verified_at": "2026-12-24T10:13:36+08:00"
+    },
+    {
+      "id": "builder:2135856090591932829",
+      "title": "Heron：先自我复核再发评论的低噪点 AI 代码审查工具",
+      "summary": "针对 AI 代码审查评论过密导致开发者直接忽略真实漏洞的痛点，作者推出 Heron。它会对初步检出的代码问题做二次复核，只保留真正有影响的缺陷提示，支持直接接入个人或团队 GitHub 仓库试用。",
+      "source_url": "https://x.com/TayCode/status/2135856090591932829",
+      "playable_url": "https://useheron.dev/",
+      "author": "@TayCode",
+      "published_at": "2026-12-24T05:52:28+08:00",
+      "author_claim": "When an AI code reviewer is too noisy, you stop reading the comments. Then you miss the one about an actual bug. I built Heron to cut that noise. It rechecks what it found and only comments on what matters.",
+      "verified_evidence": "本轮于北京时间 2026-12-24 上午核查官网 https://useheron.dev/ （HTTP 200，标题「Heron — code review that speaks up only when it matters」）。未接入仓库实测。",
+      "score": 8,
+      "notes": "切中 AI Code Review 高误报痛点，产品定位克制清晰。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "verified_at": "2026-12-24T10:13:36+08:00"
+    },
+    {
+      "id": "builder:2135893215014539274",
+      "title": "ラーメンの湯切りを極めろ：零外部库纯 WebGL2 的拉面甩水浏览器小游戏",
+      "summary": "日本个人开发者用纯原生 WebGL2 零外部依赖写出的 3D 拉面甩水挑战游戏，自研阴影、液面折射与景深效果。甩水力度太轻会残留汤水，用力过猛则面条漫天飞散，打开网页即可直接上手挑战并分享成绩。",
+      "source_url": "https://x.com/toride_life/status/2135893215014539274",
+      "playable_url": "https://ramen.toride-life.workers.dev/",
+      "author": "@toride_life",
+      "published_at": "2026-12-24T08:20:00+08:00",
+      "author_claim": "ラーメンの湯切りを極めるゲームを作りました。力が弱いと湯が残り、強すぎると麺が飛び散ります。",
+      "verified_evidence": "本轮于北京时间 2026-12-24 上午核查在线试玩页 https://ramen.toride-life.workers.dev/ （HTTP 200，标题「ラーメンの湯切りを極めろ」，源码注释确认采用无外部库的原生 WebGL2 实现阴影、液体与景深渲染）。未在浏览器实机游玩。",
+      "score": 9,
+      "notes": "题材魔性好玩且零依赖纯 WebGL2 实现，即开即玩体验很适合分享。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "verified_at": "2026-12-24T10:13:36+08:00"
+    },
+    {
+      "id": "builder:2135917283906334726",
+      "title": "ピントを保て：把焦点稳在金色合焦区的魔性浏览器对焦小游戏",
+      "summary": "独立作者上线一款创意浏览器对焦小游戏《ピントを保て》，玩家需要左右拖动底部对焦滑块，持续将镜头焦点稳稳保持在金色合焦区间内直至合焦进度达到 100%，交互极简却很考验微操手感，手机和桌面端均可即开即玩。",
+      "source_url": "https://x.com/randikadr/status/2135917283906334726",
+      "playable_url": "https://lnk-to.com/p/pinto",
+      "author": "@randikadr",
+      "published_at": "2026-12-24T09:55:38+08:00",
+      "author_claim": "とんでもないピント合わせゲーム作りました",
+      "verified_evidence": "本轮于北京时间 2026-12-24 上午核查在线试玩页 https://lnk-to.com/p/pinto （HTTP 200，标题「ピントを保て」，页面可见「合焦 0%」「金のゾーンに合わせ続けてね」及左右滑动条提示）。未在浏览器实机操作。",
+      "score": 8,
+      "notes": "把相机手动对焦做成机制纯粹的网页小游戏，创意轻量好传播。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "verified_at": "2026-12-24T10:13:36+08:00"
+    },
+    {
+      "id": "builder:2135750115222757378",
+      "title": "/dopedesign：一行命令消除 AI 生成网站模板感的开源设计 Skill",
+      "summary": "独立开发者开源免费设计 Skill「/dopedesign」，通过 npx skills add cheesesocrates/dopedesign 即可安装进 Claude 等编码助手，在相同提示词和模型下显著降低 AI 网页的廉价模板感，适合直接抄进前端工作流。",
+      "source_url": "https://x.com/AyanEvenKnow/status/2135750115222757378",
+      "playable_url": "https://github.com/cheesesocrates/dopedesign",
+      "author": "@AyanEvenKnow",
+      "published_at": "2026-12-23T22:51:22+08:00",
+      "author_claim": "Same prompt. Same model. One of these doesn't look AI-made. I built /dopedesign, a free skill that stops AI websites looking templated. npx skills add cheesesocrates/dopedesign",
+      "verified_evidence": "本轮于北京时间 2026-12-24 上午核查 GitHub 仓库 https://github.com/cheesesocrates/dopedesign （HTTP 200，描述为「A design skill for Claude. Type one line and get a whole website.」）。未本地安装实测。",
+      "score": 8,
+      "notes": "开源可直接安装复用，适合做 Vibe Coding 视觉升级对照。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "verified_at": "2026-12-24T10:13:36+08:00"
+    },
+    {
+      "id": "builder:2135792507770311030",
+      "title": "Pizza Delivery Drift：免下载即玩的 20 城 3D 漂移送披萨浏览器游戏",
+      "summary": "独立游戏团队推出免费浏览器赛车小游戏 Pizza Delivery Drift，玩家需要在 20 座风格各异的城市街道中漂移疾驰，赶在披萨变凉前完成配送并稳住车上的餐盒不洒出，无需下载安装即可直接在网页开玩。",
+      "source_url": "https://x.com/undercoveredtv/status/2135792507770311030",
+      "playable_url": "https://playgama.ai/play/hqx5bcwsg6jpks",
+      "author": "@undercoveredtv",
+      "published_at": "2026-12-24T01:39:49+08:00",
+      "author_claim": "I made a free browser game: Pizza Delivery Drift! Drift through 20 cities, deliver before the pizza gets cold, and don't spill the box. No download — play instantly.",
+      "verified_evidence": "本轮于北京时间 2026-12-24 上午核查试玩链接 https://playgama.ai/play/hqx5bcwsg6jpks （跳转至 Playgama 沙盒页 HTTP 200，标题「Pizza Delivery Drift — play on Playgama (by tea studio)」）。未在浏览器实机游玩。",
+      "score": 7,
+      "notes": "即开即玩的休闲漂移送餐小游戏，玩法直白有爽感。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "verified_at": "2026-12-24T10:13:36+08:00"
+    }
+  ],
+  "channel_meta": {},
+  "source_meta": {
+    "window_start": "2026-12-23T22:01:02+08:00",
+    "window_end": "2026-12-24T10:06:22+08:00",
+    "slot": "morning",
+    "halfday_script": true,
+    "morning_added": 6,
+    "morning_item_count_before": 0,
+    "ingest_note": "morning append 2026-12-24: added 6 builder; kept prior 0 untouched."
+  }
+}

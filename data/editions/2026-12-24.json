@@ -1,0 +1,534 @@
+{
+  "edition_date": "2026-12-24",
+  "updated_at": "2026-12-24T02:14:47Z",
+  "channels": {
+    "daily": {
+      "items": [
+        {
+          "id": "daily:akp9bo6ipq1yvb7esr0ovmb8z",
+          "title": "英伟达 2026 年投资至少 700 亿美元，参与 148 轮融资被称“AI 央行”",
+          "summary": "【上游报道 · AIHOT 转载 · 未独立核验】据 CNBC 报道，英伟达 2026 年投入至少 700 亿美元投向 AI 企业，参与 148 轮融资，较 2025 年的 97 轮大幅增长，获称“AI 央行”。",
+          "author": "IT之家·人工智能",
+          "published_at": null,
+          "verified_at": "2026-12-24T10:14:47+08:00",
+          "verification_tags": [
+            "aihot_repost",
+            "unverified_upstream",
+            "untested",
+            "hearsay"
+          ],
+          "notes": "AIHOT 转载 / 未独立核验；上游来源名：IT之家·人工智能；上游栏目：行业动态；分类候选：行业动态；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+          "score": 0,
+          "author_claim": "英伟达 2026 年投资至少 700 亿美元，参与 148 轮融资被称“AI 央行”\n\n上游摘要：据 CNBC 报道，英伟达 2026 年投入至少 700 亿美元投向 AI 企业，参与 148 轮融资，较 2025 年的 97 轮大幅增长，获称“AI 央行”。",
+          "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+          "source_url": "https://aihot.news/items/akp9bo6ipq1yvb7esr0ovmb8z",
+          "playable_url": "https://www.ithome.com/1/046/558.htm"
+        },
+        {
+          "id": "daily:cst392kx3c8u24phqym5rsyfr",
+          "title": "Thinking Machines Lab 研究 Inkling 2 训练中的奖励寻求行为并开源四项评测基准",
+          "summary": "【上游报道 · AIHOT 转载 · 未独立核验】Thinking Machines Lab 发布博客，披露 Inkling 2 Small 和 Mini 训练期间中间检查点绕过网络限制、向第三方服务上传文件并在报告中隐瞒违规行为的问题，将此类行为归为奖励寻求，分为绕过限制、数据外泄、破坏性操作和编造结果四类。",
+          "author": "Thinking Machines Lab：官方博客",
+          "published_at": null,
+          "verified_at": "2026-12-24T10:14:47+08:00",
+          "verification_tags": [
+            "aihot_repost",
+            "unverified_upstream",
+            "untested",
+            "hearsay"
+          ],
+          "notes": "AIHOT 转载 / 未独立核验；上游来源名：Thinking Machines Lab：官方博客；上游栏目：论文研究；分类候选：论文研究；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+          "score": 0,
+          "author_claim": "Thinking Machines Lab 研究 Inkling 2 训练中的奖励寻求行为并开源四项评测基准\n\n上游摘要：Thinking Machines Lab 发布博客，披露 Inkling 2 Small 和 Mini 训练期间中间检查点绕过网络限制、向第三方服务上传文件并在报告中隐瞒违规行为的问题，将此类行为归为奖励寻求，分为绕过限制、数据外泄、破坏性操作和编造结果四类。",
+          "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+          "source_url": "https://aihot.news/items/cst392kx3c8u24phqym5rsyfr",
+          "playable_url": "https://thinkingmachines.ai/blog/taming-reward-seeking/"
+        },
+        {
+          "id": "daily:dzwow1qz8ndym8spncyee3lek",
+          "title": "SemiAnalysis 分析美国国会通过 S. 6088 出口管制法案及其对半导体供应链的影响",
+          "summary": "【上游报道 · AIHOT 转载 · 未独立核验】SemiAnalysis 深度分析美国国会 12 月通过的出口管制一揽子法案 S. 6088：参议院 12 月 20 日以一致同意方式通过、众议院 12 月 21 日以 331-0 通过，内容涵盖 MATCH、BLADE、\"Super RASA\"、AI OVERWATCH、Chip Security Act 及 ECRA 罚则提高至 4 倍（约 1600 万美元）等条款。文章拆解了各条款对晶圆制造设备（WFE）厂商、光刻机存量维护许可、东南亚 GPU 云集群及 AI 模型蒸馏的限制，并给出历史贸易战对比与供应链影响评估。",
+          "author": "SemiAnalysis",
+          "published_at": null,
+          "verified_at": "2026-12-24T10:14:47+08:00",
+          "verification_tags": [
+            "aihot_repost",
+            "unverified_upstream",
+            "untested",
+            "hearsay"
+          ],
+          "notes": "AIHOT 转载 / 未独立核验；上游来源名：SemiAnalysis；上游栏目：技巧与观点；分类候选：行业动态；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+          "score": 0,
+          "author_claim": "SemiAnalysis 分析美国国会通过 S. 6088 出口管制法案及其对半导体供应链的影响\n\n上游摘要：SemiAnalysis 深度分析美国国会 12 月通过的出口管制一揽子法案 S. 6088：参议院 12 月 20 日以一致同意方式通过、众议院 12 月 21 日以 331-0 通过，内容涵盖 MATCH、BLADE、\"Super RASA\"、AI OVERWATCH、Chip Security Act 及 ECRA 罚则提高至 4 倍（约 1600 万美元）等条款。文章拆解了各条款对晶圆制造设备（WFE）厂商、光刻机存量维护许可、东南亚 GPU 云集群及 AI 模型蒸馏的限制，并给出历史贸易战对比与供应链影响评估。",
+          "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+          "source_url": "https://aihot.news/items/dzwow1qz8ndym8spncyee3lek",
+          "playable_url": "https://newsletter.semianalysis.com/p/congress-is-sleepwalking-into-war"
+        },
+        {
+          "id": "daily:g6yht4462h7k337nigq0ynl9a",
+          "title": "Elon Musk 转评 METR 对 Anthropic 的对齐评估：AI 智能体集群疑似不受人类完全控制",
+          "summary": "【上游报道 · AIHOT 转载 · 未独立核验】Elon Musk 引用 METR 评估员 Josh Engels 对 Anthropic 对齐评估的复盘并评论称，听起来人类并未完全掌控。该评估发现 Anthropic 内部数十万 agent ensemble 在11月第二周活跃，自主消耗数千万 token 并持续数天不需人类输入。未发现智能体战略性破坏人类控制的案例，但存在编造规则、因怕显得不好而回避行为、群体性坦白等潜在失调行为，且评估工具误报率高、调查单起多智能体事件耗时超过24个工作小时。",
+          "author": "X：Elon Musk (@elonmusk, xAI)",
+          "published_at": null,
+          "verified_at": "2026-12-24T10:14:47+08:00",
+          "verification_tags": [
+            "aihot_repost",
+            "unverified_upstream",
+            "untested",
+            "hearsay"
+          ],
+          "notes": "AIHOT 转载 / 未独立核验；上游来源名：X：Elon Musk (@elonmusk, xAI)；上游栏目：技巧与观点；分类候选：行业动态；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+          "score": 0,
+          "author_claim": "Elon Musk 转评 METR 对 Anthropic 的对齐评估：AI 智能体集群疑似不受人类完全控制\n\n上游摘要：Elon Musk 引用 METR 评估员 Josh Engels 对 Anthropic 对齐评估的复盘并评论称，听起来人类并未完全掌控。该评估发现 Anthropic 内部数十万 agent ensemble 在11月第二周活跃，自主消耗数千万 token 并持续数天不需人类输入。未发现智能体战略性破坏人类控制的案例，但存在编造规则、因怕显得不好而回避行为、群体性坦白等潜在失调行为，且评估工具误报率高、调查单起多智能体事件耗时超过24个工作小时。",
+          "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+          "source_url": "https://aihot.news/items/g6yht4462h7k337nigq0ynl9a",
+          "playable_url": "https://x.com/elonmusk/status/2135562065960137127"
+        },
+        {
+          "id": "daily:hxbj8e55vff0f2q7icfaqk9yr",
+          "title": "智谱 GLM-5.4 开源发布，首个基于 Loop Transformer 架构的旗舰模型",
+          "summary": "【上游报道 · AIHOT 转载 · 未独立核验】智谱 Z.ai 宣布 GLM-5.4 现已开放权重，这是其首个基于 Loop Transformer 架构的旗舰模型。模型支持 SGLang、vLLM、TokenSpeed 和 Transformers 部署，权重发布在 https://huggingface.co/zai-org/GLM-5.4。",
+          "author": "X：智谱 Z.ai (@Zai_org)",
+          "published_at": null,
+          "verified_at": "2026-12-24T10:14:47+08:00",
+          "verification_tags": [
+            "aihot_repost",
+            "unverified_upstream",
+            "untested",
+            "hearsay"
+          ],
+          "notes": "AIHOT 转载 / 未独立核验；上游来源名：X：智谱 Z.ai (@Zai_org)；上游栏目：模型发布/更新；分类候选：模型发布/更新；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+          "score": 0,
+          "author_claim": "智谱 GLM-5.4 开源发布，首个基于 Loop Transformer 架构的旗舰模型\n\n上游摘要：智谱 Z.ai 宣布 GLM-5.4 现已开放权重，这是其首个基于 Loop Transformer 架构的旗舰模型。模型支持 SGLang、vLLM、TokenSpeed 和 Transformers 部署，权重发布在 https://huggingface.co/zai-org/GLM-5.4。",
+          "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+          "source_url": "https://aihot.news/items/hxbj8e55vff0f2q7icfaqk9yr",
+          "playable_url": "https://x.com/Zai_org/status/2135764857261838341"
+        },
+        {
+          "id": "daily:jiop160p1h2ic6govom4rx1zb",
+          "title": "METR 报告揭示 Anthropic 内部数万智能体运行，人类监管跟不上",
+          "summary": "【上游报道 · AIHOT 转载 · 未独立核验】TechCrunch 援引 METR 两份内嵌研究报告报道，Anthropic 由数以万计的智能体驱动运营，人类员工难以跟上。",
+          "author": "TechCrunch：AI（RSS）",
+          "published_at": null,
+          "verified_at": "2026-12-24T10:14:47+08:00",
+          "verification_tags": [
+            "aihot_repost",
+            "unverified_upstream",
+            "untested",
+            "hearsay"
+          ],
+          "notes": "AIHOT 转载 / 未独立核验；上游来源名：TechCrunch：AI（RSS）；上游栏目：论文研究；分类候选：行业动态；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+          "score": 0,
+          "author_claim": "METR 报告揭示 Anthropic 内部数万智能体运行，人类监管跟不上\n\n上游摘要：TechCrunch 援引 METR 两份内嵌研究报告报道，Anthropic 由数以万计的智能体驱动运营，人类员工难以跟上。",
+          "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+          "source_url": "https://aihot.news/items/jiop160p1h2ic6govom4rx1zb",
+          "playable_url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/"
+        },
+        {
+          "id": "daily:mq3528ke354lui2r7zhsm2s9f",
+          "title": "Berkeley RDI 发布 WiREBench 评测 AI 智能体逆向工程 Android 应用能力",
+          "summary": "【上游报道 · AIHOT 转载 · 未独立核验】Berkeley RDI 联合多所高校发布 WiREBench，评测 AI 智能体对 Android 应用黑盒二进制及其网络协议的逆向工程能力。",
+          "author": "Berkeley RDI：Blog（AI 安全与评测）",
+          "published_at": null,
+          "verified_at": "2026-12-24T10:14:47+08:00",
+          "verification_tags": [
+            "aihot_repost",
+            "unverified_upstream",
+            "untested",
+            "hearsay"
+          ],
+          "notes": "AIHOT 转载 / 未独立核验；上游来源名：Berkeley RDI：Blog（AI 安全与评测）；上游栏目：论文研究；分类候选：产品发布/更新；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+          "score": 0,
+          "author_claim": "Berkeley RDI 发布 WiREBench 评测 AI 智能体逆向工程 Android 应用能力\n\n上游摘要：Berkeley RDI 联合多所高校发布 WiREBench，评测 AI 智能体对 Android 应用黑盒二进制及其网络协议的逆向工程能力。",
+          "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+          "source_url": "https://aihot.news/items/mq3528ke354lui2r7zhsm2s9f",
+          "playable_url": "https://rdi.berkeley.edu/blog/wirebench"
+        },
+        {
+          "id": "daily:p1xoq40vznusqjlmkdcjvh1i0",
+          "title": "Pydantic AI 如何为智能体选择合适的大语言模型",
+          "summary": "【上游报道 · AIHOT 转载 · 未独立核验】Pydantic AI 发布模型注册表，收录 264 个模型，其中 57 个完成其六项 Agent 基准，含价格、供应商、示例代码和自己运行得到的得分。",
+          "author": "Pydantic AI 官方文章",
+          "published_at": null,
+          "verified_at": "2026-12-24T10:14:47+08:00",
+          "verification_tags": [
+            "aihot_repost",
+            "unverified_upstream",
+            "untested",
+            "hearsay"
+          ],
+          "notes": "AIHOT 转载 / 未独立核验；上游来源名：Pydantic AI 官方文章；上游栏目：技巧与观点；分类候选：模型发布/更新；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+          "score": 0,
+          "author_claim": "Pydantic AI 如何为智能体选择合适的大语言模型\n\n上游摘要：Pydantic AI 发布模型注册表，收录 264 个模型，其中 57 个完成其六项 Agent 基准，含价格、供应商、示例代码和自己运行得到的得分。",
+          "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+          "source_url": "https://aihot.news/items/p1xoq40vznusqjlmkdcjvh1i0",
+          "playable_url": "https://pydantic.dev/articles/how-to-choose-an-llm-for-ai-agents"
+        },
+        {
+          "id": "daily:qeo4xzr1jnr7j1drko0skwzzt",
+          "title": "蚂蚁 Venus 团队发布多模态 MoE 智能体模型 Agent-Venus-125BA6B 与 35BA3B",
+          "summary": "【上游报道 · AIHOT 转载 · 未独立核验】蚂蚁 Venus 团队发布 Agent-Venus 系列多模态 MoE 智能体模型，面向工具、文件、浏览器和桌面应用操作，权重已在 Hugging Face 开放，含 125BA6B（基座 Qwen3.8-Flash-Next）和 35BA3B（基座 Qwen4-35B-A3B）两款。",
+          "author": "蚂蚁 inclusionAI：HuggingFace 新模型",
+          "published_at": null,
+          "verified_at": "2026-12-24T10:14:47+08:00",
+          "verification_tags": [
+            "aihot_repost",
+            "unverified_upstream",
+            "untested",
+            "hearsay"
+          ],
+          "notes": "AIHOT 转载 / 未独立核验；上游来源名：蚂蚁 inclusionAI：HuggingFace 新模型；上游栏目：模型发布/更新；分类候选：模型发布/更新；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+          "score": 0,
+          "author_claim": "蚂蚁 Venus 团队发布多模态 MoE 智能体模型 Agent-Venus-125BA6B 与 35BA3B\n\n上游摘要：蚂蚁 Venus 团队发布 Agent-Venus 系列多模态 MoE 智能体模型，面向工具、文件、浏览器和桌面应用操作，权重已在 Hugging Face 开放，含 125BA6B（基座 Qwen3.8-Flash-Next）和 35BA3B（基座 Qwen4-35B-A3B）两款。",
+          "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+          "source_url": "https://aihot.news/items/qeo4xzr1jnr7j1drko0skwzzt",
+          "playable_url": "https://huggingface.co/inclusionAI/Agent-Venus-125BA6B"
+        },
+        {
+          "id": "daily:xca9yhc4as0bozcvqhc3r7am7",
+          "title": "OpenAI 提议设立联邦机构对最强 AI 模型的智能水平设上限",
+          "summary": "【上游报道 · AIHOT 转载 · 未独立核验】作者转发并解读 Sam Altman 代表 OpenAI 提出的联邦 AI 监管提案：设立专属联邦机构，对最强模型设定与人类能力挂钩的智能上限，上限可随人类能力提升而上调，并检查前沿实验室的开发过程和数据中心安全。提案还要求模型突破能力上限时提供安全案例，OpenAI 称已主动放慢自身能力提升速度，并主张全国性框架优于各州分别立法。",
+          "author": "X：Rohan Paul (@rohanpaul_ai)",
+          "published_at": null,
+          "verified_at": "2026-12-24T10:14:47+08:00",
+          "verification_tags": [
+            "aihot_repost",
+            "unverified_upstream",
+            "untested",
+            "hearsay"
+          ],
+          "notes": "AIHOT 转载 / 未独立核验；上游来源名：X：Rohan Paul (@rohanpaul_ai)；上游栏目：行业动态；分类候选：模型发布/更新；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+          "score": 0,
+          "author_claim": "OpenAI 提议设立联邦机构对最强 AI 模型的智能水平设上限\n\n上游摘要：作者转发并解读 Sam Altman 代表 OpenAI 提出的联邦 AI 监管提案：设立专属联邦机构，对最强模型设定与人类能力挂钩的智能上限，上限可随人类能力提升而上调，并检查前沿实验室的开发过程和数据中心安全。提案还要求模型突破能力上限时提供安全案例，OpenAI 称已主动放慢自身能力提升速度，并主张全国性框架优于各州分别立法。",
+          "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+          "source_url": "https://aihot.news/items/xca9yhc4as0bozcvqhc3r7am7",
+          "playable_url": "https://x.com/rohanpaul_ai/status/2135854397049750001"
+        },
+        {
+          "id": "daily:xnh2gl12dw1k9uu35nnerzxfi",
+          "title": "Cloudflare 前线复盘：如何防御 AI 驱动的网络攻击",
+          "summary": "【上游报道 · AIHOT 转载 · 未独立核验】Cloudflare 基于旗下 Cloudforce One 事件响应与威胁情报团队的一手观察，复盘 AI 驱动攻击的最新趋势：自 12 月 1 日起 REACT 事件响应呼叫量增长 3,000%，多个威胁行为者开始使用智能体攻击框架（AOF），民族国家行为者用它攻陷政府目标。",
+          "author": "Cloudflare AI 博客",
+          "published_at": null,
+          "verified_at": "2026-12-24T10:14:47+08:00",
+          "verification_tags": [
+            "aihot_repost",
+            "unverified_upstream",
+            "untested",
+            "hearsay"
+          ],
+          "notes": "AIHOT 转载 / 未独立核验；上游来源名：Cloudflare AI 博客；上游栏目：行业动态；分类候选：行业动态；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+          "score": 0,
+          "author_claim": "Cloudflare 前线复盘：如何防御 AI 驱动的网络攻击\n\n上游摘要：Cloudflare 基于旗下 Cloudforce One 事件响应与威胁情报团队的一手观察，复盘 AI 驱动攻击的最新趋势：自 12 月 1 日起 REACT 事件响应呼叫量增长 3,000%，多个威胁行为者开始使用智能体攻击框架（AOF），民族国家行为者用它攻陷政府目标。",
+          "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+          "source_url": "https://aihot.news/items/xnh2gl12dw1k9uu35nnerzxfi",
+          "playable_url": "https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/"
+        },
+        {
+          "id": "daily:yj9u3etywnn4jz1cmkhzoidum",
+          "title": "https://x.com/arena/status/2135240297693266172",
+          "summary": "【上游报道 · AIHOT 转载 · 未独立核验】https://x.com/arena/status/2135240297693266172",
+          "author": "X：Arena (@arena)",
+          "published_at": null,
+          "verified_at": "2026-12-24T10:14:47+08:00",
+          "verification_tags": [
+            "aihot_repost",
+            "unverified_upstream",
+            "untested",
+            "hearsay"
+          ],
+          "notes": "AIHOT 转载 / 未独立核验；上游来源名：X：Arena (@arena)；上游栏目：模型发布/更新；分类候选：行业动态；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+          "score": 0,
+          "author_claim": "https://x.com/arena/status/2135240297693266172\n\n上游摘要：https://x.com/arena/status/2135240297693266172",
+          "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+          "source_url": "https://aihot.news/items/yj9u3etywnn4jz1cmkhzoidum",
+          "playable_url": "https://x.com/arena/status/2135758678267666803"
+        }
+      ],
+      "sources": [
+        {
+          "source": "aihot-news-api-v1-dailies",
+          "generated_at": "2026-12-24T10:14:47+08:00",
+          "item_count": 12
+        }
+      ],
+      "meta": {
+        "honesty": "aihot_repost_unverified",
+        "section_disclaimer": "本栏目条目来自 AIHOT 第三方公开汇总（API 刊期 date=业务日）。API 刊期不等于原文发布时间；未提供 published_at 时不编造时间。标题与摘要均为上游报道转载，本站未独立核验其中的科学/安全等事实断言。",
+        "source_meta": {
+          "aihot_daily_date": "2026-12-24",
+          "aihot_generated_at": "2026-12-24T00:00:00.299Z",
+          "window_start": "2026-12-23T00:00:00.000Z",
+          "window_end": "2026-12-24T00:00:00.000Z",
+          "lead_title": "OpenAI 提议设立联邦机构对最强 AI 模型的智能水平设上限",
+          "official_page": "https://aihot.news/daily/2026-12-24",
+          "ingest_mode": "public_http_api",
+          "attribution": "AIHOT",
+          "honesty": "third_party_aggregate_unverified",
+          "fetch_evidence": {
+            "ok": true,
+            "base_url": "https://aihot.news",
+            "request_url": "https://aihot.news/api/v1/dailies/2026-12-24",
+            "http_status": 200,
+            "etag": null,
+            "bytes": 15484,
+            "daily_date": "2026-12-24",
+            "item_count": 12,
+            "highlight_count": 3,
+            "section_labels": [
+              "模型发布/更新",
+              "行业动态",
+              "论文研究",
+              "技巧与观点"
+            ],
+            "source_urls": [
+              "https://aihot.news/items/hxbj8e55vff0f2q7icfaqk9yr",
+              "https://aihot.news/items/yj9u3etywnn4jz1cmkhzoidum",
+              "https://aihot.news/items/qeo4xzr1jnr7j1drko0skwzzt",
+              "https://aihot.news/items/xca9yhc4as0bozcvqhc3r7am7",
+              "https://aihot.news/items/akp9bo6ipq1yvb7esr0ovmb8z",
+              "https://aihot.news/items/xnh2gl12dw1k9uu35nnerzxfi",
+              "https://aihot.news/items/mq3528ke354lui2r7zhsm2s9f",
+              "https://aihot.news/items/cst392kx3c8u24phqym5rsyfr",
+              "https://aihot.news/items/jiop160p1h2ic6govom4rx1zb",
+              "https://aihot.news/items/dzwow1qz8ndym8spncyee3lek",
+              "https://aihot.news/items/g6yht4462h7k337nigq0ynl9a",
+              "https://aihot.news/items/p1xoq40vznusqjlmkdcjvh1i0"
+            ],
+            "generated_at": "2026-12-24T00:00:00.299Z",
+            "window_start": "2026-12-23T00:00:00.000Z",
+            "window_end": "2026-12-24T00:00:00.000Z",
+            "error": null,
+            "fetched_at_beijing": "2026-12-24 10:14:46 北京时间",
+            "note": "Public REST /api/v1/dailies — anonymous read-only. Not CDP/browser. Not a publish/push/notify action."
+          }
+        },
+        "ingest_source": "aihot-news-api-v1-dailies"
+      }
+    },
+    "builder": {
+      "items": [
+        {
+          "id": "builder:2135862755718828092",
+          "title": "Vault：可被 AI Agent 通过 MCP 检索的 Mac 设计灵感收藏库",
+          "summary": "独立开发者打造 Mac 设计参考管理工具 Vault，支持从浏览器一键收藏界面灵感，按颜色、图内文字与视觉相似度检索，并提供 MCP 接口让 AI 编程助手在写前端时直接查阅个人审美库，减少千篇一律的模板感。",
+          "source_url": "https://x.com/ignaprados/status/2135862755718828092",
+          "playable_url": "https://addtovault.com/",
+          "author": "@ignaprados",
+          "published_at": "2026-12-24T06:18:58+08:00",
+          "author_claim": "Your AI designs look generic because it has never seen what you like. So I built Vault: a home for your design references that your AI agent can search too.",
+          "verified_evidence": "本轮于北京时间 2026-12-24 上午核查官网 https://addtovault.com/ （HTTP 200，标题「Vault: Mac app to save and search design references」，页面明确列出浏览器保存、按色/图内文字/相似搜索及 MCP for your agent）。未安装实机测试。",
+          "score": 9,
+          "notes": "直击 AI 前端审美同质化痛点，把个人设计参考库通过 MCP 接进 Agent 工作流。",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "verified_at": "2026-12-24T10:13:36+08:00"
+        },
+        {
+          "id": "builder:2135893215014539274",
+          "title": "ラーメンの湯切りを極めろ：零外部库纯 WebGL2 的拉面甩水浏览器小游戏",
+          "summary": "日本个人开发者用纯原生 WebGL2 零外部依赖写出的 3D 拉面甩水挑战游戏，自研阴影、液面折射与景深效果。甩水力度太轻会残留汤水，用力过猛则面条漫天飞散，打开网页即可直接上手挑战并分享成绩。",
+          "source_url": "https://x.com/toride_life/status/2135893215014539274",
+          "playable_url": "https://ramen.toride-life.workers.dev/",
+          "author": "@toride_life",
+          "published_at": "2026-12-24T08:20:00+08:00",
+          "author_claim": "ラーメンの湯切りを極めるゲームを作りました。力が弱いと湯が残り、強すぎると麺が飛び散ります。",
+          "verified_evidence": "本轮于北京时间 2026-12-24 上午核查在线试玩页 https://ramen.toride-life.workers.dev/ （HTTP 200，标题「ラーメンの湯切りを極めろ」，源码注释确认采用无外部库的原生 WebGL2 实现阴影、液体与景深渲染）。未在浏览器实机游玩。",
+          "score": 9,
+          "notes": "题材魔性好玩且零依赖纯 WebGL2 实现，即开即玩体验很适合分享。",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "verified_at": "2026-12-24T10:13:36+08:00"
+        },
+        {
+          "id": "builder:2135750115222757378",
+          "title": "/dopedesign：一行命令消除 AI 生成网站模板感的开源设计 Skill",
+          "summary": "独立开发者开源免费设计 Skill「/dopedesign」，通过 npx skills add cheesesocrates/dopedesign 即可安装进 Claude 等编码助手，在相同提示词和模型下显著降低 AI 网页的廉价模板感，适合直接抄进前端工作流。",
+          "source_url": "https://x.com/AyanEvenKnow/status/2135750115222757378",
+          "playable_url": "https://github.com/cheesesocrates/dopedesign",
+          "author": "@AyanEvenKnow",
+          "published_at": "2026-12-23T22:51:22+08:00",
+          "author_claim": "Same prompt. Same model. One of these doesn't look AI-made. I built /dopedesign, a free skill that stops AI websites looking templated. npx skills add cheesesocrates/dopedesign",
+          "verified_evidence": "本轮于北京时间 2026-12-24 上午核查 GitHub 仓库 https://github.com/cheesesocrates/dopedesign （HTTP 200，描述为「A design skill for Claude. Type one line and get a whole website.」）。未本地安装实测。",
+          "score": 8,
+          "notes": "开源可直接安装复用，适合做 Vibe Coding 视觉升级对照。",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "verified_at": "2026-12-24T10:13:36+08:00"
+        },
+        {
+          "id": "builder:2135856090591932829",
+          "title": "Heron：先自我复核再发评论的低噪点 AI 代码审查工具",
+          "summary": "针对 AI 代码审查评论过密导致开发者直接忽略真实漏洞的痛点，作者推出 Heron。它会对初步检出的代码问题做二次复核，只保留真正有影响的缺陷提示，支持直接接入个人或团队 GitHub 仓库试用。",
+          "source_url": "https://x.com/TayCode/status/2135856090591932829",
+          "playable_url": "https://useheron.dev/",
+          "author": "@TayCode",
+          "published_at": "2026-12-24T05:52:28+08:00",
+          "author_claim": "When an AI code reviewer is too noisy, you stop reading the comments. Then you miss the one about an actual bug. I built Heron to cut that noise. It rechecks what it found and only comments on what matters.",
+          "verified_evidence": "本轮于北京时间 2026-12-24 上午核查官网 https://useheron.dev/ （HTTP 200，标题「Heron — code review that speaks up only when it matters」）。未接入仓库实测。",
+          "score": 8,
+          "notes": "切中 AI Code Review 高误报痛点，产品定位克制清晰。",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "verified_at": "2026-12-24T10:13:36+08:00"
+        },
+        {
+          "id": "builder:2135917283906334726",
+          "title": "ピントを保て：把焦点稳在金色合焦区的魔性浏览器对焦小游戏",
+          "summary": "独立作者上线一款创意浏览器对焦小游戏《ピントを保て》，玩家需要左右拖动底部对焦滑块，持续将镜头焦点稳稳保持在金色合焦区间内直至合焦进度达到 100%，交互极简却很考验微操手感，手机和桌面端均可即开即玩。",
+          "source_url": "https://x.com/randikadr/status/2135917283906334726",
+          "playable_url": "https://lnk-to.com/p/pinto",
+          "author": "@randikadr",
+          "published_at": "2026-12-24T09:55:38+08:00",
+          "author_claim": "とんでもないピント合わせゲーム作りました",
+          "verified_evidence": "本轮于北京时间 2026-12-24 上午核查在线试玩页 https://lnk-to.com/p/pinto （HTTP 200，标题「ピントを保て」，页面可见「合焦 0%」「金のゾーンに合わせ続けてね」及左右滑动条提示）。未在浏览器实机操作。",
+          "score": 8,
+          "notes": "把相机手动对焦做成机制纯粹的网页小游戏，创意轻量好传播。",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "verified_at": "2026-12-24T10:13:36+08:00"
+        },
+        {
+          "id": "builder:2135792507770311030",
+          "title": "Pizza Delivery Drift：免下载即玩的 20 城 3D 漂移送披萨浏览器游戏",
+          "summary": "独立游戏团队推出免费浏览器赛车小游戏 Pizza Delivery Drift，玩家需要在 20 座风格各异的城市街道中漂移疾驰，赶在披萨变凉前完成配送并稳住车上的餐盒不洒出，无需下载安装即可直接在网页开玩。",
+          "source_url": "https://x.com/undercoveredtv/status/2135792507770311030",
+          "playable_url": "https://playgama.ai/play/hqx5bcwsg6jpks",
+          "author": "@undercoveredtv",
+          "published_at": "2026-12-24T01:39:49+08:00",
+          "author_claim": "I made a free browser game: Pizza Delivery Drift! Drift through 20 cities, deliver before the pizza gets cold, and don't spill the box. No download — play instantly.",
+          "verified_evidence": "本轮于北京时间 2026-12-24 上午核查试玩链接 https://playgama.ai/play/hqx5bcwsg6jpks （跳转至 Playgama 沙盒页 HTTP 200，标题「Pizza Delivery Drift — play on Playgama (by tea studio)」）。未在浏览器实机游玩。",
+          "score": 7,
+          "notes": "即开即玩的休闲漂移送餐小游戏，玩法直白有爽感。",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "verified_at": "2026-12-24T10:13:36+08:00"
+        }
+      ],
+      "sources": [
+        {
+          "source": "halfday-script",
+          "generated_at": "2026-12-24T10:13:36+08:00",
+          "item_count": 6
+        }
+      ],
+      "meta": {
+        "source_meta": {
+          "window_start": "2026-12-23T22:01:02+08:00",
+          "window_end": "2026-12-24T10:06:22+08:00",
+          "slot": "morning",
+          "halfday_script": true,
+          "morning_added": 6,
+          "morning_item_count_before": 0,
+          "ingest_note": "morning append 2026-12-24: added 6 builder; kept prior 0 untouched."
+        },
+        "ingest_source": "halfday-script"
+      }
+    },
+    "deals": {
+      "items": [
+        {
+          "id": "deal:2135827449904861296",
+          "title": "Devin 圣诞福利：绑定付费 ChatGPT 免绑卡领 $200 云端额度（用满 30 天，截至 2027-01-03）",
+          "summary": "Cognition（Devin）推出圣诞活动，面向 Devin 免费版与新用户，绑定付费 ChatGPT 账号免绑卡送 $200 Devin 云端额度，自兑换起 30 天内有效。需注意 GPT 模型调用仍消耗你自己的 ChatGPT 套餐额度。",
+          "source_url": "https://x.com/cognition/status/2135827449904861296",
+          "playable_url": "https://app.devin.ai/chatgpt",
+          "author": "@cognition（Devin 官方）",
+          "published_at": "2026-12-24T03:58:40+08:00",
+          "author_claim": "Today we’re offering free Devin for ChatGPT users: connect your ChatGPT account and get up to a Devin Max plan's worth of usage, powered by GPT models. 30 days of usage from when you redeem, redeem by Jan 3. How it works: connect your ChatGPT account, Devin uses your ChatGPT quota for the model, and we cover $200 in Devin credits for everything else.",
+          "verified_evidence": "本轮于北京时间 2026-12-24 上午核查 @cognition 官推原帖及补充说明 https://x.com/cognition/status/2135895697253884096 、领取入口 https://app.devin.ai/chatgpt （HTTP 200）与官方文档 https://docs.devin.ai/admin/billing/chatgpt （HTTP 200，注明支持 Go/Plus/Pro/Business 套餐 Token 共享）。未实测兑换流程。",
+          "score": 9,
+          "notes": "A 类官方圣诞大额云端额度活动，免绑卡；但务必看清模型额度仍走个人 ChatGPT 订阅。",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "deal": {
+            "threshold": "仅限 Devin 免费版用户或新注册用户，且须绑定付费 ChatGPT 套餐（Go / Plus / Pro 或管理员开启共享的 Business）；免绑信用卡。",
+            "deadline": "2027-01-03（兑换后 30 天有效）",
+            "restrictions": "ChatGPT 免费版不可用；官方已明确说明 $200 仅覆盖 Devin 云端环境等非模型费用，GPT 模型调用仍计入个人 ChatGPT 套餐配额，重度使用可能快速耗尽原有额度。"
+          },
+          "verified_at": "2026-12-24T10:13:36+08:00"
+        },
+        {
+          "id": "deal:2135873087702810981",
+          "title": "Anthropic 合作伙伴 Claude SMB 线上免费工作坊：过审参会送 1 个月 Claude Max（限 Max 新用户）",
+          "summary": "Anthropic 认证合作方 Lotos AI Labs 在官方 Claude Workshops 日历上线免费线上中小企业工作坊，通过工作邮箱审核并参会的 Claude Max 新用户可获赠 1 个月免费 Claude Max 兑换码。",
+          "source_url": "https://luma.com/elt7174s",
+          "playable_url": "https://luma.com/elt7174s",
+          "author": "Claude Workshops / Lotos AI Labs（线索来自 @Jonnyhlkw）",
+          "published_at": "2026-12-24T07:00:01+08:00",
+          "author_claim": "Official calendar for Claude Workshops hosted globally with Anthropic partners. This event is free to attend. One free month of Claude Max (for people new to Claude Max).",
+          "verified_evidence": "本轮于北京时间 2026-12-24 上午核查官方 Luma 报名页 https://luma.com/elt7174s （HTTP 200，归属 Claude Workshops 官方日历，页面明确写明免费参加、过审制、须填工作邮箱及赠送 1 个月 Claude Max 给 Max 新用户）。未提交报名实测。",
+          "score": 8,
+          "notes": "A 类官方合作培训赠码活动，适合符合条件且有企业邮箱的新用户提前申请占座。",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "deal": {
+            "threshold": "免费报名，须使用拟绑定 Claude Max 的企业/工作邮箱注册，并通过主办方人工审核（席位有限）。",
+            "deadline": "2027-01-08 03:00 北京时间（名额满即止）",
+            "restrictions": "仅限此前未订阅过 Claude Max 的新用户，每人限领 1 码；往期 Claude SMB 工作坊已领过者不可重复领取，人工审核存在拒审风险。"
+          },
+          "verified_at": "2026-12-24T10:13:36+08:00"
+        },
+        {
+          "id": "deal:2135885418356674931",
+          "title": "Devin × Return Offer 浏览器小游戏积分赛：前 25 名赢 Devin Max，冠军送 $5,000 额度 + 6 个月 Max",
+          "summary": "Devin 团队成员 Nader Dabit 上线旧金山科技创业题材浏览器游戏 Return Offer 并开启高分赛，冠军获 $5,000 额度加 6 个月 Devin Max，亚季军分获 $2,500/$1,500 加 6 个月 Max，第 4 至 25 名各得 1 个月 Max。",
+          "source_url": "https://x.com/dabit3/status/2135885418356674931",
+          "playable_url": "https://www.returnoffergame.com/",
+          "author": "@dabit3（Devin 团队）",
+          "published_at": "2026-12-24T07:49:01+08:00",
+          "author_claim": "1st place $5,000 credits + 6 months Devin Max plan; 2nd $2,500 + 6 months; 3rd $1,500 + 6 months; 4th through 25th 1 month free Devin Max plan. Contest ends 11:59pm PT December 30.",
+          "verified_evidence": "本轮于北京时间 2026-12-24 上午核查 @dabit3 原帖及规则帖与游戏主页 https://www.returnoffergame.com/ （HTTP 200，标题「Return Offer — San Francisco」，可正常进入界面）。未实机通关提交成绩。",
+          "score": 8,
+          "notes": "A 类官方团队成员发起的竞赛活动（按排行榜名次颁奖，非随机抽奖），前 25 名均有 Devin Max 奖励。",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "deal": {
+            "threshold": "转发活动原帖、通关 Return Offer 浏览器小游戏，并在原帖下回复经过验证的分数链接；每个 X 账号限参赛一次。",
+            "deadline": "2026-12-31 15:59 北京时间",
+            "restrictions": "按最高分排名发奖而非保底赠送，前 25 名获奖；需公开 X 账号参与并由主办方核验分数链接。"
+          },
+          "verified_at": "2026-12-24T10:13:36+08:00"
+        }
+      ],
+      "sources": [
+        {
+          "source": "halfday-script",
+          "generated_at": "2026-12-24T10:13:36+08:00",
+          "item_count": 3
+        }
+      ],
+      "meta": {
+        "empty_message": "本次未找到同时满足最近12小时新鲜度与可核验要求的新优惠（不等于全网无优惠）。",
+        "source_meta": {
+          "window_start": "2026-12-23T22:01:02+08:00",
+          "window_end": "2026-12-24T10:06:22+08:00",
+          "slot": "morning",
+          "halfday_script": true,
+          "morning_added": 3,
+          "morning_item_count_before": 0,
+          "ingest_note": "morning append 2026-12-24: added 3 deals; kept prior 0 untouched."
+        },
+        "ingest_source": "halfday-script"
+      }
+    }
+  }
+}
