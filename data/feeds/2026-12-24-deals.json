@@ -3,7 +3,7 @@
   "edition_date": "2026-12-24",
   "channel": "deals",
   "source": "halfday-script",
-  "generated_at": "2026-12-24T10:13:36+08:00",
+  "generated_at": "2026-12-24T22:18:03+08:00",
   "items": [
     {
       "id": "deal:2135827449904861296",
@@ -73,18 +73,89 @@
         "restrictions": "仅限此前未订阅过 Claude Max 的新用户，每人限领 1 码；往期 Claude SMB 工作坊已领过者不可重复领取，人工审核存在拒审风险。"
       },
       "verified_at": "2026-12-24T10:13:36+08:00"
+    },
+    {
+      "id": "deal:2136006847828201710",
+      "title": "WorkBuddy 上线腾讯混元 Hy4.1 Flash：客户端内限时免费至 2027 年 1 月 31 日",
+      "summary": "WorkBuddy 官方宣布已上线腾讯混元新模型 Hy4.1 Flash，主打推理提速 25%、token 消耗降低 30% 以上，并强化了幻灯片、文档、表格与电脑操作能力。官方明确该模型在 WorkBuddy 内限时免费使用至 2027 年 1 月 31 日。",
+      "source_url": "https://x.com/WorkBuddy_AI/status/2136006847828201710",
+      "playable_url": "https://www.workbuddy.cn/",
+      "author": "@WorkBuddy_AI（WorkBuddy 官方）",
+      "published_at": "2026-12-24T15:51:32+08:00",
+      "author_claim": "Hy4.1 Flash is live in WorkBuddy. 25% faster. 30%+ fewer tokens. Better at slides, docs, sheets and computer use. Free until Jan 31, 2027.",
+      "verified_evidence": "本轮于北京时间 2026-12-24 晚间核查 @WorkBuddy_AI 官推原帖与官网 https://www.workbuddy.cn/ （HTTP 200）。官推未注明每日免费额度上限及国内/国际版差异，相关细则标待核验；未安装客户端实测。",
+      "score": 8,
+      "notes": "A 类官方限时免费模型权益，窗口长达一个多月；社区反馈称仅客户端内限免、外部 API 仍按量计费。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "deal": {
+        "threshold": "安装并登录 WorkBuddy 客户端，在模型列表中切换选择 Hy4.1 Flash 即可使用（是否区分国内/国际版及账号等级以客户端内提示为准，待核验）。",
+        "deadline": "2027-01-31",
+        "restrictions": "限免仅限 WorkBuddy 客户端内体验，外部 API 调用仍按量收费；官推未明写每日调用上限，重度使用前请留意客户端内积分或费用提示。"
+      },
+      "verified_at": "2026-12-24T22:18:03+08:00"
+    },
+    {
+      "id": "deal:2136069531521143256",
+      "title": "dl.new Free 档：GitHub 登录免绑卡，每周白送 1000 万 DeepSeek V4.1 Flash Token",
+      "summary": "编程 Agent 路由服务 dl.new 提供免绑卡 Free 套餐，使用 GitHub 账号登录即可每周获得 1000 万 DeepSeek V4.1 Flash Token（按 95.5% 缓存命中折算，约合每周 100–130 次 Agent 请求）。支持一键接入 Claude Code、Codex、OpenCode、Cline 与 Zed，也开放 OpenAI/Anthropic 兼容 API Key。",
+      "source_url": "https://x.com/superlirongfeng/status/2136069531521143256",
+      "playable_url": "https://dl.new/free",
+      "author": "@superlirongfeng（整理 dl.new 官方 Free 页）",
+      "published_at": "2026-12-24T20:00:37+08:00",
+      "author_claim": "dl.new Free: $0, no card, GitHub login, 10M DeepSeek V4.1 Flash tokens/week (95.5% caching applied, ~100–130 agent requests), resets Monday 00:00 UTC, supports Claude Code / OpenCode / Codex / Cline / Zed and OpenAI/Anthropic API.",
+      "verified_evidence": "本轮于北京时间 2026-12-24 晚间核查官方免费档说明页 https://dl.new/free （HTTP 200，页面标注 Checked 22 December 2026，完整列明每周 10M 缓存折算口径、周一 00:00 UTC 重置、GitHub 账号年龄防滥用校验与 60 tok/s 标准路由）。未实际注册调用。",
+      "score": 9,
+      "notes": "A 类开发者免费编程 Agent 额度，条款透明、无超额扣费风险；适合作为 Claude Code / OpenCode 备用池。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "deal": {
+        "threshold": "使用 GitHub 账号登录，免绑信用卡；官方会校验 GitHub 账号年龄防滥用，每人限 1 个免费账号。",
+        "deadline": "长期免费档（每周一北京时间 08:00 自动重置，政策以官网为准）",
+        "restrictions": "1000 万 Token 按 95.5% 缓存命中率折算（缓存命中按 2% 计费），缓存命中低时实际可用量会减少；仅限 DeepSeek V4.1 Flash，走 ≥60 tok/s 标准线路；用完暂停至下周一，不收超额费。"
+      },
+      "verified_at": "2026-12-24T22:18:03+08:00"
+    },
+    {
+      "id": "deal:2136026534066696371",
+      "title": "Grok for Startups 创业额度计划：统一额度打通 Grok / Grok Bot / Grok Build 与 API",
+      "summary": "Grok 官方开放 Grok for Startups 申请通道，获批后发放单一通用额度池，可同时用于 Grok、Grok Bot、Grok Build 与 Grok API，并附带 SpaceXSI 团队技术支持与早期功能权限。官方表单提供 0 营收与尚未有 AI 支出的选项，人工审核通过后通常当天到账。",
+      "source_url": "https://x.com/Jesszzz69/status/2136026534066696371",
+      "playable_url": "https://grok.com/startups/apply",
+      "author": "@Jesszzz69（整理 Grok for Startups 官方页）",
+      "published_at": "2026-12-24T17:09:45+08:00",
+      "author_claim": "Grok for Startups 开放申请，官方表单支持 0 营收团队提交，获批当天到账，统一额度打通 Grok、Grok Bot、Grok Build 与 API。",
+      "verified_evidence": "本轮于北京时间 2026-12-24 晚间核查官方主页 https://grok.com/startups 与申请表 https://grok.com/startups/apply （均 HTTP 200），确认统一额度覆盖全线产品、表单含 Pre-revenue 选项且人工审核通过后当天发额度；原帖提及的中国区资格与默认半年有效期在申请首页未明文列出，标待核验。",
+      "score": 8,
+      "notes": "A 类官方创业者大额额度计划；实际获批金额按团队规模与进展人工核定，非固定金额秒过。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "deal": {
+        "threshold": "需提交与公司官网同域名的企业邮箱、LinkedIn 主页、公司网站及 Grok Team ID（可先免费建队）；支持 Pre-revenue（0 营收）早期项目申请，需人工审核。",
+        "deadline": "官方申请页未公布截止日期（长期开放，额度与标准以审核邮件为准）",
+        "restrictions": "非自动发放，需通过公司信息、业务进展与用量人工核验；免费个人邮箱不可提交；具体获批额度、有效期及适用地区（含中国区）以官方审核结果为准，待核验。"
+      },
+      "verified_at": "2026-12-24T22:18:03+08:00"
     }
   ],
   "channel_meta": {
     "empty_message": "本次未找到同时满足最近12小时新鲜度与可核验要求的新优惠（不等于全网无优惠）。"
   },
   "source_meta": {
-    "window_start": "2026-12-23T22:01:02+08:00",
-    "window_end": "2026-12-24T10:06:22+08:00",
-    "slot": "morning",
+    "window_start": "2026-12-24T10:06:22+08:00",
+    "window_end": "2026-12-24T22:07:14+08:00",
+    "slot": "evening",
     "halfday_script": true,
     "morning_added": 3,
     "morning_item_count_before": 0,
-    "ingest_note": "morning append 2026-12-24: added 3 deals; kept prior 0 untouched."
+    "ingest_note": "evening append 2026-12-24: added 3 deals; kept prior 3 untouched.",
+    "evening_added": 3,
+    "evening_item_count_before": 3
   }
 }

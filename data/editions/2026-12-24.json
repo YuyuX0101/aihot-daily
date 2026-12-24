@@ -1,6 +1,6 @@
 {
   "edition_date": "2026-12-24",
-  "updated_at": "2026-12-24T02:14:47Z",
+  "updated_at": "2026-12-24T14:18:03Z",
   "channels": {
     "daily": {
       "items": [
@@ -345,6 +345,24 @@
           "verified_at": "2026-12-24T10:13:36+08:00"
         },
         {
+          "id": "builder:2135983428591812779",
+          "title": "Éclipse：用 Three.js 与自研面部动画系统打造的废弃夜店 3D 浏览器探索 Demo",
+          "summary": "独立开发者 alexfredo87 更新了基于 Three.js 构建的废弃夜店 3D 探索 Demo《Éclipse》，本次新增自研角色面部动画系统。玩家可在浏览器里以随身视角探索镜子与舞池，或直接开启 36 秒导览模式，但首次载入约需下载 160 MB 资源。",
+          "source_url": "https://x.com/alexfredo87/status/2135983428591812779",
+          "playable_url": "https://eclipse.al3d.chatgpt.site/",
+          "author": "@alexfredo87",
+          "published_at": "2026-12-24T14:18:28+08:00",
+          "author_claim": "I've updated my abandoned nightclub demo! You can now play as a character using my custom facial animation system built with @threejs.",
+          "verified_evidence": "本轮于北京时间 2026-12-24 晚间核查作者原帖与演示站 https://eclipse.al3d.chatgpt.site/ （HTTP 200，标题为 Éclipse · By alexfredo87，页面含 Explore 与 Guided tour 入口并提示加载 160 MB 游戏数据）。未在浏览器中完整游玩。",
+          "score": 9,
+          "notes": "视觉氛围突出的 Three.js 3D 场景与自研面部动画工作流实测演示，适合 WebGL 开发者体验参考。",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "verified_at": "2026-12-24T22:18:03+08:00"
+        },
+        {
           "id": "builder:2135750115222757378",
           "title": "/dopedesign：一行命令消除 AI 生成网站模板感的开源设计 Skill",
           "summary": "独立开发者开源免费设计 Skill「/dopedesign」，通过 npx skills add cheesesocrates/dopedesign 即可安装进 Claude 等编码助手，在相同提示词和模型下显著降低 AI 网页的廉价模板感，适合直接抄进前端工作流。",
@@ -399,6 +417,78 @@
           "verified_at": "2026-12-24T10:13:36+08:00"
         },
         {
+          "id": "builder:2135939490816688602",
+          "title": "Human vs AI：10 轮辨别创业路演与代码片段是人写还是 AI 写的网页小游戏",
+          "summary": "独立开发者 DeepStarts 用 AI 开发工具 pwrbuild 快速做出了一款快节奏网页猜谜游戏《Human vs AI》。每局共 10 轮，支持创业路演文案、代码片段及混合题库三种模式，用键盘 H/A 或左右方向键即可盲测并记录最高连胜，适合即点即玩。",
+          "source_url": "https://x.com/DeepStarts/status/2135939490816688602",
+          "playable_url": "https://human-vs-ai.madewithpwr.com/",
+          "author": "@DeepStarts",
+          "published_at": "2026-12-24T11:23:53+08:00",
+          "author_claim": "made a quick game with @pwrbuild where you guess if a startup pitch or code snippet was written by a human or AI. 10 rounds, harder than it looks.",
+          "verified_evidence": "本轮于北京时间 2026-12-24 晚间核查原帖与试玩页 https://human-vs-ai.madewithpwr.com/ （HTTP 200，页面呈现 Mixed / Pitches / Code 三种模式、10 轮计分与快捷键提示）。未完整通关实测。",
+          "score": 8,
+          "notes": "选题切中开发者日常体验，加载极快且免登录，适合碎片时间挑战。",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "verified_at": "2026-12-24T22:18:03+08:00"
+        },
+        {
+          "id": "builder:2136033523773460892",
+          "title": "The Sea Above：天空是倒置海底的 Three.js 放风筝钓海怪创意浏览器游戏",
+          "summary": "独立开发者 Jasper_sjk 用 Claude Code、Three.js 和 Meshy 打造的奇幻 3D 网页小游戏：头顶天空其实是倒置的海洋底面，玩家放飞风筝钓下咬钩的奇特海鲜，同时提防从天而降的巨蟹。全游戏 39 个 3D 模型合计仅 3 MB，整包不到 4 MB，打开即玩。",
+          "source_url": "https://x.com/Jasper_sjk/status/2136033523773460892",
+          "playable_url": "https://meshy.land/games/the-sea-above-enekwkpatnvw",
+          "author": "@Jasper_sjk",
+          "published_at": "2026-12-24T17:37:32+08:00",
+          "author_claim": "I made a browser game where the sky is the underside of a sea. You fly a kite up into it and haul down whatever bites. All 39 models are from @MeshyAI. Built on @threejs with Claude Code. The whole game is under 4 MB to load.",
+          "verified_evidence": "本轮于北京时间 2026-12-24 晚间核查原帖与试玩地址 https://meshy.land/games/the-sea-above-enekwkpatnvw （HTTP 200 可达）。整包体积与巨蟹破壳机制依据作者说明，未完整试玩。",
+          "score": 8,
+          "notes": "世界观反转极其抓人，也是 AI 3D 资产 + Claude Code 做轻量 WebGL 游戏的好样本。",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "verified_at": "2026-12-24T22:18:03+08:00"
+        },
+        {
+          "id": "builder:2136064520648860112",
+          "title": "ExportSheet：100% 浏览器本地解析银行对账单 PDF 转 Excel 与财务格式的实用工具",
+          "summary": "独立开发者 hannahbships 打造的银行流水 PDF 清洗工具 ExportSheet，主打隐私模式全流程在本地浏览器完成、不向服务器上传敏感账单文件。工具支持自动对账校验至 $0.00，并可直接导出 XLSX、CSV、OFX/QBO 以及 QuickBooks 和 Xero 格式。",
+          "source_url": "https://x.com/hannahbships/status/2136064520648860112",
+          "playable_url": "https://exportsheet.com/",
+          "author": "@hannahbships",
+          "published_at": "2026-12-24T19:40:42+08:00",
+          "author_claim": "Bank statement PDFs shouldn't take 20 minutes to clean in Excel. So I built ExportSheet: 100% local in your browser (zero upload), auto balance check down to $0.00, XLSX/CSV/OFX/QBO/QuickBooks & Xero exports.",
+          "verified_evidence": "本轮于北京时间 2026-12-24 晚间核查原帖与官网 https://exportsheet.com/ （HTTP 200，页面标明 Private Mode · 100% local in your browser 及多格式转换入口）。未上传真实 PDF 账单实测转换准确率与免费额度上限。",
+          "score": 8,
+          "notes": "痛点明确、本地零上传切中财务隐私刚需；免费与付费档边界建议打开 Pricing 页确认。",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "verified_at": "2026-12-24T22:18:03+08:00"
+        },
+        {
+          "id": "builder:2136083609551270007",
+          "title": "茶屋へ急げ：为 1982 年经典微机 MZ-700 打造的复古长腿烧水壶浏览器小游戏",
+          "summary": "日本独立创作者 punkppp 为 1982 年老式家用电脑 MZ-700 制作了新作小游戏，并以浏览器可玩形式公开。玩家操控一只长出双腿的大烧水壶，依靠蒸汽悬停冲过全部 3 个关卡，赶在开水变凉之前抵达茶屋，电脑和手机打开链接即可直接游玩。",
+          "source_url": "https://x.com/punkppp/status/2136083609551270007",
+          "playable_url": "https://claude.ai/artifact/41sAnmed3358nNjnSKqn3q",
+          "author": "@punkppp",
+          "published_at": "2026-12-24T20:56:33+08:00",
+          "author_claim": "お湯が冷める前に、茶屋へ急げ！1982年のパソコン、MZ-700用に新作ゲームを作りました。主役は足の生えたデカいヤカン。蒸気でホバーして全3面を駆け抜けます。スマホでもPCでも、ブラウザですぐ遊べます。",
+          "verified_evidence": "本轮于北京时间 2026-12-24 晚间核查作者原帖及短链跳转目标 https://claude.ai/artifact/41sAnmed3358nNjnSKqn3q （HTTP 200，Claude Artifact 托管页面可达）。未在交互浏览器中实际运行全部关卡。",
+          "score": 8,
+          "notes": "创意十足的复古微机风小游戏，兼顾脑洞设定与浏览器即玩便利性。",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "verified_at": "2026-12-24T22:18:03+08:00"
+        },
+        {
           "id": "builder:2135792507770311030",
           "title": "Pizza Delivery Drift：免下载即玩的 20 城 3D 漂移送披萨浏览器游戏",
           "summary": "独立游戏团队推出免费浏览器赛车小游戏 Pizza Delivery Drift，玩家需要在 20 座风格各异的城市街道中漂移疾驰，赶在披萨变凉前完成配送并稳住车上的餐盒不洒出，无需下载安装即可直接在网页开玩。",
@@ -415,6 +505,24 @@
             "untested"
           ],
           "verified_at": "2026-12-24T10:13:36+08:00"
+        },
+        {
+          "id": "builder:2136090970051743959",
+          "title": "Jelly Bounce：单键抓落地时机、把果冻小鸡一路弹向月球的浏览器小游戏",
+          "summary": "独立开发者 Guanlio_0 制作的轻量单页网页小游戏《Jelly Bounce》，核心规则只有一条：精准卡住每次落地反弹的瞬间时机，把弹跳的果冻小鸡不断推向更高空直至飞抵月球。页面零安装、自带内嵌音效，上手零门槛但节奏判定颇有挑战。",
+          "source_url": "https://x.com/Guanlio_0/status/2136090970051743959",
+          "playable_url": "https://flowforgelab.xyz/games/Jelly-Bounce.html",
+          "author": "@Guanlio_0",
+          "published_at": "2026-12-24T21:25:48+08:00",
+          "author_claim": "Built a tiny browser game where you bounce a jelly chick all the way to the moon. One rule: nail the landing timing. Way harder than it looks.",
+          "verified_evidence": "本轮于北京时间 2026-12-24 晚间核查原帖与直链 https://flowforgelab.xyz/games/Jelly-Bounce.html （HTTP 200，标题为 Jelly Bounce，内嵌音频资源的单文件 HTML 游戏页面）。未实际操作试玩。",
+          "score": 7,
+          "notes": "极简魔性的单键时机小游戏，打开即玩无依赖。",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "verified_at": "2026-12-24T22:18:03+08:00"
         }
       ],
       "sources": [
@@ -422,17 +530,24 @@
           "source": "halfday-script",
           "generated_at": "2026-12-24T10:13:36+08:00",
           "item_count": 6
+        },
+        {
+          "source": "halfday-script",
+          "generated_at": "2026-12-24T22:18:03+08:00",
+          "item_count": 12
         }
       ],
       "meta": {
         "source_meta": {
-          "window_start": "2026-12-23T22:01:02+08:00",
-          "window_end": "2026-12-24T10:06:22+08:00",
-          "slot": "morning",
+          "window_start": "2026-12-24T10:06:22+08:00",
+          "window_end": "2026-12-24T22:07:14+08:00",
+          "slot": "evening",
           "halfday_script": true,
           "morning_added": 6,
           "morning_item_count_before": 0,
-          "ingest_note": "morning append 2026-12-24: added 6 builder; kept prior 0 untouched."
+          "ingest_note": "evening append 2026-12-24: added 6 builder; kept prior 6 untouched.",
+          "evening_added": 6,
+          "evening_item_count_before": 6
         },
         "ingest_source": "halfday-script"
       }
@@ -461,6 +576,29 @@
             "restrictions": "ChatGPT 免费版不可用；官方已明确说明 $200 仅覆盖 Devin 云端环境等非模型费用，GPT 模型调用仍计入个人 ChatGPT 套餐配额，重度使用可能快速耗尽原有额度。"
           },
           "verified_at": "2026-12-24T10:13:36+08:00"
+        },
+        {
+          "id": "deal:2136069531521143256",
+          "title": "dl.new Free 档：GitHub 登录免绑卡，每周白送 1000 万 DeepSeek V4.1 Flash Token",
+          "summary": "编程 Agent 路由服务 dl.new 提供免绑卡 Free 套餐，使用 GitHub 账号登录即可每周获得 1000 万 DeepSeek V4.1 Flash Token（按 95.5% 缓存命中折算，约合每周 100–130 次 Agent 请求）。支持一键接入 Claude Code、Codex、OpenCode、Cline 与 Zed，也开放 OpenAI/Anthropic 兼容 API Key。",
+          "source_url": "https://x.com/superlirongfeng/status/2136069531521143256",
+          "playable_url": "https://dl.new/free",
+          "author": "@superlirongfeng（整理 dl.new 官方 Free 页）",
+          "published_at": "2026-12-24T20:00:37+08:00",
+          "author_claim": "dl.new Free: $0, no card, GitHub login, 10M DeepSeek V4.1 Flash tokens/week (95.5% caching applied, ~100–130 agent requests), resets Monday 00:00 UTC, supports Claude Code / OpenCode / Codex / Cline / Zed and OpenAI/Anthropic API.",
+          "verified_evidence": "本轮于北京时间 2026-12-24 晚间核查官方免费档说明页 https://dl.new/free （HTTP 200，页面标注 Checked 22 December 2026，完整列明每周 10M 缓存折算口径、周一 00:00 UTC 重置、GitHub 账号年龄防滥用校验与 60 tok/s 标准路由）。未实际注册调用。",
+          "score": 9,
+          "notes": "A 类开发者免费编程 Agent 额度，条款透明、无超额扣费风险；适合作为 Claude Code / OpenCode 备用池。",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "deal": {
+            "threshold": "使用 GitHub 账号登录，免绑信用卡；官方会校验 GitHub 账号年龄防滥用，每人限 1 个免费账号。",
+            "deadline": "长期免费档（每周一北京时间 08:00 自动重置，政策以官网为准）",
+            "restrictions": "1000 万 Token 按 95.5% 缓存命中率折算（缓存命中按 2% 计费），缓存命中低时实际可用量会减少；仅限 DeepSeek V4.1 Flash，走 ≥60 tok/s 标准线路；用完暂停至下周一，不收超额费。"
+          },
+          "verified_at": "2026-12-24T22:18:03+08:00"
         },
         {
           "id": "deal:2135873087702810981",
@@ -507,6 +645,52 @@
             "restrictions": "按最高分排名发奖而非保底赠送，前 25 名获奖；需公开 X 账号参与并由主办方核验分数链接。"
           },
           "verified_at": "2026-12-24T10:13:36+08:00"
+        },
+        {
+          "id": "deal:2136006847828201710",
+          "title": "WorkBuddy 上线腾讯混元 Hy4.1 Flash：客户端内限时免费至 2027 年 1 月 31 日",
+          "summary": "WorkBuddy 官方宣布已上线腾讯混元新模型 Hy4.1 Flash，主打推理提速 25%、token 消耗降低 30% 以上，并强化了幻灯片、文档、表格与电脑操作能力。官方明确该模型在 WorkBuddy 内限时免费使用至 2027 年 1 月 31 日。",
+          "source_url": "https://x.com/WorkBuddy_AI/status/2136006847828201710",
+          "playable_url": "https://www.workbuddy.cn/",
+          "author": "@WorkBuddy_AI（WorkBuddy 官方）",
+          "published_at": "2026-12-24T15:51:32+08:00",
+          "author_claim": "Hy4.1 Flash is live in WorkBuddy. 25% faster. 30%+ fewer tokens. Better at slides, docs, sheets and computer use. Free until Jan 31, 2027.",
+          "verified_evidence": "本轮于北京时间 2026-12-24 晚间核查 @WorkBuddy_AI 官推原帖与官网 https://www.workbuddy.cn/ （HTTP 200）。官推未注明每日免费额度上限及国内/国际版差异，相关细则标待核验；未安装客户端实测。",
+          "score": 8,
+          "notes": "A 类官方限时免费模型权益，窗口长达一个多月；社区反馈称仅客户端内限免、外部 API 仍按量计费。",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "deal": {
+            "threshold": "安装并登录 WorkBuddy 客户端，在模型列表中切换选择 Hy4.1 Flash 即可使用（是否区分国内/国际版及账号等级以客户端内提示为准，待核验）。",
+            "deadline": "2027-01-31",
+            "restrictions": "限免仅限 WorkBuddy 客户端内体验，外部 API 调用仍按量收费；官推未明写每日调用上限，重度使用前请留意客户端内积分或费用提示。"
+          },
+          "verified_at": "2026-12-24T22:18:03+08:00"
+        },
+        {
+          "id": "deal:2136026534066696371",
+          "title": "Grok for Startups 创业额度计划：统一额度打通 Grok / Grok Bot / Grok Build 与 API",
+          "summary": "Grok 官方开放 Grok for Startups 申请通道，获批后发放单一通用额度池，可同时用于 Grok、Grok Bot、Grok Build 与 Grok API，并附带 SpaceXSI 团队技术支持与早期功能权限。官方表单提供 0 营收与尚未有 AI 支出的选项，人工审核通过后通常当天到账。",
+          "source_url": "https://x.com/Jesszzz69/status/2136026534066696371",
+          "playable_url": "https://grok.com/startups/apply",
+          "author": "@Jesszzz69（整理 Grok for Startups 官方页）",
+          "published_at": "2026-12-24T17:09:45+08:00",
+          "author_claim": "Grok for Startups 开放申请，官方表单支持 0 营收团队提交，获批当天到账，统一额度打通 Grok、Grok Bot、Grok Build 与 API。",
+          "verified_evidence": "本轮于北京时间 2026-12-24 晚间核查官方主页 https://grok.com/startups 与申请表 https://grok.com/startups/apply （均 HTTP 200），确认统一额度覆盖全线产品、表单含 Pre-revenue 选项且人工审核通过后当天发额度；原帖提及的中国区资格与默认半年有效期在申请首页未明文列出，标待核验。",
+          "score": 8,
+          "notes": "A 类官方创业者大额额度计划；实际获批金额按团队规模与进展人工核定，非固定金额秒过。",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "deal": {
+            "threshold": "需提交与公司官网同域名的企业邮箱、LinkedIn 主页、公司网站及 Grok Team ID（可先免费建队）；支持 Pre-revenue（0 营收）早期项目申请，需人工审核。",
+            "deadline": "官方申请页未公布截止日期（长期开放，额度与标准以审核邮件为准）",
+            "restrictions": "非自动发放，需通过公司信息、业务进展与用量人工核验；免费个人邮箱不可提交；具体获批额度、有效期及适用地区（含中国区）以官方审核结果为准，待核验。"
+          },
+          "verified_at": "2026-12-24T22:18:03+08:00"
         }
       ],
       "sources": [
@@ -514,20 +698,27 @@
           "source": "halfday-script",
           "generated_at": "2026-12-24T10:13:36+08:00",
           "item_count": 3
+        },
+        {
+          "source": "halfday-script",
+          "generated_at": "2026-12-24T22:18:03+08:00",
+          "item_count": 6
         }
       ],
       "meta": {
-        "empty_message": "本次未找到同时满足最近12小时新鲜度与可核验要求的新优惠（不等于全网无优惠）。",
         "source_meta": {
-          "window_start": "2026-12-23T22:01:02+08:00",
-          "window_end": "2026-12-24T10:06:22+08:00",
-          "slot": "morning",
+          "window_start": "2026-12-24T10:06:22+08:00",
+          "window_end": "2026-12-24T22:07:14+08:00",
+          "slot": "evening",
           "halfday_script": true,
           "morning_added": 3,
           "morning_item_count_before": 0,
-          "ingest_note": "morning append 2026-12-24: added 3 deals; kept prior 0 untouched."
+          "ingest_note": "evening append 2026-12-24: added 3 deals; kept prior 3 untouched.",
+          "evening_added": 3,
+          "evening_item_count_before": 3
         },
-        "ingest_source": "halfday-script"
+        "ingest_source": "halfday-script",
+        "empty_message": "本次未找到同时满足最近12小时新鲜度与可核验要求的新优惠（不等于全网无优惠）。"
       }
     }
   }

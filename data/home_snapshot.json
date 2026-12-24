@@ -3,8 +3,8 @@
   "edition_url": "e/2026-12-24.html",
   "counts": {
     "daily": 12,
-    "builder": 6,
-    "deals": 3
+    "builder": 12,
+    "deals": 6
   },
   "builder_items": [
     {
@@ -28,6 +28,19 @@
       "playable_url": "https://ramen.toride-life.workers.dev/",
       "repo_url": null,
       "published_beijing": "2026-12-24 08:20 北京时间",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ]
+    },
+    {
+      "id": "builder:2135983428591812779",
+      "title": "Éclipse：用 Three.js 与自研面部动画系统打造的废弃夜店 3D 浏览器探索 Demo",
+      "author": "@alexfredo87",
+      "source_url": "https://x.com/alexfredo87/status/2135983428591812779",
+      "playable_url": "https://eclipse.al3d.chatgpt.site/",
+      "repo_url": null,
+      "published_beijing": "2026-12-24 14:18 北京时间",
       "verification_tags": [
         "author_claim",
         "untested"
@@ -73,6 +86,58 @@
       ]
     },
     {
+      "id": "builder:2135939490816688602",
+      "title": "Human vs AI：10 轮辨别创业路演与代码片段是人写还是 AI 写的网页小游戏",
+      "author": "@DeepStarts",
+      "source_url": "https://x.com/DeepStarts/status/2135939490816688602",
+      "playable_url": "https://human-vs-ai.madewithpwr.com/",
+      "repo_url": null,
+      "published_beijing": "2026-12-24 11:23 北京时间",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ]
+    },
+    {
+      "id": "builder:2136033523773460892",
+      "title": "The Sea Above：天空是倒置海底的 Three.js 放风筝钓海怪创意浏览器游戏",
+      "author": "@Jasper_sjk",
+      "source_url": "https://x.com/Jasper_sjk/status/2136033523773460892",
+      "playable_url": "https://meshy.land/games/the-sea-above-enekwkpatnvw",
+      "repo_url": null,
+      "published_beijing": "2026-12-24 17:37 北京时间",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ]
+    },
+    {
+      "id": "builder:2136064520648860112",
+      "title": "ExportSheet：100% 浏览器本地解析银行对账单 PDF 转 Excel 与财务格式的实用工具",
+      "author": "@hannahbships",
+      "source_url": "https://x.com/hannahbships/status/2136064520648860112",
+      "playable_url": "https://exportsheet.com/",
+      "repo_url": null,
+      "published_beijing": "2026-12-24 19:40 北京时间",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ]
+    },
+    {
+      "id": "builder:2136083609551270007",
+      "title": "茶屋へ急げ：为 1982 年经典微机 MZ-700 打造的复古长腿烧水壶浏览器小游戏",
+      "author": "@punkppp",
+      "source_url": "https://x.com/punkppp/status/2136083609551270007",
+      "playable_url": "https://claude.ai/artifact/41sAnmed3358nNjnSKqn3q",
+      "repo_url": null,
+      "published_beijing": "2026-12-24 20:56 北京时间",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ]
+    },
+    {
       "id": "builder:2135792507770311030",
       "title": "Pizza Delivery Drift：免下载即玩的 20 城 3D 漂移送披萨浏览器游戏",
       "author": "@undercoveredtv",
@@ -80,6 +145,19 @@
       "playable_url": "https://playgama.ai/play/hqx5bcwsg6jpks",
       "repo_url": null,
       "published_beijing": "2026-12-24 01:39 北京时间",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ]
+    },
+    {
+      "id": "builder:2136090970051743959",
+      "title": "Jelly Bounce：单键抓落地时机、把果冻小鸡一路弹向月球的浏览器小游戏",
+      "author": "@Guanlio_0",
+      "source_url": "https://x.com/Guanlio_0/status/2136090970051743959",
+      "playable_url": "https://flowforgelab.xyz/games/Jelly-Bounce.html",
+      "repo_url": null,
+      "published_beijing": "2026-12-24 21:25 北京时间",
       "verification_tags": [
         "author_claim",
         "untested"
