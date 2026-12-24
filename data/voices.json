@@ -11,6 +11,20 @@
   },
   "posts": [
     {
+      "id": "2135894450614550969",
+      "handle": "thsottiaux",
+      "published_at": "2026-12-24T00:24:54+00:00",
+      "text": "Sound on. You can now generate sound for all your animation work, game dev, podcasts, videos, ... or just for fun (generating one for my reset button right now). Things were weirdly silent before.",
+      "summary": "Tibo 引用 OpenAI Devs 的帖子，说现在可以为动画、游戏开发、播客和视频等生成声音，也可以只是好玩，并开玩笑说正在给自己的重置按钮配一个声音，此前安静得有点怪。被引用帖称，ChatGPT 和 Codex 的声音生成得到改进，可为游戏、视频和世界生成并叠加音效、环境声、器乐和语音。这是他对官方功能更新的评论；这里的重置按钮是玩笑，不是用量重置公告。"
+    },
+    {
+      "id": "2135870320909381660",
+      "handle": "thsottiaux",
+      "published_at": "2026-12-23T22:49:01+00:00",
+      "text": "@hydralabsai Kindly delete this and please don't lie to your users. Hope this is resolved in a few hours or will be in touch through other means.",
+      "summary": "Tibo 回复 @hydralabsai，请对方删除这条帖子，并说请不要对用户说谎；他希望此事在几小时内解决，否则会通过其他方式联系。被回复的 HydraLabs 原帖现已删除，具体原文无法核对。这是 Tibo 本人的公开交涉，不是官方发布。"
+    },
+    {
       "id": "2135597714704670741",
       "handle": "thsottiaux",
       "published_at": "2026-12-23T04:45:47+00:00",
@@ -1923,5 +1937,5 @@
     }
   ],
   "source": "bot",
-  "checked_at": "2026-12-23T14:06:25+00:00"
+  "checked_at": "2026-12-24T02:10:15+00:00"
 }
