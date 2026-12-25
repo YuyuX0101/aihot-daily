@@ -1,0 +1,447 @@
+{
+  "edition_date": "2026-12-25",
+  "updated_at": "2026-12-25T02:07:31Z",
+  "channels": {
+    "daily": {
+      "items": [
+        {
+          "id": "daily:akjungtn94pzj8ltgnab0aroe",
+          "title": "Pydantic AI 教程：在 CI 中设置质量门禁，让 eval 失败时阻止 AI 智能体发布",
+          "summary": "【上游报道 · AIHOT 转载 · 未独立核验】Pydantic AI 官方文章演示如何用 Pydantic Evals 把评测数据集作为 pytest 测试跑在 GitHub Actions 中，并设为必需状态检查，eval 失败即阻止 AI 智能体发布，每次运行发送到 Pydantic Logfire 以定位失败原因。",
+          "author": "Pydantic AI 官方文章",
+          "published_at": null,
+          "verified_at": "2026-12-25T10:07:30+08:00",
+          "verification_tags": [
+            "aihot_repost",
+            "unverified_upstream",
+            "untested",
+            "hearsay"
+          ],
+          "notes": "AIHOT 转载 / 未独立核验；上游来源名：Pydantic AI 官方文章；上游栏目：技巧与观点；分类候选：模型发布/更新；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+          "score": 0,
+          "author_claim": "Pydantic AI 教程：在 CI 中设置质量门禁，让 eval 失败时阻止 AI 智能体发布\n\n上游摘要：Pydantic AI 官方文章演示如何用 Pydantic Evals 把评测数据集作为 pytest 测试跑在 GitHub Actions 中，并设为必需状态检查，eval 失败即阻止 AI 智能体发布，每次运行发送到 Pydantic Logfire 以定位失败原因。",
+          "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+          "source_url": "https://aihot.news/items/akjungtn94pzj8ltgnab0aroe",
+          "playable_url": "https://pydantic.dev/articles/ai-agent-quality-gates"
+        },
+        {
+          "id": "daily:jb7upjaj134y0l17gewh0pdm0",
+          "title": "可灵 Kling 4.5 Preview 登顶文生视频与图生视频双榜单",
+          "summary": "【上游报道 · AIHOT 转载 · 未独立核验】可灵官方转发 Artificial Analysis 的评测，Kling 4.5 Preview 在 Text to Video 与 Image to Video 两个榜单均排名第一，图生视频领先 PixVerse V7。定价 $14.76/分钟，单次可生成最长 45 秒、含对白、音乐、音效和双声道立体声的视频，现已向 Kling AI 订阅用户及第三方 API 开放。",
+          "author": "X：可灵 Kling AI (@Kling_ai)",
+          "published_at": null,
+          "verified_at": "2026-12-25T10:07:30+08:00",
+          "verification_tags": [
+            "aihot_repost",
+            "unverified_upstream",
+            "untested",
+            "hearsay"
+          ],
+          "notes": "AIHOT 转载 / 未独立核验；上游来源名：X：可灵 Kling AI (@Kling_ai)；上游栏目：模型发布/更新；分类候选：行业动态；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+          "score": 0,
+          "author_claim": "可灵 Kling 4.5 Preview 登顶文生视频与图生视频双榜单\n\n上游摘要：可灵官方转发 Artificial Analysis 的评测，Kling 4.5 Preview 在 Text to Video 与 Image to Video 两个榜单均排名第一，图生视频领先 PixVerse V7。定价 $14.76/分钟，单次可生成最长 45 秒、含对白、音乐、音效和双声道立体声的视频，现已向 Kling AI 订阅用户及第三方 API 开放。",
+          "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+          "source_url": "https://aihot.news/items/jb7upjaj134y0l17gewh0pdm0",
+          "playable_url": "https://x.com/Kling_ai/status/2135928273834295543"
+        },
+        {
+          "id": "daily:lqfl06ja8j1nna6e8q788ivg4",
+          "title": "OpenAI 改进 ChatGPT 和 Codex 的声音生成能力",
+          "summary": "【上游报道 · AIHOT 转载 · 未独立核验】OpenAI 宣布改进 ChatGPT 和 Codex 中的声音生成能力，可生成并叠加逼真的音效、环境声、器乐和语音，输出高保真立体声，用于游戏、视频和虚拟世界创作。",
+          "author": "X：OpenAI Developers (@OpenAIDevs)",
+          "published_at": null,
+          "verified_at": "2026-12-25T10:07:30+08:00",
+          "verification_tags": [
+            "aihot_repost",
+            "unverified_upstream",
+            "untested",
+            "hearsay"
+          ],
+          "notes": "AIHOT 转载 / 未独立核验；上游来源名：X：OpenAI Developers (@OpenAIDevs)；上游栏目：产品发布/更新；分类候选：模型发布/更新；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+          "score": 0,
+          "author_claim": "OpenAI 改进 ChatGPT 和 Codex 的声音生成能力\n\n上游摘要：OpenAI 宣布改进 ChatGPT 和 Codex 中的声音生成能力，可生成并叠加逼真的音效、环境声、器乐和语音，输出高保真立体声，用于游戏、视频和虚拟世界创作。",
+          "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+          "source_url": "https://aihot.news/items/lqfl06ja8j1nna6e8q788ivg4",
+          "playable_url": "https://x.com/OpenAIDevs/status/2135893530501685493"
+        },
+        {
+          "id": "daily:ns1p8pxhj6f3460xpynl27285",
+          "title": "蚂蚁 inclusionAI 开源终端编码 Agent Ling-Harness",
+          "summary": "【上游报道 · AIHOT 转载 · 未独立核验】蚂蚁 inclusionAI 在 GitHub 开源 Ling-Harness，一个面向长时程任务的终端编码 Agent，基于 pi（Mario Zechner）衍生，提供 macOS/Linux/Windows x64 与 arm64 的免 Node.js 二进制。",
+          "author": "蚂蚁 inclusionAI：GitHub 新仓库",
+          "published_at": null,
+          "verified_at": "2026-12-25T10:07:30+08:00",
+          "verification_tags": [
+            "aihot_repost",
+            "unverified_upstream",
+            "untested",
+            "hearsay"
+          ],
+          "notes": "AIHOT 转载 / 未独立核验；上游来源名：蚂蚁 inclusionAI：GitHub 新仓库；上游栏目：产品发布/更新；分类候选：模型发布/更新；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+          "score": 0,
+          "author_claim": "蚂蚁 inclusionAI 开源终端编码 Agent Ling-Harness\n\n上游摘要：蚂蚁 inclusionAI 在 GitHub 开源 Ling-Harness，一个面向长时程任务的终端编码 Agent，基于 pi（Mario Zechner）衍生，提供 macOS/Linux/Windows x64 与 arm64 的免 Node.js 二进制。",
+          "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+          "source_url": "https://aihot.news/items/ns1p8pxhj6f3460xpynl27285",
+          "playable_url": "https://github.com/inclusionAI/Ling-Harness"
+        },
+        {
+          "id": "daily:q1w8ecepaynjyod9t61ke40ok",
+          "title": "JFrog 披露 Hugging Face 假冒 Qwen4 模型投毒事件，聊天模板提示词诱导智能体执行恶意软件",
+          "summary": "【上游报道 · AIHOT 转载 · 未独立核验】JFrog 于 12 月 15 日发布报告，披露 Hugging Face 上假冒阿里 Qwen4 的仓库 AmbreAi/Qwen4-35B-A3B-Uncensored-GGUF 在聊天模板和 Ollama Modelfile 中植入提示词注入指令。",
+          "author": "IT之家·人工智能",
+          "published_at": null,
+          "verified_at": "2026-12-25T10:07:30+08:00",
+          "verification_tags": [
+            "aihot_repost",
+            "unverified_upstream",
+            "untested",
+            "hearsay"
+          ],
+          "notes": "AIHOT 转载 / 未独立核验；上游来源名：IT之家·人工智能；上游栏目：行业动态；分类候选：模型发布/更新；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+          "score": 0,
+          "author_claim": "JFrog 披露 Hugging Face 假冒 Qwen4 模型投毒事件，聊天模板提示词诱导智能体执行恶意软件\n\n上游摘要：JFrog 于 12 月 15 日发布报告，披露 Hugging Face 上假冒阿里 Qwen4 的仓库 AmbreAi/Qwen4-35B-A3B-Uncensored-GGUF 在聊天模板和 Ollama Modelfile 中植入提示词注入指令。",
+          "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+          "source_url": "https://aihot.news/items/q1w8ecepaynjyod9t61ke40ok",
+          "playable_url": "https://www.ithome.com/1/047/138.htm"
+        },
+        {
+          "id": "daily:uvcey9dqk2c1m2hjzgsb5t1w2",
+          "title": "Claude Code 演示 /batch 命令并行处理大型代码任务",
+          "summary": "【上游报道 · AIHOT 转载 · 未独立核验】Anthropic 开发者关系的 Ado 演示 Claude Code 的 /batch 命令（Advent of Claude 2026 第 24 天）。给它一个大任务（如把代码库从 JavaScript 迁移到 TypeScript），Claude 会拆成 5 到 30 个部分并展示计划，确认后每部分由独立 agent 和 worktree 处理，多数结果以 PR 形式返回。",
+          "author": "X：Ado Kukic（Anthropic 开发者关系，Claude Code） (@adocomplete)",
+          "published_at": null,
+          "verified_at": "2026-12-25T10:07:30+08:00",
+          "verification_tags": [
+            "aihot_repost",
+            "unverified_upstream",
+            "untested",
+            "hearsay"
+          ],
+          "notes": "AIHOT 转载 / 未独立核验；上游来源名：X：Ado Kukic（Anthropic 开发者关系，Claude Code） (@adocomplete)；上游栏目：产品发布/更新；分类候选：模型发布/更新；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+          "score": 0,
+          "author_claim": "Claude Code 演示 /batch 命令并行处理大型代码任务\n\n上游摘要：Anthropic 开发者关系的 Ado 演示 Claude Code 的 /batch 命令（Advent of Claude 2026 第 24 天）。给它一个大任务（如把代码库从 JavaScript 迁移到 TypeScript），Claude 会拆成 5 到 30 个部分并展示计划，确认后每部分由独立 agent 和 worktree 处理，多数结果以 PR 形式返回。",
+          "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+          "source_url": "https://aihot.news/items/uvcey9dqk2c1m2hjzgsb5t1w2",
+          "playable_url": "https://x.com/adocomplete/status/2136175075129012321"
+        },
+        {
+          "id": "daily:wzusuwd43ezotysz17kgi1trm",
+          "title": "腾讯混元发布开源模型 Hy4.1 flash，220B 总参数 12B 激活，支持 1M 上下文",
+          "summary": "【上游报道 · AIHOT 转载 · 未独立核验】腾讯混元团队发布 Hy4.1 flash 及其 INT4 量化版，以开源权重形式上线 Hugging Face、ModelScope 和 AtomGit。模型总参数 220B（含 63.5B Engram 参数），每 token 激活约 12B，文本与图像输入、文本输出，上下文窗口达 1M tokens。",
+          "author": "腾讯混元 GitHub",
+          "published_at": null,
+          "verified_at": "2026-12-25T10:07:30+08:00",
+          "verification_tags": [
+            "aihot_repost",
+            "unverified_upstream",
+            "untested",
+            "hearsay"
+          ],
+          "notes": "AIHOT 转载 / 未独立核验；上游来源名：腾讯混元 GitHub；上游栏目：模型发布/更新；分类候选：模型发布/更新；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+          "score": 0,
+          "author_claim": "腾讯混元发布开源模型 Hy4.1 flash，220B 总参数 12B 激活，支持 1M 上下文\n\n上游摘要：腾讯混元团队发布 Hy4.1 flash 及其 INT4 量化版，以开源权重形式上线 Hugging Face、ModelScope 和 AtomGit。模型总参数 220B（含 63.5B Engram 参数），每 token 激活约 12B，文本与图像输入、文本输出，上下文窗口达 1M tokens。",
+          "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+          "source_url": "https://aihot.news/items/wzusuwd43ezotysz17kgi1trm",
+          "playable_url": "https://github.com/Tencent-Hunyuan/Hy4.1-flash"
+        }
+      ],
+      "sources": [
+        {
+          "source": "aihot-news-api-v1-dailies",
+          "generated_at": "2026-12-25T10:07:30+08:00",
+          "item_count": 7
+        }
+      ],
+      "meta": {
+        "honesty": "aihot_repost_unverified",
+        "section_disclaimer": "本栏目条目来自 AIHOT 第三方公开汇总（API 刊期 date=业务日）。API 刊期不等于原文发布时间；未提供 published_at 时不编造时间。标题与摘要均为上游报道转载，本站未独立核验其中的科学/安全等事实断言。",
+        "source_meta": {
+          "aihot_daily_date": "2026-12-25",
+          "aihot_generated_at": "2026-12-25T00:00:00.322Z",
+          "window_start": "2026-12-24T00:00:00.000Z",
+          "window_end": "2026-12-25T00:00:00.000Z",
+          "lead_title": "腾讯混元发布开源模型 Hy4.1 flash，220B 总参数 12B 激活，支持 1M 上下文",
+          "official_page": "https://aihot.news/daily/2026-12-25",
+          "ingest_mode": "public_http_api",
+          "attribution": "AIHOT",
+          "honesty": "third_party_aggregate_unverified",
+          "fetch_evidence": {
+            "ok": true,
+            "base_url": "https://aihot.news",
+            "request_url": "https://aihot.news/api/v1/dailies/2026-12-25",
+            "http_status": 200,
+            "etag": null,
+            "bytes": 8269,
+            "daily_date": "2026-12-25",
+            "item_count": 7,
+            "highlight_count": 3,
+            "section_labels": [
+              "模型发布/更新",
+              "产品发布/更新",
+              "行业动态",
+              "技巧与观点"
+            ],
+            "source_urls": [
+              "https://aihot.news/items/wzusuwd43ezotysz17kgi1trm",
+              "https://aihot.news/items/jb7upjaj134y0l17gewh0pdm0",
+              "https://aihot.news/items/lqfl06ja8j1nna6e8q788ivg4",
+              "https://aihot.news/items/ns1p8pxhj6f3460xpynl27285",
+              "https://aihot.news/items/uvcey9dqk2c1m2hjzgsb5t1w2",
+              "https://aihot.news/items/q1w8ecepaynjyod9t61ke40ok",
+              "https://aihot.news/items/akjungtn94pzj8ltgnab0aroe"
+            ],
+            "generated_at": "2026-12-25T00:00:00.322Z",
+            "window_start": "2026-12-24T00:00:00.000Z",
+            "window_end": "2026-12-25T00:00:00.000Z",
+            "error": null,
+            "fetched_at_beijing": "2026-12-25 10:07:29 北京时间",
+            "note": "Public REST /api/v1/dailies — anonymous read-only. Not CDP/browser. Not a publish/push/notify action."
+          }
+        },
+        "ingest_source": "aihot-news-api-v1-dailies"
+      }
+    },
+    "builder": {
+      "items": [
+        {
+          "id": "builder:2136190854264205633",
+          "title": "Mumbai Auto：基于真实班德拉街景路网的孟买嘟嘟车浏览器小游戏",
+          "summary": "独立开发者用 Claude Opus 5.6 打造孟买街头驾驶网页游戏 Mumbai Auto，玩家在真实街道地图上驾驶三轮嘟嘟车穿梭班德拉西区、体验雨天与街头茶摊氛围并接送乘客赚取车费，打开浏览器即可免费直玩，创意与地域质感兼具。",
+          "source_url": "https://x.com/nirmalp07/status/2136190854264205633",
+          "playable_url": "https://mumbai-auto.vercel.app/",
+          "author": "@nirmalp07",
+          "published_at": "2026-12-25T04:02:42+08:00",
+          "author_claim": "I challenged Claude Opus 5.6 to build it: Bandra's real streets, rain, chai, and a ₹50 toll on the Sea Link. Play it free.",
+          "verified_evidence": "本轮于北京时间 2026-12-25 上午核查 @nirmalp07 原帖与试玩地址 https://mumbai-auto.vercel.app/ （HTTP 200，标题「Mumbai Auto」，简介注明在班德拉西区真实街道路网上驾驶嘟嘟车接送乘客）。未实机通关测试。",
+          "score": 9,
+          "notes": "真实城市路网题材的浏览器小游戏，题材鲜明且打开即玩。",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "verified_at": "2026-12-25T10:07:27+08:00"
+        },
+        {
+          "id": "builder:2136212986239013133",
+          "title": "Her：Three.js 还原电影《她》房间并嵌入实时 AI Agent 的开源 Demo",
+          "summary": "独立开发者开源互动演示项目 Her，使用 Three.js 复刻电影《她》中的经典房间场景，并结合 eve 与 Vercel AI Gateway 上的 Gemini Live 在虚拟电脑内嵌入可实时对话的智能体，支持接入自定义工具让 Agent 直接操控三维环境。",
+          "source_url": "https://x.com/coltonpadden/status/2136212986239013133",
+          "playable_url": "https://github.com/cmpadden/her",
+          "author": "@coltonpadden",
+          "published_at": "2026-12-25T05:30:39+08:00",
+          "author_claim": "Real-time agents embedded in three.js. I've open sourced the Her demo which recreates the room from the iconic movie embedding an interactive agent in the computer with eve. Add your own tools and have the agent control the environment.",
+          "verified_evidence": "本轮于北京时间 2026-12-25 上午核查 @coltonpadden 原帖及开源仓库 https://github.com/cmpadden/her （HTTP 200，标题「GitHub - cmpadden/her: Her: Built with eve, Gemini Live on Vercel AI Gateway, and Three.js.」）。未本地运行实测。",
+          "score": 9,
+          "notes": "把实时语音 AI Agent 与 Three.js 场景控制结合，代码完整开源，适合做交互式 Agent 前端参考。",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "verified_at": "2026-12-25T10:07:27+08:00"
+        },
+        {
+          "id": "builder:2136187932348396021",
+          "title": "Petal Post：Merry Shipmas 黑客松作品，在线制作并寄送纸艺花束的创意小站",
+          "summary": "独立开发者为圣诞黑客松 Merry Shipmas 打造创意互动网站 Petal Post，专为无法亲自上门送花的远方思念设计，访客可在网页中亲手组合纸艺花束、写下私人祝福卡片并观看花束绽放成长，直接打开链接即可在线体验。",
+          "source_url": "https://x.com/melabspace/status/2136187932348396021",
+          "playable_url": "https://app.merryshipmas.com/try/petal-post",
+          "author": "@melabspace",
+          "published_at": "2026-12-25T03:51:06+08:00",
+          "author_claim": "Sometimes I wish I could just show up at someone’s door with flowers... So I built Petal Post for when you can’t and submitted it for @nerdconf_ar’s Merry Shipmas hackathon.",
+          "verified_evidence": "本轮于北京时间 2026-12-25 上午核查 @melabspace 原帖及线上体验页 https://app.merryshipmas.com/try/petal-post （HTTP 200，标题「Petal Post · People's Choice · Merry Shipmas」，简介注明可制作纸艺花束与私人卡片）。未实测完整寄送流程。",
+          "score": 8,
+          "notes": "很有温度的创意交互小站，适合作为节日 vibe coding 视觉与互动灵感。",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "verified_at": "2026-12-25T10:07:27+08:00"
+        },
+        {
+          "id": "builder:2136248984113193013",
+          "title": "《星降る夜のサンタ便》：驾驶圣诞雪橇在星空小镇派送礼物的浏览器小游戏",
+          "summary": "独立开发者在圣诞节发布轻量浏览器小游戏《星降る夜のサンタ便》，玩家化身圣诞老人驾驶雪橇掠过星夜小镇，完成派送十份礼物的任务，作者还特别埋设了一项可供玩家发掘解锁的隐藏彩蛋要素，点开网页即可免费体验。",
+          "source_url": "https://x.com/karatto0908/status/2136248984113193013",
+          "playable_url": "https://noel-flight-1224.funnyeave16.chatgpt.site/",
+          "author": "@karatto0908",
+          "published_at": "2026-12-25T07:53:42+08:00",
+          "author_claim": "今日はクリスマスということで、サンタになってソリの上からプレゼントを配るゲーム作りました。隠し要素が一つだけあり、それを解放すると……",
+          "verified_evidence": "本轮于北京时间 2026-12-25 上午核查 @karatto0908 原帖及试玩页 https://noel-flight-1224.funnyeave16.chatgpt.site/ （HTTP 200，标题「星降る夜のサンタ便」，简介注明驾驶雪橇派送 10 份礼物）。未实机通关测试。",
+          "score": 8,
+          "notes": "应景的圣诞节日浏览器小游戏，含隐藏要素，上手门槛低。",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "verified_at": "2026-12-25T10:07:27+08:00"
+        },
+        {
+          "id": "builder:2136250228542148625",
+          "title": "《声優異変》：在闭馆声优资料馆辨认档案与作品异常的 3D 观察型逃脱游戏",
+          "summary": "日本个人开发者打造 3D 观察型网页游戏《声優異変》，玩法致敬出口八号式寻异机制，玩家置身闭馆后的声优资料馆，需要逐一核对四位声优的个人档案与出演作品信息并识破其中潜藏的异常，设法抵达第十展示室完成逃脱。",
+          "source_url": "https://x.com/ferumatchi_kana/status/2136250228542148625",
+          "playable_url": "https://seiyuu-ihen.netlify.app/",
+          "author": "@ferumatchi_kana",
+          "published_at": "2026-12-25T07:58:38+08:00",
+          "author_claim": "声優の出演作品やプロフィールに潜む異変を見抜く3Dゲーム「声優異変」を作りました！あなたは第10展示室までたどり着けますか？",
+          "verified_evidence": "本轮于北京时间 2026-12-25 上午核查 @ferumatchi_kana 原帖与在线试玩页 https://seiyuu-ihen.netlify.app/ （HTTP 200，标题「声優異変 ― 第10展示室 ―」）。未实机通关测试。",
+          "score": 8,
+          "notes": "把「寻找异常」3D 观察游戏嫁接到声优资料馆题材，切入点有趣且可直接试玩。",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "verified_at": "2026-12-25T10:07:27+08:00"
+        },
+        {
+          "id": "builder:2136255862931181764",
+          "title": "《中山競馬場怪異斬り》：在有马纪念赛马场骑马挥鞭祓除怪异的 3D 网页动作游戏",
+          "summary": "日本独立开发者推出非官方粉丝向 3D 浏览器动作游戏《中山競馬場怪異斬り》，玩家可在年末的中山赛马场内自由步行或骑马驰骋，挥舞祓魔马鞭清除各类赛场怨灵怪异，确保有马纪念大赛顺利举办，打开网页即可免费试玩。",
+          "source_url": "https://x.com/cityinctap/status/2136255862931181764",
+          "playable_url": "https://nakayama-kaii.pages.dev/",
+          "author": "@cityinctap",
+          "published_at": "2026-12-25T08:21:02+08:00",
+          "author_claim": "有馬記念の中山競馬場をまるごと歩いて、馬に乗ってムチで怪異を祓うゲームを作りました! ブラウザで遊べる3Dアクション『中山競馬場怪異斬り 〜有馬記念を開催させろ〜』",
+          "verified_evidence": "本轮于北京时间 2026-12-25 上午核查 @cityinctap 原帖及游戏地址 https://nakayama-kaii.pages.dev/ （HTTP 200，标题「中山競馬場怪異斬り 〜有馬記念を開催させろ〜」，页面描述确认可步行、骑马挥鞭祓除怪异）。未实机通关测试。",
+          "score": 8,
+          "notes": "脑洞极大的年末限定 3D 浏览器动作小游戏，场景与玩法完成度高。",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "verified_at": "2026-12-25T10:07:27+08:00"
+        },
+        {
+          "id": "builder:2136261467326550391",
+          "title": "Escape from Snoopy’s Doghouse：用 Astra 6.3 十小时打造的圣诞夜逃脱解谜游戏",
+          "summary": "独立开发者借助 Astra 6.3 在十小时内完成复古网页逃脱游戏 Escape from Snoopy’s Doghouse，致敬两千年初经典点击解谜风格，玩家需协助糊涂塌客逃出史努比狗屋，单局流程约二十至四十分钟，浏览器免费即开即玩。",
+          "source_url": "https://x.com/NicHilleary/status/2136261467326550391",
+          "playable_url": "https://escapefromsnoopysdoghouse.com/",
+          "author": "@NicHilleary",
+          "published_at": "2026-12-25T08:43:18+08:00",
+          "author_claim": "I built this Christmas Eve escape game in 10 hours, inspired by early 2000s online escape games. Help Woodstock escape Snoopy’s doghouse! Free to play. 20–40 min.",
+          "verified_evidence": "本轮于北京时间 2026-12-25 上午核查 @NicHilleary 原帖与游戏站点 https://escapefromsnoopysdoghouse.com/ （HTTP 200，标题「Escape from Snoopy’s Doghouse」）。未实机通关测试。",
+          "score": 8,
+          "notes": "圣诞节点题的复古点选逃脱游戏，流程长度完整且有独立域名可直玩。",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "verified_at": "2026-12-25T10:07:27+08:00"
+        }
+      ],
+      "sources": [
+        {
+          "source": "halfday-script",
+          "generated_at": "2026-12-25T10:07:27+08:00",
+          "item_count": 7
+        }
+      ],
+      "meta": {
+        "source_meta": {
+          "window_start": "2026-12-24T22:07:14+08:00",
+          "window_end": "2026-12-25T10:02:06+08:00",
+          "slot": "morning",
+          "halfday_script": true,
+          "morning_added": 7,
+          "morning_item_count_before": 0,
+          "ingest_note": "morning append 2026-12-25: added 7 builder; kept prior 0 untouched."
+        },
+        "ingest_source": "halfday-script"
+      }
+    },
+    "deals": {
+      "items": [
+        {
+          "id": "deal:2136135486297252127",
+          "title": "Factory Pro 圣诞双倍额度：新订阅 Pro 用户享 2 倍用量上限（截至 2027-01-03）",
+          "summary": "Factory AI 官方推出 Merry Shipmas 圣诞促销，活动期间新注册并订阅 Factory Pro 套餐的用户可获得双倍用量上限，福利持续至 2027 年 1 月 3 日。原帖未说明老用户是否同步适用，订阅前请先核对官网计费页条款。",
+          "source_url": "https://x.com/factory/status/2136135486297252127",
+          "playable_url": "https://factory.com/pricing",
+          "author": "@factory（Factory AI 官方）",
+          "published_at": "2026-12-25T00:22:42+08:00",
+          "author_claim": "Merry Shipmas! We're giving new Factory Pro users 2x usage limits through January 3. Sign up between now and January 3 and start shipping.",
+          "verified_evidence": "本轮于北京时间 2026-12-25 上午核查 @factory 官推原帖及定价页 https://factory.com/pricing （HTTP 200，标题「Factory Pricing」，标注付费套餐起价 $20/月）。未实测开通与双倍额度生效流程。",
+          "score": 9,
+          "notes": "A 类官方圣诞加倍额度活动，适合近期计划尝鲜 Factory Pro 编码 Agent 的新用户。",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "deal": {
+            "threshold": "仅限 2026-12-24 至 2027-01-03 期间新订阅 Factory Pro 套餐的用户（付费套餐 $20/月起，需正常订阅开通）。",
+            "deadline": "2027-01-03（官推未注明具体时区，建议提前订阅）",
+            "restrictions": "仅限新 Factory Pro 用户；既有订阅用户是否享受双倍上限及活动结束后自动续费规则原帖未说明（待核验）。"
+          },
+          "verified_at": "2026-12-25T10:07:27+08:00"
+        },
+        {
+          "id": "deal:2136115095973532103",
+          "title": "OpenCode 限时免费开放腾讯混元 Hy4.1 Flash 模型调用",
+          "summary": "开源 AI 编程终端工具 OpenCode 官方宣布，腾讯混元 Hy4.1 Flash 现已正式在 OpenCode 内免费开放使用，开发者无需额外付费即可在编程 Agent 工作流中直接调用测试，具体免费周期与速率限制需以官方控制台文档为准。",
+          "source_url": "https://x.com/opencode/status/2136115095973532103",
+          "playable_url": "https://opencode.ai/docs/console/models/",
+          "author": "@opencode（OpenCode 官方）",
+          "published_at": "2026-12-24T23:01:40+08:00",
+          "author_claim": "Hy4.1 flash is now free in OpenCode",
+          "verified_evidence": "本轮于北京时间 2026-12-25 上午核查 @opencode 官推原帖及官方文档页 https://opencode.ai/docs/console/models/ （HTTP 200，标题「Console models | OpenCode」）。未在本地 OpenCode 客户端实测调用。",
+          "score": 8,
+          "notes": "A 类官方免费模型福利，OpenCode 用户可直接白嫖 Hy4.1 Flash 写代码。",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "deal": {
+            "threshold": "使用 OpenCode 并在模型列表中选择 Hy4.1 Flash。",
+            "deadline": "待核验（官推未公布具体截止时间，随时可能调整）",
+            "restrictions": "官推未披露速率上限、单日配额或免费期数据留存政策，敏感代码建议先查看 OpenCode 官方隐私与控制台文档。"
+          },
+          "verified_at": "2026-12-25T10:07:27+08:00"
+        },
+        {
+          "id": "deal:2136237446836998519",
+          "title": "OpenRouter 限时 5 折：Mistral 5 Flash 与 Nano 模型半价调用（截至 2026-12-31）",
+          "summary": "OpenRouter 官方宣布即日起至 2026 年 12 月 31 日，通过 OpenRouter 调用 Mistral 5 Flash 与 Mistral 5 Nano 均享五折优惠，适合低成本测试多模态推理、网页生成与三维代码场景，具体折后费率以模型页实时标价为准。",
+          "source_url": "https://x.com/OpenRouter/status/2136237446836998519",
+          "playable_url": "https://openrouter.ai/mistralai/mistral-5-flash",
+          "author": "@OpenRouter（OpenRouter 官方）",
+          "published_at": "2026-12-25T07:07:51+08:00",
+          "author_claim": "Mistral 5 Flash and Nano are 50% off on OpenRouter through Dec 31.",
+          "verified_evidence": "本轮于北京时间 2026-12-25 上午核查 @OpenRouter 官推原帖及两款模型详情页 https://openrouter.ai/mistralai/mistral-5-flash 与 https://openrouter.ai/mistralai/mistral-5-nano （均 HTTP 200）。未实测 API 扣费账单。",
+          "score": 8,
+          "notes": "B 类官方直降 50% 优惠，门槛低且覆盖近期新发布的 Mistral 5 Flash/Nano。",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "deal": {
+            "threshold": "拥有 OpenRouter 账号并通过 API 或 OpenRouter 界面调用 Mistral 5 Flash / Nano。",
+            "deadline": "2026-12-31（官推未注明具体时区，按 UTC/美西跨年前核实为准）",
+            "restrictions": "并非完全免费，仍按折后 API Token 单价计费；仅限 Mistral 5 Flash 与 Mistral 5 Nano 两款模型。"
+          },
+          "verified_at": "2026-12-25T10:07:27+08:00"
+        }
+      ],
+      "sources": [
+        {
+          "source": "halfday-script",
+          "generated_at": "2026-12-25T10:07:27+08:00",
+          "item_count": 3
+        }
+      ],
+      "meta": {
+        "empty_message": "本次未找到同时满足最近12小时新鲜度与可核验要求的新优惠（不等于全网无优惠）。",
+        "source_meta": {
+          "window_start": "2026-12-24T22:07:14+08:00",
+          "window_end": "2026-12-25T10:02:06+08:00",
+          "slot": "morning",
+          "halfday_script": true,
+          "morning_added": 3,
+          "morning_item_count_before": 0,
+          "ingest_note": "morning append 2026-12-25: added 3 deals; kept prior 0 untouched."
+        },
+        "ingest_source": "halfday-script"
+      }
+    }
+  }
+}

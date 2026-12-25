@@ -1,0 +1,90 @@
+{
+  "schema_version": "1.0",
+  "edition_date": "2026-12-25",
+  "channel": "deals",
+  "source": "halfday-script",
+  "generated_at": "2026-12-25T10:07:27+08:00",
+  "items": [
+    {
+      "id": "deal:2136135486297252127",
+      "title": "Factory Pro 圣诞双倍额度：新订阅 Pro 用户享 2 倍用量上限（截至 2027-01-03）",
+      "summary": "Factory AI 官方推出 Merry Shipmas 圣诞促销，活动期间新注册并订阅 Factory Pro 套餐的用户可获得双倍用量上限，福利持续至 2027 年 1 月 3 日。原帖未说明老用户是否同步适用，订阅前请先核对官网计费页条款。",
+      "source_url": "https://x.com/factory/status/2136135486297252127",
+      "playable_url": "https://factory.com/pricing",
+      "author": "@factory（Factory AI 官方）",
+      "published_at": "2026-12-25T00:22:42+08:00",
+      "author_claim": "Merry Shipmas! We're giving new Factory Pro users 2x usage limits through January 3. Sign up between now and January 3 and start shipping.",
+      "verified_evidence": "本轮于北京时间 2026-12-25 上午核查 @factory 官推原帖及定价页 https://factory.com/pricing （HTTP 200，标题「Factory Pricing」，标注付费套餐起价 $20/月）。未实测开通与双倍额度生效流程。",
+      "score": 9,
+      "notes": "A 类官方圣诞加倍额度活动，适合近期计划尝鲜 Factory Pro 编码 Agent 的新用户。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "deal": {
+        "threshold": "仅限 2026-12-24 至 2027-01-03 期间新订阅 Factory Pro 套餐的用户（付费套餐 $20/月起，需正常订阅开通）。",
+        "deadline": "2027-01-03（官推未注明具体时区，建议提前订阅）",
+        "restrictions": "仅限新 Factory Pro 用户；既有订阅用户是否享受双倍上限及活动结束后自动续费规则原帖未说明（待核验）。"
+      },
+      "verified_at": "2026-12-25T10:07:27+08:00"
+    },
+    {
+      "id": "deal:2136237446836998519",
+      "title": "OpenRouter 限时 5 折：Mistral 5 Flash 与 Nano 模型半价调用（截至 2026-12-31）",
+      "summary": "OpenRouter 官方宣布即日起至 2026 年 12 月 31 日，通过 OpenRouter 调用 Mistral 5 Flash 与 Mistral 5 Nano 均享五折优惠，适合低成本测试多模态推理、网页生成与三维代码场景，具体折后费率以模型页实时标价为准。",
+      "source_url": "https://x.com/OpenRouter/status/2136237446836998519",
+      "playable_url": "https://openrouter.ai/mistralai/mistral-5-flash",
+      "author": "@OpenRouter（OpenRouter 官方）",
+      "published_at": "2026-12-25T07:07:51+08:00",
+      "author_claim": "Mistral 5 Flash and Nano are 50% off on OpenRouter through Dec 31.",
+      "verified_evidence": "本轮于北京时间 2026-12-25 上午核查 @OpenRouter 官推原帖及两款模型详情页 https://openrouter.ai/mistralai/mistral-5-flash 与 https://openrouter.ai/mistralai/mistral-5-nano （均 HTTP 200）。未实测 API 扣费账单。",
+      "score": 8,
+      "notes": "B 类官方直降 50% 优惠，门槛低且覆盖近期新发布的 Mistral 5 Flash/Nano。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "deal": {
+        "threshold": "拥有 OpenRouter 账号并通过 API 或 OpenRouter 界面调用 Mistral 5 Flash / Nano。",
+        "deadline": "2026-12-31（官推未注明具体时区，按 UTC/美西跨年前核实为准）",
+        "restrictions": "并非完全免费，仍按折后 API Token 单价计费；仅限 Mistral 5 Flash 与 Mistral 5 Nano 两款模型。"
+      },
+      "verified_at": "2026-12-25T10:07:27+08:00"
+    },
+    {
+      "id": "deal:2136115095973532103",
+      "title": "OpenCode 限时免费开放腾讯混元 Hy4.1 Flash 模型调用",
+      "summary": "开源 AI 编程终端工具 OpenCode 官方宣布，腾讯混元 Hy4.1 Flash 现已正式在 OpenCode 内免费开放使用，开发者无需额外付费即可在编程 Agent 工作流中直接调用测试，具体免费周期与速率限制需以官方控制台文档为准。",
+      "source_url": "https://x.com/opencode/status/2136115095973532103",
+      "playable_url": "https://opencode.ai/docs/console/models/",
+      "author": "@opencode（OpenCode 官方）",
+      "published_at": "2026-12-24T23:01:40+08:00",
+      "author_claim": "Hy4.1 flash is now free in OpenCode",
+      "verified_evidence": "本轮于北京时间 2026-12-25 上午核查 @opencode 官推原帖及官方文档页 https://opencode.ai/docs/console/models/ （HTTP 200，标题「Console models | OpenCode」）。未在本地 OpenCode 客户端实测调用。",
+      "score": 8,
+      "notes": "A 类官方免费模型福利，OpenCode 用户可直接白嫖 Hy4.1 Flash 写代码。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "deal": {
+        "threshold": "使用 OpenCode 并在模型列表中选择 Hy4.1 Flash。",
+        "deadline": "待核验（官推未公布具体截止时间，随时可能调整）",
+        "restrictions": "官推未披露速率上限、单日配额或免费期数据留存政策，敏感代码建议先查看 OpenCode 官方隐私与控制台文档。"
+      },
+      "verified_at": "2026-12-25T10:07:27+08:00"
+    }
+  ],
+  "channel_meta": {
+    "empty_message": "本次未找到同时满足最近12小时新鲜度与可核验要求的新优惠（不等于全网无优惠）。"
+  },
+  "source_meta": {
+    "window_start": "2026-12-24T22:07:14+08:00",
+    "window_end": "2026-12-25T10:02:06+08:00",
+    "slot": "morning",
+    "halfday_script": true,
+    "morning_added": 3,
+    "morning_item_count_before": 0,
+    "ingest_note": "morning append 2026-12-25: added 3 deals; kept prior 0 untouched."
+  }
+}

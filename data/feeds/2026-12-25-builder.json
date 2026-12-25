@@ -1,0 +1,145 @@
+{
+  "schema_version": "1.0",
+  "edition_date": "2026-12-25",
+  "channel": "builder",
+  "source": "halfday-script",
+  "generated_at": "2026-12-25T10:07:27+08:00",
+  "items": [
+    {
+      "id": "builder:2136212986239013133",
+      "title": "Her：Three.js 还原电影《她》房间并嵌入实时 AI Agent 的开源 Demo",
+      "summary": "独立开发者开源互动演示项目 Her，使用 Three.js 复刻电影《她》中的经典房间场景，并结合 eve 与 Vercel AI Gateway 上的 Gemini Live 在虚拟电脑内嵌入可实时对话的智能体，支持接入自定义工具让 Agent 直接操控三维环境。",
+      "source_url": "https://x.com/coltonpadden/status/2136212986239013133",
+      "playable_url": "https://github.com/cmpadden/her",
+      "author": "@coltonpadden",
+      "published_at": "2026-12-25T05:30:39+08:00",
+      "author_claim": "Real-time agents embedded in three.js. I've open sourced the Her demo which recreates the room from the iconic movie embedding an interactive agent in the computer with eve. Add your own tools and have the agent control the environment.",
+      "verified_evidence": "本轮于北京时间 2026-12-25 上午核查 @coltonpadden 原帖及开源仓库 https://github.com/cmpadden/her （HTTP 200，标题「GitHub - cmpadden/her: Her: Built with eve, Gemini Live on Vercel AI Gateway, and Three.js.」）。未本地运行实测。",
+      "score": 9,
+      "notes": "把实时语音 AI Agent 与 Three.js 场景控制结合，代码完整开源，适合做交互式 Agent 前端参考。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "verified_at": "2026-12-25T10:07:27+08:00"
+    },
+    {
+      "id": "builder:2136190854264205633",
+      "title": "Mumbai Auto：基于真实班德拉街景路网的孟买嘟嘟车浏览器小游戏",
+      "summary": "独立开发者用 Claude Opus 5.6 打造孟买街头驾驶网页游戏 Mumbai Auto，玩家在真实街道地图上驾驶三轮嘟嘟车穿梭班德拉西区、体验雨天与街头茶摊氛围并接送乘客赚取车费，打开浏览器即可免费直玩，创意与地域质感兼具。",
+      "source_url": "https://x.com/nirmalp07/status/2136190854264205633",
+      "playable_url": "https://mumbai-auto.vercel.app/",
+      "author": "@nirmalp07",
+      "published_at": "2026-12-25T04:02:42+08:00",
+      "author_claim": "I challenged Claude Opus 5.6 to build it: Bandra's real streets, rain, chai, and a ₹50 toll on the Sea Link. Play it free.",
+      "verified_evidence": "本轮于北京时间 2026-12-25 上午核查 @nirmalp07 原帖与试玩地址 https://mumbai-auto.vercel.app/ （HTTP 200，标题「Mumbai Auto」，简介注明在班德拉西区真实街道路网上驾驶嘟嘟车接送乘客）。未实机通关测试。",
+      "score": 9,
+      "notes": "真实城市路网题材的浏览器小游戏，题材鲜明且打开即玩。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "verified_at": "2026-12-25T10:07:27+08:00"
+    },
+    {
+      "id": "builder:2136261467326550391",
+      "title": "Escape from Snoopy’s Doghouse：用 Astra 6.3 十小时打造的圣诞夜逃脱解谜游戏",
+      "summary": "独立开发者借助 Astra 6.3 在十小时内完成复古网页逃脱游戏 Escape from Snoopy’s Doghouse，致敬两千年初经典点击解谜风格，玩家需协助糊涂塌客逃出史努比狗屋，单局流程约二十至四十分钟，浏览器免费即开即玩。",
+      "source_url": "https://x.com/NicHilleary/status/2136261467326550391",
+      "playable_url": "https://escapefromsnoopysdoghouse.com/",
+      "author": "@NicHilleary",
+      "published_at": "2026-12-25T08:43:18+08:00",
+      "author_claim": "I built this Christmas Eve escape game in 10 hours, inspired by early 2000s online escape games. Help Woodstock escape Snoopy’s doghouse! Free to play. 20–40 min.",
+      "verified_evidence": "本轮于北京时间 2026-12-25 上午核查 @NicHilleary 原帖与游戏站点 https://escapefromsnoopysdoghouse.com/ （HTTP 200，标题「Escape from Snoopy’s Doghouse」）。未实机通关测试。",
+      "score": 8,
+      "notes": "圣诞节点题的复古点选逃脱游戏，流程长度完整且有独立域名可直玩。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "verified_at": "2026-12-25T10:07:27+08:00"
+    },
+    {
+      "id": "builder:2136187932348396021",
+      "title": "Petal Post：Merry Shipmas 黑客松作品，在线制作并寄送纸艺花束的创意小站",
+      "summary": "独立开发者为圣诞黑客松 Merry Shipmas 打造创意互动网站 Petal Post，专为无法亲自上门送花的远方思念设计，访客可在网页中亲手组合纸艺花束、写下私人祝福卡片并观看花束绽放成长，直接打开链接即可在线体验。",
+      "source_url": "https://x.com/melabspace/status/2136187932348396021",
+      "playable_url": "https://app.merryshipmas.com/try/petal-post",
+      "author": "@melabspace",
+      "published_at": "2026-12-25T03:51:06+08:00",
+      "author_claim": "Sometimes I wish I could just show up at someone’s door with flowers... So I built Petal Post for when you can’t and submitted it for @nerdconf_ar’s Merry Shipmas hackathon.",
+      "verified_evidence": "本轮于北京时间 2026-12-25 上午核查 @melabspace 原帖及线上体验页 https://app.merryshipmas.com/try/petal-post （HTTP 200，标题「Petal Post · People's Choice · Merry Shipmas」，简介注明可制作纸艺花束与私人卡片）。未实测完整寄送流程。",
+      "score": 8,
+      "notes": "很有温度的创意交互小站，适合作为节日 vibe coding 视觉与互动灵感。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "verified_at": "2026-12-25T10:07:27+08:00"
+    },
+    {
+      "id": "builder:2136255862931181764",
+      "title": "《中山競馬場怪異斬り》：在有马纪念赛马场骑马挥鞭祓除怪异的 3D 网页动作游戏",
+      "summary": "日本独立开发者推出非官方粉丝向 3D 浏览器动作游戏《中山競馬場怪異斬り》，玩家可在年末的中山赛马场内自由步行或骑马驰骋，挥舞祓魔马鞭清除各类赛场怨灵怪异，确保有马纪念大赛顺利举办，打开网页即可免费试玩。",
+      "source_url": "https://x.com/cityinctap/status/2136255862931181764",
+      "playable_url": "https://nakayama-kaii.pages.dev/",
+      "author": "@cityinctap",
+      "published_at": "2026-12-25T08:21:02+08:00",
+      "author_claim": "有馬記念の中山競馬場をまるごと歩いて、馬に乗ってムチで怪異を祓うゲームを作りました! ブラウザで遊べる3Dアクション『中山競馬場怪異斬り 〜有馬記念を開催させろ〜』",
+      "verified_evidence": "本轮于北京时间 2026-12-25 上午核查 @cityinctap 原帖及游戏地址 https://nakayama-kaii.pages.dev/ （HTTP 200，标题「中山競馬場怪異斬り 〜有馬記念を開催させろ〜」，页面描述确认可步行、骑马挥鞭祓除怪异）。未实机通关测试。",
+      "score": 8,
+      "notes": "脑洞极大的年末限定 3D 浏览器动作小游戏，场景与玩法完成度高。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "verified_at": "2026-12-25T10:07:27+08:00"
+    },
+    {
+      "id": "builder:2136250228542148625",
+      "title": "《声優異変》：在闭馆声优资料馆辨认档案与作品异常的 3D 观察型逃脱游戏",
+      "summary": "日本个人开发者打造 3D 观察型网页游戏《声優異変》，玩法致敬出口八号式寻异机制，玩家置身闭馆后的声优资料馆，需要逐一核对四位声优的个人档案与出演作品信息并识破其中潜藏的异常，设法抵达第十展示室完成逃脱。",
+      "source_url": "https://x.com/ferumatchi_kana/status/2136250228542148625",
+      "playable_url": "https://seiyuu-ihen.netlify.app/",
+      "author": "@ferumatchi_kana",
+      "published_at": "2026-12-25T07:58:38+08:00",
+      "author_claim": "声優の出演作品やプロフィールに潜む異変を見抜く3Dゲーム「声優異変」を作りました！あなたは第10展示室までたどり着けますか？",
+      "verified_evidence": "本轮于北京时间 2026-12-25 上午核查 @ferumatchi_kana 原帖与在线试玩页 https://seiyuu-ihen.netlify.app/ （HTTP 200，标题「声優異変 ― 第10展示室 ―」）。未实机通关测试。",
+      "score": 8,
+      "notes": "把「寻找异常」3D 观察游戏嫁接到声优资料馆题材，切入点有趣且可直接试玩。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "verified_at": "2026-12-25T10:07:27+08:00"
+    },
+    {
+      "id": "builder:2136248984113193013",
+      "title": "《星降る夜のサンタ便》：驾驶圣诞雪橇在星空小镇派送礼物的浏览器小游戏",
+      "summary": "独立开发者在圣诞节发布轻量浏览器小游戏《星降る夜のサンタ便》，玩家化身圣诞老人驾驶雪橇掠过星夜小镇，完成派送十份礼物的任务，作者还特别埋设了一项可供玩家发掘解锁的隐藏彩蛋要素，点开网页即可免费体验。",
+      "source_url": "https://x.com/karatto0908/status/2136248984113193013",
+      "playable_url": "https://noel-flight-1224.funnyeave16.chatgpt.site/",
+      "author": "@karatto0908",
+      "published_at": "2026-12-25T07:53:42+08:00",
+      "author_claim": "今日はクリスマスということで、サンタになってソリの上からプレゼントを配るゲーム作りました。隠し要素が一つだけあり、それを解放すると……",
+      "verified_evidence": "本轮于北京时间 2026-12-25 上午核查 @karatto0908 原帖及试玩页 https://noel-flight-1224.funnyeave16.chatgpt.site/ （HTTP 200，标题「星降る夜のサンタ便」，简介注明驾驶雪橇派送 10 份礼物）。未实机通关测试。",
+      "score": 8,
+      "notes": "应景的圣诞节日浏览器小游戏，含隐藏要素，上手门槛低。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "verified_at": "2026-12-25T10:07:27+08:00"
+    }
+  ],
+  "channel_meta": {},
+  "source_meta": {
+    "window_start": "2026-12-24T22:07:14+08:00",
+    "window_end": "2026-12-25T10:02:06+08:00",
+    "slot": "morning",
+    "halfday_script": true,
+    "morning_added": 7,
+    "morning_item_count_before": 0,
+    "ingest_note": "morning append 2026-12-25: added 7 builder; kept prior 0 untouched."
+  }
+}

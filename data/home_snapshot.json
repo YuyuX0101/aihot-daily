@@ -1,163 +1,98 @@
 {
-  "edition_date": "2026-12-24",
-  "edition_url": "e/2026-12-24.html",
+  "edition_date": "2026-12-25",
+  "edition_url": "e/2026-12-25.html",
   "counts": {
-    "daily": 12,
-    "builder": 12,
-    "deals": 6
+    "daily": 7,
+    "builder": 7,
+    "deals": 3
   },
   "builder_items": [
     {
-      "id": "builder:2135862755718828092",
-      "title": "Vault：可被 AI Agent 通过 MCP 检索的 Mac 设计灵感收藏库",
-      "author": "@ignaprados",
-      "source_url": "https://x.com/ignaprados/status/2135862755718828092",
-      "playable_url": "https://addtovault.com/",
+      "id": "builder:2136190854264205633",
+      "title": "Mumbai Auto：基于真实班德拉街景路网的孟买嘟嘟车浏览器小游戏",
+      "author": "@nirmalp07",
+      "source_url": "https://x.com/nirmalp07/status/2136190854264205633",
+      "playable_url": "https://mumbai-auto.vercel.app/",
       "repo_url": null,
-      "published_beijing": "2026-12-24 06:18 北京时间",
+      "published_beijing": "2026-12-25 04:02 北京时间",
       "verification_tags": [
         "author_claim",
         "untested"
       ]
     },
     {
-      "id": "builder:2135893215014539274",
-      "title": "ラーメンの湯切りを極めろ：零外部库纯 WebGL2 的拉面甩水浏览器小游戏",
-      "author": "@toride_life",
-      "source_url": "https://x.com/toride_life/status/2135893215014539274",
-      "playable_url": "https://ramen.toride-life.workers.dev/",
+      "id": "builder:2136212986239013133",
+      "title": "Her：Three.js 还原电影《她》房间并嵌入实时 AI Agent 的开源 Demo",
+      "author": "@coltonpadden",
+      "source_url": "https://x.com/coltonpadden/status/2136212986239013133",
+      "playable_url": "https://github.com/cmpadden/her",
       "repo_url": null,
-      "published_beijing": "2026-12-24 08:20 北京时间",
+      "published_beijing": "2026-12-25 05:30 北京时间",
       "verification_tags": [
         "author_claim",
         "untested"
       ]
     },
     {
-      "id": "builder:2135983428591812779",
-      "title": "Éclipse：用 Three.js 与自研面部动画系统打造的废弃夜店 3D 浏览器探索 Demo",
-      "author": "@alexfredo87",
-      "source_url": "https://x.com/alexfredo87/status/2135983428591812779",
-      "playable_url": "https://eclipse.al3d.chatgpt.site/",
+      "id": "builder:2136187932348396021",
+      "title": "Petal Post：Merry Shipmas 黑客松作品，在线制作并寄送纸艺花束的创意小站",
+      "author": "@melabspace",
+      "source_url": "https://x.com/melabspace/status/2136187932348396021",
+      "playable_url": "https://app.merryshipmas.com/try/petal-post",
       "repo_url": null,
-      "published_beijing": "2026-12-24 14:18 北京时间",
+      "published_beijing": "2026-12-25 03:51 北京时间",
       "verification_tags": [
         "author_claim",
         "untested"
       ]
     },
     {
-      "id": "builder:2135750115222757378",
-      "title": "/dopedesign：一行命令消除 AI 生成网站模板感的开源设计 Skill",
-      "author": "@AyanEvenKnow",
-      "source_url": "https://x.com/AyanEvenKnow/status/2135750115222757378",
-      "playable_url": "https://github.com/cheesesocrates/dopedesign",
+      "id": "builder:2136248984113193013",
+      "title": "《星降る夜のサンタ便》：驾驶圣诞雪橇在星空小镇派送礼物的浏览器小游戏",
+      "author": "@karatto0908",
+      "source_url": "https://x.com/karatto0908/status/2136248984113193013",
+      "playable_url": "https://noel-flight-1224.funnyeave16.chatgpt.site/",
       "repo_url": null,
-      "published_beijing": "2026-12-23 22:51 北京时间",
+      "published_beijing": "2026-12-25 07:53 北京时间",
       "verification_tags": [
         "author_claim",
         "untested"
       ]
     },
     {
-      "id": "builder:2135856090591932829",
-      "title": "Heron：先自我复核再发评论的低噪点 AI 代码审查工具",
-      "author": "@TayCode",
-      "source_url": "https://x.com/TayCode/status/2135856090591932829",
-      "playable_url": "https://useheron.dev/",
+      "id": "builder:2136250228542148625",
+      "title": "《声優異変》：在闭馆声优资料馆辨认档案与作品异常的 3D 观察型逃脱游戏",
+      "author": "@ferumatchi_kana",
+      "source_url": "https://x.com/ferumatchi_kana/status/2136250228542148625",
+      "playable_url": "https://seiyuu-ihen.netlify.app/",
       "repo_url": null,
-      "published_beijing": "2026-12-24 05:52 北京时间",
+      "published_beijing": "2026-12-25 07:58 北京时间",
       "verification_tags": [
         "author_claim",
         "untested"
       ]
     },
     {
-      "id": "builder:2135917283906334726",
-      "title": "ピントを保て：把焦点稳在金色合焦区的魔性浏览器对焦小游戏",
-      "author": "@randikadr",
-      "source_url": "https://x.com/randikadr/status/2135917283906334726",
-      "playable_url": "https://lnk-to.com/p/pinto",
+      "id": "builder:2136255862931181764",
+      "title": "《中山競馬場怪異斬り》：在有马纪念赛马场骑马挥鞭祓除怪异的 3D 网页动作游戏",
+      "author": "@cityinctap",
+      "source_url": "https://x.com/cityinctap/status/2136255862931181764",
+      "playable_url": "https://nakayama-kaii.pages.dev/",
       "repo_url": null,
-      "published_beijing": "2026-12-24 09:55 北京时间",
+      "published_beijing": "2026-12-25 08:21 北京时间",
       "verification_tags": [
         "author_claim",
         "untested"
       ]
     },
     {
-      "id": "builder:2135939490816688602",
-      "title": "Human vs AI：10 轮辨别创业路演与代码片段是人写还是 AI 写的网页小游戏",
-      "author": "@DeepStarts",
-      "source_url": "https://x.com/DeepStarts/status/2135939490816688602",
-      "playable_url": "https://human-vs-ai.madewithpwr.com/",
+      "id": "builder:2136261467326550391",
+      "title": "Escape from Snoopy’s Doghouse：用 Astra 6.3 十小时打造的圣诞夜逃脱解谜游戏",
+      "author": "@NicHilleary",
+      "source_url": "https://x.com/NicHilleary/status/2136261467326550391",
+      "playable_url": "https://escapefromsnoopysdoghouse.com/",
       "repo_url": null,
-      "published_beijing": "2026-12-24 11:23 北京时间",
-      "verification_tags": [
-        "author_claim",
-        "untested"
-      ]
-    },
-    {
-      "id": "builder:2136033523773460892",
-      "title": "The Sea Above：天空是倒置海底的 Three.js 放风筝钓海怪创意浏览器游戏",
-      "author": "@Jasper_sjk",
-      "source_url": "https://x.com/Jasper_sjk/status/2136033523773460892",
-      "playable_url": "https://meshy.land/games/the-sea-above-enekwkpatnvw",
-      "repo_url": null,
-      "published_beijing": "2026-12-24 17:37 北京时间",
-      "verification_tags": [
-        "author_claim",
-        "untested"
-      ]
-    },
-    {
-      "id": "builder:2136064520648860112",
-      "title": "ExportSheet：100% 浏览器本地解析银行对账单 PDF 转 Excel 与财务格式的实用工具",
-      "author": "@hannahbships",
-      "source_url": "https://x.com/hannahbships/status/2136064520648860112",
-      "playable_url": "https://exportsheet.com/",
-      "repo_url": null,
-      "published_beijing": "2026-12-24 19:40 北京时间",
-      "verification_tags": [
-        "author_claim",
-        "untested"
-      ]
-    },
-    {
-      "id": "builder:2136083609551270007",
-      "title": "茶屋へ急げ：为 1982 年经典微机 MZ-700 打造的复古长腿烧水壶浏览器小游戏",
-      "author": "@punkppp",
-      "source_url": "https://x.com/punkppp/status/2136083609551270007",
-      "playable_url": "https://claude.ai/artifact/41sAnmed3358nNjnSKqn3q",
-      "repo_url": null,
-      "published_beijing": "2026-12-24 20:56 北京时间",
-      "verification_tags": [
-        "author_claim",
-        "untested"
-      ]
-    },
-    {
-      "id": "builder:2135792507770311030",
-      "title": "Pizza Delivery Drift：免下载即玩的 20 城 3D 漂移送披萨浏览器游戏",
-      "author": "@undercoveredtv",
-      "source_url": "https://x.com/undercoveredtv/status/2135792507770311030",
-      "playable_url": "https://playgama.ai/play/hqx5bcwsg6jpks",
-      "repo_url": null,
-      "published_beijing": "2026-12-24 01:39 北京时间",
-      "verification_tags": [
-        "author_claim",
-        "untested"
-      ]
-    },
-    {
-      "id": "builder:2136090970051743959",
-      "title": "Jelly Bounce：单键抓落地时机、把果冻小鸡一路弹向月球的浏览器小游戏",
-      "author": "@Guanlio_0",
-      "source_url": "https://x.com/Guanlio_0/status/2136090970051743959",
-      "playable_url": "https://flowforgelab.xyz/games/Jelly-Bounce.html",
-      "repo_url": null,
-      "published_beijing": "2026-12-24 21:25 北京时间",
+      "published_beijing": "2026-12-25 08:43 北京时间",
       "verification_tags": [
         "author_claim",
         "untested"
@@ -166,9 +101,9 @@
   ],
   "deals_empty_message": "本次未找到同时满足最近12小时新鲜度与可核验要求的新优惠（不等于全网无优惠）。",
   "daily_empty_message": "当日暂无 AI 动态生成结果。",
-  "legacy_daily_url": "2026-12-24.html",
-  "daily_source_date": "2026-12-24",
+  "legacy_daily_url": "2026-12-25.html",
+  "daily_source_date": "2026-12-25",
   "daily_ingest_source": "aihot-news-api-v1-dailies",
-  "daily_official_page": "https://aihot.news/daily/2026-12-24",
-  "note": "网站预览：完整结果在期次页。日报栏目日期=2026-12-24（AIHOT 第三方汇总转载，未独立核验）；官方页=https://aihot.news/daily/2026-12-24。统一飞书摘要发送与生产切流尚未启用。"
+  "daily_official_page": "https://aihot.news/daily/2026-12-25",
+  "note": "网站预览：完整结果在期次页。日报栏目日期=2026-12-25（AIHOT 第三方汇总转载，未独立核验）；官方页=https://aihot.news/daily/2026-12-25。统一飞书摘要发送与生产切流尚未启用。"
 }
