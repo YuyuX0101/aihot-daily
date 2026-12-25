@@ -3,8 +3,8 @@
   "edition_url": "e/2026-12-25.html",
   "counts": {
     "daily": 7,
-    "builder": 7,
-    "deals": 3
+    "builder": 14,
+    "deals": 5
   },
   "builder_items": [
     {
@@ -28,6 +28,32 @@
       "playable_url": "https://github.com/cmpadden/her",
       "repo_url": null,
       "published_beijing": "2026-12-25 05:30 北京时间",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ]
+    },
+    {
+      "id": "builder:2136436015065907335",
+      "title": "labs.computer：面向人类与 AI Agent 的 CC0 开源实验室参数化硬件编译器",
+      "author": "@WrongNebula",
+      "source_url": "https://x.com/WrongNebula/status/2136436015065907335",
+      "playable_url": "https://labs.computer/",
+      "repo_url": null,
+      "published_beijing": "2026-12-25 20:16 北京时间",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ]
+    },
+    {
+      "id": "builder:2136441059643146269",
+      "title": "Jerusalem 3D：用 Claude Opus 5.6 与 Three.js 打造的 3D 耶路撒冷浏览器漫游",
+      "author": "@HodTzdaka",
+      "source_url": "https://x.com/HodTzdaka/status/2136441059643146269",
+      "playable_url": "https://jerusalem3d.com/",
+      "repo_url": null,
+      "published_beijing": "2026-12-25 20:36 北京时间",
       "verification_tags": [
         "author_claim",
         "untested"
@@ -93,6 +119,71 @@
       "playable_url": "https://escapefromsnoopysdoghouse.com/",
       "repo_url": null,
       "published_beijing": "2026-12-25 08:43 北京时间",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ]
+    },
+    {
+      "id": "builder:2136368203442061557",
+      "title": "Canopy：在东京一个街区种树 40 年的每日策略小游戏，映射真实碳汇逻辑",
+      "author": "@nickkovac",
+      "source_url": "https://x.com/nickkovac/status/2136368203442061557",
+      "playable_url": "https://games.nickkovac.dev/canopy/",
+      "repo_url": null,
+      "published_beijing": "2026-12-25 15:47 北京时间",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ]
+    },
+    {
+      "id": "builder:2136427663518749046",
+      "title": "Smash Roomm：支持 VR、桌面与移动端的 WebXR 浏览器 3D 发泄屋小游戏",
+      "author": "@MohitToshniwal",
+      "source_url": "https://x.com/MohitToshniwal/status/2136427663518749046",
+      "playable_url": "https://smashroomm.vercel.app/",
+      "repo_url": null,
+      "published_beijing": "2026-12-25 19:43 北京时间",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ]
+    },
+    {
+      "id": "builder:2136428697817170336",
+      "title": "Pencil Mechs 提示词：单条 Prompt 生成手绘彩铅方格本风格 3D 机甲对战游戏",
+      "author": "@vib3coded",
+      "source_url": "https://x.com/vib3coded/status/2136428697817170336",
+      "playable_url": "https://x.com/vib3coded/status/2136428697817170336",
+      "repo_url": null,
+      "published_beijing": "2026-12-25 19:47 北京时间",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ]
+    },
+    {
+      "id": "builder:2136448845479567389",
+      "title": "《寝てる議員を起こすだけ》：叫醒议会打瞌睡议员的脑洞日语浏览器小游戏",
+      "author": "@topo_sys",
+      "source_url": "https://x.com/topo_sys/status/2136448845479567389",
+      "playable_url": "https://topo-tools.pages.dev/kokkai/",
+      "repo_url": null,
+      "published_beijing": "2026-12-25 21:07 北京时间",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ]
+    },
+    {
+      "id": "builder:2136451671429632488",
+      "title": "Halfturn：用硬币旋开外壳、随滚动拆解 7 大部件的 Three.js 3D 概念耳机站",
+      "author": "@Ritesh5969",
+      "source_url": "https://x.com/Ritesh5969/status/2136451671429632488",
+      "playable_url": "https://halfturn-headphones.vercel.app/",
+      "repo_url": null,
+      "published_beijing": "2026-12-25 21:19 北京时间",
       "verification_tags": [
         "author_claim",
         "untested"

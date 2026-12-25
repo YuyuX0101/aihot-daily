@@ -1,6 +1,6 @@
 {
   "edition_date": "2026-12-25",
-  "updated_at": "2026-12-25T02:07:31Z",
+  "updated_at": "2026-12-25T14:20:41Z",
   "channels": {
     "daily": {
       "items": [
@@ -240,6 +240,42 @@
           "verified_at": "2026-12-25T10:07:27+08:00"
         },
         {
+          "id": "builder:2136436015065907335",
+          "title": "labs.computer：面向人类与 AI Agent 的 CC0 开源实验室参数化硬件编译器",
+          "summary": "独立开发者开源 CC0 协议参数化硬件编译器 labs.computer，面向实验室自动化、光学器件、低温设备与机器人工作单元，既可供人类也可由 AI Agent 调用，基于厂商规格确定性编译输出可直接 3D 打印的水密 CAD 文件。",
+          "source_url": "https://x.com/WrongNebula/status/2136436015065907335",
+          "playable_url": "https://labs.computer/",
+          "author": "@WrongNebula",
+          "published_at": "2026-12-25T20:16:53+08:00",
+          "author_claim": "labs.computer is an open-source (CC0) parametric hardware compiler for lab automation, optics, and robotics workcells built for both humans and AI agents. Every part compiles deterministically from verified manufacturer specs into watertight print-ready CAD (.3mf, .stl).",
+          "verified_evidence": "本轮于北京时间 2026-12-25 晚间核查 @WrongNebula 原帖及项目官网 https://labs.computer/ （HTTP 200，标题「labs.computer」，页面标注 CC0-1.0 开源）。未本地运行 CAD 编译链路实测。",
+          "score": 9,
+          "notes": "把 AI Agent 工具链延伸到物理硬件与实验室夹具编译，切入点非常硬核。",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "verified_at": "2026-12-25T22:20:23+08:00"
+        },
+        {
+          "id": "builder:2136441059643146269",
+          "title": "Jerusalem 3D：用 Claude Opus 5.6 与 Three.js 打造的 3D 耶路撒冷浏览器漫游",
+          "summary": "独立开发者借助 Claude Opus 5.6 与 Three.js、TypeScript 在浏览器中复刻可游玩 3D 耶路撒冷，基于开放地图数据构建 22,869 栋建筑、1,082 公里道路与 128,022 棵树木，支持骑行或化身老鹰俯瞰地标并切换黄金时刻与夜景。",
+          "source_url": "https://x.com/HodTzdaka/status/2136441059643146269",
+          "playable_url": "https://jerusalem3d.com/",
+          "author": "@HodTzdaka",
+          "published_at": "2026-12-25T20:36:56+08:00",
+          "author_claim": "Built a playable 3D Jerusalem in the browser with Claude Opus 5.6. 22,869 buildings, 1,082 km of streets and paths, 128,022 trees and 55,148 parked cars. Three.js + TypeScript, no game engine.",
+          "verified_evidence": "本轮于北京时间 2026-12-25 晚间核查 @HodTzdaka 原帖及演示站 https://jerusalem3d.com/ （HTTP 200，标题「Jerusalem 3D」）。未深度游玩实测全图性能。",
+          "score": 9,
+          "notes": "无游戏引擎纯 Three.js + 开放地理数据实现的城市级 3D 漫游，视觉与完成度都很高。",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "verified_at": "2026-12-25T22:20:23+08:00"
+        },
+        {
           "id": "builder:2136187932348396021",
           "title": "Petal Post：Merry Shipmas 黑客松作品，在线制作并寄送纸艺花束的创意小站",
           "summary": "独立开发者为圣诞黑客松 Merry Shipmas 打造创意互动网站 Petal Post，专为无法亲自上门送花的远方思念设计，访客可在网页中亲手组合纸艺花束、写下私人祝福卡片并观看花束绽放成长，直接打开链接即可在线体验。",
@@ -328,6 +364,96 @@
             "untested"
           ],
           "verified_at": "2026-12-25T10:07:27+08:00"
+        },
+        {
+          "id": "builder:2136368203442061557",
+          "title": "Canopy：在东京一个街区种树 40 年的每日策略小游戏，映射真实碳汇逻辑",
+          "summary": "独立开发者制作每日解谜策略网页游戏 Canopy，让玩家在东京单个街区持续种树 40 年，并抵御热浪与台风等极端天气考验；作者借此直观呈现真实碳汇项目只按存活树木而非种植数量付费的底层机制。",
+          "source_url": "https://x.com/nickkovac/status/2136368203442061557",
+          "playable_url": "https://games.nickkovac.dev/canopy/",
+          "author": "@nickkovac",
+          "published_at": "2026-12-25T15:47:26+08:00",
+          "author_claim": "I made a small browser game: grow street trees on one Tokyo block for 40 years. Most players lose half their saplings by year 10. Real tree-planting carbon credits work the same way: they pay for trees still standing, not trees planted.",
+          "verified_evidence": "本轮于北京时间 2026-12-25 晚间核查 @nickkovac 原帖及游戏页 https://games.nickkovac.dev/canopy/ （HTTP 200，标题「Canopy · Grow a city block for 40 years」）。未完整通关 40 年周期实测。",
+          "score": 8,
+          "notes": "选题克制且有科普巧思的每日小游戏，机制简单但耐玩。",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "verified_at": "2026-12-25T22:20:23+08:00"
+        },
+        {
+          "id": "builder:2136427663518749046",
+          "title": "Smash Roomm：支持 VR、桌面与移动端的 WebXR 浏览器 3D 发泄屋小游戏",
+          "summary": "独立开发者基于 WebXR 与 Three.js 制作免费浏览器 3D 发泄屋游戏 Smash Roomm，无需安装即可在 VR 头显、桌面端和手机端直接开玩，玩家可拿起球棒或大锤砸碎电视、西瓜、街机和马桶等道具释放压力。",
+          "source_url": "https://x.com/MohitToshniwal/status/2136427663518749046",
+          "playable_url": "https://smashroomm.vercel.app/",
+          "author": "@MohitToshniwal",
+          "published_at": "2026-12-25T19:43:42+08:00",
+          "author_claim": "I built Smash Roomm, a smash room game for VR, desktop and mobile. Grab a bat or a sledgehammer and wreck TVs, watermelons, an arcade cabinet and one very unlucky toilet. Free in your browser, no install.",
+          "verified_evidence": "本轮于北京时间 2026-12-25 晚间核查 @MohitToshniwal 原帖及试玩页 https://smashroomm.vercel.app/ （HTTP 200，标题「Smash Roomm: a VR smash room in your browser」）。未在 VR 头显内实测。",
+          "score": 8,
+          "notes": "开箱即玩的跨端 WebXR 休闲解压作品，适合短平快试玩。",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "verified_at": "2026-12-25T22:20:23+08:00"
+        },
+        {
+          "id": "builder:2136428697817170336",
+          "title": "Pencil Mechs 提示词：单条 Prompt 生成手绘彩铅方格本风格 3D 机甲对战游戏",
+          "summary": "创作者分享完整单条游戏生成提示词，指导编程模型从零构建名为 Pencil Mechs 的 3D 步行机甲对战游戏，并将整体美术风格限定为暖米色校园方格作业本上的彩色铅笔手绘质感，适合直接复制到前沿编程模型复现。",
+          "source_url": "https://x.com/vib3coded/status/2136428697817170336",
+          "playable_url": "https://x.com/vib3coded/status/2136428697817170336",
+          "author": "@vib3coded",
+          "published_at": "2026-12-25T19:47:49+08:00",
+          "author_claim": "PROMPT: Build \"Pencil Mechs\" from scratch — a complete, playable 3D walking-robot combat game rendered entirely as a handmade colored-pencil illustration on squared notebook paper.",
+          "verified_evidence": "本轮于北京时间 2026-12-25 晚间核查 @vib3coded 原帖（含完整美术方向与玩法提示词）。未在本地模型中复现运行。",
+          "score": 8,
+          "notes": "风格定义清晰、可直接抄作业的创意 3D 小游戏 Prompt。",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "verified_at": "2026-12-25T22:20:23+08:00"
+        },
+        {
+          "id": "builder:2136448845479567389",
+          "title": "《寝てる議員を起こすだけ》：叫醒议会打瞌睡议员的脑洞日语浏览器小游戏",
+          "summary": "日本个人开发者上线免费浏览器整活小游戏《寝てる議員を起こすだけ》，玩法是把架空议会里打瞌睡的议员逐一叫醒，但动静越闹越大甚至会把人拍上天花板，关卡结尾还能选择宽恕或拍打议长，喜剧效果拉满。",
+          "source_url": "https://x.com/topo_sys/status/2136448845479567389",
+          "playable_url": "https://topo-tools.pages.dev/kokkai/",
+          "author": "@topo_sys",
+          "published_at": "2026-12-25T21:07:52+08:00",
+          "author_claim": "寝てる議員をそっと起こすだけのゲームを作りました！（バシーン）最後は議長をしばくか許すか選べます。",
+          "verified_evidence": "本轮于北京时间 2026-12-25 晚间核查 @topo_sys 原帖及游戏页 https://topo-tools.pages.dev/kokkai/ （HTTP 200，标题「寝てる議員を起こすだけ｜無料ブラウザゲーム」）。未完整游玩实测。",
+          "score": 8,
+          "notes": "短小魔性的日区个人创意小游戏，即开即玩。",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "verified_at": "2026-12-25T22:20:23+08:00"
+        },
+        {
+          "id": "builder:2136451671429632488",
+          "title": "Halfturn：用硬币旋开外壳、随滚动拆解 7 大部件的 Three.js 3D 概念耳机站",
+          "summary": "前端开发者用 Three.js 制作虚构耳机品牌 Halfturn 的 3D 概念产品页，进入页面可模拟用硬币旋开耳机壳体，并随着页面滚动将内部 7 个精密组件逐一展开呈现，是极佳的创意交互与产品展示页参考案例。",
+          "source_url": "https://x.com/Ritesh5969/status/2136451671429632488",
+          "playable_url": "https://halfturn-headphones.vercel.app/",
+          "author": "@Ritesh5969",
+          "published_at": "2026-12-25T21:19:06+08:00",
+          "author_claim": "i made a 3d headphone site for practice. open it with a coin and all 7 parts come out as you scroll. built with Three.js, the brand is made up.",
+          "verified_evidence": "本轮于北京时间 2026-12-25 晚间核查 @Ritesh5969 原帖及在线站点 https://halfturn-headphones.vercel.app/ （HTTP 200，标题「Halfturn, headphones that open with a coin」）。未实测移动端交互帧率。",
+          "score": 8,
+          "notes": "交互巧思突出，适合作为 vibe coding 3D 产品着陆页的视觉灵感。",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "verified_at": "2026-12-25T22:20:23+08:00"
         }
       ],
       "sources": [
@@ -335,17 +461,24 @@
           "source": "halfday-script",
           "generated_at": "2026-12-25T10:07:27+08:00",
           "item_count": 7
+        },
+        {
+          "source": "halfday-script",
+          "generated_at": "2026-12-25T22:20:23+08:00",
+          "item_count": 14
         }
       ],
       "meta": {
         "source_meta": {
-          "window_start": "2026-12-24T22:07:14+08:00",
-          "window_end": "2026-12-25T10:02:06+08:00",
-          "slot": "morning",
+          "window_start": "2026-12-25T10:02:06+08:00",
+          "window_end": "2026-12-25T22:08:18+08:00",
+          "slot": "evening",
           "halfday_script": true,
           "morning_added": 7,
           "morning_item_count_before": 0,
-          "ingest_note": "morning append 2026-12-25: added 7 builder; kept prior 0 untouched."
+          "ingest_note": "evening append 2026-12-25: added 7 builder; kept prior 7 untouched.",
+          "evening_added": 7,
+          "evening_item_count_before": 7
         },
         "ingest_source": "halfday-script"
       }
@@ -374,6 +507,29 @@
             "restrictions": "仅限新 Factory Pro 用户；既有订阅用户是否享受双倍上限及活动结束后自动续费规则原帖未说明（待核验）。"
           },
           "verified_at": "2026-12-25T10:07:27+08:00"
+        },
+        {
+          "id": "deal:2136138812992725162",
+          "title": "Perplexity 圣诞假期编程额度：Mac 客户端与 CLI 付费用户获赠 10 万 Credits（截至北京时间 2027-01-03 15:59）",
+          "summary": "Perplexity CEO Aravind Srinivas 宣布向所有 Perplexity Mac 客户端与 CLI 付费订阅用户发放 100,000 假期编程积分（社区反馈价值约千美元），有效期至太平洋时间 2027 年 1 月 2 日 23:59，即北京时间 1 月 3 日 15:59。",
+          "source_url": "https://x.com/AravSrinivas/status/2136138812992725162",
+          "playable_url": "https://www.perplexity.ai/help-center/en/articles/13838041-how-credits-work",
+          "author": "@AravSrinivas（Perplexity CEO）",
+          "published_at": "2026-12-25T00:35:55+08:00",
+          "author_claim": "We've given 100,000 credits to all Perplexity Mac App and CLI paying users (applies till Jan 2nd, 11:59 PM PT). Enjoy coding with Perplexity over the holidays!",
+          "verified_evidence": "本轮于北京时间 2026-12-25 晚间核查 Perplexity CEO @AravSrinivas 官方原帖（2026-12-25 00:35 北京时间发布）及社区多条付费用户实测反馈；官方帮助中心链接返回 HTTP 403 未能直接抓取正文，未实测账户到账。",
+          "score": 9,
+          "notes": "C 类高价值订阅新增假期权益；仅限已有付费用户，不建议免费用户盲目为此升级。",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "deal": {
+            "threshold": "仅限 Perplexity 付费订阅用户（Pro/Max 等）且使用 Mac 客户端或 CLI；免费账号不可领（Windows 客户端是否同步适用原帖未提，待核验）。",
+            "deadline": "2027-01-03 15:59（北京时间）",
+            "restrictions": "仅限假期编程积分限时使用，具体各模型积分消耗换算标准及新开通付费用户是否立即可获赠原帖未详述（待核验）。"
+          },
+          "verified_at": "2026-12-25T22:20:23+08:00"
         },
         {
           "id": "deal:2136115095973532103",
@@ -420,6 +576,29 @@
             "restrictions": "并非完全免费，仍按折后 API Token 单价计费；仅限 Mistral 5 Flash 与 Mistral 5 Nano 两款模型。"
           },
           "verified_at": "2026-12-25T10:07:27+08:00"
+        },
+        {
+          "id": "deal:2136412202299195682",
+          "title": "WorkBuddy 圣诞互动福利：邀请好友生成圣诞视频/图片双方各得 300 Credits（含社媒晒图抽奖）",
+          "summary": "WorkBuddy 官方推出圣诞图片与视频生成活动：用户使用 WorkBuddy 制作圣诞作品并分享专属链接，好友通过链接完成创作后双方各可在应用内领取 300 Credits；带 #WorkBuddyXmas 标签并 @WorkBuddy_AI 晒图还可参与额外大额积分抽奖。",
+          "source_url": "https://x.com/WorkBuddy_AI/status/2136412202299195682",
+          "playable_url": "https://www.workbuddy.ai/act/christmas?from=web",
+          "author": "@WorkBuddy_AI（WorkBuddy 官方）",
+          "published_at": "2026-12-25T18:42:16+08:00",
+          "author_claim": "Create your holiday video or image with WorkBuddy. When a friend creates theirs through your link, you both get 300 credits to claim in-app! Share using #WorkBuddyXmas and tag @WorkBuddy_AI for a chance to get picked for extra big credits.",
+          "verified_evidence": "本轮于北京时间 2026-12-25 晚间核查 @WorkBuddy_AI 官方原帖及其回复中的活动入口 https://www.workbuddy.ai/act/christmas?from=web ；条款页抓取超时未能读取全文，未实测邀请领积分流程。",
+          "score": 7,
+          "notes": "A 类官方节日拉新赠额与社媒抽奖活动；注意额外大额积分为抽奖形式且名额未公布。",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "deal": {
+            "threshold": "需在 WorkBuddy 生成圣诞图片/视频并通过专属链接邀请好友完成创作，双方各得 300 Credits；额外大额积分为社媒带标签抽奖（抽奖名额与中奖率原帖未公布，待核验）。",
+            "deadline": "未注明截止日期（待核验，以活动页为准）",
+            "restrictions": "300 Credits 需在应用内领取；积分有效期、单账号邀请人数上限及地区限制待核验。"
+          },
+          "verified_at": "2026-12-25T22:20:23+08:00"
         }
       ],
       "sources": [
@@ -427,20 +606,27 @@
           "source": "halfday-script",
           "generated_at": "2026-12-25T10:07:27+08:00",
           "item_count": 3
+        },
+        {
+          "source": "halfday-script",
+          "generated_at": "2026-12-25T22:20:23+08:00",
+          "item_count": 5
         }
       ],
       "meta": {
-        "empty_message": "本次未找到同时满足最近12小时新鲜度与可核验要求的新优惠（不等于全网无优惠）。",
         "source_meta": {
-          "window_start": "2026-12-24T22:07:14+08:00",
-          "window_end": "2026-12-25T10:02:06+08:00",
-          "slot": "morning",
+          "window_start": "2026-12-25T10:02:06+08:00",
+          "window_end": "2026-12-25T22:08:18+08:00",
+          "slot": "evening",
           "halfday_script": true,
           "morning_added": 3,
           "morning_item_count_before": 0,
-          "ingest_note": "morning append 2026-12-25: added 3 deals; kept prior 0 untouched."
+          "ingest_note": "evening append 2026-12-25: added 2 deals; kept prior 3 untouched.",
+          "evening_added": 2,
+          "evening_item_count_before": 3
         },
-        "ingest_source": "halfday-script"
+        "ingest_source": "halfday-script",
+        "empty_message": "本次未找到同时满足最近12小时新鲜度与可核验要求的新优惠（不等于全网无优惠）。"
       }
     }
   }

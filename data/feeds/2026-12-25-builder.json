@@ -3,7 +3,7 @@
   "edition_date": "2026-12-25",
   "channel": "builder",
   "source": "halfday-script",
-  "generated_at": "2026-12-25T10:07:27+08:00",
+  "generated_at": "2026-12-25T22:20:23+08:00",
   "items": [
     {
       "id": "builder:2136212986239013133",
@@ -130,16 +130,144 @@
         "untested"
       ],
       "verified_at": "2026-12-25T10:07:27+08:00"
+    },
+    {
+      "id": "builder:2136441059643146269",
+      "title": "Jerusalem 3D：用 Claude Opus 5.6 与 Three.js 打造的 3D 耶路撒冷浏览器漫游",
+      "summary": "独立开发者借助 Claude Opus 5.6 与 Three.js、TypeScript 在浏览器中复刻可游玩 3D 耶路撒冷，基于开放地图数据构建 22,869 栋建筑、1,082 公里道路与 128,022 棵树木，支持骑行或化身老鹰俯瞰地标并切换黄金时刻与夜景。",
+      "source_url": "https://x.com/HodTzdaka/status/2136441059643146269",
+      "playable_url": "https://jerusalem3d.com/",
+      "author": "@HodTzdaka",
+      "published_at": "2026-12-25T20:36:56+08:00",
+      "author_claim": "Built a playable 3D Jerusalem in the browser with Claude Opus 5.6. 22,869 buildings, 1,082 km of streets and paths, 128,022 trees and 55,148 parked cars. Three.js + TypeScript, no game engine.",
+      "verified_evidence": "本轮于北京时间 2026-12-25 晚间核查 @HodTzdaka 原帖及演示站 https://jerusalem3d.com/ （HTTP 200，标题「Jerusalem 3D」）。未深度游玩实测全图性能。",
+      "score": 9,
+      "notes": "无游戏引擎纯 Three.js + 开放地理数据实现的城市级 3D 漫游，视觉与完成度都很高。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "verified_at": "2026-12-25T22:20:23+08:00"
+    },
+    {
+      "id": "builder:2136436015065907335",
+      "title": "labs.computer：面向人类与 AI Agent 的 CC0 开源实验室参数化硬件编译器",
+      "summary": "独立开发者开源 CC0 协议参数化硬件编译器 labs.computer，面向实验室自动化、光学器件、低温设备与机器人工作单元，既可供人类也可由 AI Agent 调用，基于厂商规格确定性编译输出可直接 3D 打印的水密 CAD 文件。",
+      "source_url": "https://x.com/WrongNebula/status/2136436015065907335",
+      "playable_url": "https://labs.computer/",
+      "author": "@WrongNebula",
+      "published_at": "2026-12-25T20:16:53+08:00",
+      "author_claim": "labs.computer is an open-source (CC0) parametric hardware compiler for lab automation, optics, and robotics workcells built for both humans and AI agents. Every part compiles deterministically from verified manufacturer specs into watertight print-ready CAD (.3mf, .stl).",
+      "verified_evidence": "本轮于北京时间 2026-12-25 晚间核查 @WrongNebula 原帖及项目官网 https://labs.computer/ （HTTP 200，标题「labs.computer」，页面标注 CC0-1.0 开源）。未本地运行 CAD 编译链路实测。",
+      "score": 9,
+      "notes": "把 AI Agent 工具链延伸到物理硬件与实验室夹具编译，切入点非常硬核。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "verified_at": "2026-12-25T22:20:23+08:00"
+    },
+    {
+      "id": "builder:2136451671429632488",
+      "title": "Halfturn：用硬币旋开外壳、随滚动拆解 7 大部件的 Three.js 3D 概念耳机站",
+      "summary": "前端开发者用 Three.js 制作虚构耳机品牌 Halfturn 的 3D 概念产品页，进入页面可模拟用硬币旋开耳机壳体，并随着页面滚动将内部 7 个精密组件逐一展开呈现，是极佳的创意交互与产品展示页参考案例。",
+      "source_url": "https://x.com/Ritesh5969/status/2136451671429632488",
+      "playable_url": "https://halfturn-headphones.vercel.app/",
+      "author": "@Ritesh5969",
+      "published_at": "2026-12-25T21:19:06+08:00",
+      "author_claim": "i made a 3d headphone site for practice. open it with a coin and all 7 parts come out as you scroll. built with Three.js, the brand is made up.",
+      "verified_evidence": "本轮于北京时间 2026-12-25 晚间核查 @Ritesh5969 原帖及在线站点 https://halfturn-headphones.vercel.app/ （HTTP 200，标题「Halfturn, headphones that open with a coin」）。未实测移动端交互帧率。",
+      "score": 8,
+      "notes": "交互巧思突出，适合作为 vibe coding 3D 产品着陆页的视觉灵感。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "verified_at": "2026-12-25T22:20:23+08:00"
+    },
+    {
+      "id": "builder:2136427663518749046",
+      "title": "Smash Roomm：支持 VR、桌面与移动端的 WebXR 浏览器 3D 发泄屋小游戏",
+      "summary": "独立开发者基于 WebXR 与 Three.js 制作免费浏览器 3D 发泄屋游戏 Smash Roomm，无需安装即可在 VR 头显、桌面端和手机端直接开玩，玩家可拿起球棒或大锤砸碎电视、西瓜、街机和马桶等道具释放压力。",
+      "source_url": "https://x.com/MohitToshniwal/status/2136427663518749046",
+      "playable_url": "https://smashroomm.vercel.app/",
+      "author": "@MohitToshniwal",
+      "published_at": "2026-12-25T19:43:42+08:00",
+      "author_claim": "I built Smash Roomm, a smash room game for VR, desktop and mobile. Grab a bat or a sledgehammer and wreck TVs, watermelons, an arcade cabinet and one very unlucky toilet. Free in your browser, no install.",
+      "verified_evidence": "本轮于北京时间 2026-12-25 晚间核查 @MohitToshniwal 原帖及试玩页 https://smashroomm.vercel.app/ （HTTP 200，标题「Smash Roomm: a VR smash room in your browser」）。未在 VR 头显内实测。",
+      "score": 8,
+      "notes": "开箱即玩的跨端 WebXR 休闲解压作品，适合短平快试玩。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "verified_at": "2026-12-25T22:20:23+08:00"
+    },
+    {
+      "id": "builder:2136368203442061557",
+      "title": "Canopy：在东京一个街区种树 40 年的每日策略小游戏，映射真实碳汇逻辑",
+      "summary": "独立开发者制作每日解谜策略网页游戏 Canopy，让玩家在东京单个街区持续种树 40 年，并抵御热浪与台风等极端天气考验；作者借此直观呈现真实碳汇项目只按存活树木而非种植数量付费的底层机制。",
+      "source_url": "https://x.com/nickkovac/status/2136368203442061557",
+      "playable_url": "https://games.nickkovac.dev/canopy/",
+      "author": "@nickkovac",
+      "published_at": "2026-12-25T15:47:26+08:00",
+      "author_claim": "I made a small browser game: grow street trees on one Tokyo block for 40 years. Most players lose half their saplings by year 10. Real tree-planting carbon credits work the same way: they pay for trees still standing, not trees planted.",
+      "verified_evidence": "本轮于北京时间 2026-12-25 晚间核查 @nickkovac 原帖及游戏页 https://games.nickkovac.dev/canopy/ （HTTP 200，标题「Canopy · Grow a city block for 40 years」）。未完整通关 40 年周期实测。",
+      "score": 8,
+      "notes": "选题克制且有科普巧思的每日小游戏，机制简单但耐玩。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "verified_at": "2026-12-25T22:20:23+08:00"
+    },
+    {
+      "id": "builder:2136448845479567389",
+      "title": "《寝てる議員を起こすだけ》：叫醒议会打瞌睡议员的脑洞日语浏览器小游戏",
+      "summary": "日本个人开发者上线免费浏览器整活小游戏《寝てる議員を起こすだけ》，玩法是把架空议会里打瞌睡的议员逐一叫醒，但动静越闹越大甚至会把人拍上天花板，关卡结尾还能选择宽恕或拍打议长，喜剧效果拉满。",
+      "source_url": "https://x.com/topo_sys/status/2136448845479567389",
+      "playable_url": "https://topo-tools.pages.dev/kokkai/",
+      "author": "@topo_sys",
+      "published_at": "2026-12-25T21:07:52+08:00",
+      "author_claim": "寝てる議員をそっと起こすだけのゲームを作りました！（バシーン）最後は議長をしばくか許すか選べます。",
+      "verified_evidence": "本轮于北京时间 2026-12-25 晚间核查 @topo_sys 原帖及游戏页 https://topo-tools.pages.dev/kokkai/ （HTTP 200，标题「寝てる議員を起こすだけ｜無料ブラウザゲーム」）。未完整游玩实测。",
+      "score": 8,
+      "notes": "短小魔性的日区个人创意小游戏，即开即玩。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "verified_at": "2026-12-25T22:20:23+08:00"
+    },
+    {
+      "id": "builder:2136428697817170336",
+      "title": "Pencil Mechs 提示词：单条 Prompt 生成手绘彩铅方格本风格 3D 机甲对战游戏",
+      "summary": "创作者分享完整单条游戏生成提示词，指导编程模型从零构建名为 Pencil Mechs 的 3D 步行机甲对战游戏，并将整体美术风格限定为暖米色校园方格作业本上的彩色铅笔手绘质感，适合直接复制到前沿编程模型复现。",
+      "source_url": "https://x.com/vib3coded/status/2136428697817170336",
+      "playable_url": "https://x.com/vib3coded/status/2136428697817170336",
+      "author": "@vib3coded",
+      "published_at": "2026-12-25T19:47:49+08:00",
+      "author_claim": "PROMPT: Build \"Pencil Mechs\" from scratch — a complete, playable 3D walking-robot combat game rendered entirely as a handmade colored-pencil illustration on squared notebook paper.",
+      "verified_evidence": "本轮于北京时间 2026-12-25 晚间核查 @vib3coded 原帖（含完整美术方向与玩法提示词）。未在本地模型中复现运行。",
+      "score": 8,
+      "notes": "风格定义清晰、可直接抄作业的创意 3D 小游戏 Prompt。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "verified_at": "2026-12-25T22:20:23+08:00"
     }
   ],
   "channel_meta": {},
   "source_meta": {
-    "window_start": "2026-12-24T22:07:14+08:00",
-    "window_end": "2026-12-25T10:02:06+08:00",
-    "slot": "morning",
+    "window_start": "2026-12-25T10:02:06+08:00",
+    "window_end": "2026-12-25T22:08:18+08:00",
+    "slot": "evening",
     "halfday_script": true,
     "morning_added": 7,
     "morning_item_count_before": 0,
-    "ingest_note": "morning append 2026-12-25: added 7 builder; kept prior 0 untouched."
+    "ingest_note": "evening append 2026-12-25: added 7 builder; kept prior 7 untouched.",
+    "evening_added": 7,
+    "evening_item_count_before": 7
   }
 }
