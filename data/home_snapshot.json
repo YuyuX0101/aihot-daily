@@ -3,8 +3,8 @@
   "edition_url": "e/2026-12-26.html",
   "counts": {
     "daily": 3,
-    "builder": 7,
-    "deals": 4
+    "builder": 14,
+    "deals": 6
   },
   "builder_items": [
     {
@@ -60,6 +60,45 @@
       ]
     },
     {
+      "id": "builder:2136807109492879401",
+      "title": "ナット削り（磨螺母做戒指）：越细越像但贪心就会崩断的网页小游戏",
+      "author": "@vyaPudzd1E54661",
+      "source_url": "https://x.com/vyaPudzd1E54661/status/2136807109492879401",
+      "playable_url": "https://nkworks-games.com/nut-kezuri/",
+      "repo_url": null,
+      "published_beijing": "2026-12-26 20:51 北京时间",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ]
+    },
+    {
+      "id": "builder:2136809728693178610",
+      "title": "Kerno：开源浏览器参数化 3D CAD，内置 MCP Server 让 Agent 操控视口",
+      "author": "@hsianghui",
+      "source_url": "https://x.com/hsianghui/status/2136809728693178610",
+      "playable_url": "https://github.com/jessegyger/kerno",
+      "repo_url": null,
+      "published_beijing": "2026-12-26 21:01 北京时间",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ]
+    },
+    {
+      "id": "builder:2136815174011257052",
+      "title": "BAKEMOCHI：GPT-6.3 Astra + Three.js 打造的网页触感 3D 玩具",
+      "author": "@yoshi_visuals",
+      "source_url": "https://x.com/yoshi_visuals/status/2136815174011257052",
+      "playable_url": "https://yoshi-visuals.github.io/toys/bakemochi/",
+      "repo_url": null,
+      "published_beijing": "2026-12-26 21:23 北京时间",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ]
+    },
+    {
       "id": "builder:2136560906012078408",
       "title": "Satranç Masası：Three.js + Claude 打造的浏览器 3D 国际象棋小游戏",
       "author": "@muhammedakalann",
@@ -93,6 +132,58 @@
       "playable_url": "https://github.com/gamesforLili/game-development-skill",
       "repo_url": null,
       "published_beijing": "2026-12-26 08:46 北京时间",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ]
+    },
+    {
+      "id": "builder:2136770781661302974",
+      "title": "Eanpa Sky (WIP)：Three.js 浏览器 3D 天空与场景交互新版本试玩",
+      "author": "@SkyeSharkie",
+      "source_url": "https://x.com/SkyeSharkie/status/2136770781661302974",
+      "playable_url": "https://skyeshark.github.io/eanpa-sky-wip/",
+      "repo_url": null,
+      "published_beijing": "2026-12-26 18:27 北京时间",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ]
+    },
+    {
+      "id": "builder:2136797809311367563",
+      "title": "Kage — Shadow Run：扮演 Go 工程师大战「竞态条件」Boss 的网页小游戏",
+      "author": "@golangch",
+      "source_url": "https://x.com/golangch/status/2136797809311367563",
+      "playable_url": "https://altafino.github.io/thejump/",
+      "repo_url": null,
+      "published_beijing": "2026-12-26 20:14 北京时间",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ]
+    },
+    {
+      "id": "builder:2136806907335877061",
+      "title": "崭新白 T 恤死守战：手机与桌面都能直接玩的独立浏览器小游戏",
+      "author": "@masakikki_games",
+      "source_url": "https://x.com/masakikki_games/status/2136806907335877061",
+      "playable_url": "https://masakikki.github.io/White-Tshirt-survival/",
+      "repo_url": null,
+      "published_beijing": "2026-12-26 20:50 北京时间",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ]
+    },
+    {
+      "id": "builder:2136811886205448578",
+      "title": "字組 トーン研究室（ToneLab）v0.84：给字符画拖拽打光加网点的免安装网页工具",
+      "author": "@LXIX_DEVIL",
+      "source_url": "https://x.com/LXIX_DEVIL/status/2136811886205448578",
+      "playable_url": "https://kntri.github.io/ToneLab/",
+      "repo_url": null,
+      "published_beijing": "2026-12-26 21:10 北京时间",
       "verification_tags": [
         "author_claim",
         "untested"

@@ -3,7 +3,7 @@
   "edition_date": "2026-12-26",
   "channel": "deals",
   "source": "halfday-script",
-  "generated_at": "2026-12-26T10:13:11+08:00",
+  "generated_at": "2026-12-26T22:09:34+08:00",
   "items": [
     {
       "id": "deal:2136595292728484104",
@@ -96,18 +96,66 @@
         "restrictions": "若结账页今日应付不为 $0 请勿提交；开通后需立即关闭自动续费，否则次月将按 $25/席自动扣费。"
       },
       "verified_at": "2026-12-26T10:13:11+08:00"
+    },
+    {
+      "id": "deal:2136713824992731588",
+      "title": "ChatGPT / Codex 用量重置再加码预告：Tibo 公开回应称拟连续几天每天重置一次",
+      "summary": "OpenAI Codex 负责人 Tibo（@thsottiaux）继早间宣布圣诞两轮用量重置后，于北京时间 12 月 26 日 14:40 在评论区最新表态「打算接下来几天每天重置一次」，并在 14:43 回复网友质疑称「Watch me」。原定第二轮重置仍将于明早 8 点前落地，后续每日具体重置时间与持续天数待官方进一步确认。",
+      "source_url": "https://x.com/thsottiaux/status/2136713824992731588",
+      "playable_url": "https://x.com/thsottiaux/status/2136713824992731588",
+      "author": "@thsottiaux（Tibo，OpenAI Codex 负责人）",
+      "published_at": "2026-12-26T14:40:48+08:00",
+      "author_claim": "@kimmonismus How about I reset every single day for a few days. Also, merry Christmas Chubby. (Followed at 14:43 CST by: @zhoushuijie @kimmonismus Watch me)",
+      "verified_evidence": "本轮于北京时间 2026-12-26 晚间核查 @thsottiaux 两条公开回复原帖（2136713824992731588 发布于北京时间 14:40:48，2136714611739308541 发布于 14:43:56）。目前属负责人评论区预告表态，尚未发布正式公告说明每日具体时间点与天数，请以账号实际用量页为准。",
+      "score": 10,
+      "notes": "C 类高优现有订阅动态：在原定 12 月 27 日 08:00 前第二轮重置基础上，负责人进一步释放连续多日每日重置信号。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "deal": {
+        "threshold": "面向现有 ChatGPT / Codex 付费订阅用户自动生效，无需手动申请或填码。",
+        "deadline": "持续天数待官宣（二轮至明早 8 点前）",
+        "restrictions": "本次为 Tibo 在 X 评论区的公开表态（预告），具体覆盖档位、每日触发时点及持续天数尚未正式公布，5 小时短周期限流是否同步放宽亦未说明，请以账号内实际刷新结果为准。"
+      },
+      "verified_at": "2026-12-26T22:09:34+08:00"
+    },
+    {
+      "id": "deal:flyio-hackmas-2026",
+      "title": "Fly.io Hack-mas 2026 今日开启：免费云沙盒算力（预装主流编码 Agent）+ $2,500 头奖",
+      "summary": "Fly.io 官方假日黑客松 Hack-mas 2026 于 12 月 26 日正式启动，参赛者使用 Fly 免费套餐即可白嫖活动所需的 Sprites 硬件隔离 Linux 云沙盒算力，且每个实例已预装 Claude Code、Codex、Gemini CLI、Cursor 等主流工具；提交作品即有机会角逐最高 $2,500 奖金。",
+      "source_url": "https://fly.io/hackmas/",
+      "playable_url": "https://fly.io/hackmas/",
+      "author": "Fly.io 官方",
+      "published_at": "2026-12-26T17:08:44+08:00",
+      "author_claim": "December 26, 2026 – January 1, 2027. Your hackathon compute is on us with Fly's Free plan. Every Sprite comes with Claude Code, Codex, Gemini CLI, Antigravity, Cursor, Copilot, Grok, Muse and Pi already installed. Grand Prize $2,500.",
+      "verified_evidence": "本轮于北京时间 2026-12-26 晚间抓取并核验 Fly.io 官方活动页 https://fly.io/hackmas/ ，确认活动周期为美西 2026-12-26 至 2027-01-01 午夜前（北京时间 2027-01-02 15:59 前）、免费套餐覆盖黑客松算力及 $2,500 头奖条款。未亲自注册参赛实测。",
+      "score": 8,
+      "notes": "A 类官方黑客松免费云沙盒算力 + 现金奖，适合顺手测试个人 Agent 工作流。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "deal": {
+        "threshold": "注册 Fly.io 账号，基于 Sprites 与至少 1 个 Sprites connector 构建个人 Agent 并提交链接；模型订阅需自备（BYO subscription）。",
+        "deadline": "北京时间 2027-01-02 15:59 前",
+        "restrictions": "免费提供的是 Fly.io Free plan 的云沙盒算力而非大模型 API 额度，需自带模型订阅；奖金为黑客松评奖制（1 月 4 日至 7 日邮件公布），非人人必得。"
+      },
+      "verified_at": "2026-12-26T22:09:34+08:00"
     }
   ],
   "channel_meta": {
     "empty_message": "本次未找到同时满足最近12小时新鲜度与可核验要求的新优惠（不等于全网无优惠）。"
   },
   "source_meta": {
-    "window_start": "2026-12-25T22:08:18+08:00",
-    "window_end": "2026-12-26T10:07:28+08:00",
-    "slot": "morning",
+    "window_start": "2026-12-26T10:07:28+08:00",
+    "window_end": "2026-12-26T22:03:06+08:00",
+    "slot": "evening",
     "halfday_script": true,
     "morning_added": 4,
     "morning_item_count_before": 0,
-    "ingest_note": "morning append 2026-12-26: added 4 deals; kept prior 0 untouched."
+    "ingest_note": "evening append 2026-12-26: added 2 deals; kept prior 4 untouched.",
+    "evening_added": 2,
+    "evening_item_count_before": 4
   }
 }

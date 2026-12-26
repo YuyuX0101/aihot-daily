@@ -3,7 +3,7 @@
   "edition_date": "2026-12-26",
   "channel": "builder",
   "source": "halfday-script",
-  "generated_at": "2026-12-26T10:13:11+08:00",
+  "generated_at": "2026-12-26T22:09:34+08:00",
   "items": [
     {
       "id": "builder:2136618255913832636",
@@ -130,16 +130,144 @@
         "untested"
       ],
       "verified_at": "2026-12-26T10:13:11+08:00"
+    },
+    {
+      "id": "builder:2136815174011257052",
+      "title": "BAKEMOCHI：GPT-6.3 Astra + Three.js 打造的网页触感 3D 玩具",
+      "summary": "独立创作者结合 GPT-6.3 Astra、Blender Python、Three.js（WebGL 2）、自定义 GLSL 着色器与 Web Audio 打造的可交互 3D 触感玩具，打开浏览器即可直接揉捏把玩并触发实时音效，展示了 AI 辅助生成高质感 WebGL 互动小品的完整落地效果。",
+      "source_url": "https://x.com/yoshi_visuals/status/2136815174011257052",
+      "playable_url": "https://yoshi-visuals.github.io/toys/bakemochi/",
+      "author": "@yoshi_visuals",
+      "published_at": "2026-12-26T21:23:32+08:00",
+      "author_claim": "Tactile 3D toy \"BAKEMOCHI\". Built with GPT-6.3 Astra + Blender Python + Three.js (WebGL 2) + custom GLSL + Web Audio. Playable demo available.",
+      "verified_evidence": "本轮于北京时间 2026-12-26 晚间核查 @yoshi_visuals 原帖及线上试玩页 https://yoshi-visuals.github.io/toys/bakemochi/ （HTTP 200，标题「BAKEMOCHI — YOSHI / TOYS」）。未在浏览器内实操游玩。",
+      "score": 9,
+      "notes": "视觉与声音反馈兼备的网页 3D 互动小玩具，点开即玩。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "verified_at": "2026-12-26T22:09:34+08:00"
+    },
+    {
+      "id": "builder:2136807109492879401",
+      "title": "ナット削り（磨螺母做戒指）：越细越像但贪心就会崩断的网页小游戏",
+      "summary": "日本独立开发者推出的魔性浏览器小游戏，核心玩法是把一枚金属螺母不断打磨成纤细的戒指；磨得越薄越像成品戒指、得分越高，但一旦贪心过度就会「啪」一声直接崩断，节奏轻快且极具上头感，打开网页即可直接试玩。",
+      "source_url": "https://x.com/vyaPudzd1E54661/status/2136807109492879401",
+      "playable_url": "https://nkworks-games.com/nut-kezuri/",
+      "author": "@vyaPudzd1E54661",
+      "published_at": "2026-12-26T20:51:29+08:00",
+      "author_claim": "【ナット削り】ナットを削って指輪を作るゲームを公開しました。細いほど指輪っぽくなるけど、欲張るとパキンと切れます。",
+      "verified_evidence": "本轮于北京时间 2026-12-26 晚间核查 @vyaPudzd1E54661 原帖（发布不到两小时获 177 赞）及试玩页 https://nkworks-games.com/nut-kezuri/ （HTTP 200，标题「ナット削り｜N.K. Works」）。未在浏览器内实操游玩。",
+      "score": 9,
+      "notes": "极简强反馈的创意小游戏机制，非常适合作为网页互动灵感参考。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "verified_at": "2026-12-26T22:09:34+08:00"
+    },
+    {
+      "id": "builder:2136809728693178610",
+      "title": "Kerno：开源浏览器参数化 3D CAD，内置 MCP Server 让 Agent 操控视口",
+      "summary": "采用 Apache-2.0 协议开源的浏览器端参数化 3D CAD 工具，支持 B-Rep 草图绘制、倒角、螺纹建模、3D 打印耗材间隙预设、悬垂分析与多色 3MF 导出，并自带实时 MCP Server，可直接让编码 Agent 驱动 CAD 视口完成建模。",
+      "source_url": "https://x.com/hsianghui/status/2136809728693178610",
+      "playable_url": "https://github.com/jessegyger/kerno",
+      "author": "@hsianghui",
+      "published_at": "2026-12-26T21:01:53+08:00",
+      "author_claim": "Kerno is open-source Apache-2.0 parametric 3D CAD that runs in the browser: B-Rep sketching, fillets, threads, filament clearance presets, overhang analysis and multi-color 3MF export. It also ships a live MCP server so agents can drive the viewport.",
+      "verified_evidence": "本轮于北京时间 2026-12-26 晚间核查 @hsianghui 分享帖及 GitHub 仓库 https://github.com/jessegyger/kerno （HTTP 200 可访问）。未本地部署或实测 MCP 视口联动。",
+      "score": 9,
+      "notes": "浏览器参数化 CAD 与 MCP Agent 驱动结合的开源工程项目，值得 3D 打印与 Agent 工具玩家关注。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "verified_at": "2026-12-26T22:09:34+08:00"
+    },
+    {
+      "id": "builder:2136811886205448578",
+      "title": "字組 トーン研究室（ToneLab）v0.84：给字符画拖拽打光加网点的免安装网页工具",
+      "summary": "独立开发者发布的免费免安装网页工具 v0.84，专门用于给 ASCII Art（字符画）叠加光影与漫画网点效果。只需粘贴已有字符画，在画布中直接拖拽光源与色调位置，即可实时生成带明暗层次的成品并一键复制发帖。",
+      "source_url": "https://x.com/LXIX_DEVIL/status/2136811886205448578",
+      "playable_url": "https://kntri.github.io/ToneLab/",
+      "author": "@LXIX_DEVIL",
+      "published_at": "2026-12-26T21:10:28+08:00",
+      "author_claim": "AAに光と影をつけるツール『字組 トーン研究室』v0.84を公開しました！手持ちのAAを貼って、光とトーンを好きな位置へドラッグ。仕上がったAAはそのままスレにコピペできます。無料・インストール不要。",
+      "verified_evidence": "本轮于北京时间 2026-12-26 晚间核查 @LXIX_DEVIL 原帖及线上工具页 https://kntri.github.io/ToneLab/ （HTTP 200，标题「字組 トーン研究室｜AAに光と影をつける無料ツール」）。未在浏览器内实操编辑。",
+      "score": 8,
+      "notes": "小众但极有巧思的纯前端文本视觉工具，免费免注册直接打开可用。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "verified_at": "2026-12-26T22:09:34+08:00"
+    },
+    {
+      "id": "builder:2136770781661302974",
+      "title": "Eanpa Sky (WIP)：Three.js 浏览器 3D 天空与场景交互新版本试玩",
+      "summary": "独立开发者为其 Three.js 网页 3D 场景项目 Eanpa Sky 推送开发分支大更新，带来全新的天空氛围、光照层次与画面风格，并直接开放 GitHub Pages 线上预览版，玩家打开浏览器即可即时体验最新视觉效果。",
+      "source_url": "https://x.com/SkyeSharkie/status/2136770781661302974",
+      "playable_url": "https://skyeshark.github.io/eanpa-sky-wip/",
+      "author": "@SkyeSharkie",
+      "published_at": "2026-12-26T18:27:08+08:00",
+      "author_claim": "My Eanpa Sky repo has gotten some major updates on a WIP branch! You can play with the new look here.",
+      "verified_evidence": "本轮于北京时间 2026-12-26 晚间核查 @SkyeSharkie 原帖及线上演示页 https://skyeshark.github.io/eanpa-sky-wip/ （HTTP 200，标题「Eanpa Sky, work in progress」）。未在浏览器内实操测试帧率。",
+      "score": 8,
+      "notes": "精致的网页 Three.js 氛围场景演示，适合收集网页 3D 美术灵感。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "verified_at": "2026-12-26T22:09:34+08:00"
+    },
+    {
+      "id": "builder:2136806907335877061",
+      "title": "崭新白 T 恤死守战：手机与桌面都能直接玩的独立浏览器小游戏",
+      "summary": "个人开发者公开的趣味休闲浏览器小游戏，玩家需要想尽办法保护刚拆封的崭新白 T 恤不被弄脏，画风轻松、规则一目了然，兼容手机触屏与桌面端浏览器即点即玩，适合碎片时间体验脑洞小游戏创意。",
+      "source_url": "https://x.com/masakikki_games/status/2136806907335877061",
+      "playable_url": "https://masakikki.github.io/White-Tshirt-survival/",
+      "author": "@masakikki_games",
+      "published_at": "2026-12-26T20:50:41+08:00",
+      "author_claim": "ブラウザゲーム「おろしたての白Tシャツ死守ゲーム」を公開しました。おろしたての白Tシャツを守り抜くゲームです。スマホでも遊べます。",
+      "verified_evidence": "本轮于北京时间 2026-12-26 晚间核查 @masakikki_games 原帖及线上试玩页 https://masakikki.github.io/White-Tshirt-survival/ （HTTP 200，标题「おろしたての白Tシャツ死守ゲーム」）。未在浏览器内实操游玩。",
+      "score": 8,
+      "notes": "生活化搞笑题材的个人网页小游戏，移动端友好。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "verified_at": "2026-12-26T22:09:34+08:00"
+    },
+    {
+      "id": "builder:2136797809311367563",
+      "title": "Kage — Shadow Run：扮演 Go 工程师大战「竞态条件」Boss 的网页小游戏",
+      "summary": "Go 语言开发者打造的浏览器闯关小游戏 Kage，玩家在地球仪菜单中选择 Programmer World 即可化身 Go 工程师，带着 3 颗心正面挑战具象化为利爪怪物的「竞态条件（Race）」关卡，把程序员日常痛点做成了可玩彩蛋。",
+      "source_url": "https://x.com/golangch/status/2136797809311367563",
+      "playable_url": "https://altafino.github.io/thejump/",
+      "author": "@golangch",
+      "published_at": "2026-12-26T20:14:32+08:00",
+      "author_claim": "In my browser game Kage, you play a Go engineer. Pick Programmer World from the globe menu and see if you can beat Race with all 3 hearts.",
+      "verified_evidence": "本轮于北京时间 2026-12-26 晚间核查 @golangch 原帖及线上试玩页 https://altafino.github.io/thejump/ （HTTP 200，标题「Kage — Shadow Run」）。未在浏览器内实操通关。",
+      "score": 8,
+      "notes": "程序员梗拉满的独立网页小游戏，打开即玩。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "verified_at": "2026-12-26T22:09:34+08:00"
     }
   ],
   "channel_meta": {},
   "source_meta": {
-    "window_start": "2026-12-25T22:08:18+08:00",
-    "window_end": "2026-12-26T10:07:28+08:00",
-    "slot": "morning",
+    "window_start": "2026-12-26T10:07:28+08:00",
+    "window_end": "2026-12-26T22:03:06+08:00",
+    "slot": "evening",
     "halfday_script": true,
     "morning_added": 7,
     "morning_item_count_before": 0,
-    "ingest_note": "morning append 2026-12-26: added 7 builder; kept prior 0 untouched."
+    "ingest_note": "evening append 2026-12-26: added 7 builder; kept prior 7 untouched.",
+    "evening_added": 7,
+    "evening_item_count_before": 7
   }
 }
