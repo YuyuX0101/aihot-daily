@@ -1,0 +1,113 @@
+{
+  "schema_version": "1.0",
+  "edition_date": "2026-12-26",
+  "channel": "deals",
+  "source": "halfday-script",
+  "generated_at": "2026-12-26T10:13:11+08:00",
+  "items": [
+    {
+      "id": "deal:2136595292728484104",
+      "title": "ChatGPT / Codex 圣诞两轮用量重置：首轮已基本到账，第二轮明早 8 点前落地",
+      "summary": "OpenAI Codex 负责人 Tibo（@thsottiaux）宣布圣诞假期两轮用量重置：第一轮于北京时间 12 月 26 日凌晨 5 点前启动、06:49 确认已基本推送完成；第二轮将于美西 12 月 26 日 16:00（北京时间 12 月 27 日 08:00）前落地，建议现有订阅用户先查看并合理用完本轮额度。",
+      "source_url": "https://x.com/thsottiaux/status/2136595292728484104",
+      "playable_url": "https://x.com/thsottiaux/status/2136595292728484104",
+      "author": "@thsottiaux（Tibo，OpenAI Codex 负责人）",
+      "published_at": "2026-12-26T06:49:48+08:00",
+      "author_claim": "Mostly propagated. Second reset landing tomorrow by 4pm PST. Enjoy the holidays. (Quoting earlier post: Reset lands before 1pm PST today.)",
+      "verified_evidence": "本轮于北京时间 2026-12-26 上午核查 @thsottiaux 两条原帖（2136547424890200433 发布于北京时间 03:39，2136595292728484104 发布于 06:49，均获超 1.1 万赞）。具体各套餐覆盖细则原帖未展开，以账号实际用量页为准。",
+      "score": 10,
+      "notes": "C 类高优现有订阅福利：两轮连发重置，注意不要在重置前浪费自带重置卡。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "deal": {
+        "threshold": "面向现有 ChatGPT / Codex 付费订阅用户自动推送，无需手动申请或填码。",
+        "deadline": "二轮至北京时间 2026-12-27 08:00 前",
+        "restrictions": "原帖未细分 Plus / Pro / Team / Business 等具体档位差异，且推送存在分批延迟，请以自己账号内实际显示的用量上限为准（待核验）。"
+      },
+      "verified_at": "2026-12-26T10:13:11+08:00"
+    },
+    {
+      "id": "deal:2135971850551439576",
+      "title": "Querit AI 搜索 API 圣诞码 Xmas26：免费兑换 $50 搜索额度",
+      "summary": "AI 搜索 API 服务商 Querit 官方释出圣诞福利码 Xmas26，兑换可获得 $50 平台额度，适合给编码 Agent、RAG 流水线或联网检索工具接入带出处链接的实时搜索能力，近期社区已有多位开发者反馈兑换到账。",
+      "source_url": "https://x.com/QueritAi/status/2135971850551439576",
+      "playable_url": "https://www.querit.ai/en?sa=Xmas26",
+      "author": "@QueritAi（Querit 官方）",
+      "published_at": "2026-12-24T13:32:28+08:00",
+      "author_claim": "A little Christmas treat! Use code Xmas26 to get $50 in Querit credits.",
+      "verified_evidence": "本轮于北京时间 2026-12-26 上午核查 @QueritAi 官方回复原帖（2135971850551439576）及社区实测帖（@ymtuanlive 2136485108635062529），官网链接 https://www.querit.ai/en?sa=Xmas26 返回 HTTP 200。未亲自注册兑换实测。",
+      "score": 8,
+      "notes": "A 类官方圣诞赠码，适合给 Agent/RAG 补低成本联网检索。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "deal": {
+        "threshold": "注册 Querit 账号并在控制台输入圣诞兑换码 Xmas26 领取 $50 credits。",
+        "deadline": "未注明截止日（待核验，以控制台为准）",
+        "restrictions": "为用量型促销额度，存在随时下线或过期作废风险，以控制台实际到账与有效期为准。"
+      },
+      "verified_at": "2026-12-26T10:13:11+08:00"
+    },
+    {
+      "id": "deal:2136495812691558532",
+      "title": "Jam 圣诞免费开放 5 款 AEO 检测工具：免注册查 ChatGPT / Perplexity 品牌可见度",
+      "summary": "Jam 官方在圣诞假期免费开放 5 款 AEO（AI 搜索引擎优化）在线工具，无需注册即可输入站点检测 ChatGPT 与 Perplexity 推荐结果、AI 竞品引用来源、GPTBot/ClaudeBot 爬虫拦截情况，并支持校验与生成 llms.txt。",
+      "source_url": "https://x.com/spreadjam/status/2136495812691558532",
+      "playable_url": "https://www.spreadjam.com/tools",
+      "author": "@spreadjam（Jam 官方）",
+      "published_at": "2026-12-26T00:14:30+08:00",
+      "author_claim": "for the holidays Jam is releasing completely free AEO tools: see how AI sees your business in under a minute. free, no sign-up.",
+      "verified_evidence": "本轮于北京时间 2026-12-26 上午核查 @spreadjam 官推原帖及评论区官方工具页 https://www.spreadjam.com/tools （HTTP 200，标题「Free AEO Tools: Check Your AI Visibility | Jam」）。未逐项输入站点实测。",
+      "score": 8,
+      "notes": "A 类圣诞免费工具开放，免登录即可给独立产品官网做 AI 搜索体检。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "deal": {
+        "threshold": "完全免费、无需注册登录，打开 https://www.spreadjam.com/tools 输入站点即可使用。",
+        "deadline": "假期免费开放（后续收费规则待核验）",
+        "restrictions": "免费在线检测可能受频率限制或仅提供基础诊断视角，具体以页面实时提示为准。"
+      },
+      "verified_at": "2026-12-26T10:13:11+08:00"
+    },
+    {
+      "id": "deal:2136612969999896830",
+      "title": "ChatGPT Business 首月 0 元官方优惠码 WTHH7YCT5WGTRD6H（抵 1 席 $25）",
+      "summary": "社区汇总 ChatGPT Business 官方促销入口与优惠码 WTHH7YCT5WGTRD6H，可抵扣 1 个标准席位首月 $25 费用实现首月 0 元体验。仅限从未订阅过的新白号并需绑卡，结账须核对今日应付为 $0 并及时关闭自动续费。",
+      "source_url": "https://x.com/Jonnyhlkw/status/2136612969999896830",
+      "playable_url": "https://chatgpt.com/pricing/offers?promoCode=WTHH7YCT5WGTRD6H",
+      "author": "@Jonnyhlkw（转述官方促销页）",
+      "published_at": "2026-12-26T08:00:03+08:00",
+      "author_claim": "ChatGPT Business 首月0元，官方码 WTHH7YCT5WGTRD6H 抵1个标准席位25美元，须从未订阅过的白号加绑卡，席位改成1个标准、0个高级，结账今日应付不是0就停手，开通后立刻关自动续费，次月25美元/席。",
+      "verified_evidence": "本轮于北京时间 2026-12-26 上午核查官方促销 URL https://chatgpt.com/pricing/offers?promoCode=WTHH7YCT5WGTRD6H 返回 HTTP 200（标题「ChatGPT」）。因需登录未订阅账号与绑卡，未完成结账页实测，码是否仍有效以登录结账页为准。",
+      "score": 8,
+      "notes": "A 类官方首月免单码，务必在付款前确认今日应付为 $0 并立即关自动续费。",
+      "verification_tags": [
+        "hearsay",
+        "untested"
+      ],
+      "deal": {
+        "threshold": "需从未订阅过的 ChatGPT 白号 + 绑定可用支付卡，在结账页手动将席位调整为 1 个标准席位、0 个高级席位。",
+        "deadline": "随时可能失效（待核验，结账前核对 $0）",
+        "restrictions": "若结账页今日应付不为 $0 请勿提交；开通后需立即关闭自动续费，否则次月将按 $25/席自动扣费。"
+      },
+      "verified_at": "2026-12-26T10:13:11+08:00"
+    }
+  ],
+  "channel_meta": {
+    "empty_message": "本次未找到同时满足最近12小时新鲜度与可核验要求的新优惠（不等于全网无优惠）。"
+  },
+  "source_meta": {
+    "window_start": "2026-12-25T22:08:18+08:00",
+    "window_end": "2026-12-26T10:07:28+08:00",
+    "slot": "morning",
+    "halfday_script": true,
+    "morning_added": 4,
+    "morning_item_count_before": 0,
+    "ingest_note": "morning append 2026-12-26: added 4 deals; kept prior 0 untouched."
+  }
+}

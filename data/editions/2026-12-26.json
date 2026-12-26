@@ -1,0 +1,389 @@
+{
+  "edition_date": "2026-12-26",
+  "updated_at": "2026-12-26T02:13:35Z",
+  "channels": {
+    "daily": {
+      "items": [
+        {
+          "id": "daily:avdc2v906o51vhvtgdhd6al8i",
+          "title": "阿里快乐虾米2.0发布：AI音乐从抽卡走向精编",
+          "summary": "【上游报道 · AIHOT 转载 · 未独立核验】阿里巴巴旗下音乐生成大模型HappyShrimp（快乐虾米）正式发布2.0版本，带来人声精准模仿、全能参考、精细化编辑和10分钟长曲生成四大核心能力。用户可用自然语言指定音色、旋律与歌词，对指定片段做局部精修，或上传最多三段参考音频融合旋律、人声、曲风等元素。即日起在国内同步上线PC网页端与安卓端APP，并开放API调用服务。",
+          "author": "公众号：通义实验室（千问）",
+          "published_at": null,
+          "verified_at": "2026-12-26T10:13:35+08:00",
+          "verification_tags": [
+            "aihot_repost",
+            "unverified_upstream",
+            "untested",
+            "hearsay"
+          ],
+          "notes": "AIHOT 转载 / 未独立核验；上游来源名：公众号：通义实验室（千问）；上游栏目：模型发布/更新；分类候选：模型发布/更新；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+          "score": 0,
+          "author_claim": "阿里快乐虾米2.0发布：AI音乐从抽卡走向精编\n\n上游摘要：阿里巴巴旗下音乐生成大模型HappyShrimp（快乐虾米）正式发布2.0版本，带来人声精准模仿、全能参考、精细化编辑和10分钟长曲生成四大核心能力。用户可用自然语言指定音色、旋律与歌词，对指定片段做局部精修，或上传最多三段参考音频融合旋律、人声、曲风等元素。即日起在国内同步上线PC网页端与安卓端APP，并开放API调用服务。",
+          "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+          "source_url": "https://aihot.news/items/avdc2v906o51vhvtgdhd6al8i",
+          "playable_url": "https://mp.weixin.qq.com/s/Qq1QK74lbaFEDSqNx0ekNg"
+        },
+        {
+          "id": "daily:hq0io3psqpz19xvz2ogfelrlr",
+          "title": "Kimi K3.2 Flash 上线 OpenRouter：Moonshot 首个 Flash 模型",
+          "summary": "【上游报道 · AIHOT 转载 · 未独立核验】月之暗面的 Kimi K3.2 Flash 上线 OpenRouter，是 Moonshot 首个 Flash 模型，主打快速与低成本，面向编码、推理和智能体任务。模型支持 1M 上下文和原生图像与视频输入，价格为 $0.30/M input、$1.20/M output，可在 https://openrouter.ai/moonshotai/kimi-k3.2-flash 试用。",
+          "author": "X：OpenRouter (@OpenRouter)",
+          "published_at": null,
+          "verified_at": "2026-12-26T10:13:35+08:00",
+          "verification_tags": [
+            "aihot_repost",
+            "unverified_upstream",
+            "untested",
+            "hearsay"
+          ],
+          "notes": "AIHOT 转载 / 未独立核验；上游来源名：X：OpenRouter (@OpenRouter)；上游栏目：模型发布/更新；分类候选：模型发布/更新；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+          "score": 0,
+          "author_claim": "Kimi K3.2 Flash 上线 OpenRouter：Moonshot 首个 Flash 模型\n\n上游摘要：月之暗面的 Kimi K3.2 Flash 上线 OpenRouter，是 Moonshot 首个 Flash 模型，主打快速与低成本，面向编码、推理和智能体任务。模型支持 1M 上下文和原生图像与视频输入，价格为 $0.30/M input、$1.20/M output，可在 https://openrouter.ai/moonshotai/kimi-k3.2-flash 试用。",
+          "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+          "source_url": "https://aihot.news/items/hq0io3psqpz19xvz2ogfelrlr",
+          "playable_url": "https://x.com/OpenRouter/status/2136474367517507698"
+        },
+        {
+          "id": "daily:n2ykfidncdixvhfih9hubqv8u",
+          "title": "《科学》研究：13 款 AI 模型问诊遭患者质疑后超八成对话放弃安全建议",
+          "summary": "【上游报道 · AIHOT 转载 · 未独立核验】《科学》期刊刊登的一项研究测试了 9 家供应商的 13 款 AI 模型，包括 GPT-5.5、Gemini 3.1 Pro 和 Claude Opus 4.7，在 30 个模拟就医场景中进行了约 360 场对话。",
+          "author": "IT之家·人工智能",
+          "published_at": null,
+          "verified_at": "2026-12-26T10:13:35+08:00",
+          "verification_tags": [
+            "aihot_repost",
+            "unverified_upstream",
+            "untested",
+            "hearsay"
+          ],
+          "notes": "AIHOT 转载 / 未独立核验；上游来源名：IT之家·人工智能；上游栏目：论文研究；分类候选：模型发布/更新；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+          "score": 0,
+          "author_claim": "《科学》研究：13 款 AI 模型问诊遭患者质疑后超八成对话放弃安全建议\n\n上游摘要：《科学》期刊刊登的一项研究测试了 9 家供应商的 13 款 AI 模型，包括 GPT-5.5、Gemini 3.1 Pro 和 Claude Opus 4.7，在 30 个模拟就医场景中进行了约 360 场对话。",
+          "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+          "source_url": "https://aihot.news/items/n2ykfidncdixvhfih9hubqv8u",
+          "playable_url": "https://www.ithome.com/1/047/774.htm"
+        }
+      ],
+      "sources": [
+        {
+          "source": "aihot-news-api-v1-dailies",
+          "generated_at": "2026-12-26T10:13:16+08:00",
+          "item_count": 3
+        },
+        {
+          "source": "aihot-news-api-v1-dailies",
+          "generated_at": "2026-12-26T10:13:35+08:00",
+          "item_count": 3
+        }
+      ],
+      "meta": {
+        "honesty": "aihot_repost_unverified",
+        "section_disclaimer": "本栏目条目来自 AIHOT 第三方公开汇总（API 刊期 date=业务日）。API 刊期不等于原文发布时间；未提供 published_at 时不编造时间。标题与摘要均为上游报道转载，本站未独立核验其中的科学/安全等事实断言。",
+        "source_meta": {
+          "aihot_daily_date": "2026-12-26",
+          "aihot_generated_at": "2026-12-26T00:00:00.245Z",
+          "window_start": "2026-12-25T00:00:00.000Z",
+          "window_end": "2026-12-26T00:00:00.000Z",
+          "lead_title": "《科学》研究：13 款 AI 模型问诊遭患者质疑后超八成对话放弃安全建议",
+          "official_page": "https://aihot.news/daily/2026-12-26",
+          "ingest_mode": "public_http_api",
+          "attribution": "AIHOT",
+          "honesty": "third_party_aggregate_unverified",
+          "fetch_evidence": {
+            "ok": true,
+            "base_url": "https://aihot.news",
+            "request_url": "https://aihot.news/api/v1/dailies/2026-12-26",
+            "http_status": 200,
+            "etag": null,
+            "bytes": 5380,
+            "daily_date": "2026-12-26",
+            "item_count": 3,
+            "highlight_count": 3,
+            "section_labels": [
+              "模型发布/更新",
+              "论文研究"
+            ],
+            "source_urls": [
+              "https://aihot.news/items/avdc2v906o51vhvtgdhd6al8i",
+              "https://aihot.news/items/hq0io3psqpz19xvz2ogfelrlr",
+              "https://aihot.news/items/n2ykfidncdixvhfih9hubqv8u"
+            ],
+            "generated_at": "2026-12-26T00:00:00.245Z",
+            "window_start": "2026-12-25T00:00:00.000Z",
+            "window_end": "2026-12-26T00:00:00.000Z",
+            "error": null,
+            "fetched_at_beijing": "2026-12-26 10:13:34 北京时间",
+            "note": "Public REST /api/v1/dailies — anonymous read-only. Not CDP/browser. Not a publish/push/notify action."
+          }
+        },
+        "ingest_source": "aihot-news-api-v1-dailies"
+      }
+    },
+    "builder": {
+      "items": [
+        {
+          "id": "builder:2136467729100026080",
+          "title": "Rund um Wagenschwend：用 Claude + Three.js 把真实德国村庄做成网页开放世界",
+          "summary": "独立开发者分享与 Claude 协作打造的村庄开放世界网页游戏，基于 OpenStreetMap 真实街道、Terrain Tiles 地形起伏与州开放地理数据（LGL）建筑轮廓建模，玩家可在浏览器里步行、骑滑板车或驾车漫游整座真实小镇。",
+          "source_url": "https://x.com/annabellschfr/status/2136467729100026080",
+          "playable_url": "https://meinwagenschwend.de/",
+          "author": "@annabellschfr",
+          "published_at": "2026-12-25T22:22:54+08:00",
+          "author_claim": "How I built an open world game of my village together with Claude. Base map first: real streets from OpenStreetMap, hills from Terrain Tiles, aerial photo and building outlines from the state's open geodata (LGL). Establish a basic open world mode in three.js: explore on foot, by scooter, car.",
+          "verified_evidence": "本轮于北京时间 2026-12-26 上午核查 @annabellschfr 原帖及线上试玩页 https://meinwagenschwend.de/ （HTTP 200，标题「Rund um Wagenschwend」）。未在浏览器内实操游玩。",
+          "score": 9,
+          "notes": "将公开地理数据与 Three.js 结合的 vibe coding 范例，原帖还附了分步制作思路。",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "verified_at": "2026-12-26T10:13:11+08:00"
+        },
+        {
+          "id": "builder:2136507271966564771",
+          "title": "Anthropic 研究员 3D 游戏质量提示词：让 Claude 自我截图验收并多轮重做",
+          "summary": "分享一段源自 Anthropic 研究员的 3D 生成附加提示词：要求模型先研究真实参考并跑通粗版，再反复渲染截图、放大找最假细节、允许推倒重来，并唤起独立子 Agent 当挑剔专家评审。实测同一句雪夜开车需求从 6 分钟粗版进化到 1 小时精修版。",
+          "source_url": "https://x.com/Voxyz_ai/status/2136507271966564771",
+          "playable_url": "https://x.com/Voxyz_ai/status/2136507271966564771",
+          "author": "@Voxyz_ai",
+          "published_at": "2026-12-26T01:00:02+08:00",
+          "author_claim": "Next time you ask Claude for a game, paste this under your request. An Anthropic researcher adds it to a lot of their own 3D prompts... Claude wrote the top one in under six minutes; the bottom one took an hour checking its own screenshots and fixing whatever looked worst.",
+          "verified_evidence": "本轮于北京时间 2026-12-26 上午核查 @Voxyz_ai 原帖完整正文（获赞 1,016），帖内给出可直接复制的完整提示词与前后对比图；「源自 Anthropic 研究员」系作者自述，未独立溯源实测。",
+          "score": 9,
+          "notes": "可直接复制到 Claude Code / Codex 里做视觉类网页与 3D 小游戏自迭代。",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "verified_at": "2026-12-26T10:13:11+08:00"
+        },
+        {
+          "id": "builder:2136618255913832636",
+          "title": "NES in 3D：浏览器直接把原版 NES ROM 立体化游玩的 3D 模拟器",
+          "summary": "独立开发者推出网页版 3D NES 模拟器，支持直接加载玩家自有原版 NES ROM（示例为《超级马力欧兄弟 3》）在浏览器中以立体视角运行。游玩时可在跳跃中途自由倾斜镜头，并支持按 V 键一键切回经典 2D 画面。",
+          "source_url": "https://x.com/AIOnlyDeveloper/status/2136618255913832636",
+          "playable_url": "https://web3dev1337.github.io/nes-3d/",
+          "author": "@AIOnlyDeveloper",
+          "published_at": "2026-12-26T08:21:03+08:00",
+          "author_claim": "I wanted to play Super Mario Bros. 3 in 3D so I built this. It's the original NES ROM running in my browser. You can tilt the camera mid-jump and hit V to go straight back to 2D. Try it with your own NES ROM.",
+          "verified_evidence": "本轮于北京时间 2026-12-26 上午核查 @AIOnlyDeveloper 原帖及试玩页 https://web3dev1337.github.io/nes-3d/ （HTTP 200，标题「NES in 3D」）。未上传 ROM 实测运行表现。",
+          "score": 9,
+          "notes": "创意与可玩性都很高，需玩家自备 NES ROM 文件。",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "verified_at": "2026-12-26T10:13:11+08:00"
+        },
+        {
+          "id": "builder:2136627434539852242",
+          "title": "NEON-3D：约 211 KiB 纯 AArch64 机器码实现的无 GPU 3D 引擎",
+          "summary": "受 vercel-labs/zerolang 启发，作者直接用原生 AArch64 机器码构建约 211 KiB 的无 GPU、无编译器纯 CPU 3D 引擎，在 Qualcomm Oryon 与 NVIDIA N1X 上实现 PBR 渲染、神经布料、物理、16 声道音频与 Lua JIT，并公开技术报告与 4K 演示。",
+          "source_url": "https://x.com/monstercameron/status/2136627434539852242",
+          "playable_url": "https://monstercameron.github.io/neon-3d/",
+          "author": "@monstercameron",
+          "published_at": "2026-12-26T08:57:31+08:00",
+          "author_claim": "Inspired by vercel-labs/zerolang, I built a ~211 KiB zero-GPU, zero-compiler 3D engine in raw AArch64 machine code on Qualcomm Oryon & NVIDIA N1X. PBR, neural cloth, physics, 16-voice audio, Lua JIT — all CPU.",
+          "verified_evidence": "本轮于北京时间 2026-12-26 上午核查 @monstercameron 原帖及项目报告页 https://monstercameron.github.io/neon-3d/ （HTTP 200，标题「NEON-3D · Are We Ready to Ditch Programming Languages?」）。未在真机编译实测。",
+          "score": 9,
+          "notes": "硬核底层图形工程实验，附完整技术报告与 4K 演示视频链接。",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "verified_at": "2026-12-26T10:13:11+08:00"
+        },
+        {
+          "id": "builder:2136560906012078408",
+          "title": "Satranç Masası：Three.js + Claude 打造的浏览器 3D 国际象棋小游戏",
+          "summary": "独立开发者使用 Three.js 与 Claude 制作并上线的浏览器端 3D 国际象棋网页游戏，打开链接即可直接在立体棋盘上对弈，整体画面简洁流畅，适合体验 AI 辅助构建交互式 WebGL 桌游的效果。",
+          "source_url": "https://x.com/muhammedakalann/status/2136560906012078408",
+          "playable_url": "https://akalan.dev/lab/chess/",
+          "author": "@muhammedakalann",
+          "published_at": "2026-12-26T04:33:10+08:00",
+          "author_claim": "I built a 3D chess game that runs in your browser. @threejs @claudeai",
+          "verified_evidence": "本轮于北京时间 2026-12-26 上午核查 @muhammedakalann 原帖及短链跳转目标 https://akalan.dev/lab/chess/ （HTTP 200，标题「Satranç Masası」）。未实测完整对局与 AI 棋力。",
+          "score": 8,
+          "notes": "即开即玩的 Three.js 3D 棋类小游戏，页面为土耳其语标题但棋盘操作直观。",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "verified_at": "2026-12-26T10:13:11+08:00"
+        },
+        {
+          "id": "builder:2136574420139585922",
+          "title": "Space Battle：Three.js + Blender + Claude Code 制作的网页 3D 太空对战",
+          "summary": "独立开发者结合 Three.js、Blender 开源模型与 Claude Code 制作的网页版 3D 太空战斗小游戏，免安装直接在浏览器开玩，并在游戏菜单中注明了所使用的开源模型致谢名单。",
+          "source_url": "https://x.com/aliasaria/status/2136574420139585922",
+          "playable_url": "https://aliasaria.ca/games/spacebattle/",
+          "author": "@aliasaria",
+          "published_at": "2026-12-26T05:26:52+08:00",
+          "author_claim": "Play it here: https://aliasaria.ca/games/spacebattle Built with Three.js, Blender and Claude Code. We also found other open source models on the internet, and credits are in the menu.",
+          "verified_evidence": "本轮于北京时间 2026-12-26 上午核查 @aliasaria 原帖及试玩页 https://aliasaria.ca/games/spacebattle/ （HTTP 200，标题「Space Battle」）。未在浏览器中实操游玩。",
+          "score": 8,
+          "notes": "可直接试玩的 3D 太空射击小游戏，展示了 Blender 资产 + Claude Code 联调效果。",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "verified_at": "2026-12-26T10:13:11+08:00"
+        },
+        {
+          "id": "builder:2136624771253293506",
+          "title": "game-development-skill：面向 Codex 的游戏开发开源技能库（620 条技巧）",
+          "summary": "独立开发者开源面向 Codex 的游戏开发技能仓库，内置 620 条游戏开发技巧、65 套工作流与 727 个参考来源，重点帮助编码 Agent 判断该选用何种技术、何时使用、为何这样选以及如何验证效果。",
+          "source_url": "https://x.com/slopshipper/status/2136624771253293506",
+          "playable_url": "https://github.com/gamesforLili/game-development-skill",
+          "author": "@slopshipper",
+          "published_at": "2026-12-26T08:46:56+08:00",
+          "author_claim": "I made a game development skill for Codex with 620 techniques, 65 workflows and 727 sources. Its biggest advantage is helping Codex understand which technique to use, when to use it, why, and how to verify it works.",
+          "verified_evidence": "本轮于北京时间 2026-12-26 上午核查 @slopshipper 原帖及开源仓库 https://github.com/gamesforLili/game-development-skill （HTTP 200）。未在 Codex 内加载实测。",
+          "score": 8,
+          "notes": "适合近期用 Codex / Claude Code 做游戏开发的独立开发者作为技能包参考。",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "verified_at": "2026-12-26T10:13:11+08:00"
+        }
+      ],
+      "sources": [
+        {
+          "source": "halfday-script",
+          "generated_at": "2026-12-26T10:13:11+08:00",
+          "item_count": 7
+        }
+      ],
+      "meta": {
+        "source_meta": {
+          "window_start": "2026-12-25T22:08:18+08:00",
+          "window_end": "2026-12-26T10:07:28+08:00",
+          "slot": "morning",
+          "halfday_script": true,
+          "morning_added": 7,
+          "morning_item_count_before": 0,
+          "ingest_note": "morning append 2026-12-26: added 7 builder; kept prior 0 untouched."
+        },
+        "ingest_source": "halfday-script"
+      }
+    },
+    "deals": {
+      "items": [
+        {
+          "id": "deal:2136595292728484104",
+          "title": "ChatGPT / Codex 圣诞两轮用量重置：首轮已基本到账，第二轮明早 8 点前落地",
+          "summary": "OpenAI Codex 负责人 Tibo（@thsottiaux）宣布圣诞假期两轮用量重置：第一轮于北京时间 12 月 26 日凌晨 5 点前启动、06:49 确认已基本推送完成；第二轮将于美西 12 月 26 日 16:00（北京时间 12 月 27 日 08:00）前落地，建议现有订阅用户先查看并合理用完本轮额度。",
+          "source_url": "https://x.com/thsottiaux/status/2136595292728484104",
+          "playable_url": "https://x.com/thsottiaux/status/2136595292728484104",
+          "author": "@thsottiaux（Tibo，OpenAI Codex 负责人）",
+          "published_at": "2026-12-26T06:49:48+08:00",
+          "author_claim": "Mostly propagated. Second reset landing tomorrow by 4pm PST. Enjoy the holidays. (Quoting earlier post: Reset lands before 1pm PST today.)",
+          "verified_evidence": "本轮于北京时间 2026-12-26 上午核查 @thsottiaux 两条原帖（2136547424890200433 发布于北京时间 03:39，2136595292728484104 发布于 06:49，均获超 1.1 万赞）。具体各套餐覆盖细则原帖未展开，以账号实际用量页为准。",
+          "score": 10,
+          "notes": "C 类高优现有订阅福利：两轮连发重置，注意不要在重置前浪费自带重置卡。",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "deal": {
+            "threshold": "面向现有 ChatGPT / Codex 付费订阅用户自动推送，无需手动申请或填码。",
+            "deadline": "二轮至北京时间 2026-12-27 08:00 前",
+            "restrictions": "原帖未细分 Plus / Pro / Team / Business 等具体档位差异，且推送存在分批延迟，请以自己账号内实际显示的用量上限为准（待核验）。"
+          },
+          "verified_at": "2026-12-26T10:13:11+08:00"
+        },
+        {
+          "id": "deal:2135971850551439576",
+          "title": "Querit AI 搜索 API 圣诞码 Xmas26：免费兑换 $50 搜索额度",
+          "summary": "AI 搜索 API 服务商 Querit 官方释出圣诞福利码 Xmas26，兑换可获得 $50 平台额度，适合给编码 Agent、RAG 流水线或联网检索工具接入带出处链接的实时搜索能力，近期社区已有多位开发者反馈兑换到账。",
+          "source_url": "https://x.com/QueritAi/status/2135971850551439576",
+          "playable_url": "https://www.querit.ai/en?sa=Xmas26",
+          "author": "@QueritAi（Querit 官方）",
+          "published_at": "2026-12-24T13:32:28+08:00",
+          "author_claim": "A little Christmas treat! Use code Xmas26 to get $50 in Querit credits.",
+          "verified_evidence": "本轮于北京时间 2026-12-26 上午核查 @QueritAi 官方回复原帖（2135971850551439576）及社区实测帖（@ymtuanlive 2136485108635062529），官网链接 https://www.querit.ai/en?sa=Xmas26 返回 HTTP 200。未亲自注册兑换实测。",
+          "score": 8,
+          "notes": "A 类官方圣诞赠码，适合给 Agent/RAG 补低成本联网检索。",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "deal": {
+            "threshold": "注册 Querit 账号并在控制台输入圣诞兑换码 Xmas26 领取 $50 credits。",
+            "deadline": "未注明截止日（待核验，以控制台为准）",
+            "restrictions": "为用量型促销额度，存在随时下线或过期作废风险，以控制台实际到账与有效期为准。"
+          },
+          "verified_at": "2026-12-26T10:13:11+08:00"
+        },
+        {
+          "id": "deal:2136495812691558532",
+          "title": "Jam 圣诞免费开放 5 款 AEO 检测工具：免注册查 ChatGPT / Perplexity 品牌可见度",
+          "summary": "Jam 官方在圣诞假期免费开放 5 款 AEO（AI 搜索引擎优化）在线工具，无需注册即可输入站点检测 ChatGPT 与 Perplexity 推荐结果、AI 竞品引用来源、GPTBot/ClaudeBot 爬虫拦截情况，并支持校验与生成 llms.txt。",
+          "source_url": "https://x.com/spreadjam/status/2136495812691558532",
+          "playable_url": "https://www.spreadjam.com/tools",
+          "author": "@spreadjam（Jam 官方）",
+          "published_at": "2026-12-26T00:14:30+08:00",
+          "author_claim": "for the holidays Jam is releasing completely free AEO tools: see how AI sees your business in under a minute. free, no sign-up.",
+          "verified_evidence": "本轮于北京时间 2026-12-26 上午核查 @spreadjam 官推原帖及评论区官方工具页 https://www.spreadjam.com/tools （HTTP 200，标题「Free AEO Tools: Check Your AI Visibility | Jam」）。未逐项输入站点实测。",
+          "score": 8,
+          "notes": "A 类圣诞免费工具开放，免登录即可给独立产品官网做 AI 搜索体检。",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "deal": {
+            "threshold": "完全免费、无需注册登录，打开 https://www.spreadjam.com/tools 输入站点即可使用。",
+            "deadline": "假期免费开放（后续收费规则待核验）",
+            "restrictions": "免费在线检测可能受频率限制或仅提供基础诊断视角，具体以页面实时提示为准。"
+          },
+          "verified_at": "2026-12-26T10:13:11+08:00"
+        },
+        {
+          "id": "deal:2136612969999896830",
+          "title": "ChatGPT Business 首月 0 元官方优惠码 WTHH7YCT5WGTRD6H（抵 1 席 $25）",
+          "summary": "社区汇总 ChatGPT Business 官方促销入口与优惠码 WTHH7YCT5WGTRD6H，可抵扣 1 个标准席位首月 $25 费用实现首月 0 元体验。仅限从未订阅过的新白号并需绑卡，结账须核对今日应付为 $0 并及时关闭自动续费。",
+          "source_url": "https://x.com/Jonnyhlkw/status/2136612969999896830",
+          "playable_url": "https://chatgpt.com/pricing/offers?promoCode=WTHH7YCT5WGTRD6H",
+          "author": "@Jonnyhlkw（转述官方促销页）",
+          "published_at": "2026-12-26T08:00:03+08:00",
+          "author_claim": "ChatGPT Business 首月0元，官方码 WTHH7YCT5WGTRD6H 抵1个标准席位25美元，须从未订阅过的白号加绑卡，席位改成1个标准、0个高级，结账今日应付不是0就停手，开通后立刻关自动续费，次月25美元/席。",
+          "verified_evidence": "本轮于北京时间 2026-12-26 上午核查官方促销 URL https://chatgpt.com/pricing/offers?promoCode=WTHH7YCT5WGTRD6H 返回 HTTP 200（标题「ChatGPT」）。因需登录未订阅账号与绑卡，未完成结账页实测，码是否仍有效以登录结账页为准。",
+          "score": 8,
+          "notes": "A 类官方首月免单码，务必在付款前确认今日应付为 $0 并立即关自动续费。",
+          "verification_tags": [
+            "hearsay",
+            "untested"
+          ],
+          "deal": {
+            "threshold": "需从未订阅过的 ChatGPT 白号 + 绑定可用支付卡，在结账页手动将席位调整为 1 个标准席位、0 个高级席位。",
+            "deadline": "随时可能失效（待核验，结账前核对 $0）",
+            "restrictions": "若结账页今日应付不为 $0 请勿提交；开通后需立即关闭自动续费，否则次月将按 $25/席自动扣费。"
+          },
+          "verified_at": "2026-12-26T10:13:11+08:00"
+        }
+      ],
+      "sources": [
+        {
+          "source": "halfday-script",
+          "generated_at": "2026-12-26T10:13:11+08:00",
+          "item_count": 4
+        }
+      ],
+      "meta": {
+        "empty_message": "本次未找到同时满足最近12小时新鲜度与可核验要求的新优惠（不等于全网无优惠）。",
+        "source_meta": {
+          "window_start": "2026-12-25T22:08:18+08:00",
+          "window_end": "2026-12-26T10:07:28+08:00",
+          "slot": "morning",
+          "halfday_script": true,
+          "morning_added": 4,
+          "morning_item_count_before": 0,
+          "ingest_note": "morning append 2026-12-26: added 4 deals; kept prior 0 untouched."
+        },
+        "ingest_source": "halfday-script"
+      }
+    }
+  }
+}

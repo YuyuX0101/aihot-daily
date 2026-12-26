@@ -1,189 +1,98 @@
 {
-  "edition_date": "2026-12-25",
-  "edition_url": "e/2026-12-25.html",
+  "edition_date": "2026-12-26",
+  "edition_url": "e/2026-12-26.html",
   "counts": {
-    "daily": 7,
-    "builder": 14,
-    "deals": 5
+    "daily": 3,
+    "builder": 7,
+    "deals": 4
   },
   "builder_items": [
     {
-      "id": "builder:2136190854264205633",
-      "title": "Mumbai Auto：基于真实班德拉街景路网的孟买嘟嘟车浏览器小游戏",
-      "author": "@nirmalp07",
-      "source_url": "https://x.com/nirmalp07/status/2136190854264205633",
-      "playable_url": "https://mumbai-auto.vercel.app/",
+      "id": "builder:2136467729100026080",
+      "title": "Rund um Wagenschwend：用 Claude + Three.js 把真实德国村庄做成网页开放世界",
+      "author": "@annabellschfr",
+      "source_url": "https://x.com/annabellschfr/status/2136467729100026080",
+      "playable_url": "https://meinwagenschwend.de/",
       "repo_url": null,
-      "published_beijing": "2026-12-25 04:02 北京时间",
+      "published_beijing": "2026-12-25 22:22 北京时间",
       "verification_tags": [
         "author_claim",
         "untested"
       ]
     },
     {
-      "id": "builder:2136212986239013133",
-      "title": "Her：Three.js 还原电影《她》房间并嵌入实时 AI Agent 的开源 Demo",
-      "author": "@coltonpadden",
-      "source_url": "https://x.com/coltonpadden/status/2136212986239013133",
-      "playable_url": "https://github.com/cmpadden/her",
+      "id": "builder:2136507271966564771",
+      "title": "Anthropic 研究员 3D 游戏质量提示词：让 Claude 自我截图验收并多轮重做",
+      "author": "@Voxyz_ai",
+      "source_url": "https://x.com/Voxyz_ai/status/2136507271966564771",
+      "playable_url": "https://x.com/Voxyz_ai/status/2136507271966564771",
       "repo_url": null,
-      "published_beijing": "2026-12-25 05:30 北京时间",
+      "published_beijing": "2026-12-26 01:00 北京时间",
       "verification_tags": [
         "author_claim",
         "untested"
       ]
     },
     {
-      "id": "builder:2136436015065907335",
-      "title": "labs.computer：面向人类与 AI Agent 的 CC0 开源实验室参数化硬件编译器",
-      "author": "@WrongNebula",
-      "source_url": "https://x.com/WrongNebula/status/2136436015065907335",
-      "playable_url": "https://labs.computer/",
+      "id": "builder:2136618255913832636",
+      "title": "NES in 3D：浏览器直接把原版 NES ROM 立体化游玩的 3D 模拟器",
+      "author": "@AIOnlyDeveloper",
+      "source_url": "https://x.com/AIOnlyDeveloper/status/2136618255913832636",
+      "playable_url": "https://web3dev1337.github.io/nes-3d/",
       "repo_url": null,
-      "published_beijing": "2026-12-25 20:16 北京时间",
+      "published_beijing": "2026-12-26 08:21 北京时间",
       "verification_tags": [
         "author_claim",
         "untested"
       ]
     },
     {
-      "id": "builder:2136441059643146269",
-      "title": "Jerusalem 3D：用 Claude Opus 5.6 与 Three.js 打造的 3D 耶路撒冷浏览器漫游",
-      "author": "@HodTzdaka",
-      "source_url": "https://x.com/HodTzdaka/status/2136441059643146269",
-      "playable_url": "https://jerusalem3d.com/",
+      "id": "builder:2136627434539852242",
+      "title": "NEON-3D：约 211 KiB 纯 AArch64 机器码实现的无 GPU 3D 引擎",
+      "author": "@monstercameron",
+      "source_url": "https://x.com/monstercameron/status/2136627434539852242",
+      "playable_url": "https://monstercameron.github.io/neon-3d/",
       "repo_url": null,
-      "published_beijing": "2026-12-25 20:36 北京时间",
+      "published_beijing": "2026-12-26 08:57 北京时间",
       "verification_tags": [
         "author_claim",
         "untested"
       ]
     },
     {
-      "id": "builder:2136187932348396021",
-      "title": "Petal Post：Merry Shipmas 黑客松作品，在线制作并寄送纸艺花束的创意小站",
-      "author": "@melabspace",
-      "source_url": "https://x.com/melabspace/status/2136187932348396021",
-      "playable_url": "https://app.merryshipmas.com/try/petal-post",
+      "id": "builder:2136560906012078408",
+      "title": "Satranç Masası：Three.js + Claude 打造的浏览器 3D 国际象棋小游戏",
+      "author": "@muhammedakalann",
+      "source_url": "https://x.com/muhammedakalann/status/2136560906012078408",
+      "playable_url": "https://akalan.dev/lab/chess/",
       "repo_url": null,
-      "published_beijing": "2026-12-25 03:51 北京时间",
+      "published_beijing": "2026-12-26 04:33 北京时间",
       "verification_tags": [
         "author_claim",
         "untested"
       ]
     },
     {
-      "id": "builder:2136248984113193013",
-      "title": "《星降る夜のサンタ便》：驾驶圣诞雪橇在星空小镇派送礼物的浏览器小游戏",
-      "author": "@karatto0908",
-      "source_url": "https://x.com/karatto0908/status/2136248984113193013",
-      "playable_url": "https://noel-flight-1224.funnyeave16.chatgpt.site/",
+      "id": "builder:2136574420139585922",
+      "title": "Space Battle：Three.js + Blender + Claude Code 制作的网页 3D 太空对战",
+      "author": "@aliasaria",
+      "source_url": "https://x.com/aliasaria/status/2136574420139585922",
+      "playable_url": "https://aliasaria.ca/games/spacebattle/",
       "repo_url": null,
-      "published_beijing": "2026-12-25 07:53 北京时间",
+      "published_beijing": "2026-12-26 05:26 北京时间",
       "verification_tags": [
         "author_claim",
         "untested"
       ]
     },
     {
-      "id": "builder:2136250228542148625",
-      "title": "《声優異変》：在闭馆声优资料馆辨认档案与作品异常的 3D 观察型逃脱游戏",
-      "author": "@ferumatchi_kana",
-      "source_url": "https://x.com/ferumatchi_kana/status/2136250228542148625",
-      "playable_url": "https://seiyuu-ihen.netlify.app/",
+      "id": "builder:2136624771253293506",
+      "title": "game-development-skill：面向 Codex 的游戏开发开源技能库（620 条技巧）",
+      "author": "@slopshipper",
+      "source_url": "https://x.com/slopshipper/status/2136624771253293506",
+      "playable_url": "https://github.com/gamesforLili/game-development-skill",
       "repo_url": null,
-      "published_beijing": "2026-12-25 07:58 北京时间",
-      "verification_tags": [
-        "author_claim",
-        "untested"
-      ]
-    },
-    {
-      "id": "builder:2136255862931181764",
-      "title": "《中山競馬場怪異斬り》：在有马纪念赛马场骑马挥鞭祓除怪异的 3D 网页动作游戏",
-      "author": "@cityinctap",
-      "source_url": "https://x.com/cityinctap/status/2136255862931181764",
-      "playable_url": "https://nakayama-kaii.pages.dev/",
-      "repo_url": null,
-      "published_beijing": "2026-12-25 08:21 北京时间",
-      "verification_tags": [
-        "author_claim",
-        "untested"
-      ]
-    },
-    {
-      "id": "builder:2136261467326550391",
-      "title": "Escape from Snoopy’s Doghouse：用 Astra 6.3 十小时打造的圣诞夜逃脱解谜游戏",
-      "author": "@NicHilleary",
-      "source_url": "https://x.com/NicHilleary/status/2136261467326550391",
-      "playable_url": "https://escapefromsnoopysdoghouse.com/",
-      "repo_url": null,
-      "published_beijing": "2026-12-25 08:43 北京时间",
-      "verification_tags": [
-        "author_claim",
-        "untested"
-      ]
-    },
-    {
-      "id": "builder:2136368203442061557",
-      "title": "Canopy：在东京一个街区种树 40 年的每日策略小游戏，映射真实碳汇逻辑",
-      "author": "@nickkovac",
-      "source_url": "https://x.com/nickkovac/status/2136368203442061557",
-      "playable_url": "https://games.nickkovac.dev/canopy/",
-      "repo_url": null,
-      "published_beijing": "2026-12-25 15:47 北京时间",
-      "verification_tags": [
-        "author_claim",
-        "untested"
-      ]
-    },
-    {
-      "id": "builder:2136427663518749046",
-      "title": "Smash Roomm：支持 VR、桌面与移动端的 WebXR 浏览器 3D 发泄屋小游戏",
-      "author": "@MohitToshniwal",
-      "source_url": "https://x.com/MohitToshniwal/status/2136427663518749046",
-      "playable_url": "https://smashroomm.vercel.app/",
-      "repo_url": null,
-      "published_beijing": "2026-12-25 19:43 北京时间",
-      "verification_tags": [
-        "author_claim",
-        "untested"
-      ]
-    },
-    {
-      "id": "builder:2136428697817170336",
-      "title": "Pencil Mechs 提示词：单条 Prompt 生成手绘彩铅方格本风格 3D 机甲对战游戏",
-      "author": "@vib3coded",
-      "source_url": "https://x.com/vib3coded/status/2136428697817170336",
-      "playable_url": "https://x.com/vib3coded/status/2136428697817170336",
-      "repo_url": null,
-      "published_beijing": "2026-12-25 19:47 北京时间",
-      "verification_tags": [
-        "author_claim",
-        "untested"
-      ]
-    },
-    {
-      "id": "builder:2136448845479567389",
-      "title": "《寝てる議員を起こすだけ》：叫醒议会打瞌睡议员的脑洞日语浏览器小游戏",
-      "author": "@topo_sys",
-      "source_url": "https://x.com/topo_sys/status/2136448845479567389",
-      "playable_url": "https://topo-tools.pages.dev/kokkai/",
-      "repo_url": null,
-      "published_beijing": "2026-12-25 21:07 北京时间",
-      "verification_tags": [
-        "author_claim",
-        "untested"
-      ]
-    },
-    {
-      "id": "builder:2136451671429632488",
-      "title": "Halfturn：用硬币旋开外壳、随滚动拆解 7 大部件的 Three.js 3D 概念耳机站",
-      "author": "@Ritesh5969",
-      "source_url": "https://x.com/Ritesh5969/status/2136451671429632488",
-      "playable_url": "https://halfturn-headphones.vercel.app/",
-      "repo_url": null,
-      "published_beijing": "2026-12-25 21:19 北京时间",
+      "published_beijing": "2026-12-26 08:46 北京时间",
       "verification_tags": [
         "author_claim",
         "untested"
@@ -192,9 +101,9 @@
   ],
   "deals_empty_message": "本次未找到同时满足最近12小时新鲜度与可核验要求的新优惠（不等于全网无优惠）。",
   "daily_empty_message": "当日暂无 AI 动态生成结果。",
-  "legacy_daily_url": "2026-12-25.html",
-  "daily_source_date": "2026-12-25",
+  "legacy_daily_url": "2026-12-26.html",
+  "daily_source_date": "2026-12-26",
   "daily_ingest_source": "aihot-news-api-v1-dailies",
-  "daily_official_page": "https://aihot.news/daily/2026-12-25",
-  "note": "网站预览：完整结果在期次页。日报栏目日期=2026-12-25（AIHOT 第三方汇总转载，未独立核验）；官方页=https://aihot.news/daily/2026-12-25。统一飞书摘要发送与生产切流尚未启用。"
+  "daily_official_page": "https://aihot.news/daily/2026-12-26",
+  "note": "网站预览：完整结果在期次页。日报栏目日期=2026-12-26（AIHOT 第三方汇总转载，未独立核验）；官方页=https://aihot.news/daily/2026-12-26。统一飞书摘要发送与生产切流尚未启用。"
 }
