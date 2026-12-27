@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.0",
+  "edition_date": "2026-12-27",
+  "channel": "deals",
+  "source": "halfday-script",
+  "generated_at": "2026-12-27T10:13:32+08:00",
+  "items": [
+    {
+      "id": "deal:2136995950824673692",
+      "title": "ChatGPT / Codex 假期额度重置加码：Plus 本轮刚完成，明早 8 点前再迎新一轮重置",
+      "summary": "OpenAI Codex 负责人 Tibo（@thsottiaux）于北京时间 12 月 27 日 09:21 确认：此前略有卡顿的 Plus 额度重置现已全部完成；同时预告为庆祝假期，明天还将再推新一轮额度重置，将于美西 12 月 27 日 16:00（北京时间 12 月 28 日 08:00）前落地，建议订阅用户抓紧合理安排本轮余量。",
+      "source_url": "https://x.com/thsottiaux/status/2136995950824673692",
+      "playable_url": "https://x.com/thsottiaux/status/2136995950824673692",
+      "author": "@thsottiaux（Tibo，OpenAI Codex 负责人）",
+      "published_at": "2026-12-27T09:21:52+08:00",
+      "author_claim": "Plus reset got a bit stuck, but done now. Tomorrow there is another one to celebrate the holidays. Lands by 4pm PST.",
+      "verified_evidence": "本轮于北京时间 2026-12-27 10:11 核查 @thsottiaux 原帖（2136995950824673692，发布于北京时间 09:21，已获 6,293 赞）及其引用的启动预告帖（2136950463580999714，发布于北京时间 06:21）。下一轮具体套餐覆盖范围原帖未细列，以账号实际用量页为准。",
+      "score": 10,
+      "notes": "C 类高优现有订阅福利：假期连环重置加码，明早 8 点前还有新一轮，切勿浪费本轮余量。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "deal": {
+        "threshold": "面向现有 ChatGPT / Codex 付费订阅用户自动推送（本轮原帖明确提及 Plus 已完成），无需手动领取或填码。",
+        "deadline": "下一轮将于北京时间 2026-12-28 08:00 前落地",
+        "restrictions": "原帖未展开说明下一轮在 Plus / Pro / Team / Business 等各档位的具体覆盖差异，且推送可能存在分批延迟，请以自己账号内实际显示的用量上限为准（待核验）。"
+      },
+      "verified_at": "2026-12-27T10:13:32+08:00"
+    }
+  ],
+  "channel_meta": {
+    "empty_message": "本次未找到同时满足最近12小时新鲜度与可核验要求的新优惠（不等于全网无优惠）。"
+  },
+  "source_meta": {
+    "window_start": "2026-12-26T22:03:06+08:00",
+    "window_end": "2026-12-27T10:07:36+08:00",
+    "slot": "morning",
+    "halfday_script": true,
+    "morning_added": 1,
+    "morning_item_count_before": 0,
+    "ingest_note": "morning append 2026-12-27: added 1 deals; kept prior 0 untouched."
+  }
+}

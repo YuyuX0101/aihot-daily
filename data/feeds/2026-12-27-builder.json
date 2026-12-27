@@ -1,0 +1,145 @@
+{
+  "schema_version": "1.0",
+  "edition_date": "2026-12-27",
+  "channel": "builder",
+  "source": "halfday-script",
+  "generated_at": "2026-12-27T10:13:32+08:00",
+  "items": [
+    {
+      "id": "builder:2136874908600750137",
+      "title": "Manhattan：45,167 栋建筑的浏览器开放世界小游戏",
+      "summary": "独立团队将纽约曼哈顿 45,167 栋建筑搬进浏览器，做成免费可玩的 3D 开放世界小游戏并采用 MIT 协议开源。进入网页即可在城市街区中自由探索，按 U 键还能触发内置活动玩法，附完整源码可供二次开发参考。",
+      "source_url": "https://x.com/pch_gg/status/2136874908600750137",
+      "playable_url": "https://patch.gg/play/blendi/manhattan",
+      "author": "@pch_gg（patch games）",
+      "published_at": "2026-12-27T01:20:54+08:00",
+      "author_claim": "We turned Manhattan into a browser game. 45,167 buildings. Free to play. Open-source code (MIT). Press U for Activities.",
+      "verified_evidence": "本轮于北京时间 2026-12-27 上午核查 @pch_gg 原帖及回复链中给出的试玩地址 https://patch.gg/play/blendi/manhattan（HTTP 200，标题「Play Manhattan · patch」）与源码入口 https://patch.gg/games/blendi/manhattan/source，未在浏览器内实操游玩。",
+      "score": 9,
+      "notes": "超大规模 3D 城市场景直接浏览器开玩，且 MIT 开源适合学习与改造。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "verified_at": "2026-12-27T10:13:32+08:00"
+    },
+    {
+      "id": "builder:2136966720443331003",
+      "title": "Coagula：用 Blood 语言打造的 11MB 极速原生 API 工作台",
+      "summary": "开发者 Simon Mansfield 使用新兴系统语言 Blood 编写了 MIT 开源原生 API 工作台 Coagula，单个约 11MB 二进制文件集成了图形界面、终端界面与 13 工具 MCP 服务，宣称可替代 Postman、curl、jq 与压测工具，零第三方依赖。",
+      "source_url": "https://x.com/siyfion/status/2136966720443331003",
+      "playable_url": "https://coagula.dev/",
+      "author": "@siyfion（Simon Mansfield）",
+      "published_at": "2026-12-27T07:25:43+08:00",
+      "author_claim": "One ~11 MiB native binary replaces Postman, curl, jq schema scripts, oha load tests, and ad-hoc MCP glue. Zero Electron, zero GC, zero 3rd-party deps. Native GPU UI + TUI + 13-tool MCP server.",
+      "verified_evidence": "本轮于北京时间 2026-12-27 上午核查 @siyfion 原帖串帖及官网 https://coagula.dev/（HTTP 200）与开源仓库 https://github.com/Siyfion/coagula（HTTP 200）。文中 19–24 倍于 jq 等基准数据为作者自测声明，未本地复现。",
+      "score": 9,
+      "notes": "兼顾人类图形交互与 AI Agent MCP 上下文省 Token 场景的硬核开源工具。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "verified_at": "2026-12-27T10:13:32+08:00"
+    },
+    {
+      "id": "builder:2136956775014490606",
+      "title": "Demomo：让 AI 编程 Agent 自动帮你录制产品演示视频",
+      "summary": "针对独立开发者写完功能却懒得录屏剪辑演示视频的痛点，作者推出 Demomo 工具：既然编程 Agent 已经理解你构建的软件，发布后只需直接向 Agent 发起指令即可自动生成产品演示，免去反复录屏、重拍与剪辑。",
+      "source_url": "https://x.com/rawgroundbeef/status/2136956775014490606",
+      "playable_url": "https://demomo.xyz/",
+      "author": "@rawgroundbeef（Ben）",
+      "published_at": "2026-12-27T06:46:12+08:00",
+      "author_claim": "Agents write all the software now. Why are we still recording the demos by hand? Meet Demomo. No recording. No retakes. No editing.",
+      "verified_evidence": "本轮于北京时间 2026-12-27 上午核查 @rawgroundbeef 原帖、引用官帖 @getdemomo 及官网 https://demomo.xyz/（HTTP 200，标题「Demomo · the demo records itself」），未接入本地项目实测录制效果。",
+      "score": 8,
+      "notes": "切中独立 builder 发布流程中的真实痛点，工作流思路值得参考。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "verified_at": "2026-12-27T10:13:32+08:00"
+    },
+    {
+      "id": "builder:2137005965207838909",
+      "title": "OTO DEFENDER：初代 Game Boy 四阶绿屏风格网页射击游戏",
+      "summary": "日本独立开发者为儿子制作的复古射击网页游戏，高度还原初代 Game Boy 标志性的四阶绿色液晶画面、残像效果与电子音效。内置连击计分、三台巨型 UFO、激光要塞与全球排行榜，手机和电脑浏览器均可免下载免费游玩。",
+      "source_url": "https://x.com/sukesankoba/status/2137005965207838909",
+      "playable_url": "https://sukepapa-katteoku.hummingalpaca16.chatgpt.site/game-corner#space",
+      "author": "@sukesankoba（OTOPAPA）",
+      "published_at": "2026-12-27T10:01:40+08:00",
+      "author_claim": "I made this game for my son, inspired by the original Game Boy. Four-shade green graphics, LCD ghosting, arcade sound effects, worldwide leaderboard. Free to play on mobile and PC.",
+      "verified_evidence": "本轮于北京时间 2026-12-27 上午核查 @sukesankoba 原帖及试玩页 https://sukepapa-katteoku.hummingalpaca16.chatgpt.site/game-corner#space（HTTP 200，标题「おとパパのゲームコーナー」），未实操通关。",
+      "score": 8,
+      "notes": "氛围与细节还原度很高，免下载打开即玩。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "verified_at": "2026-12-27T10:13:32+08:00"
+    },
+    {
+      "id": "builder:2136853920626663919",
+      "title": "Go-Slow Lagos：基于真实 OpenStreetMap 路网的拉各斯堵车游戏",
+      "summary": "尼日利亚独立开发者基于 OpenStreetMap 真实道路数据，做了一款模拟拉各斯日常拥堵路况的免费网页小游戏。玩家可直接在浏览器中开跑一趟真实城市通勤路线并反馈改进建议，将城市交通痛点做成了轻量互动体验。",
+      "source_url": "https://x.com/IfeoluwaBoboye/status/2136853920626663919",
+      "playable_url": "https://go-slow-lagos.pages.dev/",
+      "author": "@IfeoluwaBoboye（Ifeoluwa Boboye）",
+      "published_at": "2026-12-26T23:57:30+08:00",
+      "author_claim": "I built a free browser game about Lagos traffic, on real roads from OpenStreetMap. Play one trip and tell me what to fix.",
+      "verified_evidence": "本轮于北京时间 2026-12-27 上午核查 @IfeoluwaBoboye 原帖及试玩页 https://go-slow-lagos.pages.dev/（HTTP 200，标题「Go-Slow Lagos」），未实机试玩。",
+      "score": 8,
+      "notes": "用真实开放地图数据结合本地文化做网页游戏的绝佳创意案例。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "verified_at": "2026-12-27T10:13:32+08:00"
+    },
+    {
+      "id": "builder:2137004933081874798",
+      "title": "魔王が起きるまで：45 秒内打倒沉睡魔王的网页闯关体验版",
+      "summary": "独立开发者发布免费网页游戏体验版《直到魔王醒来》：玩家需要在短短 45 秒倒计时内先击败小怪快速成长变强，赶在沉睡的魔王苏醒之前将其讨伐。节奏紧凑明快，无需安装即可在浏览器里直接试玩一局。",
+      "source_url": "https://x.com/yamacho0827/status/2137004933081874798",
+      "playable_url": "https://akarie-studio.github.io/maou/play/",
+      "author": "@yamacho0827（yamacho）",
+      "published_at": "2026-12-27T09:57:34+08:00",
+      "author_claim": "寝てる魔王を45秒でたおすゲームを作りました！小さい敵をたおして大きくなって、起きる前に魔王をたおします。ブラウザで無料で遊べます！（体験版）",
+      "verified_evidence": "本轮于北京时间 2026-12-27 上午核查 @yamacho0827 原帖及试玩页 https://akarie-studio.github.io/maou/play/（HTTP 200，标题「魔王が起きるまで 体験版」），未实机试玩。",
+      "score": 7,
+      "notes": "45 秒一局的快节奏核心循环设计很讨巧，适合碎片时间试玩。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "verified_at": "2026-12-27T10:13:32+08:00"
+    },
+    {
+      "id": "builder:2137000496288399538",
+      "title": "競走婆（KYO-SO-BAA）：老奶奶爆走竞速的魔性网页小游戏",
+      "summary": "趁着日本有马纪念赛马热潮，独立开发者用 Replit 做了一款谐音梗搞笑网页竞速游戏《竞走婆》，把赛马换成一路狂奔的老奶奶同场竞技。构思无厘头且自带传播属性，打开浏览器即可免费围观和试玩。",
+      "source_url": "https://x.com/TuuZtysc/status/2137000496288399538",
+      "playable_url": "https://jing-zheng-po.replit.app/",
+      "author": "@TuuZtysc（さびび）",
+      "published_at": "2026-12-27T09:39:56+08:00",
+      "author_claim": "世間は有馬記念で話題ですが、お婆さんたちが爆走するレーシングゲーム「競争婆」を作りました。",
+      "verified_evidence": "本轮于北京时间 2026-12-27 上午核查 @TuuZtysc 原帖及试玩页 https://jing-zheng-po.replit.app/（HTTP 200，标题「競走婆 | KYO-SO-BAA」），未实机试玩。",
+      "score": 7,
+      "notes": "结合社会热点的魔性轻量网页游戏案例。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "verified_at": "2026-12-27T10:13:32+08:00"
+    }
+  ],
+  "channel_meta": {},
+  "source_meta": {
+    "window_start": "2026-12-26T22:03:06+08:00",
+    "window_end": "2026-12-27T10:07:36+08:00",
+    "slot": "morning",
+    "halfday_script": true,
+    "morning_added": 7,
+    "morning_item_count_before": 0,
+    "ingest_note": "morning append 2026-12-27: added 7 builder; kept prior 0 untouched."
+  }
+}
