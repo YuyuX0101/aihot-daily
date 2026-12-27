@@ -3,8 +3,8 @@
   "edition_url": "e/2026-12-27.html",
   "counts": {
     "daily": 2,
-    "builder": 7,
-    "deals": 1
+    "builder": 14,
+    "deals": 3
   },
   "builder_items": [
     {
@@ -28,6 +28,45 @@
       "playable_url": "https://coagula.dev/",
       "repo_url": null,
       "published_beijing": "2026-12-27 07:25 北京时间",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ]
+    },
+    {
+      "id": "builder:2137159164564484205",
+      "title": "《一扇千山》：把中国非遗漆扇工艺搬进浏览器的免费体验页游",
+      "author": "@derek_wall90176",
+      "source_url": "https://x.com/derek_wall90176/status/2137159164564484205",
+      "playable_url": "https://derekwen-san.space.mcode.cn/",
+      "repo_url": null,
+      "published_beijing": "2026-12-27 20:10 北京时间",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ]
+    },
+    {
+      "id": "builder:2137164094839173602",
+      "title": "iris-360-mlx：零 PyTorch 依赖的 Apple Silicon 本地单图生成 360° 全景开源移植",
+      "author": "@vanchYe",
+      "source_url": "https://x.com/vanchYe/status/2137164094839173602",
+      "playable_url": "https://github.com/vanch007/iris-360-mlx",
+      "repo_url": null,
+      "published_beijing": "2026-12-27 20:30 北京时间",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ]
+    },
+    {
+      "id": "builder:2137184159315755394",
+      "title": "激闘戦城！ぶっこわ城！：免登录 3D 城堡拼装自动碰撞放置对战页游",
+      "author": "@9qu1",
+      "source_url": "https://x.com/9qu1/status/2137184159315755394",
+      "playable_url": "https://bukkowashiro.9qu1.com/",
+      "repo_url": null,
+      "published_beijing": "2026-12-27 21:49 北京时间",
       "verification_tags": [
         "author_claim",
         "untested"
@@ -67,6 +106,58 @@
       "playable_url": "https://sukepapa-katteoku.hummingalpaca16.chatgpt.site/game-corner#space",
       "repo_url": null,
       "published_beijing": "2026-12-27 10:01 北京时间",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ]
+    },
+    {
+      "id": "builder:2137109140304707710",
+      "title": "Railway Corporation：基于 Three.js 的浏览器免费铁路大亨模拟经营游戏",
+      "author": "@sohail786akh",
+      "source_url": "https://x.com/sohail786akh/status/2137109140304707710",
+      "playable_url": "https://railway-corporation.onrender.com/",
+      "repo_url": null,
+      "published_beijing": "2026-12-27 16:51 北京时间",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ]
+    },
+    {
+      "id": "builder:2137123698427457576",
+      "title": "BotsApp：把多个 AI Agent 拉进 WhatsApp 风格群聊互怼辩论",
+      "author": "@tamir_blander",
+      "source_url": "https://x.com/tamir_blander/status/2137123698427457576",
+      "playable_url": "https://botsapp-en-0a1a--coolapps.cloudgrid.io/",
+      "repo_url": null,
+      "published_beijing": "2026-12-27 17:49 北京时间",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ]
+    },
+    {
+      "id": "builder:2137171909246922856",
+      "title": "コンビニコピー機シミュレーター：20 种结局的便利店复印机防忘物模拟器",
+      "author": "@ootamato",
+      "source_url": "https://x.com/ootamato/status/2137171909246922856",
+      "playable_url": "https://forte1st.com/game/convenience_copier_simulator/",
+      "repo_url": null,
+      "published_beijing": "2026-12-27 21:01 北京时间",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ]
+    },
+    {
+      "id": "builder:2137181934304608603",
+      "title": "ドパナイン ホームランダービー：老虎机决定击球距离的网页本垒打大赛",
+      "author": "@dosukoi2026",
+      "source_url": "https://x.com/dosukoi2026/status/2137181934304608603",
+      "playable_url": "https://dopanine-derby-5858.web.app/x",
+      "repo_url": null,
+      "published_beijing": "2026-12-27 21:40 北京时间",
       "verification_tags": [
         "author_claim",
         "untested"

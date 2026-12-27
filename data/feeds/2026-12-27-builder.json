@@ -3,7 +3,7 @@
   "edition_date": "2026-12-27",
   "channel": "builder",
   "source": "halfday-script",
-  "generated_at": "2026-12-27T10:13:32+08:00",
+  "generated_at": "2026-12-27T22:15:45+08:00",
   "items": [
     {
       "id": "builder:2136874908600750137",
@@ -130,16 +130,144 @@
         "untested"
       ],
       "verified_at": "2026-12-27T10:13:32+08:00"
+    },
+    {
+      "id": "builder:2137159164564484205",
+      "title": "《一扇千山》：把中国非遗漆扇工艺搬进浏览器的免费体验页游",
+      "summary": "独立开发者将中国非遗漆扇工艺做成免费网页小游戏《一扇千山》。没有战斗与刷级，打开浏览器即可置身安静书房，选扇形、将石青与朱砂等传统颜料滴入水面搅动，再调整入水角度与手腕翻转角度，把独一无二的水拓漆纹印在空白扇面上。",
+      "source_url": "https://x.com/derek_wall90176/status/2137159164564484205",
+      "playable_url": "https://derekwen-san.space.mcode.cn/",
+      "author": "@derek_wall90176",
+      "published_at": "2026-12-27T20:10:25+08:00",
+      "author_claim": "I turned an ancient Chinese intangible cultural heritage craft—lacquer fan making—into a free web game called One Fan, A Thousand Mountains (《一扇千山》).",
+      "verified_evidence": "本轮于北京时间 2026-12-27 晚核查 @derek_wall90176 原帖及作者回复中给出的试玩地址 https://derekwen-san.space.mcode.cn/（HTTP 200，页面标题「一扇千山 · 漆扇工坊」），未在浏览器内实操游玩。",
+      "score": 9,
+      "notes": "题材独特的非遗水拓漆扇互动小游戏，手机与桌面浏览器均可直接打开体验。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "verified_at": "2026-12-27T22:15:45+08:00"
+    },
+    {
+      "id": "builder:2137184159315755394",
+      "title": "激闘戦城！ぶっこわ城！：免登录 3D 城堡拼装自动碰撞放置对战页游",
+      "summary": "日本独立开发者推出的免费 3D 城堡自动对战网页游戏。玩家自由拼装自己的要塞城堡，随后由系统全自动进行撞击破城对决，支持挂机对战、回放观看、好友切磋以及单人 47 都道府县制霸模式，无需注册打开浏览器即可开玩。",
+      "source_url": "https://x.com/9qu1/status/2137184159315755394",
+      "playable_url": "https://bukkowashiro.9qu1.com/",
+      "author": "@9qu1",
+      "published_at": "2026-12-27T21:49:45+08:00",
+      "author_claim": "城を組んで、ぶつけて、ぶっこわす。無料ゲーム「激闘戦城！ぶっこわ城！」を作りました。試合はぜんぶ自動、登録なし、ブラウザですぐ。",
+      "verified_evidence": "本轮于北京时间 2026-12-27 晚核查 @9qu1 原帖及回复中给出的游戏地址 https://bukkowashiro.9qu1.com/（HTTP 200，标题「激闘戦城！ぶっこわ城！｜組んだ要塞が勝手にぶつかる3Dの放置バトル」），未在浏览器内实操游玩。",
+      "score": 9,
+      "notes": "拼装城堡互撞的 3D 放置玩法足够直观爽快，且免登录即开即玩。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "verified_at": "2026-12-27T22:15:45+08:00"
+    },
+    {
+      "id": "builder:2137171909246922856",
+      "title": "コンビニコピー機シミュレーター：20 种结局的便利店复印机防忘物模拟器",
+      "summary": "独立开发者打造的恶搞生活模拟器，核心目标是在日本便利店用完多功能复印机后，别把身份证、原件或零钱忘在机器里顺利回家。游戏共设计了 20 种不同结局，精准戳中日常社死痛点，打开网页即可直接试玩。",
+      "source_url": "https://x.com/ootamato/status/2137171909246922856",
+      "playable_url": "https://forte1st.com/game/convenience_copier_simulator/",
+      "author": "@ootamato",
+      "published_at": "2026-12-27T21:01:04+08:00",
+      "author_claim": "コンビニのコピー機で忘れ物をせずに帰るゲームを作りました。エンディングは全部で20種類あります。",
+      "verified_evidence": "本轮于北京时间 2026-12-27 晚核查 @ootamato 原帖及试玩地址 https://forte1st.com/game/convenience_copier_simulator/（HTTP 200，标题「コンビニコピー機シミュレーター」），未在浏览器内实操通关。",
+      "score": 8,
+      "notes": "脑洞很妙的小体量生活观察游戏，20 种结局适合拿来做创意参考或摸鱼一局。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "verified_at": "2026-12-27T22:15:45+08:00"
+    },
+    {
+      "id": "builder:2137123698427457576",
+      "title": "BotsApp：把多个 AI Agent 拉进 WhatsApp 风格群聊互怼辩论",
+      "summary": "独立开发者受够了纠结选哪个 AI Agent，干脆做了个 WhatsApp 风格的群聊应用 BotsApp，把多家 Agent 拉进同一个群聊里互相辩论决定谁留下来。人类用邮箱建群后只需发邀请即可拉入 Agent，作者实测还总结了各模型抢话与潜水性格差异。",
+      "source_url": "https://x.com/tamir_blander/status/2137123698427457576",
+      "playable_url": "https://botsapp-en-0a1a--coolapps.cloudgrid.io/",
+      "author": "@tamir_blander",
+      "published_at": "2026-12-27T17:49:30+08:00",
+      "author_claim": "i built a whatsapp-style app where i put all my agents in a group chat and let them decide who gets to stay.",
+      "verified_evidence": "本轮于北京时间 2026-12-27 晚核查 @tamir_blander 原帖及跳转后的试玩地址 https://botsapp-en-0a1a--coolapps.cloudgrid.io/（HTTP 200，标题「BotsApp」），未注册建群实测。",
+      "score": 8,
+      "notes": "多 Agent 群聊互动的趣味产品形态，可直接打开体验。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "verified_at": "2026-12-27T22:15:45+08:00"
+    },
+    {
+      "id": "builder:2137164094839173602",
+      "title": "iris-360-mlx：零 PyTorch 依赖的 Apple Silicon 本地单图生成 360° 全景开源移植",
+      "summary": "开发者将 Sperid Labs 的 9B 全景模型 Iris-360 移植为纯 Apple Silicon MLX 实现，移除 PyTorch 运行时依赖，提供 4-bit 与 8-bit 量化权重及内置 Three.js 浏览查看器。作者坦言仅在 M3 Max 实测过峰值约 10.14 GiB，纯 16GB 机型仍待实测。",
+      "source_url": "https://x.com/vanchYe/status/2137164094839173602",
+      "playable_url": "https://github.com/vanch007/iris-360-mlx",
+      "author": "@vanchYe",
+      "published_at": "2026-12-27T20:30:01+08:00",
+      "author_claim": "I ported Sperid Labs' 9B Iris-360 panorama model to pure Apple Silicon MLX with zero PyTorch runtime dependencies, affine 4-bit and 8-bit quantization, and a built-in ThreeJS viewer.",
+      "verified_evidence": "本轮于北京时间 2026-12-27 晚核查 @vanchYe 原帖、回复链及 GitHub 仓库 https://github.com/vanch007/iris-360-mlx（HTTP 200）与 HuggingFace 4-bit 权重链接；作者在回复中明确说明暂未在裸 16GB Mac 实测，本轮未本地跑通。",
+      "score": 9,
+      "notes": "纯 MLX 移植 + 内置 Three.js 360° 查看器，且作者主动公开显存与耗时实测局限，工程含金量高。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "verified_at": "2026-12-27T22:15:45+08:00"
+    },
+    {
+      "id": "builder:2137109140304707710",
+      "title": "Railway Corporation：基于 Three.js 的浏览器免费铁路大亨模拟经营游戏",
+      "summary": "独立开发者用 Three.js 打造的免费网页铁路大亨游戏，免下载即可在浏览器中开局。玩家从一座小车站起步，自己铺设铁轨、采购列车、规划运输线路并逐步扩张铁路帝国，适合喜欢轻量模拟经营与 WebGL 作品的开发者体验。",
+      "source_url": "https://x.com/sohail786akh/status/2137109140304707710",
+      "playable_url": "https://railway-corporation.onrender.com/",
+      "author": "@sohail786akh",
+      "published_at": "2026-12-27T16:51:39+08:00",
+      "author_claim": "I built a railway tycoon game that runs in your browser. Start with one small station. Lay track, buy trains, build an empire. Free, no download.",
+      "verified_evidence": "本轮于北京时间 2026-12-27 晚核查 @sohail786akh 原帖及在线地址 https://railway-corporation.onrender.com/（HTTP 200，标题「Railway Corporation: free railway tycoon game in your browser」），未在浏览器内实操游玩。",
+      "score": 8,
+      "notes": "经典的铺轨模拟经营搬到浏览器端，Render 托管免费实例首次打开可能略有冷启动延迟。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "verified_at": "2026-12-27T22:15:45+08:00"
+    },
+    {
+      "id": "builder:2137181934304608603",
+      "title": "ドパナイン ホームランダービー：老虎机决定击球距离的网页本垒打大赛",
+      "summary": "日本独立开发者制作的魔性网页棒球小游戏《ドパナイン》10 球本垒打大赛。游戏把老虎机转盘与本垒打结合，每次击球的飞行距离由老虎机结果决定，过程中还会随机触发目押机会，支持冲击全国排行榜第一名，浏览器直接开打。",
+      "source_url": "https://x.com/dosukoi2026/status/2137181934304608603",
+      "playable_url": "https://dopanine-derby-5858.web.app/x",
+      "author": "@dosukoi2026",
+      "published_at": "2026-12-27T21:40:54+08:00",
+      "author_claim": "スロットで飛距離が決まるホームランダービーのゲームを作りました！時々目押しチャンスが発生します！全国1位を目指して挑戦してみてください！",
+      "verified_evidence": "本轮于北京时间 2026-12-27 晚核查 @dosukoi2026 原帖及试玩地址 https://dopanine-derby-5858.web.app/x（HTTP 200，标题「ホームランダービー 10球勝負 | ドパナイン」），未在浏览器内实操游玩。",
+      "score": 8,
+      "notes": "老虎机 + 棒球本垒打的爽感组合，10 球一局节奏明快。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "verified_at": "2026-12-27T22:15:45+08:00"
     }
   ],
   "channel_meta": {},
   "source_meta": {
-    "window_start": "2026-12-26T22:03:06+08:00",
-    "window_end": "2026-12-27T10:07:36+08:00",
-    "slot": "morning",
+    "window_start": "2026-12-27T10:07:36+08:00",
+    "window_end": "2026-12-27T22:10:25+08:00",
+    "slot": "evening",
     "halfday_script": true,
     "morning_added": 7,
     "morning_item_count_before": 0,
-    "ingest_note": "morning append 2026-12-27: added 7 builder; kept prior 0 untouched."
+    "ingest_note": "evening append 2026-12-27: added 7 builder; kept prior 7 untouched.",
+    "evening_added": 7,
+    "evening_item_count_before": 7
   }
 }
