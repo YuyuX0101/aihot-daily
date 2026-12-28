@@ -1,0 +1,109 @@
+{
+  "schema_version": "1.0",
+  "edition_date": "2026-12-28",
+  "channel": "builder",
+  "source": "halfday-script",
+  "generated_at": "2026-12-28T10:12:34+08:00",
+  "items": [
+    {
+      "id": "builder:2137306964044697632",
+      "title": "Wobble FX：Three.js 逼真雪景分层特效交互拆解与源码",
+      "summary": "独立开发者在 GitHub 开源 Three.js 游戏特效交互拆解库，将逼真雪景拆成天光阴影、次表面散射、积雪形变、冰晶闪光等十余个可逐层调节的视觉层，并附向 AI 编程 Agent 迭代调优的提示词清单，可直接对照源码学习。",
+      "source_url": "https://x.com/wobsobby/status/2137306964044697632",
+      "playable_url": "https://github.com/dxu/wobble-fx/",
+      "author": "@wobsobby",
+      "published_at": "2026-12-28T05:57:44+08:00",
+      "author_claim": "how to create realistic snow (source included): Interactive breakdowns of game effects in Three.js, layer by layer, with tips for iterating with coding agents.",
+      "verified_evidence": "本轮于北京时间 2026-12-28 10:12 核查 @wobsobby 原帖（2137306964044697632，391 赞）及作者回复给出的源码仓库 https://github.com/dxu/wobble-fx/（HTTP 200），未在本地运行演示。",
+      "score": 9,
+      "notes": "既给分层源码又给 Agent 视觉调优词汇表，适合做 3D 场景的开发者直接复用。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "verified_at": "2026-12-28T10:11:58+08:00"
+    },
+    {
+      "id": "builder:2137356573882376522",
+      "title": "Clockwork Nightingale：浏览器可旋转透视机械发条夜莺 3D 演示",
+      "summary": "独立作者使用 Three.js 与 WebGL2 在浏览器中打造可自由旋转观察的剖面机械发条夜莺。透过镀金机箱能看到咬合运转的黄铜齿轮、凸轮、风箱与擒纵机构如何联动驱动翅膀和鸟喙动作，打开网页即可实时把玩。",
+      "source_url": "https://x.com/superalesha/status/2137356573882376522",
+      "playable_url": "https://bench-portal.pages.dev/games/clockwork-nightingale/",
+      "author": "@superalesha",
+      "published_at": "2026-12-28T09:14:52+08:00",
+      "author_claim": "I made a cutaway mechanical singing nightingale in Three.js / WebGL2 using Astra inside Factory. You can look inside the gilded cabinet and orbit around the interlocking brass gears, cams, bellows and escapement.",
+      "verified_evidence": "本轮于北京时间 2026-12-28 10:12 核查 @superalesha 原帖（2137356573882376522）及回复中给出的在线演示地址 https://bench-portal.pages.dev/games/clockwork-nightingale/（HTTP 200，标题「Clockwork Nightingale · Aurelian Atelier」），未在浏览器内实操交互。",
+      "score": 8,
+      "notes": "机械结构细节丰富、可直接在浏览器中环绕透视，是很有创意的 WebGL2 交互作品。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "verified_at": "2026-12-28T10:11:58+08:00"
+    },
+    {
+      "id": "builder:2137329484877455838",
+      "title": "The River：纯原生 JS WebGL 七世界无限漂流小游戏",
+      "summary": "受科幻小说《安迪密恩》中的河流启发，独立开发者周末用纯原生 JavaScript 写出轻量 WebGL 引擎，做成一个连接七个不同世界的休闲无限木筏漂流网页体验，无需安装即可直接打开浏览器沉浸漂流。",
+      "source_url": "https://x.com/rot13maxi/status/2137329484877455838",
+      "playable_url": "https://river.oneoffs.dev",
+      "author": "@rot13maxi",
+      "published_at": "2026-12-28T07:27:13+08:00",
+      "author_claim": "A custom WebGL engine written in vanilla JS takes you on a cozy, endless raft ride down a river connecting seven worlds.",
+      "verified_evidence": "本轮于北京时间 2026-12-28 10:11 核查 @rot13maxi 原帖（2137329484877455838）及演示页 https://river.oneoffs.dev（HTTP 200，标题「The River」），未在浏览器内实际游玩。",
+      "score": 8,
+      "notes": "不依赖重型框架的纯 JS 自定义 WebGL 引擎作品，氛围感强且即点即玩。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "verified_at": "2026-12-28T10:11:58+08:00"
+    },
+    {
+      "id": "builder:2137241043292893309",
+      "title": "Downhill MTB 2.0：Three.js 浏览器山地自行车速降游戏",
+      "summary": "独立开发者发布 Three.js 山地自行车速降网页游戏 Skyline Ridge 2.0 更新，优化骑行物理手感、新增赛道地图并支持自定义车辆配置，直接在浏览器打开即可免费试玩。",
+      "source_url": "https://x.com/timothytech2025/status/2137241043292893309",
+      "playable_url": "https://tinygamer.io/game/downhill-mtb-skyline-ridge",
+      "author": "@timothytech2025",
+      "published_at": "2026-12-28T01:35:47+08:00",
+      "author_claim": "Update! Downhill mountain bike Three.js web game 2.0. Improved riding, updated maps, custom bikes. Play now.",
+      "verified_evidence": "本轮于北京时间 2026-12-28 10:12 核查 @timothytech2025 原帖（2137241043292893309）及试玩链接 https://tinygamer.io/game/downhill-mtb-skyline-ridge（HTTP 200，标题含「Downhill MTB - Skyline Ridge 2.0」），未实际操作游玩。",
+      "score": 7,
+      "notes": "完成度不错的 Three.js 网页运动小游戏，2.0 版本持续迭代中。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "verified_at": "2026-12-28T10:11:58+08:00"
+    },
+    {
+      "id": "builder:2137342853248614449",
+      "title": "勝手にまとめるくん：直播间 AI 自动总结当前话题小工具",
+      "summary": "日本独立作者发布面向杂谈与 VTuber 主播的直播辅助工具，利用 AI 实时总结主播正在聊的话题并自动更新画面展示，免去手动改标题麻烦，也方便中途进入直播间的观众快速跟上语境。",
+      "source_url": "https://x.com/tsubame_yakumo/status/2137342853248614449",
+      "playable_url": "https://tsubamesub.booth.pm/items/9538959",
+      "author": "@tsubame_yakumo",
+      "published_at": "2026-12-28T08:20:20+08:00",
+      "author_claim": "「今話してること」を自動で要約・表示してくれるツールを公開しました！AIが話題を自動で要約し、途中から来た人にも分かりやすい。",
+      "verified_evidence": "本轮于北京时间 2026-12-28 10:11 核查 @tsubame_yakumo 原帖（2137342853248614449）及 BOOTH 发布页 https://tsubamesub.booth.pm/items/9538959（HTTP 200，标题「【配信者用】自動話題要約ツール「勝手にまとめるくん」」），未下载安装实测。",
+      "score": 7,
+      "notes": "切中杂谈直播痛点的轻巧 AI 应用案例，已直接上架分发。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "verified_at": "2026-12-28T10:11:58+08:00"
+    }
+  ],
+  "channel_meta": {},
+  "source_meta": {
+    "window_start": "2026-12-27T22:10:25+08:00",
+    "window_end": "2026-12-28T10:04:20+08:00",
+    "slot": "morning",
+    "halfday_script": true,
+    "morning_added": 0,
+    "morning_item_count_before": 5,
+    "ingest_note": "morning append 2026-12-28: added 0 builder; kept prior 5 untouched."
+  }
+}

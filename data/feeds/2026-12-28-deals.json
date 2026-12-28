@@ -1,0 +1,90 @@
+{
+  "schema_version": "1.0",
+  "edition_date": "2026-12-28",
+  "channel": "deals",
+  "source": "halfday-script",
+  "generated_at": "2026-12-28T10:12:34+08:00",
+  "items": [
+    {
+      "id": "deal:2137306673471742213",
+      "title": "Perplexity 付费订阅新权益：客户端与 CLI 用 DeepSeek V4.1 Flash / Amazon Ergo 1.0 写代码限免至 1 月 31 日",
+      "summary": "Perplexity 官方宣布，即日起至 2027 年 1 月 31 日，付费 Pro、Max 与 Enterprise 订阅用户可在 Mac 客户端、Windows 客户端及 Perplexity CLI 中免费使用 DeepSeek V4.1 Flash 与 Amazon Ergo 1.0 进行编程，客户端模型选择器或 CLI 输入 /model 即可切换。",
+      "source_url": "https://x.com/perplexity_ai/status/2137306673471742213",
+      "playable_url": "https://x.com/perplexity_ai/status/2137306673471742213",
+      "author": "@perplexity_ai（Perplexity 官方）",
+      "published_at": "2026-12-28T05:56:34+08:00",
+      "author_claim": "Code with DeepSeek V4.1 Flash and Amazon Ergo 1.0 for free in the Mac app, Windows app, and Perplexity CLI through January 31st. Paid Pro, Max, and Enterprise subscribers can select either model in the app model picker or with /model in the CLI.",
+      "verified_evidence": "本轮于北京时间 2026-12-28 10:11 核查 @perplexity_ai 官方原帖（2137306673471742213，发布于北京时间 05:56，408 赞），未在客户端内实测扣费与并发限流细则。",
+      "score": 9,
+      "notes": "C 类高价值现有订阅新增权益，持续整个 1 月，已有 Perplexity 付费订阅的开发者可直接薅。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "deal": {
+        "threshold": "需已订阅 Perplexity 付费 Pro、Max 或 Enterprise 方案；在 Mac/Windows 客户端模型选择器或 Perplexity CLI 中用 /model 切换。",
+        "deadline": "2027-01-31（具体时区待核验）",
+        "restrictions": "仅限付费 Pro / Max / Enterprise 订阅在 Mac、Windows 客户端与 Perplexity CLI 中调用 DeepSeek V4.1 Flash / Amazon Ergo 1.0；免费版与网页端及速率限制原帖未披露（待核验）。"
+      },
+      "verified_at": "2026-12-28T10:12:34+08:00"
+    },
+    {
+      "id": "deal:2137338978378641753",
+      "title": "ChatGPT / Codex 新一轮假期额度重置已于今早 8 点落地",
+      "summary": "OpenAI Codex 负责人 Tibo（@thsottiaux）于北京时间 12 月 28 日 08:04 发文确认，昨日预告的假期额度重置按钮已在美西 16:00（北京时间 08:00）按下，预计 10–15 分钟内陆续生效，订阅用户可检查账号用量页面确认满血额度。",
+      "source_url": "https://x.com/thsottiaux/status/2137338978378641753",
+      "playable_url": "https://x.com/thsottiaux/status/2137338978378641753",
+      "author": "@thsottiaux（Tibo，OpenAI Codex 负责人）",
+      "published_at": "2026-12-28T08:04:56+08:00",
+      "author_claim": "At 4pm PST today, something was pressed. It takes 10-15 minutes for the world to notice.",
+      "verified_evidence": "本轮于北京时间 2026-12-28 10:10 核查 @thsottiaux 原帖（2137338978378641753，发布于北京时间 08:04），与昨日预告帖（2136995950824673692，预告美西 16:00 / 北京时间 08:00 前落地）吻合。原帖未逐一列出各套餐档位，请以账号实际用量页为准。",
+      "score": 10,
+      "notes": "C 类高优现有订阅福利落地通知：本轮重置已生效，目前暂无下一轮（12 月 29 日）重置预告。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "deal": {
+        "threshold": "面向现有 ChatGPT / Codex 付费订阅用户自动生效，无需手动领码或申请。",
+        "deadline": "已于北京时间 2026-12-28 08:04 落地",
+        "restrictions": "原帖未列明 Plus / Pro / Team / Business 等各档位的覆盖差异，推送约需 10–15 分钟陆续可见，请以自己账号内实际显示的用量上限为准（待核验）。"
+      },
+      "verified_at": "2026-12-28T10:12:34+08:00"
+    },
+    {
+      "id": "deal:2137263612481667215",
+      "title": "Devin Bot Build 华沙站黑客松：过审开发者免费领 Devin 额度并角逐 2,000 美元奖池",
+      "summary": "由 Cognition（Devin 开发商）支持的北欧巡回赛华沙站开放免费报名，2027 年 2 月 20 日举办一日 AI Agent 线下黑客松。过审参赛者均可免费获赠当日开发用 Devin 额度，优胜演示还可竞争现金及 2,000 美元 Devin 额度奖池。",
+      "source_url": "https://x.com/dzienko/status/2137263612481667215",
+      "playable_url": "https://devinbotbuild.dev/warsaw",
+      "author": "@dzienko（Kamil Dzieniszewski，活动联合主办方）",
+      "published_at": "2026-12-28T03:05:28+08:00",
+      "author_claim": "Build a working AI agent in 1 day with DevinAI in Warsaw on Sat, Feb 20, 2027. Free entry, free Devin credits for approved builders, prizes + $2,000 in Devin credits.",
+      "verified_evidence": "本轮于北京时间 2026-12-28 10:12 核查 @dzienko 原帖（2137263612481667215）及 Luma 官方活动页 https://devinbotbuild.dev/warsaw（HTTP 200，确认由 Cognition 支持、单站 60–90 人、需审核通过、免费报名、过审送 Devin 额度及 2,000 美元额度奖池）。",
+      "score": 7,
+      "notes": "A 类官方支持的黑客松免费额度活动，仅适合能到波兰华沙线下参赛的开发者。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "deal": {
+        "threshold": "波兰华沙线下免费报名，需主办方审核通过（Approval Required），支持单人或最多 4 人组队；过审后发放免费 Devin 额度。",
+        "deadline": "2027-02-20（华沙线下，限 60–90 人）",
+        "restrictions": "仅限波兰华沙线下到场参与（场地向过审者公布），不支持纯远程领取；基础免费 Devin 额度面值活动页未披露（待核验），2,000 美元额度及现金奖池需现场演示评奖。"
+      },
+      "verified_at": "2026-12-28T10:12:34+08:00"
+    }
+  ],
+  "channel_meta": {
+    "empty_message": "本次未找到同时满足最近12小时新鲜度与可核验要求的新优惠（不等于全网无优惠）。"
+  },
+  "source_meta": {
+    "window_start": "2026-12-27T22:10:25+08:00",
+    "window_end": "2026-12-28T10:04:20+08:00",
+    "slot": "morning",
+    "halfday_script": true,
+    "morning_added": 3,
+    "morning_item_count_before": 0,
+    "ingest_note": "morning append 2026-12-28: added 3 deals; kept prior 0 untouched."
+  }
+}

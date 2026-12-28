@@ -1,189 +1,72 @@
 {
-  "edition_date": "2026-12-27",
-  "edition_url": "e/2026-12-27.html",
+  "edition_date": "2026-12-28",
+  "edition_url": "e/2026-12-28.html",
   "counts": {
-    "daily": 2,
-    "builder": 14,
+    "daily": 5,
+    "builder": 5,
     "deals": 3
   },
   "builder_items": [
     {
-      "id": "builder:2136874908600750137",
-      "title": "Manhattan：45,167 栋建筑的浏览器开放世界小游戏",
-      "author": "@pch_gg（patch games）",
-      "source_url": "https://x.com/pch_gg/status/2136874908600750137",
-      "playable_url": "https://patch.gg/play/blendi/manhattan",
+      "id": "builder:2137306964044697632",
+      "title": "Wobble FX：Three.js 逼真雪景分层特效交互拆解与源码",
+      "author": "@wobsobby",
+      "source_url": "https://x.com/wobsobby/status/2137306964044697632",
+      "playable_url": "https://github.com/dxu/wobble-fx/",
       "repo_url": null,
-      "published_beijing": "2026-12-27 01:20 北京时间",
+      "published_beijing": "2026-12-28 05:57 北京时间",
       "verification_tags": [
         "author_claim",
         "untested"
       ]
     },
     {
-      "id": "builder:2136966720443331003",
-      "title": "Coagula：用 Blood 语言打造的 11MB 极速原生 API 工作台",
-      "author": "@siyfion（Simon Mansfield）",
-      "source_url": "https://x.com/siyfion/status/2136966720443331003",
-      "playable_url": "https://coagula.dev/",
+      "id": "builder:2137329484877455838",
+      "title": "The River：纯原生 JS WebGL 七世界无限漂流小游戏",
+      "author": "@rot13maxi",
+      "source_url": "https://x.com/rot13maxi/status/2137329484877455838",
+      "playable_url": "https://river.oneoffs.dev",
       "repo_url": null,
-      "published_beijing": "2026-12-27 07:25 北京时间",
+      "published_beijing": "2026-12-28 07:27 北京时间",
       "verification_tags": [
         "author_claim",
         "untested"
       ]
     },
     {
-      "id": "builder:2137159164564484205",
-      "title": "《一扇千山》：把中国非遗漆扇工艺搬进浏览器的免费体验页游",
-      "author": "@derek_wall90176",
-      "source_url": "https://x.com/derek_wall90176/status/2137159164564484205",
-      "playable_url": "https://derekwen-san.space.mcode.cn/",
+      "id": "builder:2137356573882376522",
+      "title": "Clockwork Nightingale：浏览器可旋转透视机械发条夜莺 3D 演示",
+      "author": "@superalesha",
+      "source_url": "https://x.com/superalesha/status/2137356573882376522",
+      "playable_url": "https://bench-portal.pages.dev/games/clockwork-nightingale/",
       "repo_url": null,
-      "published_beijing": "2026-12-27 20:10 北京时间",
+      "published_beijing": "2026-12-28 09:14 北京时间",
       "verification_tags": [
         "author_claim",
         "untested"
       ]
     },
     {
-      "id": "builder:2137164094839173602",
-      "title": "iris-360-mlx：零 PyTorch 依赖的 Apple Silicon 本地单图生成 360° 全景开源移植",
-      "author": "@vanchYe",
-      "source_url": "https://x.com/vanchYe/status/2137164094839173602",
-      "playable_url": "https://github.com/vanch007/iris-360-mlx",
+      "id": "builder:2137241043292893309",
+      "title": "Downhill MTB 2.0：Three.js 浏览器山地自行车速降游戏",
+      "author": "@timothytech2025",
+      "source_url": "https://x.com/timothytech2025/status/2137241043292893309",
+      "playable_url": "https://tinygamer.io/game/downhill-mtb-skyline-ridge",
       "repo_url": null,
-      "published_beijing": "2026-12-27 20:30 北京时间",
+      "published_beijing": "2026-12-28 01:35 北京时间",
       "verification_tags": [
         "author_claim",
         "untested"
       ]
     },
     {
-      "id": "builder:2137184159315755394",
-      "title": "激闘戦城！ぶっこわ城！：免登录 3D 城堡拼装自动碰撞放置对战页游",
-      "author": "@9qu1",
-      "source_url": "https://x.com/9qu1/status/2137184159315755394",
-      "playable_url": "https://bukkowashiro.9qu1.com/",
+      "id": "builder:2137342853248614449",
+      "title": "勝手にまとめるくん：直播间 AI 自动总结当前话题小工具",
+      "author": "@tsubame_yakumo",
+      "source_url": "https://x.com/tsubame_yakumo/status/2137342853248614449",
+      "playable_url": "https://tsubamesub.booth.pm/items/9538959",
       "repo_url": null,
-      "published_beijing": "2026-12-27 21:49 北京时间",
-      "verification_tags": [
-        "author_claim",
-        "untested"
-      ]
-    },
-    {
-      "id": "builder:2136853920626663919",
-      "title": "Go-Slow Lagos：基于真实 OpenStreetMap 路网的拉各斯堵车游戏",
-      "author": "@IfeoluwaBoboye（Ifeoluwa Boboye）",
-      "source_url": "https://x.com/IfeoluwaBoboye/status/2136853920626663919",
-      "playable_url": "https://go-slow-lagos.pages.dev/",
-      "repo_url": null,
-      "published_beijing": "2026-12-26 23:57 北京时间",
-      "verification_tags": [
-        "author_claim",
-        "untested"
-      ]
-    },
-    {
-      "id": "builder:2136956775014490606",
-      "title": "Demomo：让 AI 编程 Agent 自动帮你录制产品演示视频",
-      "author": "@rawgroundbeef（Ben）",
-      "source_url": "https://x.com/rawgroundbeef/status/2136956775014490606",
-      "playable_url": "https://demomo.xyz/",
-      "repo_url": null,
-      "published_beijing": "2026-12-27 06:46 北京时间",
-      "verification_tags": [
-        "author_claim",
-        "untested"
-      ]
-    },
-    {
-      "id": "builder:2137005965207838909",
-      "title": "OTO DEFENDER：初代 Game Boy 四阶绿屏风格网页射击游戏",
-      "author": "@sukesankoba（OTOPAPA）",
-      "source_url": "https://x.com/sukesankoba/status/2137005965207838909",
-      "playable_url": "https://sukepapa-katteoku.hummingalpaca16.chatgpt.site/game-corner#space",
-      "repo_url": null,
-      "published_beijing": "2026-12-27 10:01 北京时间",
-      "verification_tags": [
-        "author_claim",
-        "untested"
-      ]
-    },
-    {
-      "id": "builder:2137109140304707710",
-      "title": "Railway Corporation：基于 Three.js 的浏览器免费铁路大亨模拟经营游戏",
-      "author": "@sohail786akh",
-      "source_url": "https://x.com/sohail786akh/status/2137109140304707710",
-      "playable_url": "https://railway-corporation.onrender.com/",
-      "repo_url": null,
-      "published_beijing": "2026-12-27 16:51 北京时间",
-      "verification_tags": [
-        "author_claim",
-        "untested"
-      ]
-    },
-    {
-      "id": "builder:2137123698427457576",
-      "title": "BotsApp：把多个 AI Agent 拉进 WhatsApp 风格群聊互怼辩论",
-      "author": "@tamir_blander",
-      "source_url": "https://x.com/tamir_blander/status/2137123698427457576",
-      "playable_url": "https://botsapp-en-0a1a--coolapps.cloudgrid.io/",
-      "repo_url": null,
-      "published_beijing": "2026-12-27 17:49 北京时间",
-      "verification_tags": [
-        "author_claim",
-        "untested"
-      ]
-    },
-    {
-      "id": "builder:2137171909246922856",
-      "title": "コンビニコピー機シミュレーター：20 种结局的便利店复印机防忘物模拟器",
-      "author": "@ootamato",
-      "source_url": "https://x.com/ootamato/status/2137171909246922856",
-      "playable_url": "https://forte1st.com/game/convenience_copier_simulator/",
-      "repo_url": null,
-      "published_beijing": "2026-12-27 21:01 北京时间",
-      "verification_tags": [
-        "author_claim",
-        "untested"
-      ]
-    },
-    {
-      "id": "builder:2137181934304608603",
-      "title": "ドパナイン ホームランダービー：老虎机决定击球距离的网页本垒打大赛",
-      "author": "@dosukoi2026",
-      "source_url": "https://x.com/dosukoi2026/status/2137181934304608603",
-      "playable_url": "https://dopanine-derby-5858.web.app/x",
-      "repo_url": null,
-      "published_beijing": "2026-12-27 21:40 北京时间",
-      "verification_tags": [
-        "author_claim",
-        "untested"
-      ]
-    },
-    {
-      "id": "builder:2137000496288399538",
-      "title": "競走婆（KYO-SO-BAA）：老奶奶爆走竞速的魔性网页小游戏",
-      "author": "@TuuZtysc（さびび）",
-      "source_url": "https://x.com/TuuZtysc/status/2137000496288399538",
-      "playable_url": "https://jing-zheng-po.replit.app/",
-      "repo_url": null,
-      "published_beijing": "2026-12-27 09:39 北京时间",
-      "verification_tags": [
-        "author_claim",
-        "untested"
-      ]
-    },
-    {
-      "id": "builder:2137004933081874798",
-      "title": "魔王が起きるまで：45 秒内打倒沉睡魔王的网页闯关体验版",
-      "author": "@yamacho0827（yamacho）",
-      "source_url": "https://x.com/yamacho0827/status/2137004933081874798",
-      "playable_url": "https://akarie-studio.github.io/maou/play/",
-      "repo_url": null,
-      "published_beijing": "2026-12-27 09:57 北京时间",
+      "published_beijing": "2026-12-28 08:20 北京时间",
       "verification_tags": [
         "author_claim",
         "untested"
@@ -192,9 +75,9 @@
   ],
   "deals_empty_message": "本次未找到同时满足最近12小时新鲜度与可核验要求的新优惠（不等于全网无优惠）。",
   "daily_empty_message": "当日暂无 AI 动态生成结果。",
-  "legacy_daily_url": "2026-12-27.html",
-  "daily_source_date": "2026-12-27",
+  "legacy_daily_url": "2026-12-28.html",
+  "daily_source_date": "2026-12-28",
   "daily_ingest_source": "aihot-news-api-v1-dailies",
-  "daily_official_page": "https://aihot.news/daily/2026-12-27",
-  "note": "网站预览：完整结果在期次页。日报栏目日期=2026-12-27（AIHOT 第三方汇总转载，未独立核验）；官方页=https://aihot.news/daily/2026-12-27。统一飞书摘要发送与生产切流尚未启用。"
+  "daily_official_page": "https://aihot.news/daily/2026-12-28",
+  "note": "网站预览：完整结果在期次页。日报栏目日期=2026-12-28（AIHOT 第三方汇总转载，未独立核验）；官方页=https://aihot.news/daily/2026-12-28。统一飞书摘要发送与生产切流尚未启用。"
 }
