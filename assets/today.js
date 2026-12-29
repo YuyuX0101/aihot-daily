@@ -17,10 +17,17 @@
   let activeDay = '';
   let generation = 0;
   let legacyDates = [];
-  let dateOptionsSignature = '';
   const rendered = new Map();
-  const datePicker = document.querySelector('[data-preview-picker]');
   const {el,link,icon,bookmark,syncButtons} = Daily;
+  const calendarPicker = HomeCalendar.create(document.querySelector('[data-home-calendar]'), preview, day => {
+    if (day === preview) return;
+    preview = day;
+    const url = new URL(location.href);
+    if (preview) url.searchParams.set('preview', preview);
+    else url.searchParams.delete('preview');
+    history.replaceState(null, '', url);
+    load();
+  });
   const tabs = [...document.querySelectorAll('[data-channel]')];
   const dock = document.querySelector('.home .section-dock');
   function slide() {
@@ -51,35 +58,11 @@
   };
 
   function syncDatePicker(availableDates) {
-    if (!datePicker) return;
     const dates = [...new Set([...availableDates, ...legacyDates, ...(preview ? [preview] : [])])]
       .filter(day => /^\d{4}-\d{2}-\d{2}$/.test(day)).sort().reverse();
-    const signature = dates.join(',');
-    if (signature !== dateOptionsSignature) {
-      dateOptionsSignature = signature;
-      const latest = el('option', '', '最新一期');
-      latest.value = '';
-      const options = dates.map(day => {
-        const option = el('option', '', day);
-        option.value = day;
-        return option;
-      });
-      datePicker.replaceChildren(latest, ...options);
-      datePicker._refresh?.();
-    }
-    datePicker.value = preview;
-    datePicker._sync?.();
+    calendarPicker.setDates(dates);
+    calendarPicker.setValue(preview);
   }
-
-  datePicker?.addEventListener('change', () => {
-    if (datePicker.value === preview) return;
-    preview = datePicker.value;
-    const url = new URL(location.href);
-    if (preview) url.searchParams.set('preview', preview);
-    else url.searchParams.delete('preview');
-    history.replaceState(null, '', url);
-    load();
-  });
 
   function sourceInfo(entry) {
     const name = (entry.meta || 'AI 日报').replace(/^X[：:]\s*/, '').replace(/[（(].*$/, '').split('：')[0].trim();

@@ -463,9 +463,36 @@ dialog::backdrop {background:#05071994;backdrop-filter:blur(12px)}
 
 /* Homepage edition switching and focused channel layouts. */
 .issue-line {display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+.home .cover:has(.select-trigger[aria-expanded="true"]) {z-index:4}
 .home-date-picker {position:relative;z-index:2}
 .home-date-picker .select-trigger {min-height:34px;padding:0 12px;gap:10px;font-size:12px;background:#1f2238f2;border-color:#b5bfff26;border-radius:9px}
-.home-date-picker .select-menu {min-width:156px}
+.home-calendar-panel {position:absolute;right:0;top:calc(100% + 8px);z-index:8;width:304px;max-width:calc(100vw - 24px);padding:14px;overflow-y:auto;overscroll-behavior:contain;border:1px solid #bcbaff45;border-radius:16px;background:#171925fa;box-shadow:0 18px 60px #02030dcc}
+.home-calendar-panel.above {top:auto;bottom:calc(100% + 8px)}
+.home-calendar-header {display:grid;grid-template-columns:32px minmax(0,1fr) 32px;align-items:center;margin-bottom:12px}
+.home-calendar-header strong {text-align:center;font-size:15px;font-weight:620;font-variant-numeric:tabular-nums}
+.home-calendar-header button {width:32px;height:32px;border-radius:8px;color:var(--ink-secondary)}
+.home-calendar-header button:hover:not(:disabled) {background:#b8c1ff12;color:var(--ink)}
+.home-calendar-header button:disabled {opacity:.28;cursor:default}
+.home-calendar-header .icon {width:16px;height:16px}
+.home-calendar-header [data-calendar-prev] .icon {transform:rotate(180deg)}
+.home-calendar-weekdays,.home-calendar-grid {display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px;text-align:center}
+.home-calendar-weekdays {margin-bottom:6px;color:var(--ink-muted);font-size:11px;line-height:20px}
+.home-calendar-day {width:100%;min-width:0;min-height:34px;aspect-ratio:1;border-radius:9px;font-size:13px;font-variant-numeric:tabular-nums;color:var(--ink-secondary)}
+.home-calendar-day:not(:disabled):hover {background:#b8c1ff14;color:var(--ink)}
+.home-calendar-day:disabled {color:#687087;cursor:default;opacity:.42}
+.home-calendar-day.is-today:not([aria-pressed=true]) {background:#b8c1ff0d;color:#ddceff}
+.home-calendar-day[aria-pressed=true],.home-calendar-day[aria-pressed=true]:hover {background:#c8bcff;color:#191426;font-weight:650;box-shadow:0 7px 16px -10px #a78bfa}
+.home-calendar-blank {min-height:34px;aspect-ratio:1}
+.home-calendar-footer {display:flex;justify-content:center;margin-top:12px;padding-top:10px;border-top:1px solid var(--rule)}
+.home-calendar-footer button {min-height:30px;padding:4px 12px;border-radius:8px;color:var(--ink-secondary);font-size:12px}
+.home-calendar-footer button:hover {background:#b8c1ff12;color:var(--ink)}
+.home-calendar-footer button[aria-pressed=true],.home-calendar-footer button[aria-pressed=true]:hover {background:#c8bcff;color:#191426}
+.home-date-picker .select-trigger:disabled {opacity:.55;cursor:default}
+@media(max-width:600px){
+  .home-calendar-panel {padding:12px;border-radius:14px}
+  .home-calendar-day {min-height:32px}
+  .home-calendar-blank {min-height:32px}
+}
 .page-builder .inner-heading,.page-deals .inner-heading,.page-voices .inner-heading {min-height:214px}
 .page-builder .inner-heading h1,.page-deals .inner-heading h1,.page-voices .inner-heading h1 {font-size:44px;letter-spacing:-1.4px}
 .page-builder .page-lead,.page-deals .page-lead,.page-voices .page-lead {font-size:16px;line-height:1.75}
@@ -476,20 +503,25 @@ dialog::backdrop {background:#05071994;backdrop-filter:blur(12px)}
 .page-builder .project-grid {gap:20px}
 .page-builder .project {padding:24px}
 .project-topline {display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:24px}
-.project-topline .content-index {color:var(--ink-muted);font-size:12px}
-.page-builder .project-kind {font-size:12px;font-weight:600;letter-spacing:.04em;color:#c9baff}
+.project-author {display:inline-flex;align-items:center;min-width:0;gap:7px;color:var(--ink-secondary);font-size:13px;font-weight:550}
+.project-author .icon {width:20px;height:20px;padding:3px;border-radius:5px;background:#040508;color:#fff}
+.page-builder .project-kind {flex:none;font-size:12px;font-weight:600;letter-spacing:.04em;color:#c9baff}
 .page-builder .project h3 {margin-top:15px;font-size:21px;line-height:1.45;letter-spacing:-.4px;text-wrap:balance}
 .page-builder .project .intro {margin-top:10px;margin-bottom:24px;text-indent:0;font-size:14px;line-height:1.9}
-.page-builder .project-footer {padding-top:16px;border-top:1px solid var(--rule)}
-.page-builder .creator {display:flex;align-items:baseline;justify-content:space-between;gap:10px;flex-wrap:wrap}
-.page-builder .creator small {margin-left:auto;font-size:11px;white-space:nowrap}
-.page-builder .actions {gap:9px;margin-top:14px}
-.page-builder .actions .item-link {padding:6px 10px;border-radius:8px;background:#b8c1ff0b;color:var(--ink-secondary);font-size:12px}
+.page-builder .project-footer {display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:16px;border-top:1px solid var(--rule)}
+.page-builder .project-time {flex:none;color:var(--ink-muted);font-size:11px;font-variant-numeric:tabular-nums;white-space:nowrap}
+.page-builder .actions {flex:none;gap:8px;margin-top:0}
+.page-builder .actions .item-link {display:inline-flex;align-items:center;justify-content:center;min-width:76px;min-height:34px;padding:0 9px;border-radius:8px;background:#b8c1ff0b;color:var(--ink-secondary);font-size:12px;text-align:center}
 .page-builder .actions .item-link:first-child {background:#c8bcff;color:#191426;font-weight:600}
 .page-builder .actions .item-link:hover {color:var(--ink);background:#b8c1ff18;text-decoration:none}
 .page-builder .actions .item-link:first-child:hover {color:#191426;background:#d8cfff}
 .page-builder .project details {margin-top:18px;color:var(--ink-secondary)}
-.page-builder .project summary,.verification-details summary {cursor:pointer;color:var(--ink-muted)}
+.page-builder .project summary {cursor:pointer;color:var(--ink-muted)}
+.daily-item-heading {display:flex;align-items:baseline;gap:12px}
+.daily-item-heading .content-index {flex:none}
+.daily-item-heading .item-title {flex:1;margin-top:0}
+.page-daily .daily-reading-item .item-links {justify-content:flex-end;margin-top:14px}
+.page-daily .daily-reading-item .item-link {display:inline-flex;align-items:center;justify-content:center;min-height:32px;padding:4px 10px;border-radius:8px;background:#b8c1ff0b;font-size:12px}
 .page-deals .page-toolbar,.page-deals .article-list,.page-deals .empty-state-inline {max-width:960px}
 .page-deals .deal-item {padding:30px 32px;margin-bottom:20px}
 .page-deals .item-title {margin-top:0;font-size:22px;line-height:1.5;text-wrap:balance}
@@ -500,12 +532,6 @@ dialog::backdrop {background:#05071994;backdrop-filter:blur(12px)}
 .page-deals .deal-box dt {color:var(--ink-muted);font-size:13px}
 .page-deals .deal-box dd {margin:0;color:var(--ink-secondary);line-height:1.8}
 .page-deals .deal-item .item-links {margin-top:18px}
-.verification-details {margin-top:18px;border-top:1px solid var(--rule)}
-.verification-details summary {padding:14px 0 4px;font-size:14px}
-.verification-content {padding-top:4px}
-.page-deals .verification-content .claim-box,.page-deals .verification-content .evidence-box {margin-top:16px;padding:0;background:none;border-radius:0}
-.page-deals .verification-content .box-label {margin-bottom:6px}
-.page-deals .verification-content .box-label+div,.page-deals .verification-content .item-notes {text-indent:0;line-height:1.85}
 .page-deals .empty-state-inline {text-align:center;padding:54px 0}
 .page-voices .timeline {max-width:none;margin:0}
 .page-voices .timeline>header {height:52px}
@@ -551,8 +577,10 @@ dialog::backdrop {background:#05071994;backdrop-filter:blur(12px)}
   .page-edition [data-current-count] {font-size:11px}
   .page-builder .project {padding:20px}
   .page-builder .project h3 {font-size:20px}
-  .page-builder .creator {flex-direction:column;gap:2px}
-  .page-builder .creator small {margin-left:0}
+  .page-builder .project-footer {gap:8px}
+  .page-builder .project-time {font-size:10px}
+  .page-builder .actions {gap:7px}
+  .page-builder .actions .item-link {min-width:70px;padding:0 7px;font-size:11px}
   .page-deals .deal-item {padding:22px 20px}
   .page-deals .item-title {font-size:19px}
   .page-deals .deal-box {grid-template-columns:1fr}

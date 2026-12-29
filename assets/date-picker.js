@@ -121,9 +121,7 @@
   const picker = document.querySelector('[data-date-picker]');
   if (picker) {
     enhanceSelect(picker);
-    if (picker.hasAttribute('data-preview-picker')) {
-      picker._sync?.();
-    } else if (picker.dataset.urlTemplate) {
+    if (picker.dataset.urlTemplate) {
       picker.addEventListener('change', () => {
         location.href = picker.dataset.urlTemplate.replace('{date}', encodeURIComponent(picker.value));
       });

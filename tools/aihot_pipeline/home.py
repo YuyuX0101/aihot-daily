@@ -81,7 +81,7 @@ def _daily_item_html(item: dict[str, Any], day: str, index: int) -> str:
     if summary == item.get("title") and summary.startswith(("http://", "https://")):
         summary = "原帖仅含分享链接。"
     return f'''<article class="item daily-reading-item" id="daily-{escape_text(day)}-{index}">
-<span class="content-index">{index:02}</span><h3 class="item-title">{escape_text(daily_headline(item))}</h3>
+<div class="daily-item-heading"><span class="content-index">{index:02}</span><h3 class="item-title">{escape_text(daily_headline(item))}</h3></div>
 <div class="item-meta"><span>{escape_text(item.get("author") or "AIHOT")}</span></div>
 <p class="reading-copy">{escape_text(summary)}</p>{link}</article>'''
 
@@ -98,7 +98,7 @@ def _legacy_item_html(item: dict[str, str], day: str, index: int) -> str:
             'rel="noopener noreferrer" target="_blank">AIHOT 条目</a></div>'
         )
     return f'''<article class="item daily-reading-item legacy-item" id="legacy-{escape_text(day)}-{index}">
-<span class="content-index">{index:02}</span><h3 class="item-title">{escape_text(item["title"])}</h3>
+<div class="daily-item-heading"><span class="content-index">{index:02}</span><h3 class="item-title">{escape_text(item["title"])}</h3></div>
 <div class="item-meta"><span>{escape_text(item.get("source"))}</span></div>
 <p class="reading-copy">{escape_text(item.get("summary"))}</p>{link}</article>'''
 
@@ -189,7 +189,15 @@ def build_home() -> str:
   <div class="cover-copy">
     <div class="issue-line">
       <time id="business-day" class="issue-date" data-icon="calendar">北京时间</time>
-      <div class="date-picker home-date-picker"><select data-date-picker data-preview-picker aria-label="选择期次日期"><option value="">最新一期</option></select></div>
+      <div class="date-picker home-date-picker" data-home-calendar>
+        <button type="button" class="select-trigger" data-calendar-trigger aria-label="选择期次日期" aria-haspopup="dialog" aria-expanded="false" aria-controls="home-calendar-panel" disabled><span data-calendar-value>最新一期</span></button>
+        <div class="home-calendar-panel" id="home-calendar-panel" role="dialog" aria-label="选择期次日期" hidden>
+          <header class="home-calendar-header"><button type="button" data-calendar-prev data-icon="right" aria-label="上个月"></button><strong data-calendar-month></strong><button type="button" data-calendar-next data-icon="right" aria-label="下个月"></button></header>
+          <div class="home-calendar-weekdays" aria-hidden="true"><span>一</span><span>二</span><span>三</span><span>四</span><span>五</span><span>六</span><span>日</span></div>
+          <div class="home-calendar-grid" data-calendar-grid></div>
+          <footer class="home-calendar-footer"><button type="button" data-calendar-latest aria-pressed="true">最新一期</button></footer>
+        </div>
+      </div>
     </div>
     <h1 id="cover-title">今日 <span>AI</span> 速览</h1>
     <div class="stats"></div>
@@ -205,6 +213,7 @@ def build_home() -> str:
 {voices_panel(compact=True)}
 </div>
 <noscript>请启用 JavaScript 查看首页，或从导航进入各栏目归档。</noscript>
-<script src="assets/today.js?v=15" defer></script>"""
+<script src="assets/home-calendar.js?v=2" defer></script>
+<script src="assets/today.js?v=16" defer></script>"""
     return page_shell(title="AI 日报 · 今日 AI 速览", kicker="", heading="", lead="", body=body,
                       active_nav="home", css_href="assets/editorial.css", home_href="index.html")

@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>AI 日报 · 今日 AI 速览</title>
-<link rel="stylesheet" href="assets/editorial.css?v=signal-3">
+<link rel="stylesheet" href="assets/editorial.css?v=signal-4">
 <link rel="icon" type="image/svg+xml" href="assets/mark.svg">
 <link rel="alternate" type="application/json" href="data/home_snapshot.json">
 </head>
@@ -37,7 +37,15 @@
   <div class="cover-copy">
     <div class="issue-line">
       <time id="business-day" class="issue-date" data-icon="calendar">北京时间</time>
-      <div class="date-picker home-date-picker"><select data-date-picker data-preview-picker aria-label="选择期次日期"><option value="">最新一期</option></select></div>
+      <div class="date-picker home-date-picker" data-home-calendar>
+        <button type="button" class="select-trigger" data-calendar-trigger aria-label="选择期次日期" aria-haspopup="dialog" aria-expanded="false" aria-controls="home-calendar-panel" disabled><span data-calendar-value>最新一期</span></button>
+        <div class="home-calendar-panel" id="home-calendar-panel" role="dialog" aria-label="选择期次日期" hidden>
+          <header class="home-calendar-header"><button type="button" data-calendar-prev data-icon="right" aria-label="上个月"></button><strong data-calendar-month></strong><button type="button" data-calendar-next data-icon="right" aria-label="下个月"></button></header>
+          <div class="home-calendar-weekdays" aria-hidden="true"><span>一</span><span>二</span><span>三</span><span>四</span><span>五</span><span>六</span><span>日</span></div>
+          <div class="home-calendar-grid" data-calendar-grid></div>
+          <footer class="home-calendar-footer"><button type="button" data-calendar-latest aria-pressed="true">最新一期</button></footer>
+        </div>
+      </div>
     </div>
     <h1 id="cover-title">今日 <span>AI</span> 速览</h1>
     <div class="stats"></div>
@@ -72,7 +80,8 @@
 <script src="assets/voices.js?v=1" defer></script>
 </div>
 <noscript>请启用 JavaScript 查看首页，或从导航进入各栏目归档。</noscript>
-<script src="assets/today.js?v=15" defer></script>
+<script src="assets/home-calendar.js?v=2" defer></script>
+<script src="assets/today.js?v=16" defer></script>
 </main>
 <script src="assets/date-picker.js?v=5" defer></script>
 </body>
