@@ -1,72 +1,85 @@
 {
-  "edition_date": "2026-12-28",
-  "edition_url": "e/2026-12-28.html",
+  "edition_date": "2026-12-29",
+  "edition_url": "e/2026-12-29.html",
   "counts": {
-    "daily": 5,
-    "builder": 5,
+    "daily": 10,
+    "builder": 6,
     "deals": 3
   },
   "builder_items": [
     {
-      "id": "builder:2137306964044697632",
-      "title": "Wobble FX：Three.js 逼真雪景分层特效交互拆解与源码",
-      "author": "@wobsobby",
-      "source_url": "https://x.com/wobsobby/status/2137306964044697632",
-      "playable_url": "https://github.com/dxu/wobble-fx/",
+      "id": "builder:2137652905377436076",
+      "title": "linux-android-runner：免虚拟机在安卓原生运行 ARM64 Linux 与 Wayland 窗口",
+      "author": "@CristianArgaez3",
+      "source_url": "https://x.com/CristianArgaez3/status/2137652905377436076",
+      "playable_url": "https://github.com/crisazas/linux-android-runner",
       "repo_url": null,
-      "published_beijing": "2026-12-28 05:57 北京时间",
+      "published_beijing": "2026-12-29 04:52 北京时间",
       "verification_tags": [
         "author_claim",
         "untested"
       ]
     },
     {
-      "id": "builder:2137329484877455838",
-      "title": "The River：纯原生 JS WebGL 七世界无限漂流小游戏",
-      "author": "@rot13maxi",
-      "source_url": "https://x.com/rot13maxi/status/2137329484877455838",
-      "playable_url": "https://river.oneoffs.dev",
+      "id": "builder:2137726984742379755",
+      "title": "FLASHLAB 2006：浏览器里的 2006 年 Windows XP 机房与怀旧 Flash 游戏库",
+      "author": "@zynexsol",
+      "source_url": "https://x.com/zynexsol/status/2137726984742379755",
+      "playable_url": "https://flashvault.live/",
       "repo_url": null,
-      "published_beijing": "2026-12-28 07:27 北京时间",
+      "published_beijing": "2026-12-29 09:46 北京时间",
       "verification_tags": [
         "author_claim",
         "untested"
       ]
     },
     {
-      "id": "builder:2137356573882376522",
-      "title": "Clockwork Nightingale：浏览器可旋转透视机械发条夜莺 3D 演示",
-      "author": "@superalesha",
-      "source_url": "https://x.com/superalesha/status/2137356573882376522",
-      "playable_url": "https://bench-portal.pages.dev/games/clockwork-nightingale/",
+      "id": "builder:2137631680361849123",
+      "title": "GROK OVERDRIVE（OneMoreGPU）：给算力机柜降温训模型的像素街机网页小游戏",
+      "author": "@mKLAPPEREN_",
+      "source_url": "https://x.com/mKLAPPEREN_/status/2137631680361849123",
+      "playable_url": "https://onemoregpu.com/",
       "repo_url": null,
-      "published_beijing": "2026-12-28 09:14 北京时间",
+      "published_beijing": "2026-12-29 03:28 北京时间",
       "verification_tags": [
         "author_claim",
         "untested"
       ]
     },
     {
-      "id": "builder:2137241043292893309",
-      "title": "Downhill MTB 2.0：Three.js 浏览器山地自行车速降游戏",
-      "author": "@timothytech2025",
-      "source_url": "https://x.com/timothytech2025/status/2137241043292893309",
-      "playable_url": "https://tinygamer.io/game/downhill-mtb-skyline-ridge",
+      "id": "builder:2137691869123330392",
+      "title": "TROPF：独立开发者用 AI 工具打造的「扮演一滴水」免费 3D 网页小游戏",
+      "author": "@julianaltmann_",
+      "source_url": "https://x.com/julianaltmann_/status/2137691869123330392",
+      "playable_url": "https://playgama.com/sandbox/game/h4tr4jq7neogtu",
       "repo_url": null,
-      "published_beijing": "2026-12-28 01:35 北京时间",
+      "published_beijing": "2026-12-29 07:27 北京时间",
       "verification_tags": [
         "author_claim",
         "untested"
       ]
     },
     {
-      "id": "builder:2137342853248614449",
-      "title": "勝手にまとめるくん：直播间 AI 自动总结当前话题小工具",
-      "author": "@tsubame_yakumo",
-      "source_url": "https://x.com/tsubame_yakumo/status/2137342853248614449",
-      "playable_url": "https://tsubamesub.booth.pm/items/9538959",
+      "id": "builder:2137718170995523619",
+      "title": "Rift Downhill：用 Claude Opus 5.6 一天做出的纯网页速降竞速游戏（支持联机）",
+      "author": "@LoreAndLag",
+      "source_url": "https://x.com/LoreAndLag/status/2137718170995523619",
+      "playable_url": "https://loreandlag.com/games/rift-downhill",
       "repo_url": null,
-      "published_beijing": "2026-12-28 08:20 北京时间",
+      "published_beijing": "2026-12-29 09:11 北京时间",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ]
+    },
+    {
+      "id": "builder:2137726537470488753",
+      "title": "Trials Tales：浏览器直玩且可烧录实机的原创圣诞红白机（NES）摩托游戏",
+      "author": "@djc743",
+      "source_url": "https://x.com/djc743/status/2137726537470488753",
+      "playable_url": "https://chaiwebs.co.uk/trialstales/",
+      "repo_url": null,
+      "published_beijing": "2026-12-29 09:44 北京时间",
       "verification_tags": [
         "author_claim",
         "untested"
@@ -75,9 +88,9 @@
   ],
   "deals_empty_message": "本次未找到同时满足最近12小时新鲜度与可核验要求的新优惠（不等于全网无优惠）。",
   "daily_empty_message": "当日暂无 AI 动态生成结果。",
-  "legacy_daily_url": "2026-12-28.html",
-  "daily_source_date": "2026-12-28",
+  "legacy_daily_url": "2026-12-29.html",
+  "daily_source_date": "2026-12-29",
   "daily_ingest_source": "aihot-news-api-v1-dailies",
-  "daily_official_page": "https://aihot.news/daily/2026-12-28",
-  "note": "网站预览：完整结果在期次页。日报栏目日期=2026-12-28（AIHOT 第三方汇总转载，未独立核验）；官方页=https://aihot.news/daily/2026-12-28。统一飞书摘要发送与生产切流尚未启用。"
+  "daily_official_page": "https://aihot.news/daily/2026-12-29",
+  "note": "网站预览：完整结果在期次页。日报栏目日期=2026-12-29（AIHOT 第三方汇总转载，未独立核验）；官方页=https://aihot.news/daily/2026-12-29。统一飞书摘要发送与生产切流尚未启用。"
 }

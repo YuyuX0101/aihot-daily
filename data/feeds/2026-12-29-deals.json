@@ -1,0 +1,90 @@
+{
+  "schema_version": "1.0",
+  "edition_date": "2026-12-29",
+  "channel": "deals",
+  "source": "halfday-script",
+  "generated_at": "2026-12-29T10:17:18+08:00",
+  "items": [
+    {
+      "id": "deal:2137685978311720999",
+      "title": "ChatGPT / Codex 额度再重置：12 月 29 日 08:00 档已启动，官方确认明日还将再重置一轮",
+      "summary": "OpenAI Codex 负责人 Tibo（@thsottiaux）于北京时间 12 月 29 日 07:03 发文宣布在美西 12 月 28 日 16:00（北京时间 12 月 29 日 08:00）前完成一轮额度重置，随后于 08:58 回复用户明确表示「明天还会再重置一次」。社区反馈 Plus/Pro/Team 已有到账，具体覆盖档位与次日准确时间待核验。",
+      "source_url": "https://x.com/thsottiaux/status/2137685978311720999",
+      "playable_url": "https://x.com/thsottiaux/status/2137714741552595054",
+      "author": "@thsottiaux（OpenAI Codex 负责人）",
+      "published_at": "2026-12-29T07:03:48+08:00",
+      "author_claim": "We're going to stick to the script and ship a reset by 4pm PST. Enjoy. / (08:58 CST reply) @mgeorgi We will reset again tomorrow",
+      "verified_evidence": "本轮于北京时间 2026-12-29 10:15 核查 @thsottiaux 两条原帖：2137685978311720999（北京时间 07:03，37615 赞）与 2137714741552595054（北京时间 08:58，5294 赞），未逐一核验各订阅档位实际到账细则。",
+      "score": 10,
+      "notes": "高优关注项：今日 08:00 前一轮重置已宣布落地，且官方已预告明日再重置一次，建议及时消耗现有额度并关注用量页。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "deal": {
+        "threshold": "需拥有 ChatGPT / Codex 付费账号（社区反馈 Plus / Pro / Team 均有到账报告，官方原帖未逐一列明档位，具体资格待核验）；无需额外报名，留意账号用量页变化。",
+        "deadline": "2026-12-29 08:00 档（次日再重置，待核验）",
+        "restrictions": "仅官方口径宣布重置安排，是否覆盖全部地区、Team/Enterprise 及具体重置幅度原帖未披露（待核验）；重置可能分批生效。"
+      },
+      "verified_at": "2026-12-29T10:17:18+08:00"
+    },
+    {
+      "id": "deal:2137657622224634331",
+      "title": "OpenCode Go 订阅权益加码：SubQ Savant 1.4 与 1.5 模型用量上限翻倍",
+      "summary": "OpenCode 官方账号宣布，OpenCode Go 订阅方案中 SubQ Savant 1.4 与 1.5 模型的可用额度上限现已直接翻倍，属于面向现有订阅用户的新增高价值权益；目前官方原帖未公布该翻倍权益的持续截止时间与并发限流细则，具体条款待核验。",
+      "source_url": "https://x.com/opencode/status/2137657622224634331",
+      "playable_url": "https://x.com/opencode/status/2137657622224634331",
+      "author": "@opencode（OpenCode 官方）",
+      "published_at": "2026-12-29T05:11:07+08:00",
+      "author_claim": "SubQ Savant 1.4 and 1.5 usage limits are now doubled in OpenCode Go",
+      "verified_evidence": "本轮于北京时间 2026-12-29 10:15 核查 @opencode 官方原帖（2137657622224634331，发布于北京时间 05:11，1089 赞），未在 OpenCode Go 账号内实测新上限数值。",
+      "score": 9,
+      "notes": "C 类现有订阅直接翻倍权益，官号一手发布，已有 OpenCode Go 订阅的开发者可直接受益。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "deal": {
+        "threshold": "需已订阅 OpenCode Go 方案，并在 OpenCode 中选用 SubQ Savant 1.4 或 1.5 模型。",
+        "deadline": "未披露结束日期（待核验）",
+        "restrictions": "仅限 OpenCode Go 订阅下的 SubQ Savant 1.4 / 1.5 额度；具体周期配额、并发速率及是否适用于免费额度原帖未说明（待核验）。"
+      },
+      "verified_at": "2026-12-29T10:17:18+08:00"
+    },
+    {
+      "id": "deal:2137579339411517671",
+      "title": "Nebius AI Builder Hackathon（联合 NVIDIA）：5 万美元现金奖池，附开发者免费入门额度线索",
+      "summary": "面向全球开发者的 Nebius AI Builder 黑客松已开放报名，要求基于 Nebius AI Cloud 或 Token Factory 直接调用 API 构建 AI 应用、Agent 或开发工具，设置 5 万美元现金奖池（一等奖 2 万美元）及 Tavily/Composio 合作额度奖；社区帖称报名含 75 美元入门免费额度（待核验）。",
+      "source_url": "https://x.com/HackListHQ/status/2137579339411517671",
+      "playable_url": "https://nebiusaibuilderhackathon.devpost.com/",
+      "author": "@HackListHQ / Nebius（Devpost 活动页）",
+      "published_at": "2026-12-29T00:00:03+08:00",
+      "author_claim": "$50,000 in cash for the @nebiusai Builder Hackathon (Grand Prize $20k, 2nd $15k, 3rd $10k, Best Use of NVIDIA $5k) + partner awards ($5k Tavily credits, Composio Pro + $4k credits). Deadline Mar 11, 2027 12:00 PM PST.",
+      "verified_evidence": "本轮于北京时间 2026-12-29 10:17 核查 @HackListHQ 原帖（2137579339411517671，40 赞）及搜索确认 Devpost 活动页 https://nebiusaibuilderhackathon.devpost.com/（直连触发 Cloudflare 403，入门 75 美元免费额度与地区限制细则待核验）。",
+      "score": 8,
+      "notes": "A 类黑客松现金奖池与开发者额度机会，周期长至 2027 年 3 月，适合有开源 Agent/工具想法的独立 builder 参与。",
+      "verification_tags": [
+        "unverified_upstream",
+        "untested"
+      ],
+      "deal": {
+        "threshold": "个人或组队参赛，需直接调用 Nebius Token Factory API 或使用 Nebius AI Cloud，并提交可运行项目、开源许可公开仓库、README、3 分钟内演示视频及评审试玩方式。",
+        "deadline": "2027-03-12 04:00（北京时间）",
+        "restrictions": "不得经第三方路由中转调用推理 API；Devpost 页面受 Cloudflare 拦截未直接读取完整规则，社区称附带 75 美元免费入门额度及国家地区参赛限制均标待核验。"
+      },
+      "verified_at": "2026-12-29T10:17:18+08:00"
+    }
+  ],
+  "channel_meta": {
+    "empty_message": "本次未找到同时满足最近12小时新鲜度与可核验要求的新优惠（不等于全网无优惠）。"
+  },
+  "source_meta": {
+    "window_start": "2026-12-28T10:04:20+08:00",
+    "window_end": "2026-12-29T10:08:29+08:00",
+    "slot": "morning",
+    "halfday_script": true,
+    "morning_added": 3,
+    "morning_item_count_before": 0,
+    "ingest_note": "morning append 2026-12-29: added 3 deals; kept prior 0 untouched."
+  }
+}

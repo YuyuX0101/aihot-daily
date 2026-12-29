@@ -1,0 +1,127 @@
+{
+  "schema_version": "1.0",
+  "edition_date": "2026-12-29",
+  "channel": "builder",
+  "source": "halfday-script",
+  "generated_at": "2026-12-29T10:17:18+08:00",
+  "items": [
+    {
+      "id": "builder:2137726984742379755",
+      "title": "FLASHLAB 2006：浏览器里的 2006 年 Windows XP 机房与怀旧 Flash 游戏库",
+      "summary": "独立开发者在浏览器里还原了一台 2006 年校园 Windows XP 电脑机房，免插件直接游玩大量经典 Flash 小游戏，内置 CRT 显示器滤镜、按学年分类的游戏书架，还贴心设计了一键切回假 Word 论文界面的「老师来了」老板键，打开网页即可试玩。",
+      "source_url": "https://x.com/zynexsol/status/2137726984742379755",
+      "playable_url": "https://flashvault.live/",
+      "author": "@zynexsol",
+      "published_at": "2026-12-29T09:46:44+08:00",
+      "author_claim": "i built a 2006 Windows XP school PC in your browser with thousands of playable Flash games — CRT mode, your school year shelf & a 'Teacher's Coming' button that switches to a fake Word essay.",
+      "verified_evidence": "本轮于北京时间 2026-12-29 10:16 核查 @zynexsol 原帖（2137726984742379755，25 赞）及演示站 https://flashvault.live/（HTTP 200，页面标题 FLASHLAB 2006: the school computer lab is open again），未逐一测试游戏库总数与兼容性。",
+      "score": 9,
+      "notes": "怀旧氛围与交互细节拉满，网页即点即玩，适合做趣味创意网站灵感参考。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "verified_at": "2026-12-29T10:17:18+08:00"
+    },
+    {
+      "id": "builder:2137652905377436076",
+      "title": "linux-android-runner：免虚拟机在安卓原生运行 ARM64 Linux 与 Wayland 窗口",
+      "summary": "独立开发者开源了免虚拟机、免第二内核与 PRoot 的安卓 ARM64 Linux 运行器，结合无根用户态 VFS、seccomp 拦截、嵌入式 Rust Wayland 合成器及零拷贝 GPU 渲染，让每个 Linux 桌面窗口直接映射为独立安卓原生 Activity，已公开完整源码。",
+      "source_url": "https://x.com/CristianArgaez3/status/2137652905377436076",
+      "playable_url": "https://github.com/crisazas/linux-android-runner",
+      "author": "@CristianArgaez3",
+      "published_at": "2026-12-29T04:52:22+08:00",
+      "author_claim": "Open-source ARM64 Linux runner for Android where every Wayland xdg_toplevel runs as its own native Android Activity — no VM, no second kernel, and no PRoot/ptrace overhead.",
+      "verified_evidence": "本轮于北京时间 2026-12-29 10:16 核查 @CristianArgaez3 原帖（2137652905377436076）及 GitHub 仓库 https://github.com/crisazas/linux-android-runner（HTTP 200），未在安卓真机上实测帧率与兼容性。",
+      "score": 9,
+      "notes": "底层工程硬核，直接把 Wayland 窗口映射成安卓 Activity 且走零拷贝 GPU 通路，值得移动与系统方向开发者参考。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "verified_at": "2026-12-29T10:17:18+08:00"
+    },
+    {
+      "id": "builder:2137631680361849123",
+      "title": "GROK OVERDRIVE（OneMoreGPU）：给算力机柜降温训模型的像素街机网页小游戏",
+      "summary": "独立开发者借「还需要更多 GPU」的社区热梗，顺手做出一款可直接在浏览器免费试玩的像素风街机小游戏。玩家需要一边给算力机柜控温降温、一边训练模型并与算力供应商周旋，节奏轻快有趣，打开网址即可直接开玩。",
+      "source_url": "https://x.com/mKLAPPEREN_/status/2137631680361849123",
+      "playable_url": "https://onemoregpu.com/",
+      "author": "@mKLAPPEREN_",
+      "published_at": "2026-12-29T03:28:02+08:00",
+      "author_claim": "Somehow turned 'Need more GPUs' energy into a playable browser game while waiting for Grok 4.8 — You're Elon. Keep the racks cool, train Grok and make a deal with Jensen.",
+      "verified_evidence": "本轮于北京时间 2026-12-29 10:16 核查 @mKLAPPEREN_ 原帖（2137631680361849123）及在线游戏页 https://onemoregpu.com/（HTTP 200，标题 GROK OVERDRIVE），未完整通关实测。",
+      "score": 8,
+      "notes": "紧贴 AI 算力梗的轻量像素网页小游戏，打开即玩，适合做创意快闪小游戏案例。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "verified_at": "2026-12-29T10:17:18+08:00"
+    },
+    {
+      "id": "builder:2137718170995523619",
+      "title": "Rift Downhill：用 Claude Opus 5.6 一天做出的纯网页速降竞速游戏（支持联机）",
+      "summary": "独立开发者用 Claude Opus 5.6 在一天内完成这款无需 Unity 或 Unreal 的纯浏览器山地速降竞速小游戏，支持单人挑战或与好友在线联机，玩家沿陡坡高速俯冲并击退沿途对手，已免费部署上线，打开浏览器即可直接开跑。",
+      "source_url": "https://x.com/LoreAndLag/status/2137718170995523619",
+      "playable_url": "https://loreandlag.com/games/rift-downhill",
+      "author": "@LoreAndLag",
+      "published_at": "2026-12-29T09:11:43+08:00",
+      "author_claim": "I made this downhill racing game with Claude Opus 5.6 in one day. It runs in the browser. No Unity, no Unreal. Play it here, free, solo or online with friends.",
+      "verified_evidence": "本轮于北京时间 2026-12-29 10:16 核查 @LoreAndLag 原帖（2137718170995523619）及试玩页 https://loreandlag.com/games/rift-downhill（HTTP 200，标题 Rift Downhill, play it in your browser），未实测联机延迟与操控手感。",
+      "score": 8,
+      "notes": "单日 AI 辅助开发并支持在线联机的浏览器 3D/速降小游戏，能直接进网页开玩。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "verified_at": "2026-12-29T10:17:18+08:00"
+    },
+    {
+      "id": "builder:2137726537470488753",
+      "title": "Trials Tales：浏览器直玩且可烧录实机的原创圣诞红白机（NES）摩托游戏",
+      "summary": "独立开发者为自己做了一款全新的原创红白机（NES）越野摩托小游戏，讲述世界冠军车手误入虫洞后的闯关故事。游戏免费开放，既支持直接在网页模拟器里试玩，也提供 ROM 下载以便在真实红白机硬件上运行。",
+      "source_url": "https://x.com/djc743/status/2137726537470488753",
+      "playable_url": "https://chaiwebs.co.uk/trialstales/",
+      "author": "@djc743",
+      "published_at": "2026-12-29T09:44:58+08:00",
+      "author_claim": "I made myself a new NES game for Christmas, it's called 'Trials Tales' and it is the story of Millie Motorwitz, a motocross world champ who ends up in a wormhole. Free in browser or on real hardware.",
+      "verified_evidence": "本轮于北京时间 2026-12-29 10:16 核查 @djc743 原帖（2137726537470488753）及作品页 https://chaiwebs.co.uk/trialstales/（HTTP 200，标题 Trials Tales: an original game for NES, playable in your browser），未下载 ROM 在实机验证。",
+      "score": 8,
+      "notes": "能跑在真红白机硬件上又能网页直玩的独立复古游戏，诚意和可玩性都很高。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "verified_at": "2026-12-29T10:17:18+08:00"
+    },
+    {
+      "id": "builder:2137691869123330392",
+      "title": "TROPF：独立开发者用 AI 工具打造的「扮演一滴水」免费 3D 网页小游戏",
+      "summary": "独立开发者分享近期用 AI 工具制作的免费 3D 浏览器小游戏 TROPF，玩家将化身一滴水在立体场景中穿梭探索。作品已上线 Playgama 沙盒页，无需下载安装，打开网页即可直接免费试玩体验。",
+      "source_url": "https://x.com/julianaltmann_/status/2137691869123330392",
+      "playable_url": "https://playgama.com/sandbox/game/h4tr4jq7neogtu",
+      "author": "@julianaltmann_",
+      "published_at": "2026-12-29T07:27:12+08:00",
+      "author_claim": "TROPF is a free 3D browser game where you play as a drop of water.",
+      "verified_evidence": "本轮于北京时间 2026-12-29 10:17 核查 @julianaltmann_ 原帖（2137691869123330392）及游戏页 https://playgama.com/sandbox/game/h4tr4jq7neogtu（HTTP 200，标题 TROPF — play on Playgama），未实测关卡时长与移动端适配。",
+      "score": 8,
+      "notes": "题材讨喜的 3D 网页休闲小游戏，直接可玩。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "verified_at": "2026-12-29T10:17:18+08:00"
+    }
+  ],
+  "channel_meta": {},
+  "source_meta": {
+    "window_start": "2026-12-28T10:04:20+08:00",
+    "window_end": "2026-12-29T10:08:29+08:00",
+    "slot": "morning",
+    "halfday_script": true,
+    "morning_added": 6,
+    "morning_item_count_before": 0,
+    "ingest_note": "morning append 2026-12-29: added 6 builder; kept prior 0 untouched."
+  }
+}

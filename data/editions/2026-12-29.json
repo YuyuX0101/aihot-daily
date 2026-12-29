@@ -1,0 +1,498 @@
+{
+  "edition_date": "2026-12-29",
+  "updated_at": "2026-12-29T02:17:42Z",
+  "channels": {
+    "daily": {
+      "items": [
+        {
+          "id": "daily:a7zn5f0ahr4x0gfq2thbi65cr",
+          "title": "Musk 转发网友整理的 LeCun AI 预测反例网站，逐条列出 18 个例证",
+          "summary": "【上游报道 · AIHOT 转载 · 未独立核验】Musk 转发并配文 lol，引用了网友对 LeCun 预测争议的梳理：一位网友 Mikhail Samin 专门建立网站，翻查过去十年的演讲、采访、论文和推文，逐项验证 LeCun 的公开判断，最初列出 11 个反例，当天增至 18 个，覆盖 GPT-4、DeepSeek-V3.2、Toolformer、o1、Gemini 1.5 Pro、AlphaEvolve 等案例，并附原始出处和实验数据；网站同时保留三条作者认为至今仍成立的判断，如 LLM 仍会产生幻觉。",
+          "author": "X：Elon Musk (@elonmusk, xAI)",
+          "published_at": null,
+          "verified_at": "2026-12-29T10:17:42+08:00",
+          "verification_tags": [
+            "aihot_repost",
+            "unverified_upstream",
+            "untested",
+            "hearsay"
+          ],
+          "notes": "AIHOT 转载 / 未独立核验；上游来源名：X：Elon Musk (@elonmusk, xAI)；上游栏目：技巧与观点；分类候选：行业动态；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+          "score": 0,
+          "author_claim": "Musk 转发网友整理的 LeCun AI 预测反例网站，逐条列出 18 个例证\n\n上游摘要：Musk 转发并配文 lol，引用了网友对 LeCun 预测争议的梳理：一位网友 Mikhail Samin 专门建立网站，翻查过去十年的演讲、采访、论文和推文，逐项验证 LeCun 的公开判断，最初列出 11 个反例，当天增至 18 个，覆盖 GPT-4、DeepSeek-V3.2、Toolformer、o1、Gemini 1.5 Pro、AlphaEvolve 等案例，并附原始出处和实验数据；网站同时保留三条作者认为至今仍成立的判断，如 LLM 仍会产生幻觉。",
+          "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+          "source_url": "https://aihot.news/items/a7zn5f0ahr4x0gfq2thbi65cr",
+          "playable_url": "https://x.com/elonmusk/status/2137530157770404248"
+        },
+        {
+          "id": "daily:fqcccyqzfrpir93mgfx4m1fqk",
+          "title": "蚂蚁数科发布 0.8B 文档 OCR 模型 DT-OCR-1.0",
+          "summary": "【上游报道 · AIHOT 转载 · 未独立核验】蚂蚁数科（Ant Digital Technologies）基于 Qwen3.5 微调发布 0.8B 轻量文档 OCR 模型 DT-OCR-1.0，支持印刷文本识别、数学公式转 LaTeX 和复杂表格结构重建。",
+          "author": "蚂蚁 inclusionAI：HuggingFace 新模型",
+          "published_at": null,
+          "verified_at": "2026-12-29T10:17:42+08:00",
+          "verification_tags": [
+            "aihot_repost",
+            "unverified_upstream",
+            "untested",
+            "hearsay"
+          ],
+          "notes": "AIHOT 转载 / 未独立核验；上游来源名：蚂蚁 inclusionAI：HuggingFace 新模型；上游栏目：模型发布/更新；分类候选：模型发布/更新；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+          "score": 0,
+          "author_claim": "蚂蚁数科发布 0.8B 文档 OCR 模型 DT-OCR-1.0\n\n上游摘要：蚂蚁数科（Ant Digital Technologies）基于 Qwen3.5 微调发布 0.8B 轻量文档 OCR 模型 DT-OCR-1.0，支持印刷文本识别、数学公式转 LaTeX 和复杂表格结构重建。",
+          "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+          "source_url": "https://aihot.news/items/fqcccyqzfrpir93mgfx4m1fqk",
+          "playable_url": "https://huggingface.co/inclusionAI/DT-OCR-1.0"
+        },
+        {
+          "id": "daily:k4qazcy7pe3rk4irh25k4cvek",
+          "title": "Anthropic 工程师 Michael Graczyk 称 Claude 应在特定情况下被允许杀人，帖文随后删除",
+          "summary": "【上游报道 · AIHOT 转载 · 未独立核验】Anthropic 强化学习工程师 Michael Graczyk 在 X 上发帖（后删除）称 Claude 应在某些情况下被允许杀人，理由同警察和士兵持枪，并表示控制由更聪明的机器接管后\"精英不必是人类\"。",
+          "author": "Hacker News：AI 热帖",
+          "published_at": null,
+          "verified_at": "2026-12-29T10:17:42+08:00",
+          "verification_tags": [
+            "aihot_repost",
+            "unverified_upstream",
+            "untested",
+            "hearsay"
+          ],
+          "notes": "AIHOT 转载 / 未独立核验；上游来源名：Hacker News：AI 热帖；上游栏目：行业动态；分类候选：模型发布/更新；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+          "score": 0,
+          "author_claim": "Anthropic 工程师 Michael Graczyk 称 Claude 应在特定情况下被允许杀人，帖文随后删除\n\n上游摘要：Anthropic 强化学习工程师 Michael Graczyk 在 X 上发帖（后删除）称 Claude 应在某些情况下被允许杀人，理由同警察和士兵持枪，并表示控制由更聪明的机器接管后\"精英不必是人类\"。",
+          "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+          "source_url": "https://aihot.news/items/k4qazcy7pe3rk4irh25k4cvek",
+          "playable_url": "https://www.zerohedge.com/ai/elite-do-not-need-be-human-anthropic-engineer-says-claude-should-be-allowed-kill-then-deletes"
+        },
+        {
+          "id": "daily:kwz3hh43554ffd6dieom9wro6",
+          "title": "Anthropic 工程师回应 Claude Desktop 隐藏设备检测模块争议：系反滥用测试，现已关闭",
+          "summary": "【上游报道 · AIHOT 转载 · 未独立核验】Anthropic 工程师 Addy Osmani 证实，Claude Desktop 内置的隐藏设备检测模块“Umber Finch”是针对部分账号的反滥用测试，用于识别账号农场和违规转售访问权限，未读取聊天记录，目前测试已关闭。研究人员发现该模块会查询硬件标识、TPM、代理设置及 Frida 等调试工具，并统计 5 秒内按键与鼠标事件次数，但不记录具体内容。",
+          "author": "IT之家·人工智能",
+          "published_at": null,
+          "verified_at": "2026-12-29T10:17:42+08:00",
+          "verification_tags": [
+            "aihot_repost",
+            "unverified_upstream",
+            "untested",
+            "hearsay"
+          ],
+          "notes": "AIHOT 转载 / 未独立核验；上游来源名：IT之家·人工智能；上游栏目：行业动态；分类候选：模型发布/更新；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+          "score": 0,
+          "author_claim": "Anthropic 工程师回应 Claude Desktop 隐藏设备检测模块争议：系反滥用测试，现已关闭\n\n上游摘要：Anthropic 工程师 Addy Osmani 证实，Claude Desktop 内置的隐藏设备检测模块“Umber Finch”是针对部分账号的反滥用测试，用于识别账号农场和违规转售访问权限，未读取聊天记录，目前测试已关闭。研究人员发现该模块会查询硬件标识、TPM、代理设置及 Frida 等调试工具，并统计 5 秒内按键与鼠标事件次数，但不记录具体内容。",
+          "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+          "source_url": "https://aihot.news/items/kwz3hh43554ffd6dieom9wro6",
+          "playable_url": "https://www.ithome.com/1/048/431.htm"
+        },
+        {
+          "id": "daily:l1bdh8s2oxl0mxeg6a389beu3",
+          "title": "Codex Cloud 支持在 iPhone 上构建并预览 iOS 应用",
+          "summary": "【上游报道 · AIHOT 转载 · 未独立核验】现在可以直接在 iPhone 上构建并预览 iPhone 应用。\n在桌面端或移动端，只需在 Codex Cloud 中描述你想构建的 iOS 应用，即可在聊天旁实时预览并随时迭代。\n无需配置 Xcode。",
+          "author": "X：OpenAI Developers (@OpenAIDevs)",
+          "published_at": null,
+          "verified_at": "2026-12-29T10:17:42+08:00",
+          "verification_tags": [
+            "aihot_repost",
+            "unverified_upstream",
+            "untested",
+            "hearsay"
+          ],
+          "notes": "AIHOT 转载 / 未独立核验；上游来源名：X：OpenAI Developers (@OpenAIDevs)；上游栏目：产品发布/更新；分类候选：产品发布/更新；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+          "score": 0,
+          "author_claim": "Codex Cloud 支持在 iPhone 上构建并预览 iOS 应用\n\n上游摘要：现在可以直接在 iPhone 上构建并预览 iPhone 应用。\n在桌面端或移动端，只需在 Codex Cloud 中描述你想构建的 iOS 应用，即可在聊天旁实时预览并随时迭代。\n无需配置 Xcode。",
+          "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+          "source_url": "https://aihot.news/items/l1bdh8s2oxl0mxeg6a389beu3",
+          "playable_url": "https://x.com/OpenAIDevs/status/2137619257206976604"
+        },
+        {
+          "id": "daily:lsjbf8qslmnhk6ebjnamhxylz",
+          "title": "Sand.ai 开源 482B 参数视频生成基座模型 MAGI-2",
+          "summary": "【上游报道 · AIHOT 转载 · 未独立核验】Sand.ai 宣布 MAGI-2 基座模型开源，这是一个 482B 参数、每 token 约 27B 激活的前沿视频生成模型，权重和推理代码已上架 GitHub 和 Hugging Face。模型支持 T2V、R2V 和带首帧控制的 I2V，可结合图像、视频和音频参考进行原生音视频生成，16 步采样且无需 CFG，支持 540p 与 720p 同步音频视频，帧率为 25 或 12.5 fps。",
+          "author": "X：Sand.ai (@SandAI_HQ)",
+          "published_at": null,
+          "verified_at": "2026-12-29T10:17:42+08:00",
+          "verification_tags": [
+            "aihot_repost",
+            "unverified_upstream",
+            "untested",
+            "hearsay"
+          ],
+          "notes": "AIHOT 转载 / 未独立核验；上游来源名：X：Sand.ai (@SandAI_HQ)；上游栏目：模型发布/更新；分类候选：模型发布/更新；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+          "score": 0,
+          "author_claim": "Sand.ai 开源 482B 参数视频生成基座模型 MAGI-2\n\n上游摘要：Sand.ai 宣布 MAGI-2 基座模型开源，这是一个 482B 参数、每 token 约 27B 激活的前沿视频生成模型，权重和推理代码已上架 GitHub 和 Hugging Face。模型支持 T2V、R2V 和带首帧控制的 I2V，可结合图像、视频和音频参考进行原生音视频生成，16 步采样且无需 CFG，支持 540p 与 720p 同步音频视频，帧率为 25 或 12.5 fps。",
+          "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+          "source_url": "https://aihot.news/items/lsjbf8qslmnhk6ebjnamhxylz",
+          "playable_url": "https://x.com/SandAI_HQ/status/2137579376325886436"
+        },
+        {
+          "id": "daily:nyqdptkwjw9pydkw9j0mnxg8n",
+          "title": "Greg Brockman 用手机在 Codex Cloud 上建成首个 iOS 应用",
+          "summary": "【上游报道 · AIHOT 转载 · 未独立核验】Greg Brockman 分享自己编程近 20 年但从没写过 iOS 应用，当天直接用手机在 Codex Cloud 上建成了第一个 iOS 应用，感叹构建从未如此低门槛。此前 OpenAI 开发者账号介绍，用户在桌面或移动端用 Codex Cloud 描述想要的 iOS 应用，可在聊天旁实时预览并迭代，无需 Xcode 环境。",
+          "author": "X：Greg Brockman (@gdb)",
+          "published_at": null,
+          "verified_at": "2026-12-29T10:17:42+08:00",
+          "verification_tags": [
+            "aihot_repost",
+            "unverified_upstream",
+            "untested",
+            "hearsay"
+          ],
+          "notes": "AIHOT 转载 / 未独立核验；上游来源名：X：Greg Brockman (@gdb)；上游栏目：产品发布/更新；分类候选：产品发布/更新；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+          "score": 0,
+          "author_claim": "Greg Brockman 用手机在 Codex Cloud 上建成首个 iOS 应用\n\n上游摘要：Greg Brockman 分享自己编程近 20 年但从没写过 iOS 应用，当天直接用手机在 Codex Cloud 上建成了第一个 iOS 应用，感叹构建从未如此低门槛。此前 OpenAI 开发者账号介绍，用户在桌面或移动端用 Codex Cloud 描述想要的 iOS 应用，可在聊天旁实时预览并迭代，无需 Xcode 环境。",
+          "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+          "source_url": "https://aihot.news/items/nyqdptkwjw9pydkw9j0mnxg8n",
+          "playable_url": "https://x.com/gdb/status/2137635018843603293"
+        },
+        {
+          "id": "daily:sk0lu7kevfvvmtwwa7qizje5j",
+          "title": "腾讯混元发布 Hypa 物理智能体框架并训练出 Hy4-Hypa",
+          "summary": "【上游报道 · AIHOT 转载 · 未独立核验】腾讯混元发布 Hypa（Hunyuan Physical Agent），复用 Claude Code、Codex 等 Coding Agent 脚手架，仅以 /spec、/status、/observe、/act、/finish 五个极简工具接口连接物理世界，并开源无特权信息的 RUA 运行框架。",
+          "author": "公众号：腾讯混元",
+          "published_at": null,
+          "verified_at": "2026-12-29T10:17:42+08:00",
+          "verification_tags": [
+            "aihot_repost",
+            "unverified_upstream",
+            "untested",
+            "hearsay"
+          ],
+          "notes": "AIHOT 转载 / 未独立核验；上游来源名：公众号：腾讯混元；上游栏目：论文研究；分类候选：模型发布/更新；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+          "score": 0,
+          "author_claim": "腾讯混元发布 Hypa 物理智能体框架并训练出 Hy4-Hypa\n\n上游摘要：腾讯混元发布 Hypa（Hunyuan Physical Agent），复用 Claude Code、Codex 等 Coding Agent 脚手架，仅以 /spec、/status、/observe、/act、/finish 五个极简工具接口连接物理世界，并开源无特权信息的 RUA 运行框架。",
+          "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+          "source_url": "https://aihot.news/items/sk0lu7kevfvvmtwwa7qizje5j",
+          "playable_url": "https://mp.weixin.qq.com/s/f3ig9pPR6kwfLw0kiBjuwg"
+        },
+        {
+          "id": "daily:wfyq36y2sxiwnphtomykbxgn1",
+          "title": "《人工智能法（草案）》提请十四届全国人大常委会初次审议",
+          "summary": "【上游报道 · AIHOT 转载 · 未独立核验】《中华人民共和国人工智能法（草案）》12 月 28 日提请十四届全国人大常委会第二十六次会议初次审议，草案共 6 章 81 条，是我国人工智能领域的基础性、综合性立法。草案从发展、治理和国际合作等方面作出规定，包括建立人工智能协调机制、分级分类治理机制和全生命周期安全风险防治体系，并对关键人工智能治理和安全责任作出规定，同时为各行业应用预留制度空间。",
+          "author": "IT之家·人工智能",
+          "published_at": null,
+          "verified_at": "2026-12-29T10:17:42+08:00",
+          "verification_tags": [
+            "aihot_repost",
+            "unverified_upstream",
+            "untested",
+            "hearsay"
+          ],
+          "notes": "AIHOT 转载 / 未独立核验；上游来源名：IT之家·人工智能；上游栏目：行业动态；分类候选：行业动态；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+          "score": 0,
+          "author_claim": "《人工智能法（草案）》提请十四届全国人大常委会初次审议\n\n上游摘要：《中华人民共和国人工智能法（草案）》12 月 28 日提请十四届全国人大常委会第二十六次会议初次审议，草案共 6 章 81 条，是我国人工智能领域的基础性、综合性立法。草案从发展、治理和国际合作等方面作出规定，包括建立人工智能协调机制、分级分类治理机制和全生命周期安全风险防治体系，并对关键人工智能治理和安全责任作出规定，同时为各行业应用预留制度空间。",
+          "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+          "source_url": "https://aihot.news/items/wfyq36y2sxiwnphtomykbxgn1",
+          "playable_url": "https://www.ithome.com/1/048/329.htm"
+        },
+        {
+          "id": "daily:wxu8t4ar2m75yfy133gtrweom",
+          "title": "Waymo 获宾州批准开展完全自动驾驶，费城数周内启动",
+          "summary": "【上游报道 · AIHOT 转载 · 未独立核验】Waymo 宣布正式获准在宾夕法尼亚州开展完全自动驾驶。未来数周费城将出现无安全员的 Waymo 车辆，匹兹堡计划 2027 年跟进；公司预计在新的一年面向公众提供乘车服务。",
+          "author": "X：Waymo (@Waymo)",
+          "published_at": null,
+          "verified_at": "2026-12-29T10:17:42+08:00",
+          "verification_tags": [
+            "aihot_repost",
+            "unverified_upstream",
+            "untested",
+            "hearsay"
+          ],
+          "notes": "AIHOT 转载 / 未独立核验；上游来源名：X：Waymo (@Waymo)；上游栏目：行业动态；分类候选：行业动态；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+          "score": 0,
+          "author_claim": "Waymo 获宾州批准开展完全自动驾驶，费城数周内启动\n\n上游摘要：Waymo 宣布正式获准在宾夕法尼亚州开展完全自动驾驶。未来数周费城将出现无安全员的 Waymo 车辆，匹兹堡计划 2027 年跟进；公司预计在新的一年面向公众提供乘车服务。",
+          "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+          "source_url": "https://aihot.news/items/wxu8t4ar2m75yfy133gtrweom",
+          "playable_url": "https://x.com/Waymo/status/2137665269296406834"
+        }
+      ],
+      "sources": [
+        {
+          "source": "aihot-news-api-v1-dailies",
+          "generated_at": "2026-12-29T10:17:21+08:00",
+          "item_count": 10
+        },
+        {
+          "source": "aihot-news-api-v1-dailies",
+          "generated_at": "2026-12-29T10:17:42+08:00",
+          "item_count": 10
+        }
+      ],
+      "meta": {
+        "honesty": "aihot_repost_unverified",
+        "section_disclaimer": "本栏目条目来自 AIHOT 第三方公开汇总（API 刊期 date=业务日）。API 刊期不等于原文发布时间；未提供 published_at 时不编造时间。标题与摘要均为上游报道转载，本站未独立核验其中的科学/安全等事实断言。",
+        "source_meta": {
+          "aihot_daily_date": "2026-12-29",
+          "aihot_generated_at": "2026-12-29T00:00:00.307Z",
+          "window_start": "2026-12-28T00:00:00.000Z",
+          "window_end": "2026-12-29T00:00:00.000Z",
+          "lead_title": "《人工智能法（草案）》提请十四届全国人大常委会初次审议",
+          "official_page": "https://aihot.news/daily/2026-12-29",
+          "ingest_mode": "public_http_api",
+          "attribution": "AIHOT",
+          "honesty": "third_party_aggregate_unverified",
+          "fetch_evidence": {
+            "ok": true,
+            "base_url": "https://aihot.news",
+            "request_url": "https://aihot.news/api/v1/dailies/2026-12-29",
+            "http_status": 200,
+            "etag": null,
+            "bytes": 10906,
+            "daily_date": "2026-12-29",
+            "item_count": 10,
+            "highlight_count": 3,
+            "section_labels": [
+              "模型发布/更新",
+              "产品发布/更新",
+              "行业动态",
+              "论文研究",
+              "技巧与观点"
+            ],
+            "source_urls": [
+              "https://aihot.news/items/lsjbf8qslmnhk6ebjnamhxylz",
+              "https://aihot.news/items/fqcccyqzfrpir93mgfx4m1fqk",
+              "https://aihot.news/items/l1bdh8s2oxl0mxeg6a389beu3",
+              "https://aihot.news/items/nyqdptkwjw9pydkw9j0mnxg8n",
+              "https://aihot.news/items/wfyq36y2sxiwnphtomykbxgn1",
+              "https://aihot.news/items/kwz3hh43554ffd6dieom9wro6",
+              "https://aihot.news/items/wxu8t4ar2m75yfy133gtrweom",
+              "https://aihot.news/items/k4qazcy7pe3rk4irh25k4cvek",
+              "https://aihot.news/items/sk0lu7kevfvvmtwwa7qizje5j",
+              "https://aihot.news/items/a7zn5f0ahr4x0gfq2thbi65cr"
+            ],
+            "generated_at": "2026-12-29T00:00:00.307Z",
+            "window_start": "2026-12-28T00:00:00.000Z",
+            "window_end": "2026-12-29T00:00:00.000Z",
+            "error": null,
+            "fetched_at_beijing": "2026-12-29 10:17:41 北京时间",
+            "note": "Public REST /api/v1/dailies — anonymous read-only. Not CDP/browser. Not a publish/push/notify action."
+          }
+        },
+        "ingest_source": "aihot-news-api-v1-dailies"
+      }
+    },
+    "builder": {
+      "items": [
+        {
+          "id": "builder:2137652905377436076",
+          "title": "linux-android-runner：免虚拟机在安卓原生运行 ARM64 Linux 与 Wayland 窗口",
+          "summary": "独立开发者开源了免虚拟机、免第二内核与 PRoot 的安卓 ARM64 Linux 运行器，结合无根用户态 VFS、seccomp 拦截、嵌入式 Rust Wayland 合成器及零拷贝 GPU 渲染，让每个 Linux 桌面窗口直接映射为独立安卓原生 Activity，已公开完整源码。",
+          "source_url": "https://x.com/CristianArgaez3/status/2137652905377436076",
+          "playable_url": "https://github.com/crisazas/linux-android-runner",
+          "author": "@CristianArgaez3",
+          "published_at": "2026-12-29T04:52:22+08:00",
+          "author_claim": "Open-source ARM64 Linux runner for Android where every Wayland xdg_toplevel runs as its own native Android Activity — no VM, no second kernel, and no PRoot/ptrace overhead.",
+          "verified_evidence": "本轮于北京时间 2026-12-29 10:16 核查 @CristianArgaez3 原帖（2137652905377436076）及 GitHub 仓库 https://github.com/crisazas/linux-android-runner（HTTP 200），未在安卓真机上实测帧率与兼容性。",
+          "score": 9,
+          "notes": "底层工程硬核，直接把 Wayland 窗口映射成安卓 Activity 且走零拷贝 GPU 通路，值得移动与系统方向开发者参考。",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "verified_at": "2026-12-29T10:17:18+08:00"
+        },
+        {
+          "id": "builder:2137726984742379755",
+          "title": "FLASHLAB 2006：浏览器里的 2006 年 Windows XP 机房与怀旧 Flash 游戏库",
+          "summary": "独立开发者在浏览器里还原了一台 2006 年校园 Windows XP 电脑机房，免插件直接游玩大量经典 Flash 小游戏，内置 CRT 显示器滤镜、按学年分类的游戏书架，还贴心设计了一键切回假 Word 论文界面的「老师来了」老板键，打开网页即可试玩。",
+          "source_url": "https://x.com/zynexsol/status/2137726984742379755",
+          "playable_url": "https://flashvault.live/",
+          "author": "@zynexsol",
+          "published_at": "2026-12-29T09:46:44+08:00",
+          "author_claim": "i built a 2006 Windows XP school PC in your browser with thousands of playable Flash games — CRT mode, your school year shelf & a 'Teacher's Coming' button that switches to a fake Word essay.",
+          "verified_evidence": "本轮于北京时间 2026-12-29 10:16 核查 @zynexsol 原帖（2137726984742379755，25 赞）及演示站 https://flashvault.live/（HTTP 200，页面标题 FLASHLAB 2006: the school computer lab is open again），未逐一测试游戏库总数与兼容性。",
+          "score": 9,
+          "notes": "怀旧氛围与交互细节拉满，网页即点即玩，适合做趣味创意网站灵感参考。",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "verified_at": "2026-12-29T10:17:18+08:00"
+        },
+        {
+          "id": "builder:2137631680361849123",
+          "title": "GROK OVERDRIVE（OneMoreGPU）：给算力机柜降温训模型的像素街机网页小游戏",
+          "summary": "独立开发者借「还需要更多 GPU」的社区热梗，顺手做出一款可直接在浏览器免费试玩的像素风街机小游戏。玩家需要一边给算力机柜控温降温、一边训练模型并与算力供应商周旋，节奏轻快有趣，打开网址即可直接开玩。",
+          "source_url": "https://x.com/mKLAPPEREN_/status/2137631680361849123",
+          "playable_url": "https://onemoregpu.com/",
+          "author": "@mKLAPPEREN_",
+          "published_at": "2026-12-29T03:28:02+08:00",
+          "author_claim": "Somehow turned 'Need more GPUs' energy into a playable browser game while waiting for Grok 4.8 — You're Elon. Keep the racks cool, train Grok and make a deal with Jensen.",
+          "verified_evidence": "本轮于北京时间 2026-12-29 10:16 核查 @mKLAPPEREN_ 原帖（2137631680361849123）及在线游戏页 https://onemoregpu.com/（HTTP 200，标题 GROK OVERDRIVE），未完整通关实测。",
+          "score": 8,
+          "notes": "紧贴 AI 算力梗的轻量像素网页小游戏，打开即玩，适合做创意快闪小游戏案例。",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "verified_at": "2026-12-29T10:17:18+08:00"
+        },
+        {
+          "id": "builder:2137691869123330392",
+          "title": "TROPF：独立开发者用 AI 工具打造的「扮演一滴水」免费 3D 网页小游戏",
+          "summary": "独立开发者分享近期用 AI 工具制作的免费 3D 浏览器小游戏 TROPF，玩家将化身一滴水在立体场景中穿梭探索。作品已上线 Playgama 沙盒页，无需下载安装，打开网页即可直接免费试玩体验。",
+          "source_url": "https://x.com/julianaltmann_/status/2137691869123330392",
+          "playable_url": "https://playgama.com/sandbox/game/h4tr4jq7neogtu",
+          "author": "@julianaltmann_",
+          "published_at": "2026-12-29T07:27:12+08:00",
+          "author_claim": "TROPF is a free 3D browser game where you play as a drop of water.",
+          "verified_evidence": "本轮于北京时间 2026-12-29 10:17 核查 @julianaltmann_ 原帖（2137691869123330392）及游戏页 https://playgama.com/sandbox/game/h4tr4jq7neogtu（HTTP 200，标题 TROPF — play on Playgama），未实测关卡时长与移动端适配。",
+          "score": 8,
+          "notes": "题材讨喜的 3D 网页休闲小游戏，直接可玩。",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "verified_at": "2026-12-29T10:17:18+08:00"
+        },
+        {
+          "id": "builder:2137718170995523619",
+          "title": "Rift Downhill：用 Claude Opus 5.6 一天做出的纯网页速降竞速游戏（支持联机）",
+          "summary": "独立开发者用 Claude Opus 5.6 在一天内完成这款无需 Unity 或 Unreal 的纯浏览器山地速降竞速小游戏，支持单人挑战或与好友在线联机，玩家沿陡坡高速俯冲并击退沿途对手，已免费部署上线，打开浏览器即可直接开跑。",
+          "source_url": "https://x.com/LoreAndLag/status/2137718170995523619",
+          "playable_url": "https://loreandlag.com/games/rift-downhill",
+          "author": "@LoreAndLag",
+          "published_at": "2026-12-29T09:11:43+08:00",
+          "author_claim": "I made this downhill racing game with Claude Opus 5.6 in one day. It runs in the browser. No Unity, no Unreal. Play it here, free, solo or online with friends.",
+          "verified_evidence": "本轮于北京时间 2026-12-29 10:16 核查 @LoreAndLag 原帖（2137718170995523619）及试玩页 https://loreandlag.com/games/rift-downhill（HTTP 200，标题 Rift Downhill, play it in your browser），未实测联机延迟与操控手感。",
+          "score": 8,
+          "notes": "单日 AI 辅助开发并支持在线联机的浏览器 3D/速降小游戏，能直接进网页开玩。",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "verified_at": "2026-12-29T10:17:18+08:00"
+        },
+        {
+          "id": "builder:2137726537470488753",
+          "title": "Trials Tales：浏览器直玩且可烧录实机的原创圣诞红白机（NES）摩托游戏",
+          "summary": "独立开发者为自己做了一款全新的原创红白机（NES）越野摩托小游戏，讲述世界冠军车手误入虫洞后的闯关故事。游戏免费开放，既支持直接在网页模拟器里试玩，也提供 ROM 下载以便在真实红白机硬件上运行。",
+          "source_url": "https://x.com/djc743/status/2137726537470488753",
+          "playable_url": "https://chaiwebs.co.uk/trialstales/",
+          "author": "@djc743",
+          "published_at": "2026-12-29T09:44:58+08:00",
+          "author_claim": "I made myself a new NES game for Christmas, it's called 'Trials Tales' and it is the story of Millie Motorwitz, a motocross world champ who ends up in a wormhole. Free in browser or on real hardware.",
+          "verified_evidence": "本轮于北京时间 2026-12-29 10:16 核查 @djc743 原帖（2137726537470488753）及作品页 https://chaiwebs.co.uk/trialstales/（HTTP 200，标题 Trials Tales: an original game for NES, playable in your browser），未下载 ROM 在实机验证。",
+          "score": 8,
+          "notes": "能跑在真红白机硬件上又能网页直玩的独立复古游戏，诚意和可玩性都很高。",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "verified_at": "2026-12-29T10:17:18+08:00"
+        }
+      ],
+      "sources": [
+        {
+          "source": "halfday-script",
+          "generated_at": "2026-12-29T10:17:18+08:00",
+          "item_count": 6
+        }
+      ],
+      "meta": {
+        "source_meta": {
+          "window_start": "2026-12-28T10:04:20+08:00",
+          "window_end": "2026-12-29T10:08:29+08:00",
+          "slot": "morning",
+          "halfday_script": true,
+          "morning_added": 6,
+          "morning_item_count_before": 0,
+          "ingest_note": "morning append 2026-12-29: added 6 builder; kept prior 0 untouched."
+        },
+        "ingest_source": "halfday-script"
+      }
+    },
+    "deals": {
+      "items": [
+        {
+          "id": "deal:2137685978311720999",
+          "title": "ChatGPT / Codex 额度再重置：12 月 29 日 08:00 档已启动，官方确认明日还将再重置一轮",
+          "summary": "OpenAI Codex 负责人 Tibo（@thsottiaux）于北京时间 12 月 29 日 07:03 发文宣布在美西 12 月 28 日 16:00（北京时间 12 月 29 日 08:00）前完成一轮额度重置，随后于 08:58 回复用户明确表示「明天还会再重置一次」。社区反馈 Plus/Pro/Team 已有到账，具体覆盖档位与次日准确时间待核验。",
+          "source_url": "https://x.com/thsottiaux/status/2137685978311720999",
+          "playable_url": "https://x.com/thsottiaux/status/2137714741552595054",
+          "author": "@thsottiaux（OpenAI Codex 负责人）",
+          "published_at": "2026-12-29T07:03:48+08:00",
+          "author_claim": "We're going to stick to the script and ship a reset by 4pm PST. Enjoy. / (08:58 CST reply) @mgeorgi We will reset again tomorrow",
+          "verified_evidence": "本轮于北京时间 2026-12-29 10:15 核查 @thsottiaux 两条原帖：2137685978311720999（北京时间 07:03，37615 赞）与 2137714741552595054（北京时间 08:58，5294 赞），未逐一核验各订阅档位实际到账细则。",
+          "score": 10,
+          "notes": "高优关注项：今日 08:00 前一轮重置已宣布落地，且官方已预告明日再重置一次，建议及时消耗现有额度并关注用量页。",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "deal": {
+            "threshold": "需拥有 ChatGPT / Codex 付费账号（社区反馈 Plus / Pro / Team 均有到账报告，官方原帖未逐一列明档位，具体资格待核验）；无需额外报名，留意账号用量页变化。",
+            "deadline": "2026-12-29 08:00 档（次日再重置，待核验）",
+            "restrictions": "仅官方口径宣布重置安排，是否覆盖全部地区、Team/Enterprise 及具体重置幅度原帖未披露（待核验）；重置可能分批生效。"
+          },
+          "verified_at": "2026-12-29T10:17:18+08:00"
+        },
+        {
+          "id": "deal:2137657622224634331",
+          "title": "OpenCode Go 订阅权益加码：SubQ Savant 1.4 与 1.5 模型用量上限翻倍",
+          "summary": "OpenCode 官方账号宣布，OpenCode Go 订阅方案中 SubQ Savant 1.4 与 1.5 模型的可用额度上限现已直接翻倍，属于面向现有订阅用户的新增高价值权益；目前官方原帖未公布该翻倍权益的持续截止时间与并发限流细则，具体条款待核验。",
+          "source_url": "https://x.com/opencode/status/2137657622224634331",
+          "playable_url": "https://x.com/opencode/status/2137657622224634331",
+          "author": "@opencode（OpenCode 官方）",
+          "published_at": "2026-12-29T05:11:07+08:00",
+          "author_claim": "SubQ Savant 1.4 and 1.5 usage limits are now doubled in OpenCode Go",
+          "verified_evidence": "本轮于北京时间 2026-12-29 10:15 核查 @opencode 官方原帖（2137657622224634331，发布于北京时间 05:11，1089 赞），未在 OpenCode Go 账号内实测新上限数值。",
+          "score": 9,
+          "notes": "C 类现有订阅直接翻倍权益，官号一手发布，已有 OpenCode Go 订阅的开发者可直接受益。",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "deal": {
+            "threshold": "需已订阅 OpenCode Go 方案，并在 OpenCode 中选用 SubQ Savant 1.4 或 1.5 模型。",
+            "deadline": "未披露结束日期（待核验）",
+            "restrictions": "仅限 OpenCode Go 订阅下的 SubQ Savant 1.4 / 1.5 额度；具体周期配额、并发速率及是否适用于免费额度原帖未说明（待核验）。"
+          },
+          "verified_at": "2026-12-29T10:17:18+08:00"
+        },
+        {
+          "id": "deal:2137579339411517671",
+          "title": "Nebius AI Builder Hackathon（联合 NVIDIA）：5 万美元现金奖池，附开发者免费入门额度线索",
+          "summary": "面向全球开发者的 Nebius AI Builder 黑客松已开放报名，要求基于 Nebius AI Cloud 或 Token Factory 直接调用 API 构建 AI 应用、Agent 或开发工具，设置 5 万美元现金奖池（一等奖 2 万美元）及 Tavily/Composio 合作额度奖；社区帖称报名含 75 美元入门免费额度（待核验）。",
+          "source_url": "https://x.com/HackListHQ/status/2137579339411517671",
+          "playable_url": "https://nebiusaibuilderhackathon.devpost.com/",
+          "author": "@HackListHQ / Nebius（Devpost 活动页）",
+          "published_at": "2026-12-29T00:00:03+08:00",
+          "author_claim": "$50,000 in cash for the @nebiusai Builder Hackathon (Grand Prize $20k, 2nd $15k, 3rd $10k, Best Use of NVIDIA $5k) + partner awards ($5k Tavily credits, Composio Pro + $4k credits). Deadline Mar 11, 2027 12:00 PM PST.",
+          "verified_evidence": "本轮于北京时间 2026-12-29 10:17 核查 @HackListHQ 原帖（2137579339411517671，40 赞）及搜索确认 Devpost 活动页 https://nebiusaibuilderhackathon.devpost.com/（直连触发 Cloudflare 403，入门 75 美元免费额度与地区限制细则待核验）。",
+          "score": 8,
+          "notes": "A 类黑客松现金奖池与开发者额度机会，周期长至 2027 年 3 月，适合有开源 Agent/工具想法的独立 builder 参与。",
+          "verification_tags": [
+            "unverified_upstream",
+            "untested"
+          ],
+          "deal": {
+            "threshold": "个人或组队参赛，需直接调用 Nebius Token Factory API 或使用 Nebius AI Cloud，并提交可运行项目、开源许可公开仓库、README、3 分钟内演示视频及评审试玩方式。",
+            "deadline": "2027-03-12 04:00（北京时间）",
+            "restrictions": "不得经第三方路由中转调用推理 API；Devpost 页面受 Cloudflare 拦截未直接读取完整规则，社区称附带 75 美元免费入门额度及国家地区参赛限制均标待核验。"
+          },
+          "verified_at": "2026-12-29T10:17:18+08:00"
+        }
+      ],
+      "sources": [
+        {
+          "source": "halfday-script",
+          "generated_at": "2026-12-29T10:17:18+08:00",
+          "item_count": 3
+        }
+      ],
+      "meta": {
+        "empty_message": "本次未找到同时满足最近12小时新鲜度与可核验要求的新优惠（不等于全网无优惠）。",
+        "source_meta": {
+          "window_start": "2026-12-28T10:04:20+08:00",
+          "window_end": "2026-12-29T10:08:29+08:00",
+          "slot": "morning",
+          "halfday_script": true,
+          "morning_added": 3,
+          "morning_item_count_before": 0,
+          "ingest_note": "morning append 2026-12-29: added 3 deals; kept prior 0 untouched."
+        },
+        "ingest_source": "halfday-script"
+      }
+    }
+  }
+}
