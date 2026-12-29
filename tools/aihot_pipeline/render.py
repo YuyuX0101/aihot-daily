@@ -54,6 +54,21 @@ def date_select(dates: list[str], current: str, *, url_template: str | None = No
     )
 
 
+def project_category(item: dict[str, Any], category: str, title: str, intro: str) -> str:
+    if category:
+        return category
+    text = f"{title} {intro}".lower()
+    if re.search(r"游戏|玩家|rpg|射击|解谜|桌游|竞速|跑酷|闯关|开玩|游玩|格斗|冒险", text):
+        return "互动游戏"
+    if re.search(r"专注|计时|笔记|拍照|壁纸|星象|天文|科普|学习|播放器", text):
+        return "实用工具"
+    if re.search(r"three\.js|3d|webgl|webgpu|交互|互动|视觉|艺术|场景|影片", text):
+        return "3D 互动"
+    if re.search(r"开发|开源|github|mcp|cli|api|插件|编程|代码|检索工具|菜单栏", text):
+        return "开发工具"
+    return "网页作品"
+
+
 def _safe_link(url: str | None, label: str) -> str:
     if not url:
         return ""
@@ -85,6 +100,7 @@ def project_card(item: dict[str, Any], *, detailed: bool = False, index: int = 0
         _safe_link(item.get("playable_url"), "打开作品") if item.get("playable_url") else _safe_link(item.get("repo_url"), "代码仓库"),
         _safe_link(item.get("source_url"), "作者原帖"),
     ])
+    category = project_category(item, category, title, intro)
     published = format_beijing(item.get("published_at"))
     details = ""
     if detailed:
@@ -100,7 +116,7 @@ def project_card(item: dict[str, Any], *, detailed: bool = False, index: int = 0
             details = '<details><summary>查看来源说明</summary>' + "".join(parts) + "</details>"
     anchor = f' id="{escape_text(item["id"])}"' if detailed and item.get("id") else ""
     return f'''<article class="project"{anchor}>
-{f'<span class="content-index">{index:02}</span>' if index else ''}<div class="project-body"><div class="project-kind">{escape_text(category)}</div>
+<div class="project-body"><div class="project-topline"><span class="project-kind">{escape_text(category)}</span>{f'<span class="content-index">{index:02}</span>' if index else ''}</div>
 <h3>{escape_text(name)}</h3><p class="intro">{escape_text(intro)}</p>
 <div class="project-footer"><div class="creator">{escape_text(item.get("author") or "")}<small>{escape_text(published)}</small></div>
 <div class="actions">{links}</div></div>{details}</div></article>'''
@@ -168,18 +184,17 @@ def render_item(item: dict[str, Any], channel: str) -> str:
     if deal:
         rows = []
         if deal.get("threshold"):
-            rows.append(f"<div>门槛：{escape_text(deal['threshold'])}</div>")
+            rows.append(f'<div><dt>参与门槛</dt><dd>{escape_text(deal["threshold"])}</dd></div>')
         if deal.get("deadline"):
-            rows.append(
-                f"<div>截止：{escape_text(format_beijing(deal['deadline']) or deal['deadline'])}</div>"
-            )
+            deadline = escape_text(format_beijing(deal["deadline"]) or deal["deadline"])
+            rows.append(f"<div><dt>截止时间</dt><dd>{deadline}</dd></div>")
         if deal.get("regions"):
             regions = "、".join(escape_text(r) for r in deal["regions"])
-            rows.append(f"<div>地区：{regions}</div>")
+            rows.append(f"<div><dt>适用地区</dt><dd>{regions}</dd></div>")
         if deal.get("restrictions"):
-            rows.append(f"<div>限制：{escape_text(deal['restrictions'])}</div>")
+            rows.append(f'<div><dt>使用限制</dt><dd>{escape_text(deal["restrictions"])}</dd></div>')
         if rows:
-            deal_html = f'<div class="deal-box">{"".join(rows)}</div>'
+            deal_html = f'<dl class="deal-box">{"".join(rows)}</dl>'
 
     if is_daily:
         link_specs = (
@@ -199,6 +214,23 @@ def render_item(item: dict[str, Any], channel: str) -> str:
         if part:
             links.append(part)
     link_html = f'<div class="item-links">{"".join(links)}</div>' if links else ""
+
+    if channel == "deals":
+        verification = ""
+        if blocks or notes_html:
+            verification = (
+                '<details class="verification-details"><summary>作者声明与核验记录</summary>'
+                f'<div class="verification-content">{"".join(blocks)}{notes_html}</div></details>'
+            )
+        return f"""
+<article class="item deal-item" id="{escape_text(item.get('id') or '')}">
+  <h3 class="item-title">{title}</h3>
+{meta_html}
+{deal_html}
+{link_html}
+{verification}
+</article>
+""".strip()
 
     return f"""
 <article class="item" id="{escape_text(item.get('id') or '')}">
@@ -278,14 +310,13 @@ def page_shell(
         "builder": ("AI Builder", root + "builder/index.html"),
         "deals": ("羊毛雷达", root + "deals/index.html"),
         "voices": ("X 动态", root + "voices/index.html"),
-        "editions": ("期次归档", root + "e/index.html"),
     }
 
     links = []
     for key, (label, href) in nav.items():
         current = ' aria-current="page"' if key == active_nav else ""
         cls = ' class="active"' if key == active_nav else ""
-        compact = {"daily": "日报", "editions": "归档", "deals": "羊毛"}.get(key)
+        compact = {"daily": "日报", "deals": "羊毛"}.get(key)
         text = escape_text(label)
         if compact:
             text = f'<span class="full-label">{text}</span><span class="short-label">{compact}</span>'
@@ -300,7 +331,7 @@ def page_shell(
         )
 
     is_home = active_nav == "home"
-    page_class = "home" if is_home else "page page-wide"
+    page_class = "home" if is_home else f"page page-wide page-{active_nav}"
     heading_html = "" if is_home else (
         f'<header class="inner-heading"><p class="section-meta">{escape_text(kicker)}</p>'
         f'<h1>{escape_text(heading)}</h1><p class="page-lead">{escape_text(lead)}</p></header>'
@@ -312,7 +343,7 @@ def page_shell(
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>{escape_text(title)}</title>
-<link rel="stylesheet" href="{css_href}?v=signal-2">
+<link rel="stylesheet" href="{css_href}?v=signal-3">
 <link rel="icon" type="image/svg+xml" href="{root}assets/mark.svg">
 {snapshot_link}
 </head>
@@ -342,7 +373,7 @@ def page_shell(
 {heading_html}
 {body}
 </main>
-<script src="{css_href.rsplit('/', 1)[0]}/date-picker.js?v=4" defer></script>
+<script src="{css_href.rsplit('/', 1)[0]}/date-picker.js?v=5" defer></script>
 </body>
 </html>
 """

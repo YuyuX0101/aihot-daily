@@ -15,7 +15,7 @@
     const image = el('img','avatar');
     image.src = root + 'assets/people/' + handle + '.webp';
     image.alt = '';
-    image.width = image.height = 40;
+    image.width = image.height = rail ? 40 : 44;
     return image;
   }
   function filters() {

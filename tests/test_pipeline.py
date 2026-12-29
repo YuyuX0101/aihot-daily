@@ -280,12 +280,13 @@ class PipelineIntegrationTests(unittest.TestCase):
 
         built = build_mod.build_site()
         self.assertTrue(built["ok"])
-        page = (paths.EDITION_HTML_DIR / "2026-11-22.html").read_text(encoding="utf-8")
+        page = (paths.BUILDER_DIR / "index.html").read_text(encoding="utf-8")
         self.assertIn("Prompt Puncher", page)
         self.assertIn("TextVeil", page)
         self.assertIn("北京时间", page)
         self.assertNotIn("example.com", page)
         self.assertNotRegex(page, r"\d{2}:\d{2}:\d{2}(?:\.\d+)?Z")
+        self.assertFalse((paths.EDITION_HTML_DIR / "2026-11-22.html").exists())
 
     def test_notify_dry_run_and_anti_resend(self):
         shutil.copy(REAL_FEED, self.inbox / "builder.json")
@@ -326,17 +327,18 @@ class CommittedSiteAcceptanceTests(unittest.TestCase):
         self.assertFalse((REPO / "e" / "2026-11-21.html").exists())
         self.assertFalse((REPO / "data" / "editions" / "2026-11-21.json").exists())
 
-    def test_real_edition_page(self):
-        page = (REPO / "e" / "2026-11-22.html").read_text(encoding="utf-8")
-        self.assertIn("Prompt Puncher", page)
-        self.assertIn("不等于全网无优惠", page)
-        self.assertIn("北京时间", page)
-        self.assertIn("reading-flow", page)
-        self.assertIn("desk-builder", page)
-        self.assertNotIn('class="tag"', page)
-        self.assertNotIn("example.com", page)
-        self.assertNotIn("OpenClaw", page)
-        self.assertNotIn("LLM 推理额度", page)
+    def test_real_channel_pages(self):
+        builder = (REPO / "builder" / "index.html").read_text(encoding="utf-8")
+        deals = (REPO / "deals" / "index.html").read_text(encoding="utf-8")
+        self.assertIn("Prompt Puncher", builder)
+        self.assertIn("不等于全网无优惠", deals)
+        self.assertIn("北京时间", builder)
+        self.assertIn("project-grid", builder)
+        self.assertIn("project-topline", builder)
+        self.assertNotIn('class="tag"', builder)
+        self.assertNotIn("example.com", builder)
+        self.assertNotIn("OpenClaw", builder)
+        self.assertNotIn("LLM 推理额度", builder)
 
 
 if __name__ == "__main__":

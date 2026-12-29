@@ -121,7 +121,9 @@
   const picker = document.querySelector('[data-date-picker]');
   if (picker) {
     enhanceSelect(picker);
-    if (picker.dataset.urlTemplate) {
+    if (picker.hasAttribute('data-preview-picker')) {
+      picker._sync?.();
+    } else if (picker.dataset.urlTemplate) {
       picker.addEventListener('change', () => {
         location.href = picker.dataset.urlTemplate.replace('{date}', encodeURIComponent(picker.value));
       });
@@ -130,6 +132,10 @@
       const show = (day, updateUrl) => {
         for (const panel of panels) panel.hidden = panel.dataset.datePanel !== day;
         for (const label of document.querySelectorAll('[data-current-date]')) label.textContent = day;
+        const current = panels.find(panel => panel.dataset.datePanel === day);
+        for (const label of document.querySelectorAll('[data-current-count]')) {
+          label.textContent = current ? current.dataset.count + ' ' + current.dataset.unit : '';
+        }
         picker._sync?.();
         if (updateUrl) {
           const url = new URL(location.href);

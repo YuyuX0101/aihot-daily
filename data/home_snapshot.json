@@ -1,6 +1,6 @@
 {
   "edition_date": "2026-12-29",
-  "edition_url": "e/2026-12-29.html",
+  "edition_url": "index.html?preview=2026-12-29",
   "counts": {
     "daily": 10,
     "builder": 6,
@@ -92,5 +92,5 @@
   "daily_source_date": "2026-12-29",
   "daily_ingest_source": "aihot-news-api-v1-dailies",
   "daily_official_page": "https://aihot.news/daily/2026-12-29",
-  "note": "网站预览：完整结果在期次页。日报栏目日期=2026-12-29（AIHOT 第三方汇总转载，未独立核验）；官方页=https://aihot.news/daily/2026-12-29。统一飞书摘要发送与生产切流尚未启用。"
+  "note": "网站预览：可在首页切换日期阅读完整期次。日报栏目日期=2026-12-29（AIHOT 第三方汇总转载，未独立核验）；官方页=https://aihot.news/daily/2026-12-29。统一飞书摘要发送与生产切流尚未启用。"
 }

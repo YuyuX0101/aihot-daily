@@ -11,6 +11,53 @@
   },
   "posts": [
     {
+      "id": "2137685978311720999",
+      "handle": "thsottiaux",
+      "published_at": "2026-12-28T23:03:48+00:00",
+      "text": "",
+      "summary": "OpenAI Codex 负责人 Tibo（@thsottiaux）于北京时间 12 月 29 日 07:03 发文宣布在美西 12 月 28 日 16:00（北京时间 12 月 29 日 08:00）前完成一轮额度重置，随后于 08:58 回复用户明确表示「明天还会再重置一次」。社区反馈 Plus/Pro/Team 已有到账，具体覆盖档位与次日准确时间待核验。",
+      "archive_claim": "We're going to stick to the script and ship a reset by 4pm PST. Enjoy. / (08:58 CST reply) @mgeorgi We will reset again tomorrow"
+    },
+    {
+      "id": "2137338978378641753",
+      "handle": "thsottiaux",
+      "published_at": "2026-12-28T00:04:56+00:00",
+      "text": "",
+      "summary": "OpenAI Codex 负责人 Tibo（@thsottiaux）于北京时间 12 月 28 日 08:04 发文确认，昨日预告的假期额度重置按钮已在美西 16:00（北京时间 08:00）按下，预计 10–15 分钟内陆续生效，订阅用户可检查账号用量页面确认满血额度。",
+      "archive_claim": "At 4pm PST today, something was pressed. It takes 10-15 minutes for the world to notice."
+    },
+    {
+      "id": "2136995950824673692",
+      "handle": "thsottiaux",
+      "published_at": "2026-12-27T01:21:52+00:00",
+      "text": "",
+      "summary": "OpenAI Codex 负责人 Tibo（@thsottiaux）于北京时间 12 月 27 日 09:21 确认：此前略有卡顿的 Plus 额度重置现已全部完成；同时预告为庆祝假期，明天还将再推新一轮额度重置，将于美西 12 月 27 日 16:00（北京时间 12 月 28 日 08:00）前落地，建议订阅用户抓紧合理安排本轮余量。",
+      "archive_claim": "Plus reset got a bit stuck, but done now. Tomorrow there is another one to celebrate the holidays. Lands by 4pm PST."
+    },
+    {
+      "id": "2136713824992731588",
+      "handle": "thsottiaux",
+      "published_at": "2026-12-26T06:40:48+00:00",
+      "text": "",
+      "summary": "OpenAI Codex 负责人 Tibo（@thsottiaux）继早间宣布圣诞两轮用量重置后，于北京时间 12 月 26 日 14:40 在评论区最新表态「打算接下来几天每天重置一次」，并在 14:43 回复网友质疑称「Watch me」。原定第二轮重置仍将于明早 8 点前落地，后续每日具体重置时间与持续天数待官方进一步确认。",
+      "archive_claim": "@kimmonismus How about I reset every single day for a few days. Also, merry Christmas Chubby. (Followed at 14:43 CST by: @zhoushuijie @kimmonismus Watch me)"
+    },
+    {
+      "id": "2136595292728484104",
+      "handle": "thsottiaux",
+      "published_at": "2026-12-25T22:49:48+00:00",
+      "text": "",
+      "summary": "OpenAI Codex 负责人 Tibo（@thsottiaux）宣布圣诞假期两轮用量重置：第一轮于北京时间 12 月 26 日凌晨 5 点前启动、06:49 确认已基本推送完成；第二轮将于美西 12 月 26 日 16:00（北京时间 12 月 27 日 08:00）前落地，建议现有订阅用户先查看并合理用完本轮额度。",
+      "archive_claim": "Mostly propagated. Second reset landing tomorrow by 4pm PST. Enjoy the holidays. (Quoting earlier post: Reset lands before 1pm PST today.)"
+    },
+    {
+      "id": "2136175075129012321",
+      "handle": "adocomplete",
+      "published_at": "2026-12-24T19:00:00+00:00",
+      "text": "",
+      "summary": "Anthropic 开发者关系的 Ado 演示 Claude Code 的 /batch 命令（Advent of Claude 2026 第 24 天）。给它一个大任务（如把代码库从 JavaScript 迁移到 TypeScript），Claude 会拆成 5 到 30 个部分并展示计划，确认后每部分由独立 agent 和 worktree 处理，多数结果以 PR 形式返回。"
+    },
+    {
       "id": "2135894450614550969",
       "handle": "thsottiaux",
       "published_at": "2026-12-24T00:24:54+00:00",
@@ -23,6 +70,13 @@
       "published_at": "2026-12-23T22:49:01+00:00",
       "text": "@hydralabsai Kindly delete this and please don't lie to your users. Hope this is resolved in a few hours or will be in touch through other means.",
       "summary": "Tibo 回复 @hydralabsai，请对方删除这条帖子，并说请不要对用户说谎；他希望此事在几小时内解决，否则会通过其他方式联系。被回复的 HydraLabs 原帖现已删除，具体原文无法核对。这是 Tibo 本人的公开交涉，不是官方发布。"
+    },
+    {
+      "id": "2135854397049750001",
+      "handle": "rohanpaul_ai",
+      "published_at": "2026-12-23T21:45:45+00:00",
+      "text": "",
+      "summary": "作者转发并解读 Sam Altman 代表 OpenAI 提出的联邦 AI 监管提案：设立专属联邦机构，对最强模型设定与人类能力挂钩的智能上限，上限可随人类能力提升而上调，并检查前沿实验室的开发过程和数据中心安全。提案还要求模型突破能力上限时提供安全案例，OpenAI 称已主动放慢自身能力提升速度，并主张全国性框架优于各州分别立法。"
     },
     {
       "id": "2135597714704670741",
@@ -46,6 +100,13 @@
       "summary": "Tibo 面向 Daybreak 用户公开征集改进意见，问大家有哪些可以改进的地方，不论大小。约 3 分钟后，他在这条帖子下回复了 OpenAI 的 GPT-6.2 Cyber 介绍页链接。这是收集反馈，不是官方发布。"
     },
     {
+      "id": "2135141246738022910",
+      "handle": "rohanpaul_ai",
+      "published_at": "2026-12-21T22:31:56+00:00",
+      "text": "",
+      "summary": "美国国会通过《出口管制现代化法案》，拟禁售向中国出售最强大的 AI 芯片，并要求中国公司通过云端租用前须获得许可。"
+    },
+    {
       "id": "2135116346262430156",
       "handle": "thsottiaux",
       "published_at": "2026-12-21T20:53:00+00:00",
@@ -65,6 +126,13 @@
       "published_at": "2026-12-21T07:38:26+00:00",
       "text": "I’ve never seen demand grow as fast as it has for GPT-6.3 Astra. The infra teams are pulling off miracles to keep everything stable.\n\nI’ll share some graphs and stats later, but in a single week we added roughly as much TPM as all of ChatGPT was handling last July..",
       "summary": "Tibo 发帖说，他从未见过需求增长像 GPT-6.3 Astra 这样快，基础设施团队为维持稳定正在创造奇迹。他表示稍后会分享图表和数据，并称仅一周内新增的 TPM，大约相当于去年 7 月整个 ChatGPT 所处理的量。这是他本人的说法。"
+    },
+    {
+      "id": "2134529067810795788",
+      "handle": "rohanpaul_ai",
+      "published_at": "2026-12-20T05:59:22+00:00",
+      "text": "",
+      "summary": "OpenAI 发布 896 页论文，宣称证明了有理数域上椭圆曲线的 Birch and Swinnerton-Dyer 猜想中的秩猜想，即对每条椭圆曲线 E/Q，E(Q) 的秩等于 L(E, s) 在 1 处零点的阶。该问题是自 20 世纪 60 年代初悬置至今、奖金 100 万美元的千禧年大奖难题，证明全文可通过论文链接查阅。"
     },
     {
       "id": "2134450547923259663",
@@ -100,6 +168,13 @@
       "published_at": "2026-12-18T19:31:07+00:00",
       "text": "What would make your team or company insta switch to GPT-6.3 Astra?",
       "summary": "Tibo 发帖向大家提问：什么会让你的团队或公司立刻切换到 GPT-6.3 Astra？这是他在征集用户反馈的互动提问，不是官方发布，帖中也没有宣布新功能或价格。"
+    },
+    {
+      "id": "2133782186000310464",
+      "handle": "rohanpaul_ai",
+      "published_at": "2026-12-18T04:31:31+00:00",
+      "text": "",
+      "summary": "Google DeepMind 发布论文，用 AlphaProof Code 数学证明 Signal 的加密有效，即只有发送方和接收方能读取消息，即使攻击者控制网络和 Signal 服务器。"
     },
     {
       "id": "2133473420990136781",

@@ -60,7 +60,7 @@ def build_summary_text(edition: dict[str, Any], site_base: str = SITE_BASE_URL) 
             lines.append("")
 
     lines.append("汇总：" + " / ".join(totals))
-    edition_url = f"{site_base.rstrip('/')}/e/{date}.html"
+    edition_url = f"{site_base.rstrip('/')}/index.html?preview={date}"
     lines.append(f"完整内容：{edition_url}")
     lines.append(f"站点首页：{site_base.rstrip('/')}/")
     return "\n".join(lines).strip() + "\n"

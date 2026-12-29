@@ -28,7 +28,7 @@
 ### 阶段 A — 并行影子（当前 PR）
 
 - [x] JSON 摄取协议 + 幂等去重 + 注入防护
-- [x] 静态站点新增 `builder/`、`deals/`、`e/YYYY-MM-DD.html`
+- [x] 静态站点新增 `builder/`、`deals/`，首页支持按日期阅读统一期次
 - [x] 保留全部历史 `YYYY-MM-DD.html` URL
 - [x] 飞书摘要默认 dry-run；mock 防重发测试
 - [ ] 父 Bot 用脱敏脚本在云电脑跑影子生成（**不 push main / 不通知**）
@@ -37,7 +37,7 @@
 ### 阶段 B — 只读预发分支
 
 - [ ] 云电脑 push 到预发分支或 fork，开启 Pages 预览（若可用）
-- [ ] 人工验收统一期次页与摘要文案
+- [ ] 人工验收首页历史期次切换与摘要文案
 - [ ] 确认通知仍 dry-run
 
 ### 阶段 C — 通知切换（需人工批准）
@@ -85,4 +85,4 @@ python3 -m tools.aihot_pipeline notify 2026-11-22          # dry-run + 未发布
 - 不购买付费 API、不假设 grok CLI / Bot 私有工具可用
 - 不向仓库提交 `feishu-webhook.json` 或任何 secret
 - 不自动启用真实 cron；调度由父 Bot 管理
-- 不把 `tests/examples` 虚构内容发布到普通期次页
+- 不把 `tests/examples` 虚构内容发布到普通页面

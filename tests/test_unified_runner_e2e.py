@@ -125,12 +125,15 @@ class UnifiedRunnerE2ETests(unittest.TestCase):
         self.assertEqual(r1.stages["aihot_items"], 2)
         self.assertEqual(r1.stages["notify"].get("reason"), "site_not_published")
 
-        page = (paths.EDITION_HTML_DIR / "2026-11-22.html").read_text(encoding="utf-8")
-        self.assertIn("离线夹具：开源模型", page)
-        self.assertIn("Prompt Puncher", page)
-        self.assertIn("不等于全网无优惠", page)
-        self.assertIn("北京时间", page)
-        self.assertNotIn("example.com", page)
+        builder = (paths.BUILDER_DIR / "index.html").read_text(encoding="utf-8")
+        daily = (self.tmp / "daily" / "index.html").read_text(encoding="utf-8")
+        deals = (paths.DEALS_DIR / "index.html").read_text(encoding="utf-8")
+        self.assertIn("离线夹具：开源模型", daily)
+        self.assertIn("Prompt Puncher", builder)
+        self.assertIn("不等于全网无优惠", deals)
+        self.assertIn("北京时间", builder)
+        self.assertNotIn("example.com", builder)
+        self.assertFalse((paths.EDITION_HTML_DIR / "2026-11-22.html").exists())
 
         legacy = self.tmp / "2026-11-22.html"
         self.assertTrue(legacy.exists())

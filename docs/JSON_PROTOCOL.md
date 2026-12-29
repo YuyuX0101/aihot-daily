@@ -18,7 +18,7 @@ python3 -m tools.aihot_pipeline notify --dry-run   # 默认即 dry-run
 
 - 示例仅允许放在 `tests/examples/`，且必须 `"demo": true`
 - 生产 `ingest` **拒绝** `demo=true`、example.com 主机、以及笼统 `verified/tested/played/audited` 标签
-- 对外期次页禁止混入虚构优惠/作品；若确需本地演示页，必须全局醒目「示例预览」横幅（本仓库生产输出不生成该页）
+- 对外页面禁止混入虚构优惠/作品；若确需本地演示页，必须全局醒目「示例预览」横幅（本仓库生产输出不生成该页）
 
 ## 顶层字段
 

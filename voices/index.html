@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>X 动态 · AI 日报</title>
-<link rel="stylesheet" href="../assets/editorial.css?v=signal-2">
+<link rel="stylesheet" href="../assets/editorial.css?v=signal-3">
 <link rel="icon" type="image/svg+xml" href="../assets/mark.svg">
 
 </head>
@@ -16,7 +16,7 @@
   <div class="site-header-inner">
     <a class="brand" href="../index.html" aria-label="AI 日报首页"><img src="../assets/mark.svg" alt="" width="36" height="36">AI 日报</a>
     <nav class="nav-links" id="site-nav" aria-label="主导航">
-      <a href="../index.html">首页</a><a href="../daily/index.html"><span class="full-label">热点日报</span><span class="short-label">日报</span></a><a href="../builder/index.html">AI Builder</a><a href="../deals/index.html"><span class="full-label">羊毛雷达</span><span class="short-label">羊毛</span></a><a class="active" aria-current="page" href="../voices/index.html">X 动态</a><a href="../e/index.html"><span class="full-label">期次归档</span><span class="short-label">归档</span></a>
+      <a href="../index.html">首页</a><a href="../daily/index.html"><span class="full-label">热点日报</span><span class="short-label">日报</span></a><a href="../builder/index.html">AI Builder</a><a href="../deals/index.html"><span class="full-label">羊毛雷达</span><span class="short-label">羊毛</span></a><a class="active" aria-current="page" href="../voices/index.html">X 动态</a>
     </nav>
     <div class="tools">
       <button class="search-launch" data-icon="search" aria-label="搜索全站">搜索<kbd>⌘ K</kbd></button>
@@ -30,17 +30,19 @@
   <div class="matches" aria-live="polite"></div>
 </dialog>
 
-<main class="page page-wide" id="main">
-<header class="inner-heading"><p class="section-meta">X</p><h1>X 人物动态</h1><p class="page-lead">按发帖时间倒序排列，点击内容查看 X 原帖。</p></header>
+<main class="page page-wide page-voices" id="main">
+<header class="inner-heading"><p class="section-meta">X</p><h1>X 人物动态</h1><p class="page-lead">关注 AI 领域关键人物，按人物筛选并查看原帖。</p></header>
 
 <section id="voices" class="timeline" aria-labelledby="voice-title">
-  <header><h2 id="voice-title">关注人物</h2><button id="refresh" title="检查更新" aria-label="检查更新" data-icon="refresh"></button></header>
+  <header><h2 id="voice-title">动态流</h2><button id="refresh" title="检查更新" aria-label="检查更新" data-icon="refresh"></button></header>
   <small id="sync-state" role="status"></small>
-  <div id="people" aria-label="按人物筛选"></div>
-  <div id="posts">正在读取动态…</div>
+  <div class="timeline-layout">
+    <aside class="people-panel" aria-labelledby="people-title"><h3 id="people-title">关注人物</h3><div id="people" aria-label="按人物筛选"></div></aside>
+    <div id="posts">正在读取动态…</div>
+  </div>
 </section>
 <script src="../assets/voices.js?v=1" defer></script>
 </main>
-<script src="../assets/date-picker.js?v=4" defer></script>
+<script src="../assets/date-picker.js?v=5" defer></script>
 </body>
 </html>

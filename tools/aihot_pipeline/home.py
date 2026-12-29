@@ -1,5 +1,7 @@
 """Static navigation and today's two-column reading layout."""
 
+from __future__ import annotations
+
 from html.parser import HTMLParser
 from typing import Any
 
@@ -140,23 +142,30 @@ def daily_archive(days: list[str], edition_days: list[str]) -> str:
 
 
 def voices_panel(*, compact: bool) -> str:
-    root = "" if compact else "../"
-    heading = ('<h2 id="voice-title" data-icon="x">人物动态</h2>' if compact else
-               '<h2 id="voice-title">关注人物</h2>')
-    more = '<a class="more" href="voices/index.html" data-icon="right">查看全部</a>' if compact else ''
-    return f"""
-<section id="voices" class="{'rail' if compact else 'timeline'}" aria-labelledby="voice-title">
-  <header>{heading}<button id="refresh" title="检查更新" aria-label="检查更新" data-icon="refresh"></button>{more}</header>
+    if compact:
+        return """
+<section id="voices" class="rail" aria-labelledby="voice-title">
+  <header><h2 id="voice-title" data-icon="x">人物动态</h2><button id="refresh" title="检查更新" aria-label="检查更新" data-icon="refresh"></button><a class="more" href="voices/index.html" data-icon="right">查看全部</a></header>
   <small id="sync-state" role="status"></small>
   <div id="people" aria-label="按人物筛选"></div>
   <div id="posts">正在读取动态…</div>
 </section>
-<script src="{root}assets/voices.js?v=1" defer></script>"""
+<script src="assets/voices.js?v=1" defer></script>"""
+    return """
+<section id="voices" class="timeline" aria-labelledby="voice-title">
+  <header><h2 id="voice-title">动态流</h2><button id="refresh" title="检查更新" aria-label="检查更新" data-icon="refresh"></button></header>
+  <small id="sync-state" role="status"></small>
+  <div class="timeline-layout">
+    <aside class="people-panel" aria-labelledby="people-title"><h3 id="people-title">关注人物</h3><div id="people" aria-label="按人物筛选"></div></aside>
+    <div id="posts">正在读取动态…</div>
+  </div>
+</section>
+<script src="../assets/voices.js?v=1" defer></script>"""
 
 
 def build_voices() -> str:
     return page_shell(title="X 动态 · AI 日报", kicker="X", heading="X 人物动态",
-                      lead="按发帖时间倒序排列，点击内容查看 X 原帖。", active_nav="voices",
+                      lead="关注 AI 领域关键人物，按人物筛选并查看原帖。", active_nav="voices",
                       body=voices_panel(compact=False))
 
 
@@ -178,7 +187,10 @@ def build_home() -> str:
     body = f"""
 <section class="cover" aria-labelledby="cover-title">
   <div class="cover-copy">
-    <time id="business-day" class="issue-date" data-icon="calendar">北京时间</time>
+    <div class="issue-line">
+      <time id="business-day" class="issue-date" data-icon="calendar">北京时间</time>
+      <div class="date-picker home-date-picker"><select data-date-picker data-preview-picker aria-label="选择期次日期"><option value="">最新一期</option></select></div>
+    </div>
     <h1 id="cover-title">今日 <span>AI</span> 速览</h1>
     <div class="stats"></div>
   </div>
@@ -193,6 +205,6 @@ def build_home() -> str:
 {voices_panel(compact=True)}
 </div>
 <noscript>请启用 JavaScript 查看首页，或从导航进入各栏目归档。</noscript>
-<script src="assets/today.js?v=13" defer></script>"""
+<script src="assets/today.js?v=15" defer></script>"""
     return page_shell(title="AI 日报 · 今日 AI 速览", kicker="", heading="", lead="", body=body,
                       active_nav="home", css_href="assets/editorial.css", home_href="index.html")

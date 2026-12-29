@@ -169,6 +169,8 @@ def build_edition_page(
 
 def build_channel_index(channel: str, dates: list[str]) -> str:
     panels = []
+    first_count = 0
+    unit = "个作品" if channel == "builder" else "条优惠"
     for index, date in enumerate(dates):
         edition = load_edition(date)
         bucket = (edition.get("channels") or {}).get(channel) or {}
@@ -183,14 +185,19 @@ def build_channel_index(channel: str, dates: list[str]) -> str:
             message = meta.get("empty_message") or "本期暂无收录。"
             content = f'<p class="empty-state-inline">{escape_text(message)}</p>'
         hidden = "" if index == 0 else " hidden"
+        if index == 0:
+            first_count = len(items)
         panels.append(
-            f'<section class="date-panel" data-date-panel="{escape_text(date)}"{hidden}>'
-            f'<div class="date-panel-meta"><span>{escape_text(date)}</span><span>{len(items)} 条</span></div>'
+            f'<section class="date-panel" data-date-panel="{escape_text(date)}" data-count="{len(items)}" data-unit="{unit}"{hidden}>'
             f'{content}</section>'
         )
     title = "AI Builder" if channel == "builder" else "羊毛雷达"
     if dates:
-        toolbar = f'<div class="page-toolbar">{date_select(dates, dates[0])}</div>'
+        edition = (
+            f'<div class="page-edition"><span data-current-date>{escape_text(dates[0])}</span>'
+            f'<span data-current-count>{first_count} {unit}</span></div>'
+        )
+        toolbar = f'<div class="page-toolbar">{edition}{date_select(dates, dates[0])}</div>'
         body = toolbar + "\n".join(panels)
     else:
         body = '<p class="empty">暂无内容。将生产 JSON 放入 data/inbox/ 后运行 ingest + build。</p>'
@@ -198,7 +205,7 @@ def build_channel_index(channel: str, dates: list[str]) -> str:
         title=f"{title} · AI 日报",
         kicker="每日精选",
         heading=title,
-        lead="作品、作者声明与体验入口。" if channel == "builder" else "优惠内容、门槛与适用条件。",
+        lead="发现 AI 新作，了解玩法、作者与入口。" if channel == "builder" else "AI 额度与免费权益，先看清门槛、期限和限制。",
         body=body,
         active_nav=channel,
         css_href="../assets/editorial.css",
@@ -263,16 +270,12 @@ def update_legacy_ui() -> None:
 
 
 def build_site() -> dict[str, Any]:
-    EDITION_HTML_DIR.mkdir(parents=True, exist_ok=True)
     BUILDER_DIR.mkdir(parents=True, exist_ok=True)
     DEALS_DIR.mkdir(parents=True, exist_ok=True)
     EDITIONS_DIR.mkdir(parents=True, exist_ok=True)
 
-    # Remove stale edition HTML whose JSON was deleted (e.g. purged demo days).
-    json_dates = {p.stem for p in EDITIONS_DIR.glob("*.json")}
-    for html in EDITION_HTML_DIR.glob("????-??-??.html"):
-        if html.stem not in json_dates:
-            html.unlink()
+    for html in EDITION_HTML_DIR.glob("*.html"):
+        html.unlink()
 
     dates = refresh_editions_index()
     written: list[str] = []
@@ -283,24 +286,17 @@ def build_site() -> dict[str, Any]:
     for date in dates:
         edition = load_edition(date)
         try:
-            html = build_edition_page(edition, available_dates=dates)
+            assert_edition_has_no_demo_urls(edition)
         except DemoGuardError as exc:
             errors.append(f"{date}: {exc}")
             continue
         voices.extend(from_edition(edition))
         if _counts(edition)["daily"]:
             edition_days.append(date)
-        out = EDITION_HTML_DIR / f"{date}.html"
-        out.write_text(html, encoding="utf-8")
-        try:
-            written.append(str(out.relative_to(REPO_ROOT)))
-        except ValueError:
-            written.append(str(out))
 
-    (EDITION_HTML_DIR / "index.html").write_text(build_editions_index(dates), encoding="utf-8")
     (BUILDER_DIR / "index.html").write_text(build_channel_index("builder", dates), encoding="utf-8")
     (DEALS_DIR / "index.html").write_text(build_channel_index("deals", dates), encoding="utf-8")
-    written.extend(["e/index.html", "builder/index.html", "deals/index.html"])
+    written.extend(["builder/index.html", "deals/index.html"])
 
     from .home_snapshot import build_home_snapshot
 

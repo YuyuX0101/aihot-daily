@@ -18,7 +18,7 @@ def build_home_snapshot(dates: list[str]) -> dict[str, Any]:
     if not dates:
         snap = {
             "edition_date": None,
-            "edition_url": "e/index.html",
+            "edition_url": "index.html",
             "counts": {"daily": 0, "builder": 0, "deals": 0},
             "builder_items": [],
             "deals_empty_message": "暂无统一期次。",
@@ -49,7 +49,7 @@ def build_home_snapshot(dates: list[str]) -> dict[str, Any]:
         legacy = f"{date}.html" if (REPO_ROOT / f"{date}.html").exists() else latest_legacy_daily()
         snap = {
             "edition_date": date,
-            "edition_url": f"e/{date}.html",
+            "edition_url": f"index.html?preview={date}",
             "counts": _counts(edition),
             "builder_items": builder_items,
             "deals_empty_message": deals_meta.get(
@@ -65,7 +65,7 @@ def build_home_snapshot(dates: list[str]) -> dict[str, Any]:
             "daily_ingest_source": daily_meta.get("ingest_source"),
             "daily_official_page": (daily_meta.get("source_meta") or {}).get("official_page"),
             "note": (
-                "网站预览：完整结果在期次页。"
+                "网站预览：可在首页切换日期阅读完整期次。"
                 f"日报栏目日期={date}（AIHOT 第三方汇总转载，未独立核验）"
                 + (
                     f"；官方页={(daily_meta.get('source_meta') or {}).get('official_page')}"

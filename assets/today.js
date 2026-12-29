@@ -8,7 +8,7 @@
   });
   const requested = new URLSearchParams(location.search).get('preview');
   const requestedDate = /^\d{4}-\d{2}-\d{2}$/.test(requested || '') ? new Date(requested + 'T12:00:00+08:00') : null;
-  const preview = requestedDate && !Number.isNaN(requestedDate.getTime()) && calendar.format(requestedDate) === requested ? requested : '';
+  let preview = requestedDate && !Number.isNaN(requestedDate.getTime()) && calendar.format(requestedDate) === requested ? requested : '';
   const pending = {
     daily: '本期暂无 AI 动态。',
     builder: '本期暂无作品记录。',
@@ -16,7 +16,10 @@
   };
   let activeDay = '';
   let generation = 0;
+  let legacyDates = [];
+  let dateOptionsSignature = '';
   const rendered = new Map();
+  const datePicker = document.querySelector('[data-preview-picker]');
   const {el,link,icon,bookmark,syncButtons} = Daily;
   const tabs = [...document.querySelectorAll('[data-channel]')];
   const dock = document.querySelector('.home .section-dock');
@@ -44,8 +47,39 @@
     density.setAttribute('aria-pressed',String(compact));
     density.title = compact ? '切换为摘要视图' : '切换为紧凑视图';
     density.setAttribute('aria-label',density.title);
-    density.replaceChildren(icon(compact ? 'cards' : 'list'));
+  density.replaceChildren(icon(compact ? 'cards' : 'list'));
   };
+
+  function syncDatePicker(availableDates) {
+    if (!datePicker) return;
+    const dates = [...new Set([...availableDates, ...legacyDates, ...(preview ? [preview] : [])])]
+      .filter(day => /^\d{4}-\d{2}-\d{2}$/.test(day)).sort().reverse();
+    const signature = dates.join(',');
+    if (signature !== dateOptionsSignature) {
+      dateOptionsSignature = signature;
+      const latest = el('option', '', '最新一期');
+      latest.value = '';
+      const options = dates.map(day => {
+        const option = el('option', '', day);
+        option.value = day;
+        return option;
+      });
+      datePicker.replaceChildren(latest, ...options);
+      datePicker._refresh?.();
+    }
+    datePicker.value = preview;
+    datePicker._sync?.();
+  }
+
+  datePicker?.addEventListener('change', () => {
+    if (datePicker.value === preview) return;
+    preview = datePicker.value;
+    const url = new URL(location.href);
+    if (preview) url.searchParams.set('preview', preview);
+    else url.searchParams.delete('preview');
+    history.replaceState(null, '', url);
+    load();
+  });
 
   function sourceInfo(entry) {
     const name = (entry.meta || 'AI 日报').replace(/^X[：:]\s*/, '').replace(/[（(].*$/, '').split('：')[0].trim();
@@ -217,9 +251,13 @@
           return {edition_date: day, channels: {daily: feed}, previewFeed: true};
         });
       }),
-      get('days.json').then(days => days.includes(day))
+      get('days.json').then(days => {
+        legacyDates = days;
+        return days.includes(day);
+      })
     ]);
     if (generation !== revision) return;
+    syncDatePicker(availableDates);
     const issue = unified.value;
     if (!preview && !archive.value && issue && issue.edition_date === availableDates[0]) day = issue.edition_date;
     if (activeDay !== day || activeDay !== today) {
@@ -229,6 +267,7 @@
       const date = new Date(day + 'T12:00:00+08:00');
       label.replaceChildren(icon('calendar'), dateLabel.format(date).replace('日星','日　星'));
       tabs[0].querySelector('.tab-label').textContent = day === today ? '今日热点' : '本期热点';
+      document.getElementById('today').setAttribute('aria-label', day + ' 统一期次');
       if (day !== today) document.getElementById('cover-title').firstChild.data = preview ? '当日 ' : '最新 ';
       else document.getElementById('cover-title').firstChild.data = '今日 ';
     }
@@ -316,7 +355,7 @@
           entries.push({title: 'AI 日报 · 历史日报', summary: '预览暂时无法加载。', href: day + '.html'});
         }
       }
-      const failed = unified.status === 'rejected' || (key === 'daily' && archive.status === 'rejected');
+      const failed = (unified.status === 'rejected' && !archive.value) || (key === 'daily' && archive.status === 'rejected');
       results.push({key, entries, context, message: group?.meta?.empty_message ||
         (failed ? '暂时无法读取当日内容，请稍后刷新。' : pending[key])});
     }
