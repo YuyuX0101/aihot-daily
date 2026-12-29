@@ -213,7 +213,7 @@ def build_home() -> str:
 {voices_panel(compact=True)}
 </div>
 <noscript>请启用 JavaScript 查看首页，或从导航进入各栏目归档。</noscript>
-<script src="assets/home-calendar.js?v=2" defer></script>
-<script src="assets/today.js?v=16" defer></script>"""
+<script src="assets/home-calendar.js?v=3" defer></script>
+<script src="assets/today.js?v=17" defer></script>"""
     return page_shell(title="AI 日报 · 今日 AI 速览", kicker="", heading="", lead="", body=body,
                       active_nav="home", css_href="assets/editorial.css", home_href="index.html")

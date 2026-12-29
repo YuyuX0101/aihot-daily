@@ -17,7 +17,11 @@
   let activeDay = '';
   let generation = 0;
   let legacyDates = [];
+  let editionDates = [];
   const rendered = new Map();
+  const requestCache = new Map();
+  const prefetchQueue = new Map();
+  let prefetchTimer = 0;
   const {el,link,icon,bookmark,syncButtons} = Daily;
   const calendarPicker = HomeCalendar.create(document.querySelector('[data-home-calendar]'), preview, day => {
     if (day === preview) return;
@@ -26,8 +30,10 @@
     if (preview) url.searchParams.set('preview', preview);
     else url.searchParams.delete('preview');
     history.replaceState(null, '', url);
+    const today = calendar.format(new Date());
+    if (preview || editionDates[0]) updateCover(preview || editionDates[0], today);
     load();
-  });
+  }, queuePrefetch);
   const tabs = [...document.querySelectorAll('[data-channel]')];
   const dock = document.querySelector('.home .section-dock');
   function slide() {
@@ -58,10 +64,12 @@
   };
 
   function syncDatePicker(availableDates) {
+    editionDates = [...availableDates];
     const dates = [...new Set([...availableDates, ...legacyDates, ...(preview ? [preview] : [])])]
       .filter(day => /^\d{4}-\d{2}-\d{2}$/.test(day)).sort().reverse();
     calendarPicker.setDates(dates);
     calendarPicker.setValue(preview);
+    for (const day of availableDates.slice(0, 6)) queuePrefetch(day);
   }
 
   function sourceInfo(entry) {
@@ -209,32 +217,73 @@
     }
   }
 
-  async function get(path, type = 'json') {
-    const response = await fetch(path, {cache: 'no-store'});
-    if (!response.ok) throw new Error('Publication unavailable');
-    return type === 'json' ? response.json() : response.text();
+  async function get(path, type = 'json', fresh = false) {
+    const key = type + ':' + path;
+    if (!fresh && requestCache.has(key)) return requestCache.get(key);
+    const request = fetch(path, {cache: fresh ? 'no-store' : 'default'}).then(response => {
+      if (!response.ok) throw new Error('Publication unavailable');
+      return type === 'json' ? response.json() : response.text();
+    });
+    requestCache.set(key, request);
+    try {
+      return await request;
+    } catch (error) {
+      requestCache.delete(key);
+      throw error;
+    }
   }
 
-  async function load() {
+  function queuePrefetch(day) {
+    const edition = editionDates.includes(day);
+    const legacy = legacyDates.includes(day);
+    if (!edition && !legacy) return;
+    const path = edition ? 'data/editions/' + day + '.json' : day + '.html';
+    const type = edition ? 'json' : 'text';
+    if (requestCache.has(type + ':' + path) || prefetchQueue.has(path)) return;
+    prefetchQueue.set(path, {path, type});
+    if (!prefetchTimer) prefetchTimer = setTimeout(prefetchNext, 120);
+  }
+
+  async function prefetchNext() {
+    prefetchTimer = 0;
+    const job = prefetchQueue.values().next().value;
+    if (!job) return;
+    prefetchQueue.delete(job.path);
+    try { await get(job.path, job.type); } catch {}
+    if (prefetchQueue.size) prefetchTimer = setTimeout(prefetchNext, 50);
+  }
+
+  function updateCover(day, today) {
+    const label = document.getElementById('business-day');
+    label.dateTime = day;
+    const date = new Date(day + 'T12:00:00+08:00');
+    label.replaceChildren(icon('calendar'), dateLabel.format(date).replace('日星','日　星'));
+    tabs[0].querySelector('.tab-label').textContent = day === today ? '今日热点' : '本期热点';
+    document.getElementById('today').setAttribute('aria-label', day + ' 统一期次');
+    document.getElementById('cover-title').firstChild.data = day === today ? '今日 ' : (preview ? '当日 ' : '最新 ');
+  }
+
+  async function load(fresh = false) {
     const now = new Date();
     const today = calendar.format(now);
     let day = preview || today;
     let availableDates = [];
     const revision = ++generation;
+    document.getElementById('today').setAttribute('aria-busy', 'true');
     const [unified, archive] = await Promise.allSettled([
-      get('data/editions_index.json').then(dates => {
+      get('data/editions_index.json', 'json', fresh).then(dates => {
         availableDates = dates;
-        if (dates.includes(day)) return get('data/editions/' + day + '.json');
+        if (dates.includes(day)) return get('data/editions/' + day + '.json', 'json', fresh && day === dates[0]);
         if (!preview) {
           if (!dates[0] || dates[0] > day) return null;
-          return get('data/editions/' + dates[0] + '.json');
+          return get('data/editions/' + dates[0] + '.json', 'json', fresh);
         }
-        return get('data/previews/' + day + '-daily.json').then(feed => {
+        return get('data/previews/' + day + '-daily.json', 'json', fresh).then(feed => {
           if (feed.edition_date !== day || feed.channel !== 'daily') throw new Error('Preview date mismatch');
           return {edition_date: day, channels: {daily: feed}, previewFeed: true};
         });
       }),
-      get('days.json').then(days => {
+      get('days.json', 'json', fresh).then(days => {
         legacyDates = days;
         return days.includes(day);
       })
@@ -245,14 +294,7 @@
     if (!preview && !archive.value && issue && issue.edition_date === availableDates[0]) day = issue.edition_date;
     if (activeDay !== day || activeDay !== today) {
       activeDay = day;
-      const label = document.getElementById('business-day');
-      label.dateTime = day;
-      const date = new Date(day + 'T12:00:00+08:00');
-      label.replaceChildren(icon('calendar'), dateLabel.format(date).replace('日星','日　星'));
-      tabs[0].querySelector('.tab-label').textContent = day === today ? '今日热点' : '本期热点';
-      document.getElementById('today').setAttribute('aria-label', day + ' 统一期次');
-      if (day !== today) document.getElementById('cover-title').firstChild.data = preview ? '当日 ' : '最新 ';
-      else document.getElementById('cover-title').firstChild.data = '今日 ';
+      updateCover(day, today);
     }
     const channels = issue && issue.edition_date === day ? issue.channels : {};
     let recentIssue = null;
@@ -260,7 +302,7 @@
     const needsRecent = !preview && ['builder', 'deals'].some(key => !(channels[key]?.items || []).length);
     if (needsRecent && recentDay && recentDay !== day) {
       try {
-        recentIssue = await get('data/editions/' + recentDay + '.json');
+        recentIssue = await get('data/editions/' + recentDay + '.json', 'json', fresh);
       } catch {}
     }
     if (generation !== revision) return;
@@ -324,7 +366,7 @@
       });
       if (key === 'daily' && !entries.length && archive.value) {
         try {
-          const html = await get(day + '.html', 'text');
+          const html = await get(day + '.html', 'text', fresh && !preview);
           if (generation !== revision) return;
           const doc = new DOMParser().parseFromString(html, 'text/html');
           const articles = doc.querySelectorAll('article.item');
@@ -344,8 +386,9 @@
     }
     for (const result of results) present(result.key, result.entries, result.message, result.context);
     arrange(results);
+    document.getElementById('today').setAttribute('aria-busy', 'false');
   }
   load();
-  setInterval(() => { if (!document.hidden) load(); }, 60000);
-  document.addEventListener('visibilitychange', () => { if (!document.hidden) load(); });
+  setInterval(() => { if (!document.hidden) load(true); }, 60000);
+  document.addEventListener('visibilitychange', () => { if (!document.hidden) load(true); });
 })();

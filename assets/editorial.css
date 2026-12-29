@@ -493,6 +493,8 @@ dialog::backdrop {background:#05071994;backdrop-filter:blur(12px)}
   .home-calendar-day {min-height:32px}
   .home-calendar-blank {min-height:32px}
 }
+.channel-content {transition:opacity .14s ease}
+#today[aria-busy="true"] .channel-content {opacity:.58}
 .page-builder .inner-heading,.page-deals .inner-heading,.page-voices .inner-heading {min-height:214px}
 .page-builder .inner-heading h1,.page-deals .inner-heading h1,.page-voices .inner-heading h1 {font-size:44px;letter-spacing:-1.4px}
 .page-builder .page-lead,.page-deals .page-lead,.page-voices .page-lead {font-size:16px;line-height:1.75}
@@ -522,16 +524,22 @@ dialog::backdrop {background:#05071994;backdrop-filter:blur(12px)}
 .daily-item-heading .item-title {flex:1;margin-top:0}
 .page-daily .daily-reading-item .item-links {justify-content:flex-end;margin-top:14px}
 .page-daily .daily-reading-item .item-link {display:inline-flex;align-items:center;justify-content:center;min-height:32px;padding:4px 10px;border-radius:8px;background:#b8c1ff0b;font-size:12px}
-.page-deals .page-toolbar,.page-deals .article-list,.page-deals .empty-state-inline {max-width:960px}
-.page-deals .deal-item {padding:30px 32px;margin-bottom:20px}
-.page-deals .item-title {margin-top:0;font-size:22px;line-height:1.5;text-wrap:balance}
-.page-deals .item-meta {margin-top:10px;gap:5px 18px;font-size:12px}
-.page-deals .deal-box {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:30px;margin:22px 0 0;padding:4px 0;background:none;border-block:1px solid var(--rule);border-radius:0}
-.page-deals .deal-box>div {display:grid;grid-template-columns:70px minmax(0,1fr);gap:12px;padding:16px 0;text-indent:0}
-.page-deals .deal-box>div:last-child:nth-child(odd) {grid-column:1/-1}
-.page-deals .deal-box dt {color:var(--ink-muted);font-size:13px}
-.page-deals .deal-box dd {margin:0;color:var(--ink-secondary);line-height:1.8}
-.page-deals .deal-item .item-links {margin-top:18px}
+.page-deals .page-toolbar {max-width:none}
+.page-deals .article-list {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;max-width:none}
+.page-deals .empty-state-inline {max-width:960px}
+.page-deals .deal-item {display:flex;flex-direction:column;height:100%;margin:0;padding:26px}
+.page-deals .item-title {margin-top:0;font-size:20px;line-height:1.55;text-wrap:balance}
+.page-deals .item-meta {margin-top:10px;gap:5px 14px;font-size:12px}
+.page-deals .deal-box {margin:20px 0 0;padding:3px 0;background:none;border-block:1px solid var(--rule);border-radius:0}
+.page-deals .deal-box>div {display:grid;grid-template-columns:68px minmax(0,1fr);gap:12px;padding:14px 0;text-indent:0}
+.page-deals .deal-box>div+div {border-top:1px solid var(--rule)}
+.page-deals .deal-box dt {color:var(--ink-muted);font-size:12px}
+.page-deals .deal-box dd {margin:0;color:var(--ink-secondary);font-size:14px;line-height:1.8}
+.page-deals .deal-item .item-links {justify-content:flex-end;gap:8px;margin-top:auto;padding-top:18px}
+.page-deals .deal-item .item-link {display:inline-flex;align-items:center;justify-content:center;min-width:82px;min-height:34px;padding:0 10px;border-radius:8px;background:#b8c1ff0b;color:var(--ink-secondary);font-size:12px;text-align:center}
+.page-deals .deal-item .item-link:last-child {background:#c8bcff;color:#191426;font-weight:600}
+.page-deals .deal-item .item-link:hover {background:#b8c1ff18;color:var(--ink);text-decoration:none}
+.page-deals .deal-item .item-link:last-child:hover {background:#d8cfff;color:#191426}
 .page-deals .empty-state-inline {text-align:center;padding:54px 0}
 .page-voices .timeline {max-width:none;margin:0}
 .page-voices .timeline>header {height:52px}
@@ -556,6 +564,7 @@ dialog::backdrop {background:#05071994;backdrop-filter:blur(12px)}
 @media(max-width:1000px){
   .timeline-layout {grid-template-columns:190px minmax(0,1fr);gap:24px}
   .page-builder .project {padding:21px}
+  .page-deals .article-list {grid-template-columns:minmax(0,1fr);max-width:760px}
 }
 @media(max-width:720px){
   .timeline-layout {grid-template-columns:minmax(0,1fr);gap:18px}
@@ -583,8 +592,8 @@ dialog::backdrop {background:#05071994;backdrop-filter:blur(12px)}
   .page-builder .actions .item-link {min-width:70px;padding:0 7px;font-size:11px}
   .page-deals .deal-item {padding:22px 20px}
   .page-deals .item-title {font-size:19px}
-  .page-deals .deal-box {grid-template-columns:1fr}
-  .page-deals .deal-box>div,.page-deals .deal-box>div:last-child:nth-child(odd) {grid-column:auto;grid-template-columns:64px minmax(0,1fr);padding:13px 0}
+  .page-deals .deal-box>div {grid-template-columns:64px minmax(0,1fr);padding:13px 0}
+  .page-deals .deal-item .item-link {min-width:76px;padding:0 8px;font-size:11px}
   .page-voices .timeline #sync-state {text-align:left}
   .page-voices #posts {padding:0 17px;border-radius:16px}
   .page-voices .timeline .post {grid-template-columns:36px minmax(0,1fr);gap:11px;padding:23px 0}

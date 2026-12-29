@@ -127,10 +127,16 @@
       });
     } else {
       const panels = Array.from(document.querySelectorAll('[data-date-panel]'));
+      let currentPanel = panels.find(panel => !panel.hidden) || null;
       const show = (day, updateUrl) => {
-        for (const panel of panels) panel.hidden = panel.dataset.datePanel !== day;
+        const nextPanel = panels.find(panel => panel.dataset.datePanel === day);
+        if (currentPanel !== nextPanel) {
+          if (currentPanel) currentPanel.hidden = true;
+          if (nextPanel) nextPanel.hidden = false;
+          currentPanel = nextPanel;
+        }
         for (const label of document.querySelectorAll('[data-current-date]')) label.textContent = day;
-        const current = panels.find(panel => panel.dataset.datePanel === day);
+        const current = currentPanel;
         for (const label of document.querySelectorAll('[data-current-count]')) {
           label.textContent = current ? current.dataset.count + ' ' + current.dataset.unit : '';
         }

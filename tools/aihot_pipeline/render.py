@@ -149,10 +149,8 @@ def render_item(item: dict[str, Any], channel: str) -> str:
         meta_parts.append(f"<span>原文发布 {escape_text(published)}</span>")
     elif is_daily:
         meta_parts.append("<span>原文发布时间未知（未编造）</span>")
-    if verified:
-        meta_parts.append(
-            f"<span>{'摄取' if is_daily else '核查'} {escape_text(verified)}</span>"
-        )
+    if verified and is_daily:
+        meta_parts.append(f"<span>摄取 {escape_text(verified)}</span>")
     meta_html = f'<div class="item-meta">{"".join(meta_parts)}</div>' if meta_parts else ""
 
     claim = item.get("author_claim") or ""
@@ -336,7 +334,7 @@ def page_shell(
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>{escape_text(title)}</title>
-<link rel="stylesheet" href="{css_href}?v=signal-4">
+<link rel="stylesheet" href="{css_href}?v=signal-5">
 <link rel="icon" type="image/svg+xml" href="{root}assets/mark.svg">
 {snapshot_link}
 </head>
@@ -366,7 +364,7 @@ def page_shell(
 {heading_html}
 {body}
 </main>
-<script src="{css_href.rsplit('/', 1)[0]}/date-picker.js?v=5" defer></script>
+<script src="{css_href.rsplit('/', 1)[0]}/date-picker.js?v=6" defer></script>
 </body>
 </html>
 """

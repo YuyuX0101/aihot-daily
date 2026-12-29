@@ -10,7 +10,7 @@
     return [year, month - 1];
   };
 
-  function create(root, initialValue, onChange) {
+  function create(root, initialValue, onChange, onPrefetch = () => {}) {
     if (!root) return {setDates() {}, setValue() {}, close() {}};
     const trigger = root.querySelector('[data-calendar-trigger]');
     const valueLabel = root.querySelector('[data-calendar-value]');
@@ -72,6 +72,7 @@
         button.setAttribute('aria-label', date + (button.disabled ? '，无发布内容' : ''));
         button.setAttribute('aria-pressed', String(value ? value === date : date === dates.at(-1)));
         if (date === today) button.classList.add('is-today');
+        if (available.has(date)) onPrefetch(date);
         button.addEventListener('click', () => choose(date));
         grid.append(button);
       }
