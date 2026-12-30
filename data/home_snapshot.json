@@ -3,8 +3,8 @@
   "edition_url": "index.html?preview=2026-12-30",
   "counts": {
     "daily": 7,
-    "builder": 6,
-    "deals": 2
+    "builder": 12,
+    "deals": 4
   },
   "builder_items": [
     {
@@ -34,6 +34,32 @@
       ]
     },
     {
+      "id": "builder:2138204237326672101",
+      "title": "《拾迹之旅》：单人两周用 AI 做出 3D 网页游戏，开源全套 13 章教程与 Skill",
+      "author": "@HaileyAILabs",
+      "source_url": "https://x.com/HaileyAILabs/status/2138204237326672101",
+      "playable_url": "https://x.com/i/article/2138124345314570240",
+      "repo_url": null,
+      "published_beijing": "2026-12-30 17:23 北京时间",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ]
+    },
+    {
+      "id": "builder:2138205805581381750",
+      "title": "FURROW：用 Claude Opus 5.6 和 Three.js 做的 3D 沙虫载具对抗网页游戏",
+      "author": "@andriy_uiux",
+      "source_url": "https://x.com/andriy_uiux/status/2138205805581381750",
+      "playable_url": "https://play.furrow-game.workers.dev/",
+      "repo_url": null,
+      "published_beijing": "2026-12-30 17:29 北京时间",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ]
+    },
+    {
       "id": "builder:2137900511802040365",
       "title": "Fil：配合 Codex / Claude 生成图片、视频和 3D 素材的无限画布",
       "author": "@MengTo",
@@ -54,6 +80,58 @@
       "playable_url": "http://moonrally.racing",
       "repo_url": null,
       "published_beijing": "2026-12-29 21:39 北京时间",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ]
+    },
+    {
+      "id": "builder:2138253899622486248",
+      "title": "Wandfall：对着麦克风念咒语就能施法的浏览器巫师对决游戏",
+      "author": "@ikhumoyun",
+      "source_url": "https://x.com/ikhumoyun/status/2138253899622486248",
+      "playable_url": "https://ikhumoyun.github.io/wandfall/",
+      "repo_url": null,
+      "published_beijing": "2026-12-30 20:40 北京时间",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ]
+    },
+    {
+      "id": "builder:2138256711689609557",
+      "title": "agent-swarm：用于协调多个 AI Agent 并行协作的开源框架",
+      "author": "@_asius",
+      "source_url": "https://x.com/_asius/status/2138256711689609557",
+      "playable_url": "https://github.com/asius09/agent-swarm",
+      "repo_url": "https://github.com/asius09/agent-swarm",
+      "published_beijing": "2026-12-30 20:51 北京时间",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ]
+    },
+    {
+      "id": "builder:hn:51118283",
+      "title": "MochiTone：专为独立游戏打造的免费开源 8-bit 音效与循环乐器",
+      "author": "Show HN",
+      "source_url": "https://wobbl.studio/mochitone/",
+      "playable_url": "https://wobbl.studio/mochitone/",
+      "repo_url": null,
+      "published_beijing": "2026-12-30 20:50 北京时间",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ]
+    },
+    {
+      "id": "builder:hn:51118543",
+      "title": "TellCAD：在浏览器里用滑块和 AI 生成参数化 3D CAD 模型",
+      "author": "Show HN",
+      "source_url": "https://tellcad.com/",
+      "playable_url": "https://tellcad.com/",
+      "repo_url": null,
+      "published_beijing": "2026-12-30 21:16 北京时间",
       "verification_tags": [
         "author_claim",
         "untested"

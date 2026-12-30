@@ -1,6 +1,6 @@
 {
   "edition_date": "2026-12-30",
-  "updated_at": "2026-12-30T02:50:45Z",
+  "updated_at": "2026-12-30T14:17:11Z",
   "channels": {
     "daily": {
       "items": [
@@ -245,6 +245,42 @@
           "repo_url": "https://github.com/kirandas-me/squaddive"
         },
         {
+          "id": "builder:2138204237326672101",
+          "title": "《拾迹之旅》：单人两周用 AI 做出 3D 网页游戏，开源全套 13 章教程与 Skill",
+          "summary": "独立创作者分享耗时两周多独自用 GPT-6.3 制作 3D 网页游戏《拾迹之旅》的完整实录。文章涵盖剧本打磨、Tripo MCP 建模、自动测试到宣传片制作，并将整套工作流封装为开源 Skill。",
+          "source_url": "https://x.com/HaileyAILabs/status/2138204237326672101",
+          "playable_url": "https://x.com/i/article/2138124345314570240",
+          "author": "@HaileyAILabs",
+          "published_at": "2026-12-30T17:23:10+08:00",
+          "author_claim": "花了两周多，我一个人用 GPT-6.3 做出了 3D 网页游戏《拾迹之旅》。从剧本打磨、Tripo MCP 建模，到自动测试、宣传片制作，把全流程写成了 13 章实操教程，还把整套工作流做成了 Skill 免费开源。",
+          "verified_evidence": "北京时间 2026-12-30T22:20:00+08:00 核查：复查 @HaileyAILabs 原帖及所附 X 长文链接 https://x.com/i/article/2138124345314570240；具体 Skill 仓库与游戏试玩地址需在原帖长文内查看，未实际复现工作流。",
+          "score": 9,
+          "notes": "一手独立游戏开发全流程实战与开源 Skill。",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "verified_at": "2026-12-30T22:16:49+08:00"
+        },
+        {
+          "id": "builder:2138205805581381750",
+          "title": "FURROW：用 Claude Opus 5.6 和 Three.js 做的 3D 沙虫载具对抗网页游戏",
+          "summary": "独立作者用 Claude Opus 5.6 与 Three.js 打造的免费 3D 浏览器载具对抗游戏。玩家驾驶赛车抢夺蓝盐并运回基地，同时躲避巨型沙虫追击，电脑端打开网页即可键盘直玩。",
+          "source_url": "https://x.com/andriy_uiux/status/2138205805581381750",
+          "playable_url": "https://play.furrow-game.workers.dev/",
+          "author": "@andriy_uiux",
+          "published_at": "2026-12-30T17:29:24+08:00",
+          "author_claim": "My car game FURROW is online, free in the browser on a computer. You steal blue salt, bring it to a silo and run from a giant sand worm. I made it with Claude Opus 5.6 and Three.js.",
+          "verified_evidence": "北京时间 2026-12-30T22:18:00+08:00 核查：复查 @andriy_uiux 原帖，打开 https://play.furrow-game.workers.dev/ 返回 HTTP 200，页面标题为「FURROW, a free car combat game」，说明支持电脑浏览器键盘试玩。未实际通关试玩。",
+          "score": 9,
+          "notes": "浏览器直玩的 3D AI 编程小游戏。",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "verified_at": "2026-12-30T22:16:00+08:00"
+        },
+        {
           "id": "builder:2137900511802040365",
           "title": "Fil：配合 Codex / Claude 生成图片、视频和 3D 素材的无限画布",
           "summary": "MengTo 开源了面向 Codex 和 Claude 的创作应用 Fil，在无限画布中制作图片、视频、三维素材和网站，并可通过 MCP 接入其他 Agent。开源版可本地运行，需要自备 API 密钥。",
@@ -279,6 +315,79 @@
             "untested"
           ],
           "verified_at": "2026-12-30T10:50:26+08:00"
+        },
+        {
+          "id": "builder:2138253899622486248",
+          "title": "Wandfall：对着麦克风念咒语就能施法的浏览器巫师对决游戏",
+          "summary": "独立开发者制作的免费浏览器巫师对决小游戏，灵感来自《哈利·波特与密室》。玩家点击并用真实语音念出咒语即可施法攻击，无需下载，打开网页授权麦克风即可直接试玩。",
+          "source_url": "https://x.com/ikhumoyun/status/2138253899622486248",
+          "playable_url": "https://ikhumoyun.github.io/wandfall/",
+          "author": "@ikhumoyun",
+          "published_at": "2026-12-30T20:40:31+08:00",
+          "author_claim": "I made a wizard duel game where you cast spells with your real voice. Click, say the spell, and it flies. Inspired by the Chamber of Secrets game. Free, in your browser.",
+          "verified_evidence": "北京时间 2026-12-30T22:18:00+08:00 核查：复查 @ikhumoyun 原帖，打开 https://ikhumoyun.github.io/wandfall/ 返回 HTTP 200，页面标题为「Wandfall」。未实际连接麦克风测试语音识别效果。",
+          "score": 8,
+          "notes": "语音交互玩法有趣的浏览器小游戏。",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "verified_at": "2026-12-30T22:16:00+08:00"
+        },
+        {
+          "id": "builder:2138256711689609557",
+          "title": "agent-swarm：用于协调多个 AI Agent 并行协作的开源框架",
+          "summary": "独立开发者开源的多 Agent 协作工具，目标是在不陷入混乱的前提下调度多个 AI Agent 分工配合。原帖附有实际运行演示视频，代码已托管在 GitHub 上，方便开发者自行拉取体验。",
+          "source_url": "https://x.com/_asius/status/2138256711689609557",
+          "playable_url": "https://github.com/asius09/agent-swarm",
+          "repo_url": "https://github.com/asius09/agent-swarm",
+          "author": "@_asius",
+          "published_at": "2026-12-30T20:51:41+08:00",
+          "author_claim": "Built agent-swarm to coordinate multiple AI agents without the usual chaos. Here's a quick demo of it in action. Open source.",
+          "verified_evidence": "北京时间 2026-12-30T22:20:00+08:00 核查：复查 @_asius 原帖，短链跳转至 https://github.com/asius09/agent-swarm 并返回 HTTP 200。未实际克隆安装运行。",
+          "score": 8,
+          "notes": "开源多 Agent 编排与协作演示项目。",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "verified_at": "2026-12-30T22:16:49+08:00"
+        },
+        {
+          "id": "builder:hn:51118283",
+          "title": "MochiTone：专为独立游戏打造的免费开源 8-bit 音效与循环乐器",
+          "summary": "独立开发者为自家游戏制作的免费开源 8-bit 音效与背景循环生成工具。支持直接在网页或桌面端调制金币、激光、跳跃等复古游戏音效并导出 WAV 音频，非常适合给 AI 小游戏快速配音。",
+          "source_url": "https://wobbl.studio/mochitone/",
+          "playable_url": "https://wobbl.studio/mochitone/",
+          "author": "Show HN",
+          "published_at": "2026-12-30T20:50:48+08:00",
+          "author_claim": "Show HN: I built the sound maker my game needed (FOSS). Free, open source 8 bit sound effect and music loop maker.",
+          "verified_evidence": "北京时间 2026-12-30T22:20:00+08:00 核查：来源于 Show HN（id 51118283），打开 https://wobbl.studio/mochitone/ 返回 HTTP 200，页面标题为「MochiTone: Free Open Source 8 Bit Sound and Music Maker」，写明支持导出 WAV 及网页与多桌面端。未实际导出测试。",
+          "score": 8,
+          "notes": "独立游戏与 vibe coding 实用免费开源音频工具。",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "verified_at": "2026-12-30T22:16:49+08:00"
+        },
+        {
+          "id": "builder:hn:51118543",
+          "title": "TellCAD：在浏览器里用滑块和 AI 生成参数化 3D CAD 模型",
+          "summary": "一款直接运行在浏览器中的 AI 参数化 B-rep CAD 工具。只需用自然语言描述想制作的物件，AI 即可生成可调参数的 3D 模型、工程图纸与切割清单，并支持导出标准三维制造文件。",
+          "source_url": "https://tellcad.com/",
+          "playable_url": "https://tellcad.com/",
+          "author": "Show HN",
+          "published_at": "2026-12-30T21:16:30+08:00",
+          "author_claim": "Show HN: TellCAD – Parametric B-rep CAD in the browser with sliders and AI",
+          "verified_evidence": "北京时间 2026-12-30T22:20:00+08:00 核查：来源于 Show HN（id 51118543），打开 https://tellcad.com/ 返回 HTTP 200，页面标题为「TellCAD: AI parametric CAD, from an idea to a design you can build」，目前处于 Beta 阶段，支持 STEP/STL/3MF 导出。未实际建模测试。",
+          "score": 8,
+          "notes": "浏览器端 AI 3D 参数化建模工具（Beta）。",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "verified_at": "2026-12-30T22:16:49+08:00"
         },
         {
           "id": "builder:2137959329840218336",
@@ -322,17 +431,24 @@
           "source": "halfday-script",
           "generated_at": "2026-12-30T10:50:26+08:00",
           "item_count": 6
+        },
+        {
+          "source": "halfday-script",
+          "generated_at": "2026-12-30T22:16:49+08:00",
+          "item_count": 12
         }
       ],
       "meta": {
         "source_meta": {
-          "window_start": "2026-12-29T10:08:29+08:00",
-          "window_end": "2026-12-30T10:07:55+08:00",
-          "slot": "morning",
+          "window_start": "2026-12-30T10:07:55+08:00",
+          "window_end": "2026-12-30T22:08:26+08:00",
+          "slot": "evening",
           "halfday_script": true,
           "morning_added": 6,
           "morning_item_count_before": 0,
-          "ingest_note": "morning append 2026-12-30: added 6 builder; kept prior 0 untouched."
+          "ingest_note": "evening append 2026-12-30: added 4 builder; kept prior 8 untouched.",
+          "evening_added": 4,
+          "evening_item_count_before": 8
         },
         "ingest_source": "halfday-script"
       }
@@ -363,6 +479,29 @@
           }
         },
         {
+          "id": "deal:2138243399723696410",
+          "title": "Adaption Labs 推理与训练平台：社区实测新号免绑卡领 1000 积分，可调 DeepSeek / GLM / Qwen",
+          "summary": "多位开发者在社交平台与技术社区反馈，Adaption Labs 新注册账号无需绑定银行卡即可获得一千点积分额度，官方模型文档已确认托管多款主流开源大模型接口并支持训练任务。",
+          "source_url": "https://x.com/OnyxBuilds_666/status/2138243399723696410",
+          "playable_url": "https://docs.adaptionlabs.ai/inference-stacks/models",
+          "author": "@OnyxBuilds_666 等社区线索",
+          "published_at": "2026-12-30T19:58:47+08:00",
+          "author_claim": "Adaption 注册送 1000 刀额度，不用绑卡，能跑 DeepSeek、GLM 这些模型，也能拿去训自己的小模型；免费档做的东西不能商用，导出默认公开，额度是否不过期待核实。",
+          "verified_evidence": "北京时间 2026-12-30T22:20:00+08:00 核查：打开官方站点 https://adaptionlabs.ai/ 与模型文档 https://docs.adaptionlabs.ai/inference-stacks/models（均返回 HTTP 200），确认官方托管了 deepseek-v4.1-flash-1017、glm-5.3-flash、glm-5.2、qwen4-35b-a3b、qwen3.5-397b、gemma-4-31b-it 等模型并按积分计费；1000 免费积分发放规则、有效期及免费档商用限制未在公开文档页直接写明，标待核验。",
+          "score": 8,
+          "notes": "A 类新用户免费 API 额度线索，具体赠送规则以注册后控制台为准。",
+          "verification_tags": [
+            "hearsay",
+            "untested"
+          ],
+          "deal": {
+            "threshold": "邮箱注册新账号，社区称免绑卡即可领取 1000 积分（具体资格与地区限制待核验）。",
+            "deadline": "未公布截止日期（官方随时可能调整，待核验）",
+            "restrictions": "社区提示免费档产物不可商用且导出默认公开，积分是否永不过期未在公开文档确认（待核验）。"
+          },
+          "verified_at": "2026-12-30T22:16:49+08:00"
+        },
+        {
           "id": "deal:2137984975635108043",
           "title": "WorkBuddy × Midasbuy 新年挑战：设计 Mira 造型，有机会赢得 1000 积分和亚马逊礼品卡",
           "summary": "WorkBuddy 官方宣布与 Midasbuy 合作举办新年挑战，参与者使用 WorkBuddy 为智能助手 Mira 设计造型，并在 1 月 4 日前分享作品，有机会赢得 1000 个 WorkBuddy 积分和亚马逊礼品卡。",
@@ -384,6 +523,29 @@
             "deadline": "2027-01-04（具体时刻待核验）",
             "restrictions": "属于有奖挑战，奖励并非人人可得；原帖未写明获奖人数及评选方式，是否包含抽奖待核验。"
           }
+        },
+        {
+          "id": "deal:dots3-note-prev-20261230",
+          "title": "小红书 Dots API（dots3-note-prev）：512K 上下文多模态预览模型目前免费调用",
+          "summary": "小红书旗下 Dots API 开放平台现已开放多模态预览版模型接口，支持超长五百一十二千字级上下文输入并同时兼容两大主流协议，开发者社区反馈目前处于免费体验阶段且无需付费。",
+          "source_url": "https://dots.ai/platform/docs",
+          "playable_url": "https://dots.ai/platform/docs",
+          "author": "Dots API 开放平台（社区线索 @OnyxBuilds_666）",
+          "published_at": "2026-12-30T19:58:47+08:00",
+          "author_claim": "小红书 Dots API 现在免费体验，512K 上下文，官方文档写目前免费不收费、恢复收费会提前通知，属于预览模型。",
+          "verified_evidence": "北京时间 2026-12-30T22:20:00+08:00 核查：打开官方开放平台文档页 https://dots.ai/platform/docs 返回 HTTP 200（页面标题「Dots API 开放平台」，静态资源托管于小红书 xhscdn.com），因页面为前端动态渲染未抓到完整限速与计费条款；社区教程称单 Key 限速 30 RPM / 750K TPM，使用自定义 api-key 请求头，具体额度与免费截止时间待核验。",
+          "score": 7,
+          "notes": "A 类预览期免费模型 API，不建议押注核心生产业务。",
+          "verification_tags": [
+            "hearsay",
+            "untested"
+          ],
+          "deal": {
+            "threshold": "注册登录 https://dots.ai/platform/docs 获取 API Key，调用需使用自定义 api-key 请求头（待核验）。",
+            "deadline": "预览期内限时免费，无固定截止日（官方称恢复收费前会通知，待核验）",
+            "restrictions": "预览模型随时可能调整限速或启动计费；单 Key 30 RPM / 750K TPM 为社区记录，以平台控制台为准。"
+          },
+          "verified_at": "2026-12-30T22:16:49+08:00"
         }
       ],
       "sources": [
@@ -391,20 +553,27 @@
           "source": "halfday-script",
           "generated_at": "2026-12-30T10:50:26+08:00",
           "item_count": 2
+        },
+        {
+          "source": "halfday-script",
+          "generated_at": "2026-12-30T22:16:49+08:00",
+          "item_count": 4
         }
       ],
       "meta": {
-        "empty_message": "本次未找到同时满足最近12小时新鲜度与可核验要求的新优惠（不等于全网无优惠）。",
         "source_meta": {
-          "window_start": "2026-12-29T10:08:29+08:00",
-          "window_end": "2026-12-30T10:07:55+08:00",
-          "slot": "morning",
+          "window_start": "2026-12-30T10:07:55+08:00",
+          "window_end": "2026-12-30T22:08:26+08:00",
+          "slot": "evening",
           "halfday_script": true,
           "morning_added": 2,
           "morning_item_count_before": 0,
-          "ingest_note": "morning append 2026-12-30: added 2 deals; kept prior 0 untouched."
+          "ingest_note": "evening append 2026-12-30: added 2 deals; kept prior 2 untouched.",
+          "evening_added": 2,
+          "evening_item_count_before": 2
         },
-        "ingest_source": "halfday-script"
+        "ingest_source": "halfday-script",
+        "empty_message": "本次未找到同时满足最近12小时新鲜度与可核验要求的新优惠（不等于全网无优惠）。"
       }
     }
   }
