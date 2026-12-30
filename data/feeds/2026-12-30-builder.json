@@ -1,0 +1,128 @@
+{
+  "schema_version": "1.0",
+  "edition_date": "2026-12-30",
+  "channel": "builder",
+  "source": "halfday-script",
+  "generated_at": "2026-12-30T10:50:26+08:00",
+  "items": [
+    {
+      "id": "builder:2137911536601686365",
+      "title": "SquadDive：在 Mac 上用语音并行调度多个 AI Agent",
+      "summary": "SquadDive 是一款免费开源的 macOS 工具，可以把任务交给多个 AI Agent 并行执行。作者称每个 Agent 拥有独立的光标和键盘，官网显示不同 Agent 可分别使用 Claude、OpenAI、Gemini 或本地模型。",
+      "source_url": "https://x.com/kirandas_me/status/2137911536601686365",
+      "playable_url": "https://squaddive.com",
+      "author": "@kirandas_me",
+      "published_at": "2026-12-29T22:00:05+08:00",
+      "author_claim": "So I built SquadDive. Each agent has its own cursor and keyboard, so they can work across different apps while I continue using my Mac as usual. Free & open source.",
+      "verified_evidence": "北京时间 2026-12-30T10:50:24+08:00 核查：复查 @kirandas_me 原帖完整文本，打开 https://squaddive.com（HTTP 200），页面提供 macOS 下载，并写明免费开源及支持的模型；作者同时提供 https://github.com/kirandas-me/squaddive。未实际安装。",
+      "score": 9,
+      "notes": "AI 编程与桌面 Agent 工具，仅支持 macOS。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "verified_at": "2026-12-30T10:50:26+08:00",
+      "repo_url": "https://github.com/kirandas-me/squaddive"
+    },
+    {
+      "id": "builder:2137885631602696224",
+      "title": "Exploded PC：用照片和提示词生成可拆解的 3D 电脑场景",
+      "summary": "作者根据四张照片和配件清单，用纯代码生成了可在空中拆开的个人电脑三维场景。他公开了完整提示词，准备自己电脑的照片或配件名称即可跟着制作，无需三维模型文件。",
+      "source_url": "https://x.com/ZazaGDev/status/2137885631602696224",
+      "playable_url": "https://zazagdev.github.io/AI-fun/exploded-pc/",
+      "author": "@ZazaGDev",
+      "published_at": "2026-12-29T20:17:09+08:00",
+      "author_claim": "I made my own PC into a 3D scene that comes apart in the air. It's all code, no model files, built from 4 photos and a parts list",
+      "verified_evidence": "北京时间 2026-12-30T10:50:24+08:00 核查：复查原帖，打开在线演示页（HTTP 200，标题 Exploded PC），并读取 https://github.com/ZazaGdev/AI-fun/blob/main/exploded-pc/prompt.md 中的提示词；复刻需要可执行命令的助手、Node.js 22.12 及以上版本及 Git。未实际跟做。",
+      "score": 9,
+      "notes": "可直接体验并附带可复用提示词。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "verified_at": "2026-12-30T10:50:26+08:00"
+    },
+    {
+      "id": "builder:2137900511802040365",
+      "title": "Fil：配合 Codex / Claude 生成图片、视频和 3D 素材的无限画布",
+      "summary": "MengTo 开源了面向 Codex 和 Claude 的创作应用 Fil，在无限画布中制作图片、视频、三维素材和网站，并可通过 MCP 接入其他 Agent。开源版可本地运行，需要自备 API 密钥。",
+      "source_url": "https://x.com/MengTo/status/2137850716891013527",
+      "playable_url": "https://fil.design",
+      "author": "@MengTo",
+      "published_at": "2026-12-29T17:58:24+08:00",
+      "author_claim": "I made a Codex/Claude companion app for creating assets, videos and 3d ... It's fully open-source. ... the open-source works with your own api keys and works locally.",
+      "verified_evidence": "北京时间 2026-12-30T10:50:24+08:00 核查：从候选帖 https://x.com/liaocaoxuezhe/status/2137900511802040365 引用的作者原帖 https://x.com/MengTo/status/2137850716891013527 读到完整说明，并打开 https://fil.design（HTTP 200）。未本地部署。",
+      "score": 8,
+      "notes": "首发来源为 MengTo 原帖；在线托管版与本地开源版功能不同。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "verified_at": "2026-12-30T10:50:26+08:00"
+    },
+    {
+      "id": "builder:2137906253213176125",
+      "title": "Moon Rally：单个 HTML 文件做成的月球低重力赛车游戏",
+      "summary": "Moon Rally 是一款第一人称月球赛车游戏，作者用 Claude Opus 5.6、GPT-6.3 Astra 和 Three.js 构建，称整个游戏只有一个 14.7 MB 的 HTML 文件。游戏采用地球六分之一重力，浏览器中可免费游玩。",
+      "source_url": "https://x.com/tang_mew43539/status/2137906253213176125",
+      "playable_url": "http://moonrally.racing",
+      "author": "@tang_mew43539",
+      "published_at": "2026-12-29T21:39:05+08:00",
+      "author_claim": "This whole game is a 14.7 MB HTML file. Moon Rally is a first-person rally game on the Moon. ... Claude Opus 5.6 and GPT-6.3 Astra helped me actually build it.",
+      "verified_evidence": "北京时间 2026-12-30T10:50:24+08:00 核查：复查原帖完整文本，打开 http://moonrally.racing（HTTP 200），页面介绍为免费浏览器月球赛车，无需下载或注册；未实际游玩。",
+      "score": 8,
+      "notes": "作者建议优先在电脑上玩。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "verified_at": "2026-12-30T10:50:26+08:00"
+    },
+    {
+      "id": "builder:2137959329840218336",
+      "title": "Sonic：在浏览器中跟随电子音乐节拍变化的视觉效果",
+      "summary": "作者用 Gemini 制作了浏览器电子音乐可视化作品 Sonic。网站提供七种随音乐变化的视觉效果，可以直接播放内置演示，也可以通过麦克风拾取现场或周围播放的音乐。",
+      "source_url": "https://x.com/deepp2905/status/2137959329840218336",
+      "playable_url": "https://sonic.deeepatel.com",
+      "author": "@deepp2905",
+      "published_at": "2026-12-30T01:10:00+08:00",
+      "author_claim": "gemini helium is insanely good i built a vizualizer for electronic music that works on your broswer and syncs to the beats live",
+      "verified_evidence": "北京时间 2026-12-30T10:50:24+08:00 核查：核查作者原帖并打开 https://sonic.deeepatel.com（HTTP 200），页面介绍七种可视化效果、内置演示和麦克风输入；未实际运行。",
+      "score": 7,
+      "notes": "网页可直接体验的创意应用。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "verified_at": "2026-12-30T10:50:26+08:00"
+    },
+    {
+      "id": "builder:hn:51108141",
+      "title": "Agent Wrapped：把 Claude Code 和 Codex 的使用记录做成年度回顾",
+      "summary": "Agent Wrapped 是一个开源的 AI 使用年度回顾工具，最多用七张卡片展示常用时段和使用特点，并可导出为轮播图或短视频。支持 ChatGPT、Claude 对话回顾，以及 Claude Code 和 Codex 编程记录。",
+      "source_url": "https://news.ycombinator.com/item?id=51108141",
+      "playable_url": "https://github.com/timasin/agent-wrapped",
+      "author": "timasin（Hacker News 提交者 am491）",
+      "published_at": "2026-12-30T02:58:16+08:00",
+      "author_claim": "Show HN: Agent Wrapped – Spotify Wrapped for Claude Code and Codex",
+      "verified_evidence": "北京时间 2026-12-30T10:50:24+08:00 核查：核查 Hacker News 候选帖及 https://github.com/timasin/agent-wrapped 的 README，确认支持的工具和生成方式；未运行。",
+      "score": 7,
+      "notes": "年末可跟做的开源工具。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "verified_at": "2026-12-30T10:50:26+08:00"
+    }
+  ],
+  "channel_meta": {},
+  "source_meta": {
+    "window_start": "2026-12-29T10:08:29+08:00",
+    "window_end": "2026-12-30T10:07:55+08:00",
+    "slot": "morning",
+    "halfday_script": true,
+    "morning_added": 6,
+    "morning_item_count_before": 0,
+    "ingest_note": "morning append 2026-12-30: added 6 builder; kept prior 0 untouched."
+  }
+}

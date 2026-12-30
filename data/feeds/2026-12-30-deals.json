@@ -1,0 +1,67 @@
+{
+  "schema_version": "1.0",
+  "edition_date": "2026-12-30",
+  "channel": "deals",
+  "source": "halfday-script",
+  "generated_at": "2026-12-30T10:50:26+08:00",
+  "items": [
+    {
+      "id": "deal:2138086935554113935",
+      "title": "ChatGPT / Codex 额度重置：Tibo 宣布 12 月 30 日 10:00 前推送，之后一段时间暂停",
+      "summary": "Tibo 于北京时间 12 月 30 日 09:37 发文启动新一轮额度重置，表示将在美西时间 18:00（北京时间 12 月 30 日 10:00）前完成推送，并称这是接下来一段时间的最后一次。有用户回复称自己的额度已重置。",
+      "source_url": "https://x.com/thsottiaux/status/2138086935554113935",
+      "playable_url": "https://x.com/thsottiaux/status/2138086935554113935",
+      "author": "@thsottiaux（OpenAI Codex 负责人）",
+      "published_at": "2026-12-30T09:37:03+08:00",
+      "author_claim": "OK. We're going, will be propagated by 6pm PST. Last one for a bit, make it count and happy holidays to you all.",
+      "verified_evidence": "北京时间 2026-12-30T10:50:24+08:00 核查：读取 @thsottiaux 原帖及其引用的北京时间 08:08 帖子「When is a good time?」。该帖本身未写出 reset 一词，结合前一日再重置预告和用户回复判断为额度重置。用户回复 https://x.com/Rabbithole1012/status/2138091681534890076 （北京时间 09:55）称已重置；未找到官方单独发布的完成确认，未登录账号实测。",
+      "score": 10,
+      "notes": "高优先级重置更新：与 12 月 29 日已发布的预告相比，本次给出了开始状态和具体截止时间，并说明之后一段时间不再进行此类重置。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "verified_at": "2026-12-30T10:50:26+08:00",
+      "deal": {
+        "threshold": "无需报名，查看 ChatGPT / Codex 账号用量页；原帖未列明适用的订阅档位和地区（待核验）。",
+        "deadline": "2026-12-30 10:00（北京时间）前推送",
+        "restrictions": "可能分批生效，到账以个人账号为准；此次原帖未说明是否覆盖全部地区和档位。"
+      }
+    },
+    {
+      "id": "deal:2137984975635108043",
+      "title": "WorkBuddy × Midasbuy 新年挑战：设计 Mira 造型，有机会赢得 1000 积分和亚马逊礼品卡",
+      "summary": "WorkBuddy 官方宣布与 Midasbuy 合作举办新年挑战，参与者使用 WorkBuddy 为智能助手 Mira 设计造型，并在 1 月 4 日前分享作品，有机会赢得 1000 个 WorkBuddy 积分和亚马逊礼品卡。",
+      "source_url": "https://x.com/WorkBuddy_AI/status/2137984975635108043",
+      "playable_url": "https://x.com/Midasbuyglobal/status/2137816160469230018",
+      "author": "@WorkBuddy_AI（WorkBuddy 官方）",
+      "published_at": "2026-12-30T02:51:54+08:00",
+      "author_claim": "Want 1,000 free WorkBuddy credits + Amazon gift cards? 🎁 We teamed up with @Midasbuyglobal for a quick New Year challenge: use WorkBuddy to style their smart assistant, Mira, and share your look by Jan 4!",
+      "verified_evidence": "北京时间 2026-12-30T10:50:24+08:00 核查：复查 WorkBuddy 官方原帖及所引用的 Midasbuy 原帖。Midasbuy 称可免费创作造型，奖品最高价值 45 美元；其活动链接仅返回路由页，未读到完整规则。",
+      "score": 7,
+      "notes": "A 类创作挑战奖励；不是保证人人获得的额度。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "verified_at": "2026-12-30T10:50:26+08:00",
+      "deal": {
+        "threshold": "使用 WorkBuddy 为 Midasbuy 的智能助手 Mira 设计造型并公开分享；地区和账号资格待核验。",
+        "deadline": "2027-01-04（具体时刻待核验）",
+        "restrictions": "属于有奖挑战，奖励并非人人可得；原帖未写明获奖人数及评选方式，是否包含抽奖待核验。"
+      }
+    }
+  ],
+  "channel_meta": {
+    "empty_message": "本次未找到同时满足最近12小时新鲜度与可核验要求的新优惠（不等于全网无优惠）。"
+  },
+  "source_meta": {
+    "window_start": "2026-12-29T10:08:29+08:00",
+    "window_end": "2026-12-30T10:07:55+08:00",
+    "slot": "morning",
+    "halfday_script": true,
+    "morning_added": 2,
+    "morning_item_count_before": 0,
+    "ingest_note": "morning append 2026-12-30: added 2 deals; kept prior 0 untouched."
+  }
+}
