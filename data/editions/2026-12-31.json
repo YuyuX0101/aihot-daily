@@ -1,0 +1,408 @@
+{
+  "edition_date": "2026-12-31",
+  "updated_at": "2026-12-31T14:08:05Z",
+  "channels": {
+    "daily": {
+      "items": [
+        {
+          "id": "daily:dg6k2mbxim94urdp4dbep230k",
+          "title": "纽约时报报道 SpaceX 用 Claude 回答训练 Grok，Anthropic 封禁后双方仍保持算力合作",
+          "summary": "【上游报道 · AIHOT 转载 · 未独立核验】据纽约时报采访十余名现职和前 SpaceX 员工并查阅内部备忘录的报道，SpaceX 团队花超过一年对比 Grok 与 Anthropic 模型的回答，有时直接把 Claude 的回复用作 Grok 的训练数据，违反 Anthropic 服务条款；被封后员工改用个人账号和第三方提供商，Anthropic 高管投诉后 SpaceX 切断访问并关停涉及数百人的训练项目。",
+          "author": "The Decoder：AI News（RSS）",
+          "published_at": null,
+          "verified_at": "2026-12-31T22:07:43+08:00",
+          "verification_tags": [
+            "aihot_repost",
+            "unverified_upstream",
+            "untested",
+            "hearsay"
+          ],
+          "notes": "AIHOT 转载 / 未独立核验；上游来源名：The Decoder：AI News（RSS）；上游栏目：行业动态；分类候选：模型发布/更新；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+          "score": 0,
+          "author_claim": "纽约时报报道 SpaceX 用 Claude 回答训练 Grok，Anthropic 封禁后双方仍保持算力合作\n\n上游摘要：据纽约时报采访十余名现职和前 SpaceX 员工并查阅内部备忘录的报道，SpaceX 团队花超过一年对比 Grok 与 Anthropic 模型的回答，有时直接把 Claude 的回复用作 Grok 的训练数据，违反 Anthropic 服务条款；被封后员工改用个人账号和第三方提供商，Anthropic 高管投诉后 SpaceX 切断访问并关停涉及数百人的训练项目。",
+          "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+          "source_url": "https://aihot.news/items/dg6k2mbxim94urdp4dbep230k",
+          "playable_url": "https://the-decoder.com/elon-musks-spacexsi-reportedly-trained-grok-on-claudes-answers/"
+        },
+        {
+          "id": "daily:m4i6sdwo9kool7dr5cmnz7uim",
+          "title": "Kimi K3.2 Flash 上线 Fireworks：在 Harvey LAB: Contracts 排名第一",
+          "summary": "【上游报道 · AIHOT 转载 · 未独立核验】Moonshot AI 的 Kimi K3.2 Flash 上线 Fireworks serverless，支持 1M-token 上下文、图文输入和工具调用。",
+          "author": "Fireworks AI（网页）",
+          "published_at": null,
+          "verified_at": "2026-12-31T22:07:43+08:00",
+          "verification_tags": [
+            "aihot_repost",
+            "unverified_upstream",
+            "untested",
+            "hearsay"
+          ],
+          "notes": "AIHOT 转载 / 未独立核验；上游来源名：Fireworks AI（网页）；上游栏目：模型发布/更新；分类候选：模型发布/更新；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+          "score": 0,
+          "author_claim": "Kimi K3.2 Flash 上线 Fireworks：在 Harvey LAB: Contracts 排名第一\n\n上游摘要：Moonshot AI 的 Kimi K3.2 Flash 上线 Fireworks serverless，支持 1M-token 上下文、图文输入和工具调用。",
+          "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+          "source_url": "https://aihot.news/items/m4i6sdwo9kool7dr5cmnz7uim",
+          "playable_url": "https://fireworks.ai/blog/kimi-k3-2-flash-fireworks/"
+        },
+        {
+          "id": "daily:mzti8kcgslisw4ahi68natth8",
+          "title": "蚂蚁 inclusionAI 发布 LLaDA3.0-Air-Preview 千亿参数视觉语言模型",
+          "summary": "【上游报道 · AIHOT 转载 · 未独立核验】蚂蚁 inclusionAI 在 HuggingFace 发布 LLaDA3.0-Air-Preview，一个超过 1000 亿参数的视觉语言模型，采用 Self-Spec 自投机解码：用块扩散并行起草 token，再用单次自回归验证，无需独立草稿模型。",
+          "author": "蚂蚁 inclusionAI：HuggingFace 新模型",
+          "published_at": null,
+          "verified_at": "2026-12-31T22:07:43+08:00",
+          "verification_tags": [
+            "aihot_repost",
+            "unverified_upstream",
+            "untested",
+            "hearsay"
+          ],
+          "notes": "AIHOT 转载 / 未独立核验；上游来源名：蚂蚁 inclusionAI：HuggingFace 新模型；上游栏目：模型发布/更新；分类候选：模型发布/更新；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+          "score": 0,
+          "author_claim": "蚂蚁 inclusionAI 发布 LLaDA3.0-Air-Preview 千亿参数视觉语言模型\n\n上游摘要：蚂蚁 inclusionAI 在 HuggingFace 发布 LLaDA3.0-Air-Preview，一个超过 1000 亿参数的视觉语言模型，采用 Self-Spec 自投机解码：用块扩散并行起草 token，再用单次自回归验证，无需独立草稿模型。",
+          "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+          "source_url": "https://aihot.news/items/mzti8kcgslisw4ahi68natth8",
+          "playable_url": "https://huggingface.co/inclusionAI/LLaDA3.0-Air-Preview"
+        },
+        {
+          "id": "daily:tvbzozjbetq1x5qccrsou9myx",
+          "title": "面壁智能发布并开源全双工全模态智能体模型 MiniCPM-o 5.5",
+          "summary": "【上游报道 · AIHOT 转载 · 未独立核验】面壁智能发布并开源 MiniCPM-o 5.5，称其为首个原生全双工全模态智能体模型，采用 35B-A3B MoE 架构，将实时视听流、语音表达、深度思考与工具调用统一在同一时间线上，刷新开源全双工全模态 SOTA，为 100B 参数以下最强全模态模型。",
+          "author": "公众号：面壁智能（MiniCPM）",
+          "published_at": null,
+          "verified_at": "2026-12-31T22:07:43+08:00",
+          "verification_tags": [
+            "aihot_repost",
+            "unverified_upstream",
+            "untested",
+            "hearsay"
+          ],
+          "notes": "AIHOT 转载 / 未独立核验；上游来源名：公众号：面壁智能（MiniCPM）；上游栏目：模型发布/更新；分类候选：模型发布/更新；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+          "score": 0,
+          "author_claim": "面壁智能发布并开源全双工全模态智能体模型 MiniCPM-o 5.5\n\n上游摘要：面壁智能发布并开源 MiniCPM-o 5.5，称其为首个原生全双工全模态智能体模型，采用 35B-A3B MoE 架构，将实时视听流、语音表达、深度思考与工具调用统一在同一时间线上，刷新开源全双工全模态 SOTA，为 100B 参数以下最强全模态模型。",
+          "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+          "source_url": "https://aihot.news/items/tvbzozjbetq1x5qccrsou9myx",
+          "playable_url": "https://mp.weixin.qq.com/s/x-itVUgK63lHckFGfgbkSw"
+        },
+        {
+          "id": "daily:z8lm7o7bg4mrtkf71o04uf91n",
+          "title": "阿里 Qwen 发布 Qwen-Image-3.5 图像生成与编辑模型",
+          "summary": "【上游报道 · AIHOT 转载 · 未独立核验】阿里巴巴 Qwen 团队发布图像生成与编辑模型 Qwen-Image-3.5，支持文生图、图生图和多轮编辑。相比前代生成更快、指令遵循更准、细节保留更好，可承受超过一百轮编辑仍保持像素级一致（演示中最高达 500 次换装编辑），单次请求支持最多 10 张参考图，原生生成带 alpha 通道的 RGBA 透明图像，并原生渲染数十种语言的文字以适配不同市场的排版设计。",
+          "author": "Qwen 官方博客",
+          "published_at": null,
+          "verified_at": "2026-12-31T22:07:43+08:00",
+          "verification_tags": [
+            "aihot_repost",
+            "unverified_upstream",
+            "untested",
+            "hearsay"
+          ],
+          "notes": "AIHOT 转载 / 未独立核验；上游来源名：Qwen 官方博客；上游栏目：模型发布/更新；分类候选：模型发布/更新；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+          "score": 0,
+          "author_claim": "阿里 Qwen 发布 Qwen-Image-3.5 图像生成与编辑模型\n\n上游摘要：阿里巴巴 Qwen 团队发布图像生成与编辑模型 Qwen-Image-3.5，支持文生图、图生图和多轮编辑。相比前代生成更快、指令遵循更准、细节保留更好，可承受超过一百轮编辑仍保持像素级一致（演示中最高达 500 次换装编辑），单次请求支持最多 10 张参考图，原生生成带 alpha 通道的 RGBA 透明图像，并原生渲染数十种语言的文字以适配不同市场的排版设计。",
+          "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+          "source_url": "https://aihot.news/items/z8lm7o7bg4mrtkf71o04uf91n",
+          "playable_url": "https://qwen.ai/blog?id=qwen-image-3.5"
+        },
+        {
+          "id": "daily:zlwrepw8293fqyoxp0jnn5ywr",
+          "title": "Redwood Research 分析 AI 训练知识产权泄露对前沿模型追赶时间的影响",
+          "summary": "【上游报道 · AIHOT 转载 · 未独立核验】Redwood Research 发布分析文章，讨论在模型权重安全的前提下，代码、数据管线和算法洞察等训练相关知识产权若发生泄露，对前沿模型追赶时间与稳态差距的影响。文章估计美国前沿训练约需 3e26 FLOPs，中国开发者合计算力约为最富算力美国开发者的 40%；在高严重度情景下追赶时间仅需数月且几乎无稳态滞后，仅靠口头泄露时追赶增加约三个月、稳态滞后约一个月。",
+          "author": "Redwood Research：Blog（RSS）",
+          "published_at": null,
+          "verified_at": "2026-12-31T22:07:43+08:00",
+          "verification_tags": [
+            "aihot_repost",
+            "unverified_upstream",
+            "untested",
+            "hearsay"
+          ],
+          "notes": "AIHOT 转载 / 未独立核验；上游来源名：Redwood Research：Blog（RSS）；上游栏目：技巧与观点；分类候选：模型发布/更新；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+          "score": 0,
+          "author_claim": "Redwood Research 分析 AI 训练知识产权泄露对前沿模型追赶时间的影响\n\n上游摘要：Redwood Research 发布分析文章，讨论在模型权重安全的前提下，代码、数据管线和算法洞察等训练相关知识产权若发生泄露，对前沿模型追赶时间与稳态差距的影响。文章估计美国前沿训练约需 3e26 FLOPs，中国开发者合计算力约为最富算力美国开发者的 40%；在高严重度情景下追赶时间仅需数月且几乎无稳态滞后，仅靠口头泄露时追赶增加约三个月、稳态滞后约一个月。",
+          "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+          "source_url": "https://aihot.news/items/zlwrepw8293fqyoxp0jnn5ywr",
+          "playable_url": "https://blog.redwoodresearch.org/p/could-chinese-ip-theft-destroy-the"
+        }
+      ],
+      "sources": [
+        {
+          "source": "aihot-news-api-v1-dailies",
+          "generated_at": "2026-12-31T22:07:43+08:00",
+          "item_count": 6
+        }
+      ],
+      "meta": {
+        "honesty": "aihot_repost_unverified",
+        "section_disclaimer": "本栏目条目来自 AIHOT 第三方公开汇总（API 刊期 date=业务日）。API 刊期不等于原文发布时间；未提供 published_at 时不编造时间。标题与摘要均为上游报道转载，本站未独立核验其中的科学/安全等事实断言。",
+        "source_meta": {
+          "aihot_daily_date": "2026-12-31",
+          "aihot_generated_at": "2026-12-31T00:00:00.277Z",
+          "window_start": "2026-12-30T00:00:00.000Z",
+          "window_end": "2026-12-31T00:00:00.000Z",
+          "lead_title": "阿里 Qwen 发布 Qwen-Image-3.5 图像生成与编辑模型",
+          "official_page": "https://aihot.news/daily/2026-12-31",
+          "ingest_mode": "public_http_api",
+          "attribution": "AIHOT",
+          "honesty": "third_party_aggregate_unverified",
+          "fetch_evidence": {
+            "ok": true,
+            "base_url": "https://aihot.news",
+            "request_url": "https://aihot.news/api/v1/dailies/2026-12-31",
+            "http_status": 200,
+            "etag": null,
+            "bytes": 8083,
+            "daily_date": "2026-12-31",
+            "item_count": 6,
+            "highlight_count": 3,
+            "section_labels": [
+              "模型发布/更新",
+              "行业动态",
+              "技巧与观点"
+            ],
+            "source_urls": [
+              "https://aihot.news/items/z8lm7o7bg4mrtkf71o04uf91n",
+              "https://aihot.news/items/tvbzozjbetq1x5qccrsou9myx",
+              "https://aihot.news/items/mzti8kcgslisw4ahi68natth8",
+              "https://aihot.news/items/m4i6sdwo9kool7dr5cmnz7uim",
+              "https://aihot.news/items/dg6k2mbxim94urdp4dbep230k",
+              "https://aihot.news/items/zlwrepw8293fqyoxp0jnn5ywr"
+            ],
+            "generated_at": "2026-12-31T00:00:00.277Z",
+            "window_start": "2026-12-30T00:00:00.000Z",
+            "window_end": "2026-12-31T00:00:00.000Z",
+            "error": null,
+            "fetched_at_beijing": "2026-12-31 22:07:39 北京时间",
+            "note": "Public REST /api/v1/dailies — anonymous read-only. Not CDP/browser. Not a publish/push/notify action."
+          }
+        },
+        "ingest_source": "aihot-news-api-v1-dailies"
+      }
+    },
+    "builder": {
+      "items": [
+        {
+          "id": "builder:hn-51131707",
+          "title": "Free Tree Generator：Rust + WebAssembly 驱动的免费 3D 树木生成器",
+          "summary": "一款运行在浏览器内的程序化 3D 树木与植物生成工具，底层基于 Rust 与 WebAssembly。支持自定义树种、随机种子、季节、树皮、枝叶、倾斜度与受损程度，并可免费导出 GLB 模型与多级 LOD 资产。",
+          "source_url": "https://freetreegenerator.com/",
+          "playable_url": "https://freetreegenerator.com/",
+          "author": "diziet (HN)",
+          "published_at": "2026-12-31T20:05:59+08:00",
+          "author_claim": "Free Tree is a free, browser-native procedural 3D tree and plant generator powered by Rust and WebAssembly. Customize species, seed, season, bark, foliage, lean, and damage, then download GLB / LODs.",
+          "verified_evidence": "北京时间 2026-12-31T22:08:00+08:00 核查：打开 https://freetreegenerator.com/ 可正常访问，页面确认其基于 Rust 与 WebAssembly，支持多参数定制及 GLB/LOD 导出；未实际下载模型测试。",
+          "score": 9,
+          "notes": "面向游戏开发与 WebGL/Three.js 场景的实用 3D 资产工具。",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "verified_at": "2026-12-31T22:08:05+08:00"
+        },
+        {
+          "id": "builder:hn-51132271",
+          "title": "Golb.fun：随手涂鸦秒变 3D 玩具并放进共享小镇",
+          "summary": "独立开发者在 Show HN 发布的创意网页互动作品。在浏览器里随手画一辆车、房子、小鸟或怪兽，几秒内就会保留你的手绘笔触变成 3D 立体玩具，还能放进共享的 Golb Town 小镇里自由活动，打开即玩。",
+          "source_url": "https://golb.fun/",
+          "playable_url": "https://golb.fun/",
+          "author": "dadadat (HN)",
+          "published_at": "2026-12-31T21:09:33+08:00",
+          "author_claim": "Show HN: Draw something. Watch it come alive — Sketch a playful car, house, shop, bird, boat, or creature in seconds, watch it become a 3D toy keeping your real drawing, and release it into Golb Town.",
+          "verified_evidence": "北京时间 2026-12-31T22:08:00+08:00 核查：打开 https://golb.fun/ 可正常访问，页面展示手绘转 3D 玩具并投放至 Golb Town 的玩法说明与画作预览；未实际登录或提交画作测试。",
+          "score": 9,
+          "notes": "创意互动网页与 3D 玩具可视化案例，直接可玩。",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "verified_at": "2026-12-31T22:08:05+08:00"
+        },
+        {
+          "id": "builder:v2ex-1269138",
+          "title": "慢木思维馆：给 3–12 岁孩子做的 50 款护眼无广告网页益智小游戏",
+          "summary": "V2EX 独立开发者为自家孩子打造的低刺激益智游戏馆，包含 50 款、共 609 关 2D 逻辑与空间小游戏。按年龄分三间玩具屋，采用暖米白护眼配色、低通滤波音效与家长防沉迷锁，还内置 A4 纸质题卡打印页。",
+          "source_url": "https://www.v2ex.com/t/1269138",
+          "playable_url": "https://slowwoodkids.com/",
+          "author": "pirate0brook (V2EX)",
+          "published_at": "2026-12-31T18:04:34+08:00",
+          "author_claim": "整理并重写了 50 款（共 609 关）2D 逻辑与空间小游戏，按 3–5 岁、6–8 岁、9–12 岁分了三个房间，无广告护眼、3.6kHz 低通滤波音效、家长锁与 A4 纸质题卡打印。",
+          "verified_evidence": "北京时间 2026-12-31T22:08:00+08:00 核查：打开 https://slowwoodkids.com/ 可正常访问，页面确有 50 款 609 关说明、分龄房间入口及家长锁定时休息机制；未逐关试玩。",
+          "score": 9,
+          "notes": "细节打磨非常用心的中文独立网页小游戏合集，打开即用。",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "verified_at": "2026-12-31T22:07:35+08:00"
+        },
+        {
+          "id": "builder:2138625616534475106",
+          "title": "Plane Silly：手绘航线引导飞机降落的搞怪空管小游戏",
+          "summary": "独立开发者推出的免费空管小游戏，用手指或鼠标直接从飞机画线到跑道即可引导降落。包含 40 个各不相同的关卡和 8 座脑洞大开的机场，作者还加入了猫咪元素，网页端打开即可直接试玩。",
+          "source_url": "https://x.com/DharAkshit/status/2138625616534475106",
+          "playable_url": "https://planesilly.app",
+          "author": "@DharAkshit",
+          "published_at": "2026-12-31T21:17:35+08:00",
+          "author_claim": "I made a fun little game where you land planes with your finger. There are cats. It's free, try it: https://planesilly.app",
+          "verified_evidence": "北京时间 2026-12-31T22:08:00+08:00 核查：复查 @DharAkshit 原帖并打开 https://planesilly.app 可正常访问，页面提供互动试玩入口并写明 40 关与 8 座机场；未完成整关试玩。",
+          "score": 8,
+          "notes": "画风轻松、交互直观的免费独立小游戏。",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "verified_at": "2026-12-31T22:07:35+08:00"
+        },
+        {
+          "id": "builder:hn-51132013",
+          "title": "Pixel Mystery：陌生人实时协作涂色揭晓隐藏像素画",
+          "summary": "部署在 Cloudflare Workers 上的多人协作像素画布，尺寸为 64×40 像素。每位访客初始拥有 25 点涂色额度，与全网陌生人一起逐格上色，逐步揭开当期隐藏的神秘画作，轻量有趣。",
+          "source_url": "https://pixel-mystery.pixel-mystery.workers.dev",
+          "playable_url": "https://pixel-mystery.pixel-mystery.workers.dev",
+          "author": "akshay2000221 (HN)",
+          "published_at": "2026-12-31T20:42:04+08:00",
+          "author_claim": "Show HN: Pixel Mystery – strangers reveal a hidden picture together. LIVE CANVAS 64 × 40 PIXELS, Paint credits 25 / 25.",
+          "verified_evidence": "北京时间 2026-12-31T22:08:00+08:00 核查：打开 https://pixel-mystery.pixel-mystery.workers.dev 可正常访问，页面显示 64×40 实时画布、No.001 社区揭秘进度及 25 点涂色额度；未实际落笔测试。",
+          "score": 8,
+          "notes": "轻量社交像素互动网页实验。",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "verified_at": "2026-12-31T22:08:05+08:00"
+        },
+        {
+          "id": "builder:hn-51132338",
+          "title": "Midnight Clock 2027：跨年主题的网页时钟步进逻辑谜题",
+          "summary": "一款应景的 2027 跨年逻辑小游戏：在表盘上任选一个数字起步，指针会按该数字步数向左右跳转，玩家需要点击高亮数字并设法不重复地走遍表盘上的每一个数字，规则一眼看懂、即开即玩。",
+          "source_url": "https://adventofpuzzles.io/new-year-2027",
+          "playable_url": "https://adventofpuzzles.io/new-year-2027",
+          "author": "ruslan5t (HN)",
+          "published_at": "2026-12-31T21:17:04+08:00",
+          "author_claim": "Show HN: Midnight Clock 2027 – small New Year logic puzzle. Tap any number to start. Hands jump that many steps left and right. Visit every number once!",
+          "verified_evidence": "北京时间 2026-12-31T22:08:00+08:00 核查：打开 https://adventofpuzzles.io/new-year-2027 可正常访问，页面展示完整跨年表盘谜题规则与互动界面；未通关实测。",
+          "score": 8,
+          "notes": "短小精悍的节日网页解谜游戏。",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "verified_at": "2026-12-31T22:08:05+08:00"
+        },
+        {
+          "id": "builder:hn-51131703",
+          "title": "Artisan Editor：统一管理 Claude、Codex、Gemini 与 OpenCode 的开源编辑器",
+          "summary": "独立开发者在 GitHub 开源的多 Agent 编程编辑器项目，主打把 Claude、Codex、Gemini 和 OpenCode 等常见 AI 编程助手整合到同一工作区里协作使用，适合同时切换多个编码 Agent 的开发者关注。",
+          "source_url": "https://github.com/artisanstreet/editor",
+          "playable_url": "https://github.com/artisanstreet/editor",
+          "repo_url": "https://github.com/artisanstreet/editor",
+          "author": "sandersonstabo (HN)",
+          "published_at": "2026-12-31T20:05:25+08:00",
+          "author_claim": "Show HN: Artisan Editor – An App for Claude, Codex, Gemini and OpenCode. One place for all your robot friends.",
+          "verified_evidence": "北京时间 2026-12-31T22:08:00+08:00 核查：打开 https://github.com/artisanstreet/editor 仓库可正常访问，确认其为开源项目；处于极早期阶段，未下载编译实测。",
+          "score": 7,
+          "notes": "早期开源 AI 编程工作台，支持多 Agent 聚合。",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "verified_at": "2026-12-31T22:08:05+08:00"
+        }
+      ],
+      "sources": [
+        {
+          "source": "halfday-script",
+          "generated_at": "2026-12-31T22:07:35+08:00",
+          "item_count": 2
+        },
+        {
+          "source": "halfday-script",
+          "generated_at": "2026-12-31T22:08:05+08:00",
+          "item_count": 7
+        }
+      ],
+      "meta": {
+        "source_meta": {
+          "window_start": "2026-12-30T22:08:26+08:00",
+          "window_end": "2026-12-31T22:01:31+08:00",
+          "slot": "evening",
+          "halfday_script": true,
+          "evening_added": 5,
+          "evening_item_count_before": 2,
+          "ingest_note": "evening append 2026-12-31: added 5 builder; kept prior 2 untouched."
+        },
+        "ingest_source": "halfday-script"
+      }
+    },
+    "deals": {
+      "items": [
+        {
+          "id": "deal:2138488687654748540",
+          "title": "ChatGPT / Codex 跨年额度重置预告：Tibo 宣布美西 12 月 31 日再重置一次",
+          "summary": "OpenAI Codex 负责人 Tibo（@thsottiaux）于北京时间 12 月 31 日 12:13 发文致歉并透露，此前宣布「年内最后一次重置」时其实已排期了新一次重置，并于 13:36 回复确认「Tomorrow = Reset」。对应美西 12 月 31 日（北京时间 12 月 31 日 16:00 至 2027 年 1 月 1 日 16:00），具体推送时间与适用档位待核验。",
+          "source_url": "https://x.com/thsottiaux/status/2138488687654748540",
+          "playable_url": "https://x.com/thsottiaux/status/2138509638547222619",
+          "author": "@thsottiaux（OpenAI Codex 负责人）",
+          "published_at": "2026-12-31T12:13:28+08:00",
+          "author_claim": "In the interest of full transparency, at the time of announcing the last reset of the year, I had already scheduled another one. See you tomorrow. / @Cowsep Tomorrow = Reset",
+          "verified_evidence": "北京时间 2026-12-31T22:06:00+08:00 核查：读取 @thsottiaux 原帖 2138488687654748540（北京时间 12:13，508 万浏览）与跟帖 2138509638547222619（北京时间 13:36，「@Cowsep Tomorrow = Reset」），并交叉比对 aireset.me/codex 记录。原帖按美西时间发布，具体生效小时与覆盖订阅档位均未公布（待核验）。",
+          "score": 10,
+          "notes": "高优先级 ChatGPT / Codex 额度重置预告：目前仍为预告状态，尚未宣布开始推送或完成。",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "deal": {
+            "threshold": "无需报名，届时查看 ChatGPT / Codex 账号用量页；原帖未说明适用订阅档位与地区（待核验）。",
+            "deadline": "美西 12/31（北京时间 12/31 16:00–1/1 16:00）",
+            "restrictions": "目前为预告，尚未公布精确推送时刻与覆盖计划；过往重置多为分批生效，以个人账号实际刷新为准。"
+          },
+          "verified_at": "2026-12-31T22:08:05+08:00"
+        },
+        {
+          "id": "deal:2138551462989082697",
+          "title": "WorkBuddy 2027 新年限免：三款 Flash 模型享每日免费额度",
+          "summary": "WorkBuddy 官方宣布 2027 新年福利，向用户提供三款 Flash 模型的每日免费额度：DeepSeek-V4.1-Flash 与 GLM-5.3-Flash 限免至 2027 年 1 月 14 日，Hy4.1 Flash 限免至 2027 年 1 月 31 日。相比此前单款模型限免，本次新增两款热门 Flash 模型。",
+          "source_url": "https://x.com/WorkBuddy_AI/status/2138551462989082697",
+          "playable_url": "https://WorkBuddy.ai",
+          "author": "@WorkBuddy_AI",
+          "published_at": "2026-12-31T16:22:55+08:00",
+          "author_claim": "Start 2027 with a Flash! A little New Year gift from WorkBuddy: enjoy daily free credits on three Flash models. Hy4.1 Flash — until Jan 31; DeepSeek-V4.1-Flash — until Jan 14; GLM-5.3-Flash — until Jan 14.",
+          "verified_evidence": "北京时间 2026-12-31T22:08:00+08:00 核查：读取 @WorkBuddy_AI 官方账号 2026-12-31 16:22 原帖及紧随其后的官网链接贴 https://x.com/WorkBuddy_AI/status/2138576456842363012；具体每日额度上限与地区限制原帖未列明（待核验），未登录客户端实测。",
+          "score": 8,
+          "notes": "A 类限免每日额度福利，适合尝鲜 DeepSeek-V4.1-Flash 与 GLM-5.3-Flash。",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "deal": {
+            "threshold": "注册/登录 WorkBuddy（https://WorkBuddy.ai）使用指定三款 Flash 模型；具体每日额度上限待核验。",
+            "deadline": "2027-01-14（两款）/ 2027-01-31（Hy4.1）",
+            "restrictions": "仅限指定三款 Flash 模型，每日免费额度上限与是否限新老账号原帖未注明（待核验）。"
+          },
+          "verified_at": "2026-12-31T22:08:05+08:00"
+        }
+      ],
+      "sources": [
+        {
+          "source": "halfday-script",
+          "generated_at": "2026-12-31T22:08:05+08:00",
+          "item_count": 2
+        }
+      ],
+      "meta": {
+        "empty_message": "本次未找到同时满足最近12小时新鲜度与可核验要求的新优惠（不等于全网无优惠）。",
+        "source_meta": {
+          "window_start": "2026-12-30T22:08:26+08:00",
+          "window_end": "2026-12-31T22:01:31+08:00",
+          "slot": "evening",
+          "halfday_script": true,
+          "evening_added": 2,
+          "evening_item_count_before": 0,
+          "ingest_note": "evening append 2026-12-31: added 2 deals; kept prior 0 untouched."
+        },
+        "ingest_source": "halfday-script"
+      }
+    }
+  }
+}

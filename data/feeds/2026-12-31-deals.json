@@ -1,0 +1,67 @@
+{
+  "schema_version": "1.0",
+  "edition_date": "2026-12-31",
+  "channel": "deals",
+  "source": "halfday-script",
+  "generated_at": "2026-12-31T22:08:05+08:00",
+  "items": [
+    {
+      "id": "deal:2138488687654748540",
+      "title": "ChatGPT / Codex 跨年额度重置预告：Tibo 宣布美西 12 月 31 日再重置一次",
+      "summary": "OpenAI Codex 负责人 Tibo（@thsottiaux）于北京时间 12 月 31 日 12:13 发文致歉并透露，此前宣布「年内最后一次重置」时其实已排期了新一次重置，并于 13:36 回复确认「Tomorrow = Reset」。对应美西 12 月 31 日（北京时间 12 月 31 日 16:00 至 2027 年 1 月 1 日 16:00），具体推送时间与适用档位待核验。",
+      "source_url": "https://x.com/thsottiaux/status/2138488687654748540",
+      "playable_url": "https://x.com/thsottiaux/status/2138509638547222619",
+      "author": "@thsottiaux（OpenAI Codex 负责人）",
+      "published_at": "2026-12-31T12:13:28+08:00",
+      "author_claim": "In the interest of full transparency, at the time of announcing the last reset of the year, I had already scheduled another one. See you tomorrow. / @Cowsep Tomorrow = Reset",
+      "verified_evidence": "北京时间 2026-12-31T22:06:00+08:00 核查：读取 @thsottiaux 原帖 2138488687654748540（北京时间 12:13，508 万浏览）与跟帖 2138509638547222619（北京时间 13:36，「@Cowsep Tomorrow = Reset」），并交叉比对 aireset.me/codex 记录。原帖按美西时间发布，具体生效小时与覆盖订阅档位均未公布（待核验）。",
+      "score": 10,
+      "notes": "高优先级 ChatGPT / Codex 额度重置预告：目前仍为预告状态，尚未宣布开始推送或完成。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "deal": {
+        "threshold": "无需报名，届时查看 ChatGPT / Codex 账号用量页；原帖未说明适用订阅档位与地区（待核验）。",
+        "deadline": "美西 12/31（北京时间 12/31 16:00–1/1 16:00）",
+        "restrictions": "目前为预告，尚未公布精确推送时刻与覆盖计划；过往重置多为分批生效，以个人账号实际刷新为准。"
+      },
+      "verified_at": "2026-12-31T22:08:05+08:00"
+    },
+    {
+      "id": "deal:2138551462989082697",
+      "title": "WorkBuddy 2027 新年限免：三款 Flash 模型享每日免费额度",
+      "summary": "WorkBuddy 官方宣布 2027 新年福利，向用户提供三款 Flash 模型的每日免费额度：DeepSeek-V4.1-Flash 与 GLM-5.3-Flash 限免至 2027 年 1 月 14 日，Hy4.1 Flash 限免至 2027 年 1 月 31 日。相比此前单款模型限免，本次新增两款热门 Flash 模型。",
+      "source_url": "https://x.com/WorkBuddy_AI/status/2138551462989082697",
+      "playable_url": "https://WorkBuddy.ai",
+      "author": "@WorkBuddy_AI",
+      "published_at": "2026-12-31T16:22:55+08:00",
+      "author_claim": "Start 2027 with a Flash! A little New Year gift from WorkBuddy: enjoy daily free credits on three Flash models. Hy4.1 Flash — until Jan 31; DeepSeek-V4.1-Flash — until Jan 14; GLM-5.3-Flash — until Jan 14.",
+      "verified_evidence": "北京时间 2026-12-31T22:08:00+08:00 核查：读取 @WorkBuddy_AI 官方账号 2026-12-31 16:22 原帖及紧随其后的官网链接贴 https://x.com/WorkBuddy_AI/status/2138576456842363012；具体每日额度上限与地区限制原帖未列明（待核验），未登录客户端实测。",
+      "score": 8,
+      "notes": "A 类限免每日额度福利，适合尝鲜 DeepSeek-V4.1-Flash 与 GLM-5.3-Flash。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "deal": {
+        "threshold": "注册/登录 WorkBuddy（https://WorkBuddy.ai）使用指定三款 Flash 模型；具体每日额度上限待核验。",
+        "deadline": "2027-01-14（两款）/ 2027-01-31（Hy4.1）",
+        "restrictions": "仅限指定三款 Flash 模型，每日免费额度上限与是否限新老账号原帖未注明（待核验）。"
+      },
+      "verified_at": "2026-12-31T22:08:05+08:00"
+    }
+  ],
+  "channel_meta": {
+    "empty_message": "本次未找到同时满足最近12小时新鲜度与可核验要求的新优惠（不等于全网无优惠）。"
+  },
+  "source_meta": {
+    "window_start": "2026-12-30T22:08:26+08:00",
+    "window_end": "2026-12-31T22:01:31+08:00",
+    "slot": "evening",
+    "halfday_script": true,
+    "evening_added": 2,
+    "evening_item_count_before": 0,
+    "ingest_note": "evening append 2026-12-31: added 2 deals; kept prior 0 untouched."
+  }
+}

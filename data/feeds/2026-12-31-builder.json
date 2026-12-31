@@ -1,0 +1,146 @@
+{
+  "schema_version": "1.0",
+  "edition_date": "2026-12-31",
+  "channel": "builder",
+  "source": "halfday-script",
+  "generated_at": "2026-12-31T22:08:05+08:00",
+  "items": [
+    {
+      "id": "builder:v2ex-1269138",
+      "title": "慢木思维馆：给 3–12 岁孩子做的 50 款护眼无广告网页益智小游戏",
+      "summary": "V2EX 独立开发者为自家孩子打造的低刺激益智游戏馆，包含 50 款、共 609 关 2D 逻辑与空间小游戏。按年龄分三间玩具屋，采用暖米白护眼配色、低通滤波音效与家长防沉迷锁，还内置 A4 纸质题卡打印页。",
+      "source_url": "https://www.v2ex.com/t/1269138",
+      "playable_url": "https://slowwoodkids.com/",
+      "author": "pirate0brook (V2EX)",
+      "published_at": "2026-12-31T18:04:34+08:00",
+      "author_claim": "整理并重写了 50 款（共 609 关）2D 逻辑与空间小游戏，按 3–5 岁、6–8 岁、9–12 岁分了三个房间，无广告护眼、3.6kHz 低通滤波音效、家长锁与 A4 纸质题卡打印。",
+      "verified_evidence": "北京时间 2026-12-31T22:08:00+08:00 核查：打开 https://slowwoodkids.com/ 可正常访问，页面确有 50 款 609 关说明、分龄房间入口及家长锁定时休息机制；未逐关试玩。",
+      "score": 9,
+      "notes": "细节打磨非常用心的中文独立网页小游戏合集，打开即用。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "verified_at": "2026-12-31T22:07:35+08:00"
+    },
+    {
+      "id": "builder:2138625616534475106",
+      "title": "Plane Silly：手绘航线引导飞机降落的搞怪空管小游戏",
+      "summary": "独立开发者推出的免费空管小游戏，用手指或鼠标直接从飞机画线到跑道即可引导降落。包含 40 个各不相同的关卡和 8 座脑洞大开的机场，作者还加入了猫咪元素，网页端打开即可直接试玩。",
+      "source_url": "https://x.com/DharAkshit/status/2138625616534475106",
+      "playable_url": "https://planesilly.app",
+      "author": "@DharAkshit",
+      "published_at": "2026-12-31T21:17:35+08:00",
+      "author_claim": "I made a fun little game where you land planes with your finger. There are cats. It's free, try it: https://planesilly.app",
+      "verified_evidence": "北京时间 2026-12-31T22:08:00+08:00 核查：复查 @DharAkshit 原帖并打开 https://planesilly.app 可正常访问，页面提供互动试玩入口并写明 40 关与 8 座机场；未完成整关试玩。",
+      "score": 8,
+      "notes": "画风轻松、交互直观的免费独立小游戏。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "verified_at": "2026-12-31T22:07:35+08:00"
+    },
+    {
+      "id": "builder:hn-51132271",
+      "title": "Golb.fun：随手涂鸦秒变 3D 玩具并放进共享小镇",
+      "summary": "独立开发者在 Show HN 发布的创意网页互动作品。在浏览器里随手画一辆车、房子、小鸟或怪兽，几秒内就会保留你的手绘笔触变成 3D 立体玩具，还能放进共享的 Golb Town 小镇里自由活动，打开即玩。",
+      "source_url": "https://golb.fun/",
+      "playable_url": "https://golb.fun/",
+      "author": "dadadat (HN)",
+      "published_at": "2026-12-31T21:09:33+08:00",
+      "author_claim": "Show HN: Draw something. Watch it come alive — Sketch a playful car, house, shop, bird, boat, or creature in seconds, watch it become a 3D toy keeping your real drawing, and release it into Golb Town.",
+      "verified_evidence": "北京时间 2026-12-31T22:08:00+08:00 核查：打开 https://golb.fun/ 可正常访问，页面展示手绘转 3D 玩具并投放至 Golb Town 的玩法说明与画作预览；未实际登录或提交画作测试。",
+      "score": 9,
+      "notes": "创意互动网页与 3D 玩具可视化案例，直接可玩。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "verified_at": "2026-12-31T22:08:05+08:00"
+    },
+    {
+      "id": "builder:hn-51131707",
+      "title": "Free Tree Generator：Rust + WebAssembly 驱动的免费 3D 树木生成器",
+      "summary": "一款运行在浏览器内的程序化 3D 树木与植物生成工具，底层基于 Rust 与 WebAssembly。支持自定义树种、随机种子、季节、树皮、枝叶、倾斜度与受损程度，并可免费导出 GLB 模型与多级 LOD 资产。",
+      "source_url": "https://freetreegenerator.com/",
+      "playable_url": "https://freetreegenerator.com/",
+      "author": "diziet (HN)",
+      "published_at": "2026-12-31T20:05:59+08:00",
+      "author_claim": "Free Tree is a free, browser-native procedural 3D tree and plant generator powered by Rust and WebAssembly. Customize species, seed, season, bark, foliage, lean, and damage, then download GLB / LODs.",
+      "verified_evidence": "北京时间 2026-12-31T22:08:00+08:00 核查：打开 https://freetreegenerator.com/ 可正常访问，页面确认其基于 Rust 与 WebAssembly，支持多参数定制及 GLB/LOD 导出；未实际下载模型测试。",
+      "score": 9,
+      "notes": "面向游戏开发与 WebGL/Three.js 场景的实用 3D 资产工具。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "verified_at": "2026-12-31T22:08:05+08:00"
+    },
+    {
+      "id": "builder:hn-51132338",
+      "title": "Midnight Clock 2027：跨年主题的网页时钟步进逻辑谜题",
+      "summary": "一款应景的 2027 跨年逻辑小游戏：在表盘上任选一个数字起步，指针会按该数字步数向左右跳转，玩家需要点击高亮数字并设法不重复地走遍表盘上的每一个数字，规则一眼看懂、即开即玩。",
+      "source_url": "https://adventofpuzzles.io/new-year-2027",
+      "playable_url": "https://adventofpuzzles.io/new-year-2027",
+      "author": "ruslan5t (HN)",
+      "published_at": "2026-12-31T21:17:04+08:00",
+      "author_claim": "Show HN: Midnight Clock 2027 – small New Year logic puzzle. Tap any number to start. Hands jump that many steps left and right. Visit every number once!",
+      "verified_evidence": "北京时间 2026-12-31T22:08:00+08:00 核查：打开 https://adventofpuzzles.io/new-year-2027 可正常访问，页面展示完整跨年表盘谜题规则与互动界面；未通关实测。",
+      "score": 8,
+      "notes": "短小精悍的节日网页解谜游戏。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "verified_at": "2026-12-31T22:08:05+08:00"
+    },
+    {
+      "id": "builder:hn-51132013",
+      "title": "Pixel Mystery：陌生人实时协作涂色揭晓隐藏像素画",
+      "summary": "部署在 Cloudflare Workers 上的多人协作像素画布，尺寸为 64×40 像素。每位访客初始拥有 25 点涂色额度，与全网陌生人一起逐格上色，逐步揭开当期隐藏的神秘画作，轻量有趣。",
+      "source_url": "https://pixel-mystery.pixel-mystery.workers.dev",
+      "playable_url": "https://pixel-mystery.pixel-mystery.workers.dev",
+      "author": "akshay2000221 (HN)",
+      "published_at": "2026-12-31T20:42:04+08:00",
+      "author_claim": "Show HN: Pixel Mystery – strangers reveal a hidden picture together. LIVE CANVAS 64 × 40 PIXELS, Paint credits 25 / 25.",
+      "verified_evidence": "北京时间 2026-12-31T22:08:00+08:00 核查：打开 https://pixel-mystery.pixel-mystery.workers.dev 可正常访问，页面显示 64×40 实时画布、No.001 社区揭秘进度及 25 点涂色额度；未实际落笔测试。",
+      "score": 8,
+      "notes": "轻量社交像素互动网页实验。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "verified_at": "2026-12-31T22:08:05+08:00"
+    },
+    {
+      "id": "builder:hn-51131703",
+      "title": "Artisan Editor：统一管理 Claude、Codex、Gemini 与 OpenCode 的开源编辑器",
+      "summary": "独立开发者在 GitHub 开源的多 Agent 编程编辑器项目，主打把 Claude、Codex、Gemini 和 OpenCode 等常见 AI 编程助手整合到同一工作区里协作使用，适合同时切换多个编码 Agent 的开发者关注。",
+      "source_url": "https://github.com/artisanstreet/editor",
+      "playable_url": "https://github.com/artisanstreet/editor",
+      "repo_url": "https://github.com/artisanstreet/editor",
+      "author": "sandersonstabo (HN)",
+      "published_at": "2026-12-31T20:05:25+08:00",
+      "author_claim": "Show HN: Artisan Editor – An App for Claude, Codex, Gemini and OpenCode. One place for all your robot friends.",
+      "verified_evidence": "北京时间 2026-12-31T22:08:00+08:00 核查：打开 https://github.com/artisanstreet/editor 仓库可正常访问，确认其为开源项目；处于极早期阶段，未下载编译实测。",
+      "score": 7,
+      "notes": "早期开源 AI 编程工作台，支持多 Agent 聚合。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "verified_at": "2026-12-31T22:08:05+08:00"
+    }
+  ],
+  "channel_meta": {},
+  "source_meta": {
+    "window_start": "2026-12-30T22:08:26+08:00",
+    "window_end": "2026-12-31T22:01:31+08:00",
+    "slot": "evening",
+    "halfday_script": true,
+    "evening_added": 5,
+    "evening_item_count_before": 2,
+    "ingest_note": "evening append 2026-12-31: added 5 builder; kept prior 2 untouched."
+  }
+}
