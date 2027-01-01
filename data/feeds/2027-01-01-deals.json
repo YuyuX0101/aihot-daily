@@ -3,7 +3,7 @@
   "edition_date": "2027-01-01",
   "channel": "deals",
   "source": "halfday-script",
-  "generated_at": "2027-01-01T10:29:46+08:00",
+  "generated_at": "2027-01-01T22:16:54+08:00",
   "items": [
     {
       "id": "deal:2138805081932001443",
@@ -33,12 +33,14 @@
     "empty_message": "本次未找到同时满足最近12小时新鲜度与可核验要求的新优惠（不等于全网无优惠）。"
   },
   "source_meta": {
-    "window_start": "2026-12-31T22:01:31+08:00",
-    "window_end": "2027-01-01T10:03:46+08:00",
-    "slot": "morning",
+    "window_start": "2027-01-01T10:03:46+08:00",
+    "window_end": "2027-01-01T22:11:09+08:00",
+    "slot": "evening",
     "halfday_script": true,
     "morning_added": 1,
     "morning_item_count_before": 0,
-    "ingest_note": "morning append 2027-01-01: added 1 deals; kept prior 0 untouched."
+    "ingest_note": "evening append 2027-01-01: added 0 deals; kept prior 1 untouched.",
+    "evening_added": 0,
+    "evening_item_count_before": 1
   }
 }

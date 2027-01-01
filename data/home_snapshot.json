@@ -3,10 +3,36 @@
   "edition_url": "index.html?preview=2027-01-01",
   "counts": {
     "daily": 8,
-    "builder": 6,
+    "builder": 12,
     "deals": 1
   },
   "builder_items": [
+    {
+      "id": "builder:2138988687140462706",
+      "title": "Chemist Quest: Survivors：用两代 Claude 模型改造同一款浏览器小游戏实测",
+      "author": "@ChemistDeFi",
+      "source_url": "https://x.com/ChemistDeFi/status/2138988687140462706",
+      "playable_url": "https://chemistdefi.com/games/chemist-quest-survivors",
+      "repo_url": null,
+      "published_beijing": "2027-01-01 21:20 北京时间",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ]
+    },
+    {
+      "id": "builder:2138992689240785325",
+      "title": "Fluid：把随手画的线条变成 3D 流动渐变的在线创作工具",
+      "author": "@phumvisuals",
+      "source_url": "https://x.com/phumvisuals/status/2138992689240785325",
+      "playable_url": "https://fluid.phumvisuals.com/",
+      "repo_url": null,
+      "published_beijing": "2027-01-01 21:36 北京时间",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ]
+    },
     {
       "id": "builder:2138655231999439133",
       "title": "ひつじもち：把绵羊麻薯叠成镜饼的年贺小游戏",
@@ -47,6 +73,45 @@
       ]
     },
     {
+      "id": "builder:2138994881024672086",
+      "title": "One Stone Home：把放学一路踢同一颗小石子回家做成浏览器小游戏",
+      "author": "@WalterLeezylv",
+      "source_url": "https://x.com/WalterLeezylv/status/2138994881024672086",
+      "playable_url": "https://one-stone-home.byzexl.chatgpt.site/",
+      "repo_url": null,
+      "published_beijing": "2027-01-01 21:44 北京时间",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ]
+    },
+    {
+      "id": "builder:2138995471704010828",
+      "title": "Mascaron：给 AI Agent 装上会说话、42 种语言对口型的 3D 点阵人脸",
+      "author": "@nullkelvin_dev",
+      "source_url": "https://x.com/nullkelvin_dev/status/2138995471704010828",
+      "playable_url": "https://mascaron.dev/",
+      "repo_url": null,
+      "published_beijing": "2027-01-01 21:47 北京时间",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ]
+    },
+    {
+      "id": "builder:v2ex:1269280",
+      "title": "Echoic 桌面版：纯本地离线运行的开源 AI 英语跟读与音素评分工具",
+      "author": "xialeistudio（V2EX）",
+      "source_url": "https://www.v2ex.com/t/1269280",
+      "playable_url": "https://github.com/xialeistudio/echoic",
+      "repo_url": null,
+      "published_beijing": "2027-01-01 17:20 北京时间",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ]
+    },
+    {
       "id": "builder:2138640961194607099",
       "title": "Homology Lab：在浏览器里看同调群与庞加莱对偶",
       "author": "@shr_id",
@@ -80,6 +145,19 @@
       "playable_url": "https://kiln-studio-4d3c.apps.grok.bot/",
       "repo_url": null,
       "published_beijing": "2027-01-01 09:13 北京时间",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ]
+    },
+    {
+      "id": "builder:2138991695773802841",
+      "title": "Shroombit：支持键鼠、触屏倾斜与手柄操控的浏览器小游戏",
+      "author": "@alfiisufi",
+      "source_url": "https://x.com/alfiisufi/status/2138991695773802841",
+      "playable_url": "https://shroombit.streamillion.party/",
+      "repo_url": null,
+      "published_beijing": "2027-01-01 21:32 北京时间",
       "verification_tags": [
         "author_claim",
         "untested"

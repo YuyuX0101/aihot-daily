@@ -3,7 +3,7 @@
   "edition_date": "2027-01-01",
   "channel": "builder",
   "source": "halfday-script",
-  "generated_at": "2027-01-01T10:29:46+08:00",
+  "generated_at": "2027-01-01T22:16:54+08:00",
   "items": [
     {
       "id": "builder:2138655231999439133",
@@ -112,16 +112,126 @@
         "untested"
       ],
       "verified_at": "2027-01-01T10:29:46+08:00"
+    },
+    {
+      "id": "builder:2138988687140462706",
+      "title": "Chemist Quest: Survivors：用两代 Claude 模型改造同一款浏览器小游戏实测",
+      "summary": "独立作者把同一款像素风浏览器小游戏分别交给 Claude Opus 5.5 和 Opus 5.6 进行视觉重构：前者在原框架上打磨像素画，后者主动切到 WebGL 引入实时光影并重绘全部武器特效，后续还在一小时多内扩展出 120 个带独立 Boss、音乐与建筑的世界，现可直接在线试玩。",
+      "source_url": "https://x.com/ChemistDeFi/status/2138988687140462706",
+      "playable_url": "https://chemistdefi.com/games/chemist-quest-survivors",
+      "author": "@ChemistDeFi",
+      "published_at": "2027-01-01T21:20:18+08:00",
+      "author_claim": "I gave two Claude models the same little browser game and asked each one to make it look better... Opus 5.6 moved the drawing over to WebGL... The game now has 120 worlds, each with its own boss, its own music and its own buildings. 100 of them were made in a little over an hour.",
+      "verified_evidence": "北京时间 2027-01-01 晚间核查：打开 https://chemistdefi.com/games/chemist-quest-survivors 返回 200，标题为「Chemist Quest: Survivors | Chemist Arcade」；未实际通关验证全部 120 个世界。",
+      "score": 9,
+      "notes": "直观的模型实测对比 + 可直接试玩的 WebGL 浏览器游戏。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "verified_at": "2027-01-01T22:16:54+08:00"
+    },
+    {
+      "id": "builder:2138992689240785325",
+      "title": "Fluid：把随手画的线条变成 3D 流动渐变的在线创作工具",
+      "summary": "独立创作者用 Opus 5.6 仅凭一张 Midjourney 参考图做出的在线视觉工具。在无限画布上手绘线条即可生成光泽 3D 流体管状渐变，内置 30 种渐变与纹理预设，也能把 Logo 变成柔和 3D 造型，支持导出 PNG、GIF 及 4K 成品。",
+      "source_url": "https://x.com/phumvisuals/status/2138992689240785325",
+      "playable_url": "https://fluid.phumvisuals.com/",
+      "author": "@phumvisuals",
+      "published_at": "2027-01-01T21:36:12+08:00",
+      "author_claim": "I made Fluid, a tool that turns your hand-drawn lines into flowing gradients. Draw a line. Watch it turn fluid. Visualise it in 3D. 30 gradient & pattern presets. Save it in 4K. Built in Opus 5.6 from one Midjourney image as reference.",
+      "verified_evidence": "北京时间 2027-01-01 晚间核查：打开 https://fluid.phumvisuals.com/ 返回 200，标题为「Fluid」，页面说明支持手绘光泽流体管、3D 化 Logo 及导出 PNG/GIF；未实际测试 4K 导出。",
+      "score": 9,
+      "notes": "高颜值创意网页工具，单张参考图 Vibe Coding 落地案例。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "verified_at": "2027-01-01T22:16:54+08:00"
+    },
+    {
+      "id": "builder:2138995471704010828",
+      "title": "Mascaron：给 AI Agent 装上会说话、42 种语言对口型的 3D 点阵人脸",
+      "summary": "独立开发者推出的浏览器端 3D 交互人脸工具，可将任意人像照片在本地浏览器转为由点阵构成的动态 3D 人脸，支持四处张望、微笑及 42 种语言的自然唇形同步，并可导出 .masc 文件接入自己的 AI Agent。",
+      "source_url": "https://x.com/nullkelvin_dev/status/2138995471704010828",
+      "playable_url": "https://mascaron.dev/",
+      "author": "@nullkelvin_dev",
+      "published_at": "2027-01-01T21:47:15+08:00",
+      "author_claim": "there's a live demo at https://mascaron.dev if you ever want to play with it",
+      "verified_evidence": "北京时间 2027-01-01 晚间核查：打开 https://mascaron.dev/ 返回 200，标题为「Mascaron: a talking 3D face for your AI agent」，页面提供上传自有照片试玩与 .masc 下载入口，并标注照片留在本地浏览器；未实际上传测试。",
+      "score": 8,
+      "notes": "非常有创意的 Agent 视觉外壳，交互体验直观。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "verified_at": "2027-01-01T22:16:54+08:00"
+    },
+    {
+      "id": "builder:2138994881024672086",
+      "title": "One Stone Home：把放学一路踢同一颗小石子回家做成浏览器小游戏",
+      "summary": "独立作者以童年「放学路上把同一颗小石子一路踢回家」的共同记忆为灵感制作的免费浏览器小游戏，玩家需要控制力道与方向走完 246 米回家路，避免石子掉进路边下水道，点开即玩。",
+      "source_url": "https://x.com/WalterLeezylv/status/2138994881024672086",
+      "playable_url": "https://one-stone-home.byzexl.chatgpt.site/",
+      "author": "@WalterLeezylv",
+      "published_at": "2027-01-01T21:44:54+08:00",
+      "author_claim": "You had to kick the SAME pebble all the way home from school. I turned that walk into a free browser game. Can you make it 246 meters without feeding a storm drain?",
+      "verified_evidence": "北京时间 2027-01-01 晚间核查：打开 https://one-stone-home.byzexl.chatgpt.site/ 返回 200，标题为「After School · One Stone Home」；未实际通关。",
+      "score": 8,
+      "notes": "小而美的情怀向轻量网页小游戏，选题很有巧思。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "verified_at": "2027-01-01T22:16:54+08:00"
+    },
+    {
+      "id": "builder:v2ex:1269280",
+      "title": "Echoic 桌面版：纯本地离线运行的开源 AI 英语跟读与音素评分工具",
+      "summary": "作者继网页版后推出的 Rust 原生桌面版（支持 macOS / Windows），免去 Docker 部署，下载即可使用。内置 VOA / BBC 素材广场与自定义音频导入，语音识别与单词/音素级发音评分全部在本机完成，无需注册账号，录音不上传。",
+      "source_url": "https://www.v2ex.com/t/1269280",
+      "playable_url": "https://github.com/xialeistudio/echoic",
+      "author": "xialeistudio（V2EX）",
+      "published_at": "2027-01-01T17:20:41+08:00",
+      "author_claim": "网页版要先装 Docker，只想练口语的话有点折腾，所以又写了个桌面版，下载下来就能用。核心功能没变：选一段音频 → 逐句跟读 → 拿到发音评分。语音识别和评分都在本机跑，不用注册账号，录音不会上传。",
+      "verified_evidence": "北京时间 2027-01-01 晚间核查：打开 GitHub 仓库 https://github.com/xialeistudio/echoic 返回 200，仓库说明为「English shadowing practice with per-sound pronunciation scoring. Native desktop app (Rust, macOS/Windows) and self-hosted web version.」；未在本地安装实测。",
+      "score": 8,
+      "notes": "实用且完全本地隐私友好的开源 AI 学习工具。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "verified_at": "2027-01-01T22:16:54+08:00"
+    },
+    {
+      "id": "builder:2138991695773802841",
+      "title": "Shroombit：支持键鼠、触屏倾斜与手柄操控的浏览器小游戏",
+      "summary": "独立开发者发布的轻量浏览器小游戏，支持鼠标、方向键、触屏与手柄操控，可发射脉冲或翻转世界视角，还提供「无伤害模式」供轻松探索，点开即玩无需登录。",
+      "source_url": "https://x.com/alfiisufi/status/2138991695773802841",
+      "playable_url": "https://shroombit.streamillion.party/",
+      "author": "@alfiisufi",
+      "published_at": "2027-01-01T21:32:15+08:00",
+      "author_claim": "i made a fun game play it here https://shroombit.streamillion.party",
+      "verified_evidence": "北京时间 2027-01-01 晚间核查：打开 https://shroombit.streamillion.party/ 返回 200，标题为「Shroombit」，页面包含键鼠/触屏/手柄操作说明与开始入口；未实际游玩通关。",
+      "score": 7,
+      "notes": "支持重力倾斜与无伤害模式的创意网页小游戏。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "verified_at": "2027-01-01T22:16:54+08:00"
     }
   ],
   "channel_meta": {},
   "source_meta": {
-    "window_start": "2026-12-31T22:01:31+08:00",
-    "window_end": "2027-01-01T10:03:46+08:00",
-    "slot": "morning",
+    "window_start": "2027-01-01T10:03:46+08:00",
+    "window_end": "2027-01-01T22:11:09+08:00",
+    "slot": "evening",
     "halfday_script": true,
     "morning_added": 6,
     "morning_item_count_before": 0,
-    "ingest_note": "morning append 2027-01-01: added 6 builder; kept prior 0 untouched."
+    "ingest_note": "evening append 2027-01-01: added 6 builder; kept prior 6 untouched.",
+    "evening_added": 6,
+    "evening_item_count_before": 6
   }
 }
