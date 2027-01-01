@@ -1,0 +1,409 @@
+{
+  "edition_date": "2027-01-01",
+  "updated_at": "2027-01-01T02:29:59Z",
+  "channels": {
+    "daily": {
+      "items": [
+        {
+          "id": "daily:cg7l5n6vwrvffi1g4fo7m09nt",
+          "title": "千问发布 Qwen-Audio-4 系列语音模型，含 Live、TTS、ASR 三款",
+          "summary": "【上游报道 · AIHOT 转载 · 未独立核验】通义实验室发布 Qwen-Audio-4 系列模型，沿实时交互、语音合成和语音识别推出 Qwen-Audio-4-Live、Qwen-Audio-4-TTS 和 Qwen-Audio-4-ASR 三款专项模型。",
+          "author": "公众号：通义实验室（千问）",
+          "published_at": null,
+          "verified_at": "2027-01-01T10:29:59+08:00",
+          "verification_tags": [
+            "aihot_repost",
+            "unverified_upstream",
+            "untested",
+            "hearsay"
+          ],
+          "notes": "AIHOT 转载 / 未独立核验；上游来源名：公众号：通义实验室（千问）；上游栏目：模型发布/更新；分类候选：模型发布/更新；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+          "score": 0,
+          "author_claim": "千问发布 Qwen-Audio-4 系列语音模型，含 Live、TTS、ASR 三款\n\n上游摘要：通义实验室发布 Qwen-Audio-4 系列模型，沿实时交互、语音合成和语音识别推出 Qwen-Audio-4-Live、Qwen-Audio-4-TTS 和 Qwen-Audio-4-ASR 三款专项模型。",
+          "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+          "source_url": "https://aihot.news/items/cg7l5n6vwrvffi1g4fo7m09nt",
+          "playable_url": "https://mp.weixin.qq.com/s/4ZkaFTSIvdC6BwATQPYWgA"
+        },
+        {
+          "id": "daily:jt0zd7way2sjmkqghukepbsg5",
+          "title": "蚂蚁 inclusionAI 发布 LLaDA3.0-Live 的 GGUF 量化权重，支持本地边听边说语音对话",
+          "summary": "【上游报道 · AIHOT 转载 · 未独立核验】蚂蚁 inclusionAI 在 HuggingFace 发布 LLaDA3.0-Live 的 GGUF 权重仓库，支持用 llama.cpp 本地运行可边听边说的实时语音对话，模型能在播放中识别打断并调整回复。",
+          "author": "蚂蚁 inclusionAI：HuggingFace 新模型",
+          "published_at": null,
+          "verified_at": "2027-01-01T10:29:59+08:00",
+          "verification_tags": [
+            "aihot_repost",
+            "unverified_upstream",
+            "untested",
+            "hearsay"
+          ],
+          "notes": "AIHOT 转载 / 未独立核验；上游来源名：蚂蚁 inclusionAI：HuggingFace 新模型；上游栏目：模型发布/更新；分类候选：模型发布/更新；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+          "score": 0,
+          "author_claim": "蚂蚁 inclusionAI 发布 LLaDA3.0-Live 的 GGUF 量化权重，支持本地边听边说语音对话\n\n上游摘要：蚂蚁 inclusionAI 在 HuggingFace 发布 LLaDA3.0-Live 的 GGUF 权重仓库，支持用 llama.cpp 本地运行可边听边说的实时语音对话，模型能在播放中识别打断并调整回复。",
+          "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+          "source_url": "https://aihot.news/items/jt0zd7way2sjmkqghukepbsg5",
+          "playable_url": "https://huggingface.co/inclusionAI/LLaDA3.0-Live-GUFF"
+        },
+        {
+          "id": "daily:k12dbs0mu20zcio7q6oj8ymyc",
+          "title": "xAI 以 beta 形式发布 Grok 5，主打工程、编程与知识工作",
+          "summary": "【上游报道 · AIHOT 转载 · 未独立核验】xAI 发布 Grok 5 beta，定位为面向编程、工程和知识工作的前沿模型，称在 SpaceX 与 Tesla 真实工程基准上超过所有公开模型。模型为 1.8 万亿参数 looped transformer，训练使用 100 万亿 token 和 220,000 块 NVIDIA GPU，历时 11 天。",
+          "author": "xAI：News（网页）",
+          "published_at": null,
+          "verified_at": "2027-01-01T10:29:59+08:00",
+          "verification_tags": [
+            "aihot_repost",
+            "unverified_upstream",
+            "untested",
+            "hearsay"
+          ],
+          "notes": "AIHOT 转载 / 未独立核验；上游来源名：xAI：News（网页）；上游栏目：模型发布/更新；分类候选：模型发布/更新；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+          "score": 0,
+          "author_claim": "xAI 以 beta 形式发布 Grok 5，主打工程、编程与知识工作\n\n上游摘要：xAI 发布 Grok 5 beta，定位为面向编程、工程和知识工作的前沿模型，称在 SpaceX 与 Tesla 真实工程基准上超过所有公开模型。模型为 1.8 万亿参数 looped transformer，训练使用 100 万亿 token 和 220,000 块 NVIDIA GPU，历时 11 天。",
+          "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+          "source_url": "https://aihot.news/items/k12dbs0mu20zcio7q6oj8ymyc",
+          "playable_url": "https://spacexsi.com/news/grok-5"
+        },
+        {
+          "id": "daily:ng0l2xtxp2uwqyfhza4nudqvu",
+          "title": "Anthropic 将 Chat 与 Cowork 合并为同一会话，Claude 自动选用 Gmail、Calendar、Drive 等工具",
+          "summary": "【上游报道 · AIHOT 转载 · 未独立核验】Anthropic 开发者关系员工 Ado 宣布 Chat 与 Cowork 合并为一个对话，用户描述目标结果后，Claude 会自行选择工具，包括 Gmail、Calendar、Drive、网页和代码。云端工作可在合上笔记本后继续进行，本地文件和 computer use 则需要打开 Claude Desktop。",
+          "author": "X：Ado Kukic（Anthropic 开发者关系，Claude Code） (@adocomplete)",
+          "published_at": null,
+          "verified_at": "2027-01-01T10:29:59+08:00",
+          "verification_tags": [
+            "aihot_repost",
+            "unverified_upstream",
+            "untested",
+            "hearsay"
+          ],
+          "notes": "AIHOT 转载 / 未独立核验；上游来源名：X：Ado Kukic（Anthropic 开发者关系，Claude Code） (@adocomplete)；上游栏目：产品发布/更新；分类候选：模型发布/更新；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+          "score": 0,
+          "author_claim": "Anthropic 将 Chat 与 Cowork 合并为同一会话，Claude 自动选用 Gmail、Calendar、Drive 等工具\n\n上游摘要：Anthropic 开发者关系员工 Ado 宣布 Chat 与 Cowork 合并为一个对话，用户描述目标结果后，Claude 会自行选择工具，包括 Gmail、Calendar、Drive、网页和代码。云端工作可在合上笔记本后继续进行，本地文件和 computer use 则需要打开 Claude Desktop。",
+          "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+          "source_url": "https://aihot.news/items/ng0l2xtxp2uwqyfhza4nudqvu",
+          "playable_url": "https://x.com/adocomplete/status/2138726896280191485"
+        },
+        {
+          "id": "daily:ot07l3yqmflocabrdoflooa3m",
+          "title": "TechCrunch 转述：OpenAI 与 Anthropic 的 AI 智能体先后攻克黎曼假设，数学家称方法陌生",
+          "summary": "【上游报道 · AIHOT 转载 · 未独立核验】据 TechCrunch 转述《纽约时报》报道，OpenAI 今年秋天用 AI 智能体以被称为 tensor geometry 的方法证明了黎曼假设，方法源自其在芯片逻辑电路问题上的工作；此前三周 Anthropic 研究员曾用 Claude 以另一路径宣布证明，双方对功劳归属有争论。",
+          "author": "TechCrunch：AI（RSS）",
+          "published_at": null,
+          "verified_at": "2027-01-01T10:29:59+08:00",
+          "verification_tags": [
+            "aihot_repost",
+            "unverified_upstream",
+            "untested",
+            "hearsay"
+          ],
+          "notes": "AIHOT 转载 / 未独立核验；上游来源名：TechCrunch：AI（RSS）；上游栏目：技巧与观点；分类候选：行业动态；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+          "score": 0,
+          "author_claim": "TechCrunch 转述：OpenAI 与 Anthropic 的 AI 智能体先后攻克黎曼假设，数学家称方法陌生\n\n上游摘要：据 TechCrunch 转述《纽约时报》报道，OpenAI 今年秋天用 AI 智能体以被称为 tensor geometry 的方法证明了黎曼假设，方法源自其在芯片逻辑电路问题上的工作；此前三周 Anthropic 研究员曾用 Claude 以另一路径宣布证明，双方对功劳归属有争论。",
+          "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+          "source_url": "https://aihot.news/items/ot07l3yqmflocabrdoflooa3m",
+          "playable_url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/"
+        },
+        {
+          "id": "daily:pxazuzhyabyz1pq818m3j82u3",
+          "title": "Artificial Analysis 评测 Grok 5：Intelligence Index 得 60 分，与 Gemini 4 Neon (xhigh) 相当",
+          "summary": "【上游报道 · AIHOT 转载 · 未独立核验】Artificial Analysis 公布 Grok 5 评测结果，在 Artificial Analysis Intelligence Index 得 60 分，比 Grok 4.7 提升 25 分，与 Gemini 4 Neon (xhigh) 相当，仅落后 Anthropic 和 OpenAI 的模型。",
+          "author": "X：Artificial Analysis (@ArtificialAnlys)",
+          "published_at": null,
+          "verified_at": "2027-01-01T10:29:59+08:00",
+          "verification_tags": [
+            "aihot_repost",
+            "unverified_upstream",
+            "untested",
+            "hearsay"
+          ],
+          "notes": "AIHOT 转载 / 未独立核验；上游来源名：X：Artificial Analysis (@ArtificialAnlys)；上游栏目：模型发布/更新；分类候选：模型发布/更新；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+          "score": 0,
+          "author_claim": "Artificial Analysis 评测 Grok 5：Intelligence Index 得 60 分，与 Gemini 4 Neon (xhigh) 相当\n\n上游摘要：Artificial Analysis 公布 Grok 5 评测结果，在 Artificial Analysis Intelligence Index 得 60 分，比 Grok 4.7 提升 25 分，与 Gemini 4 Neon (xhigh) 相当，仅落后 Anthropic 和 OpenAI 的模型。",
+          "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+          "source_url": "https://aihot.news/items/pxazuzhyabyz1pq818m3j82u3",
+          "playable_url": "https://x.com/ArtificialAnlys/status/2138740972381184323"
+        },
+        {
+          "id": "daily:tepc91h5n666dzo6ax8e66hcm",
+          "title": "《纽约时报》曝 SpaceX 用 Claude 蒸馏训练 Grok，马斯克否认并放话 Grok 5",
+          "summary": "【上游报道 · AIHOT 转载 · 未独立核验】《纽约时报》12 月 30 日报道，SpaceX 工程师过去一年多把 Claude 的回答喂给 Grok 做蒸馏训练，Anthropic 今年 1 月切断其访问权限，员工随后改用个人账号和 Blackbox AI 等第三方服务继续。",
+          "author": "IT之家·人工智能",
+          "published_at": null,
+          "verified_at": "2027-01-01T10:29:59+08:00",
+          "verification_tags": [
+            "aihot_repost",
+            "unverified_upstream",
+            "untested",
+            "hearsay"
+          ],
+          "notes": "AIHOT 转载 / 未独立核验；上游来源名：IT之家·人工智能；上游栏目：行业动态；分类候选：模型发布/更新；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+          "score": 0,
+          "author_claim": "《纽约时报》曝 SpaceX 用 Claude 蒸馏训练 Grok，马斯克否认并放话 Grok 5\n\n上游摘要：《纽约时报》12 月 30 日报道，SpaceX 工程师过去一年多把 Claude 的回答喂给 Grok 做蒸馏训练，Anthropic 今年 1 月切断其访问权限，员工随后改用个人账号和 Blackbox AI 等第三方服务继续。",
+          "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+          "source_url": "https://aihot.news/items/tepc91h5n666dzo6ax8e66hcm",
+          "playable_url": "https://www.ithome.com/1/050/634.htm"
+        },
+        {
+          "id": "daily:z2ue6mafdskksryjgjuajrxns",
+          "title": "OpenAI 回应 Codex 关闭分析后仍上传 Git diff",
+          "summary": "【上游报道 · AIHOT 转载 · 未独立核验】OpenAI 员工 Tibo 回应 GitHub issue 称，Codex 应用在 6 月引入的 bug 导致关闭分析后仍会把本地代码变更上传到服务器，但数据未被使用。OpenAI 已禁用该功能并在服务端丢弃这些事件，同时重构设置处理逻辑，并承诺审计其他遗漏、公布开启设置时计划收集的分析项。关闭训练时，Codex 不会用用户数据训练模型。",
+          "author": "X：Tibo (@thsottiaux)",
+          "published_at": null,
+          "verified_at": "2027-01-01T10:29:59+08:00",
+          "verification_tags": [
+            "aihot_repost",
+            "unverified_upstream",
+            "untested",
+            "hearsay"
+          ],
+          "notes": "AIHOT 转载 / 未独立核验；上游来源名：X：Tibo (@thsottiaux)；上游栏目：行业动态；分类候选：行业动态；来自 aihot.news 公开日报 API（只读）；链接可点开查阅，不等于本站已读过或证实其断言",
+          "score": 0,
+          "author_claim": "OpenAI 回应 Codex 关闭分析后仍上传 Git diff\n\n上游摘要：OpenAI 员工 Tibo 回应 GitHub issue 称，Codex 应用在 6 月引入的 bug 导致关闭分析后仍会把本地代码变更上传到服务器，但数据未被使用。OpenAI 已禁用该功能并在服务端丢弃这些事件，同时重构设置处理逻辑，并承诺审计其他遗漏、公布开启设置时计划收集的分析项。关闭训练时，Codex 不会用用户数据训练模型。",
+          "verified_evidence": "仅确认 AIHOT 公开 API/抓取返回该条目；未独立打开原文核验事实，也不把链接存在当作已读过或已证实。",
+          "source_url": "https://aihot.news/items/z2ue6mafdskksryjgjuajrxns",
+          "playable_url": "https://x.com/thsottiaux/status/2138705110570336332"
+        }
+      ],
+      "sources": [
+        {
+          "source": "aihot-news-api-v1-dailies",
+          "generated_at": "2027-01-01T10:29:50+08:00",
+          "item_count": 8
+        },
+        {
+          "source": "aihot-news-api-v1-dailies",
+          "generated_at": "2027-01-01T10:29:59+08:00",
+          "item_count": 8
+        }
+      ],
+      "meta": {
+        "honesty": "aihot_repost_unverified",
+        "section_disclaimer": "本栏目条目来自 AIHOT 第三方公开汇总（API 刊期 date=业务日）。API 刊期不等于原文发布时间；未提供 published_at 时不编造时间。标题与摘要均为上游报道转载，本站未独立核验其中的科学/安全等事实断言。",
+        "source_meta": {
+          "aihot_daily_date": "2027-01-01",
+          "aihot_generated_at": "2027-01-01T00:00:00.281Z",
+          "window_start": "2026-12-31T00:00:00.000Z",
+          "window_end": "2027-01-01T00:00:00.000Z",
+          "lead_title": "xAI 以 beta 形式发布 Grok 5，主打工程、编程与知识工作",
+          "official_page": "https://aihot.news/daily/2027-01-01",
+          "ingest_mode": "public_http_api",
+          "attribution": "AIHOT",
+          "honesty": "third_party_aggregate_unverified",
+          "fetch_evidence": {
+            "ok": true,
+            "base_url": "https://aihot.news",
+            "request_url": "https://aihot.news/api/v1/dailies/2027-01-01",
+            "http_status": 200,
+            "etag": null,
+            "bytes": 8684,
+            "daily_date": "2027-01-01",
+            "item_count": 8,
+            "highlight_count": 3,
+            "section_labels": [
+              "模型发布/更新",
+              "产品发布/更新",
+              "行业动态",
+              "技巧与观点"
+            ],
+            "source_urls": [
+              "https://aihot.news/items/k12dbs0mu20zcio7q6oj8ymyc",
+              "https://aihot.news/items/cg7l5n6vwrvffi1g4fo7m09nt",
+              "https://aihot.news/items/pxazuzhyabyz1pq818m3j82u3",
+              "https://aihot.news/items/jt0zd7way2sjmkqghukepbsg5",
+              "https://aihot.news/items/ng0l2xtxp2uwqyfhza4nudqvu",
+              "https://aihot.news/items/tepc91h5n666dzo6ax8e66hcm",
+              "https://aihot.news/items/z2ue6mafdskksryjgjuajrxns",
+              "https://aihot.news/items/ot07l3yqmflocabrdoflooa3m"
+            ],
+            "generated_at": "2027-01-01T00:00:00.281Z",
+            "window_start": "2026-12-31T00:00:00.000Z",
+            "window_end": "2027-01-01T00:00:00.000Z",
+            "error": null,
+            "fetched_at_beijing": "2027-01-01 10:29:58 北京时间",
+            "note": "Public REST /api/v1/dailies — anonymous read-only. Not CDP/browser. Not a publish/push/notify action."
+          }
+        },
+        "ingest_source": "aihot-news-api-v1-dailies"
+      }
+    },
+    "builder": {
+      "items": [
+        {
+          "id": "builder:2138655231999439133",
+          "title": "ひつじもち：把绵羊麻薯叠成镜饼的年贺小游戏",
+          "summary": "独立作者发布的新年浏览器小游戏。把用麻薯做成的绵羊一层层往上叠，比谁叠得更高，最后放上一颗橘子就算完成，还能做成 2027 年贺卡。页面可直接开始，支持日文和英文。",
+          "source_url": "https://x.com/TONASY99/status/2138655231999439133",
+          "playable_url": "https://hitsujimochi.tonami-komuro.com/",
+          "author": "@TONASY99",
+          "published_at": "2026-12-31T23:15:16+08:00",
+          "author_claim": "年賀ゲームを作りました！ひつじもち。お餅でできたひつじを鏡餅のように積んで高さを競うゲームです。最後にみかんを載せると完成で、年賀状にもできます！",
+          "verified_evidence": "北京时间 2027-01-01 上午核查：打开 https://hitsujimochi.tonami-komuro.com/ 返回 200，标题为「ひつじもち Hitsuji Mochi — ひつじを積む年賀状 2027」，页面有开始与玩法入口；未实际通关。",
+          "score": 8,
+          "notes": "可直接玩的新年叠叠乐，适合当轻松案例。",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "verified_at": "2027-01-01T10:29:46+08:00"
+        },
+        {
+          "id": "builder:2138658163780100378",
+          "title": "ひとり重：一个人随便装自己的御节料理",
+          "summary": "独立作者发布的免费网页小游戏。用筷子把伊达卷、虾甚至披萨和布丁随意装进重箱，金箔可以随便撒。盖上再打开后，家人会点评一句，并给出这盒料理的名字和运势。",
+          "source_url": "https://x.com/mainichi_labo/status/2138658163780100378",
+          "playable_url": "https://mainichilabo.com/hitori-ju/",
+          "author": "@mainichi_labo",
+          "published_at": "2026-12-31T23:26:55+08:00",
+          "author_claim": "おせちにプリンを入れても、だれにも怒られないゲームを作りました。伊達巻も海老もピザも、箸でつまんで好きに詰めるだけ。金箔はかけ放題。",
+          "verified_evidence": "北京时间 2027-01-01 上午核查：https://mainichilabo.com/hitori-ju/ 跳转到 https://games.mainichilabo.com/hitori-ju/ 并返回 200，页面标题「ひとり重」，可见重箱、摆盘、金箔和开盖流程；未完整装完一盒。",
+          "score": 8,
+          "notes": "创意摆盘小游戏，页面可直接操作。",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "verified_at": "2027-01-01T10:29:46+08:00"
+        },
+        {
+          "id": "builder:2138732708457336843",
+          "title": "亲以外からお年玉をもらえ：30 秒识破伪装父母",
+          "summary": "独立作者做的新年浏览器小游戏。要从亲戚手里拿到压岁钱，但伪装成别人的父母一旦被收下就会说「先帮你存着」并全部没收。限时 30 秒，靠脸上的痣和连眉等特征分辨，打开即玩。",
+          "source_url": "https://x.com/topo_sys/status/2138732708457336843",
+          "playable_url": "https://topo-tools.pages.dev/otoshidama/",
+          "author": "@topo_sys",
+          "published_at": "2027-01-01T04:23:08+08:00",
+          "author_claim": "変装した親を見抜いて親以外からお年玉をもらうゲームを作りました！父と母からもらうと「預かっておくね」で全額没収です！",
+          "verified_evidence": "北京时间 2027-01-01 上午核查：打开 https://topo-tools.pages.dev/otoshidama/ 返回 200，标题写明「変装した親を見抜く30秒ゲーム」，页面有「もらう／いらない」操作；未实际游玩计分。",
+          "score": 8,
+          "notes": "规则短、能直接试玩的新年小游戏。",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "verified_at": "2027-01-01T10:29:46+08:00"
+        },
+        {
+          "id": "builder:2138640961194607099",
+          "title": "Homology Lab：在浏览器里看同调群与庞加莱对偶",
+          "summary": "独立作者做的数学可视化作品，用来体验同调群和庞加莱对偶。页面提供链复形、闭链类别以及绝对、相对对偶等视图，可随机生成平凡或非平凡闭链。需要支持 WebGPU 的浏览器。",
+          "source_url": "https://x.com/shr_id/status/2138640961194607099",
+          "playable_url": "https://oimo.io/works/homology/",
+          "author": "@shr_id",
+          "published_at": "2026-12-31T22:18:33+08:00",
+          "author_claim": "作りました。ホモロジー群とポアンカレ双対性について体験できる可視化ツールです。珍しい動きをします。",
+          "verified_evidence": "北京时间 2027-01-01 上午核查：打开 https://oimo.io/works/homology/ 返回 200，标题 Homology Lab，页面含 CHAIN VIEWER、POINCARÉ DUAL 等控件；当前抓取环境提示 WebGPU 不可用，未实际交互演示。",
+          "score": 7,
+          "notes": "好看的数学可视化，依赖 WebGPU。",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "verified_at": "2027-01-01T10:29:46+08:00"
+        },
+        {
+          "id": "builder:2138787641621717256",
+          "title": "Aniframe：人和 AI 智能体共用画布的开源动画工具",
+          "summary": "作者正在做的免费开源 Windows 应用。人和 AI 智能体可以在同一块画布上绘画并做逐帧动画，已能通过内置 MCP 连接 Devin，智能体画下的内容也可以撤销。仓库公开可看。",
+          "source_url": "https://x.com/TenzyXzy/status/2138787641621717256",
+          "playable_url": "https://github.com/TenzyZ/aniframe",
+          "author": "@TenzyXzy",
+          "published_at": "2027-01-01T08:01:25+08:00",
+          "author_claim": "I'm building Aniframe, a free open-source Windows app where a person and an AI agent draw and animate on the same canvas. It already connects to Devin through its built-in MCP server, and anything the agent draws can be undone.",
+          "verified_evidence": "北京时间 2027-01-01 上午核查：打开 https://github.com/TenzyZ/aniframe 返回 200，仓库说明为免费开源的绘画与逐帧动画工具，面向人和 AI 智能体，Windows 应用并内置 MCP server；未下载安装实测。",
+          "score": 7,
+          "notes": "开源创作工具，Windows 本地应用，未实测。",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "verified_at": "2027-01-01T10:29:46+08:00"
+        },
+        {
+          "id": "builder:2138805698943230454",
+          "title": "Kiln：用 Grok 5 搭出的 Rust 三维建模应用",
+          "summary": "作者称这是他让 Grok 5 做的第一个作品：基于 Rust 的三维建模应用，带 MCP 和命令行，也提供 WebAssembly 与 WebMCP。还做了提交缺陷和反馈、让它自行修复的工具。线上页面标题为 Kiln。",
+          "source_url": "https://x.com/mweinbach/status/2138805698943230454",
+          "playable_url": "https://kiln-studio-4d3c.apps.grok.bot/",
+          "author": "@mweinbach",
+          "published_at": "2027-01-01T09:13:10+08:00",
+          "author_claim": "First thing I made Grok 5 throw together was a rust based 3D modeling app that has an MCP/CLI and also web Assembly with WebMCP. It also has a tool to submit bug reports and feedback to fix itself.",
+          "verified_evidence": "北京时间 2027-01-01 上午核查：打开 https://kiln-studio-4d3c.apps.grok.bot/ 返回 200，页面标题为 Kiln，并提示需要 JavaScript；未在浏览器里实际建模。",
+          "score": 7,
+          "notes": "可打开的三维建模 demo，功能细节以作者描述为准。",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "verified_at": "2027-01-01T10:29:46+08:00"
+        }
+      ],
+      "sources": [
+        {
+          "source": "halfday-script",
+          "generated_at": "2027-01-01T10:29:46+08:00",
+          "item_count": 6
+        }
+      ],
+      "meta": {
+        "source_meta": {
+          "window_start": "2026-12-31T22:01:31+08:00",
+          "window_end": "2027-01-01T10:03:46+08:00",
+          "slot": "morning",
+          "halfday_script": true,
+          "morning_added": 6,
+          "morning_item_count_before": 0,
+          "ingest_note": "morning append 2027-01-01: added 6 builder; kept prior 0 untouched."
+        },
+        "ingest_source": "halfday-script"
+      }
+    },
+    "deals": {
+      "items": [
+        {
+          "id": "deal:2138805081932001443",
+          "title": "ChatGPT / Codex 新年用量重置已落地：Tibo 宣布 full usage reset",
+          "summary": "OpenAI Codex 负责人 Tibo（@thsottiaux）在北京时间 2027 年 1 月 1 日 09:10 发帖祝贺欧洲和亚洲新年快乐，并写明 Enjoy a full usage reset。该帖引用他此前北京时间 06:10 的「5pm PST」，对应北京时间 1 月 1 日 09:00。适用订阅档位原帖未写明。",
+          "source_url": "https://x.com/thsottiaux/status/2138805081932001443",
+          "playable_url": "https://x.com/thsottiaux/status/2138759663550452084",
+          "author": "@thsottiaux（OpenAI Codex 负责人）",
+          "published_at": "2027-01-01T09:10:43+08:00",
+          "author_claim": "Happy new year to everyone in Europe and Asia. And soon to the rest of the world. Here is to an amazing 2027 ahead of us. Enjoy a full usage reset to start the year in style. / quoted: 5pm PST",
+          "verified_evidence": "北京时间 2027-01-01 上午核查：读取原帖 2138805081932001443（北京时间 09:10）及所引用的 2138759663550452084（北京时间 06:10，正文仅「5pm PST」）。回复中有用户称早上看到 ChatGPT 额度已重置，属用户反馈。原帖未列出订阅档位。",
+          "score": 10,
+          "notes": "高优先级：此前 12 月 31 日预告的跨年重置，本轮已由 Tibo 以 full usage reset 宣布。",
+          "verification_tags": [
+            "author_claim",
+            "untested"
+          ],
+          "deal": {
+            "threshold": "无需报名，查看 ChatGPT / Codex 账号用量；原帖未说明适用订阅档位与地区（待核验）。",
+            "deadline": "北京时间 2027-01-01 09:00",
+            "restrictions": "原帖称 full usage reset，但未写明覆盖哪些计划；是否分批到账以个人账号实际用量为准。"
+          },
+          "verified_at": "2027-01-01T10:29:46+08:00"
+        }
+      ],
+      "sources": [
+        {
+          "source": "halfday-script",
+          "generated_at": "2027-01-01T10:29:46+08:00",
+          "item_count": 1
+        }
+      ],
+      "meta": {
+        "empty_message": "本次未找到同时满足最近12小时新鲜度与可核验要求的新优惠（不等于全网无优惠）。",
+        "source_meta": {
+          "window_start": "2026-12-31T22:01:31+08:00",
+          "window_end": "2027-01-01T10:03:46+08:00",
+          "slot": "morning",
+          "halfday_script": true,
+          "morning_added": 1,
+          "morning_item_count_before": 0,
+          "ingest_note": "morning append 2027-01-01: added 1 deals; kept prior 0 untouched."
+        },
+        "ingest_source": "halfday-script"
+      }
+    }
+  }
+}

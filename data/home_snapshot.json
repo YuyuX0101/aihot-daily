@@ -1,98 +1,85 @@
 {
-  "edition_date": "2026-12-31",
-  "edition_url": "index.html?preview=2026-12-31",
+  "edition_date": "2027-01-01",
+  "edition_url": "index.html?preview=2027-01-01",
   "counts": {
-    "daily": 6,
-    "builder": 7,
-    "deals": 2
+    "daily": 8,
+    "builder": 6,
+    "deals": 1
   },
   "builder_items": [
     {
-      "id": "builder:hn-51131707",
-      "title": "Free Tree Generator：Rust + WebAssembly 驱动的免费 3D 树木生成器",
-      "author": "diziet (HN)",
-      "source_url": "https://freetreegenerator.com/",
-      "playable_url": "https://freetreegenerator.com/",
+      "id": "builder:2138655231999439133",
+      "title": "ひつじもち：把绵羊麻薯叠成镜饼的年贺小游戏",
+      "author": "@TONASY99",
+      "source_url": "https://x.com/TONASY99/status/2138655231999439133",
+      "playable_url": "https://hitsujimochi.tonami-komuro.com/",
       "repo_url": null,
-      "published_beijing": "2026-12-31 20:05 北京时间",
+      "published_beijing": "2026-12-31 23:15 北京时间",
       "verification_tags": [
         "author_claim",
         "untested"
       ]
     },
     {
-      "id": "builder:hn-51132271",
-      "title": "Golb.fun：随手涂鸦秒变 3D 玩具并放进共享小镇",
-      "author": "dadadat (HN)",
-      "source_url": "https://golb.fun/",
-      "playable_url": "https://golb.fun/",
+      "id": "builder:2138658163780100378",
+      "title": "ひとり重：一个人随便装自己的御节料理",
+      "author": "@mainichi_labo",
+      "source_url": "https://x.com/mainichi_labo/status/2138658163780100378",
+      "playable_url": "https://mainichilabo.com/hitori-ju/",
       "repo_url": null,
-      "published_beijing": "2026-12-31 21:09 北京时间",
+      "published_beijing": "2026-12-31 23:26 北京时间",
       "verification_tags": [
         "author_claim",
         "untested"
       ]
     },
     {
-      "id": "builder:v2ex-1269138",
-      "title": "慢木思维馆：给 3–12 岁孩子做的 50 款护眼无广告网页益智小游戏",
-      "author": "pirate0brook (V2EX)",
-      "source_url": "https://www.v2ex.com/t/1269138",
-      "playable_url": "https://slowwoodkids.com/",
+      "id": "builder:2138732708457336843",
+      "title": "亲以外からお年玉をもらえ：30 秒识破伪装父母",
+      "author": "@topo_sys",
+      "source_url": "https://x.com/topo_sys/status/2138732708457336843",
+      "playable_url": "https://topo-tools.pages.dev/otoshidama/",
       "repo_url": null,
-      "published_beijing": "2026-12-31 18:04 北京时间",
+      "published_beijing": "2027-01-01 04:23 北京时间",
       "verification_tags": [
         "author_claim",
         "untested"
       ]
     },
     {
-      "id": "builder:2138625616534475106",
-      "title": "Plane Silly：手绘航线引导飞机降落的搞怪空管小游戏",
-      "author": "@DharAkshit",
-      "source_url": "https://x.com/DharAkshit/status/2138625616534475106",
-      "playable_url": "https://planesilly.app",
+      "id": "builder:2138640961194607099",
+      "title": "Homology Lab：在浏览器里看同调群与庞加莱对偶",
+      "author": "@shr_id",
+      "source_url": "https://x.com/shr_id/status/2138640961194607099",
+      "playable_url": "https://oimo.io/works/homology/",
       "repo_url": null,
-      "published_beijing": "2026-12-31 21:17 北京时间",
+      "published_beijing": "2026-12-31 22:18 北京时间",
       "verification_tags": [
         "author_claim",
         "untested"
       ]
     },
     {
-      "id": "builder:hn-51132013",
-      "title": "Pixel Mystery：陌生人实时协作涂色揭晓隐藏像素画",
-      "author": "akshay2000221 (HN)",
-      "source_url": "https://pixel-mystery.pixel-mystery.workers.dev",
-      "playable_url": "https://pixel-mystery.pixel-mystery.workers.dev",
+      "id": "builder:2138787641621717256",
+      "title": "Aniframe：人和 AI 智能体共用画布的开源动画工具",
+      "author": "@TenzyXzy",
+      "source_url": "https://x.com/TenzyXzy/status/2138787641621717256",
+      "playable_url": "https://github.com/TenzyZ/aniframe",
       "repo_url": null,
-      "published_beijing": "2026-12-31 20:42 北京时间",
+      "published_beijing": "2027-01-01 08:01 北京时间",
       "verification_tags": [
         "author_claim",
         "untested"
       ]
     },
     {
-      "id": "builder:hn-51132338",
-      "title": "Midnight Clock 2027：跨年主题的网页时钟步进逻辑谜题",
-      "author": "ruslan5t (HN)",
-      "source_url": "https://adventofpuzzles.io/new-year-2027",
-      "playable_url": "https://adventofpuzzles.io/new-year-2027",
+      "id": "builder:2138805698943230454",
+      "title": "Kiln：用 Grok 5 搭出的 Rust 三维建模应用",
+      "author": "@mweinbach",
+      "source_url": "https://x.com/mweinbach/status/2138805698943230454",
+      "playable_url": "https://kiln-studio-4d3c.apps.grok.bot/",
       "repo_url": null,
-      "published_beijing": "2026-12-31 21:17 北京时间",
-      "verification_tags": [
-        "author_claim",
-        "untested"
-      ]
-    },
-    {
-      "id": "builder:hn-51131703",
-      "title": "Artisan Editor：统一管理 Claude、Codex、Gemini 与 OpenCode 的开源编辑器",
-      "author": "sandersonstabo (HN)",
-      "source_url": "https://github.com/artisanstreet/editor",
-      "playable_url": "https://github.com/artisanstreet/editor",
-      "repo_url": "https://github.com/artisanstreet/editor",
-      "published_beijing": "2026-12-31 20:05 北京时间",
+      "published_beijing": "2027-01-01 09:13 北京时间",
       "verification_tags": [
         "author_claim",
         "untested"
@@ -101,9 +88,9 @@
   ],
   "deals_empty_message": "本次未找到同时满足最近12小时新鲜度与可核验要求的新优惠（不等于全网无优惠）。",
   "daily_empty_message": "当日暂无 AI 动态生成结果。",
-  "legacy_daily_url": "2026-12-31.html",
-  "daily_source_date": "2026-12-31",
+  "legacy_daily_url": "2027-01-01.html",
+  "daily_source_date": "2027-01-01",
   "daily_ingest_source": "aihot-news-api-v1-dailies",
-  "daily_official_page": "https://aihot.news/daily/2026-12-31",
-  "note": "网站预览：可在首页切换日期阅读完整期次。日报栏目日期=2026-12-31（AIHOT 第三方汇总转载，未独立核验）；官方页=https://aihot.news/daily/2026-12-31。统一飞书摘要发送与生产切流尚未启用。"
+  "daily_official_page": "https://aihot.news/daily/2027-01-01",
+  "note": "网站预览：可在首页切换日期阅读完整期次。日报栏目日期=2027-01-01（AIHOT 第三方汇总转载，未独立核验）；官方页=https://aihot.news/daily/2027-01-01。统一飞书摘要发送与生产切流尚未启用。"
 }

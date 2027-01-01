@@ -1,0 +1,127 @@
+{
+  "schema_version": "1.0",
+  "edition_date": "2027-01-01",
+  "channel": "builder",
+  "source": "halfday-script",
+  "generated_at": "2027-01-01T10:29:46+08:00",
+  "items": [
+    {
+      "id": "builder:2138655231999439133",
+      "title": "ひつじもち：把绵羊麻薯叠成镜饼的年贺小游戏",
+      "summary": "独立作者发布的新年浏览器小游戏。把用麻薯做成的绵羊一层层往上叠，比谁叠得更高，最后放上一颗橘子就算完成，还能做成 2027 年贺卡。页面可直接开始，支持日文和英文。",
+      "source_url": "https://x.com/TONASY99/status/2138655231999439133",
+      "playable_url": "https://hitsujimochi.tonami-komuro.com/",
+      "author": "@TONASY99",
+      "published_at": "2026-12-31T23:15:16+08:00",
+      "author_claim": "年賀ゲームを作りました！ひつじもち。お餅でできたひつじを鏡餅のように積んで高さを競うゲームです。最後にみかんを載せると完成で、年賀状にもできます！",
+      "verified_evidence": "北京时间 2027-01-01 上午核查：打开 https://hitsujimochi.tonami-komuro.com/ 返回 200，标题为「ひつじもち Hitsuji Mochi — ひつじを積む年賀状 2027」，页面有开始与玩法入口；未实际通关。",
+      "score": 8,
+      "notes": "可直接玩的新年叠叠乐，适合当轻松案例。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "verified_at": "2027-01-01T10:29:46+08:00"
+    },
+    {
+      "id": "builder:2138732708457336843",
+      "title": "亲以外からお年玉をもらえ：30 秒识破伪装父母",
+      "summary": "独立作者做的新年浏览器小游戏。要从亲戚手里拿到压岁钱，但伪装成别人的父母一旦被收下就会说「先帮你存着」并全部没收。限时 30 秒，靠脸上的痣和连眉等特征分辨，打开即玩。",
+      "source_url": "https://x.com/topo_sys/status/2138732708457336843",
+      "playable_url": "https://topo-tools.pages.dev/otoshidama/",
+      "author": "@topo_sys",
+      "published_at": "2027-01-01T04:23:08+08:00",
+      "author_claim": "変装した親を見抜いて親以外からお年玉をもらうゲームを作りました！父と母からもらうと「預かっておくね」で全額没収です！",
+      "verified_evidence": "北京时间 2027-01-01 上午核查：打开 https://topo-tools.pages.dev/otoshidama/ 返回 200，标题写明「変装した親を見抜く30秒ゲーム」，页面有「もらう／いらない」操作；未实际游玩计分。",
+      "score": 8,
+      "notes": "规则短、能直接试玩的新年小游戏。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "verified_at": "2027-01-01T10:29:46+08:00"
+    },
+    {
+      "id": "builder:2138658163780100378",
+      "title": "ひとり重：一个人随便装自己的御节料理",
+      "summary": "独立作者发布的免费网页小游戏。用筷子把伊达卷、虾甚至披萨和布丁随意装进重箱，金箔可以随便撒。盖上再打开后，家人会点评一句，并给出这盒料理的名字和运势。",
+      "source_url": "https://x.com/mainichi_labo/status/2138658163780100378",
+      "playable_url": "https://mainichilabo.com/hitori-ju/",
+      "author": "@mainichi_labo",
+      "published_at": "2026-12-31T23:26:55+08:00",
+      "author_claim": "おせちにプリンを入れても、だれにも怒られないゲームを作りました。伊達巻も海老もピザも、箸でつまんで好きに詰めるだけ。金箔はかけ放題。",
+      "verified_evidence": "北京时间 2027-01-01 上午核查：https://mainichilabo.com/hitori-ju/ 跳转到 https://games.mainichilabo.com/hitori-ju/ 并返回 200，页面标题「ひとり重」，可见重箱、摆盘、金箔和开盖流程；未完整装完一盒。",
+      "score": 8,
+      "notes": "创意摆盘小游戏，页面可直接操作。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "verified_at": "2027-01-01T10:29:46+08:00"
+    },
+    {
+      "id": "builder:2138640961194607099",
+      "title": "Homology Lab：在浏览器里看同调群与庞加莱对偶",
+      "summary": "独立作者做的数学可视化作品，用来体验同调群和庞加莱对偶。页面提供链复形、闭链类别以及绝对、相对对偶等视图，可随机生成平凡或非平凡闭链。需要支持 WebGPU 的浏览器。",
+      "source_url": "https://x.com/shr_id/status/2138640961194607099",
+      "playable_url": "https://oimo.io/works/homology/",
+      "author": "@shr_id",
+      "published_at": "2026-12-31T22:18:33+08:00",
+      "author_claim": "作りました。ホモロジー群とポアンカレ双対性について体験できる可視化ツールです。珍しい動きをします。",
+      "verified_evidence": "北京时间 2027-01-01 上午核查：打开 https://oimo.io/works/homology/ 返回 200，标题 Homology Lab，页面含 CHAIN VIEWER、POINCARÉ DUAL 等控件；当前抓取环境提示 WebGPU 不可用，未实际交互演示。",
+      "score": 7,
+      "notes": "好看的数学可视化，依赖 WebGPU。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "verified_at": "2027-01-01T10:29:46+08:00"
+    },
+    {
+      "id": "builder:2138805698943230454",
+      "title": "Kiln：用 Grok 5 搭出的 Rust 三维建模应用",
+      "summary": "作者称这是他让 Grok 5 做的第一个作品：基于 Rust 的三维建模应用，带 MCP 和命令行，也提供 WebAssembly 与 WebMCP。还做了提交缺陷和反馈、让它自行修复的工具。线上页面标题为 Kiln。",
+      "source_url": "https://x.com/mweinbach/status/2138805698943230454",
+      "playable_url": "https://kiln-studio-4d3c.apps.grok.bot/",
+      "author": "@mweinbach",
+      "published_at": "2027-01-01T09:13:10+08:00",
+      "author_claim": "First thing I made Grok 5 throw together was a rust based 3D modeling app that has an MCP/CLI and also web Assembly with WebMCP. It also has a tool to submit bug reports and feedback to fix itself.",
+      "verified_evidence": "北京时间 2027-01-01 上午核查：打开 https://kiln-studio-4d3c.apps.grok.bot/ 返回 200，页面标题为 Kiln，并提示需要 JavaScript；未在浏览器里实际建模。",
+      "score": 7,
+      "notes": "可打开的三维建模 demo，功能细节以作者描述为准。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "verified_at": "2027-01-01T10:29:46+08:00"
+    },
+    {
+      "id": "builder:2138787641621717256",
+      "title": "Aniframe：人和 AI 智能体共用画布的开源动画工具",
+      "summary": "作者正在做的免费开源 Windows 应用。人和 AI 智能体可以在同一块画布上绘画并做逐帧动画，已能通过内置 MCP 连接 Devin，智能体画下的内容也可以撤销。仓库公开可看。",
+      "source_url": "https://x.com/TenzyXzy/status/2138787641621717256",
+      "playable_url": "https://github.com/TenzyZ/aniframe",
+      "author": "@TenzyXzy",
+      "published_at": "2027-01-01T08:01:25+08:00",
+      "author_claim": "I'm building Aniframe, a free open-source Windows app where a person and an AI agent draw and animate on the same canvas. It already connects to Devin through its built-in MCP server, and anything the agent draws can be undone.",
+      "verified_evidence": "北京时间 2027-01-01 上午核查：打开 https://github.com/TenzyZ/aniframe 返回 200，仓库说明为免费开源的绘画与逐帧动画工具，面向人和 AI 智能体，Windows 应用并内置 MCP server；未下载安装实测。",
+      "score": 7,
+      "notes": "开源创作工具，Windows 本地应用，未实测。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "verified_at": "2027-01-01T10:29:46+08:00"
+    }
+  ],
+  "channel_meta": {},
+  "source_meta": {
+    "window_start": "2026-12-31T22:01:31+08:00",
+    "window_end": "2027-01-01T10:03:46+08:00",
+    "slot": "morning",
+    "halfday_script": true,
+    "morning_added": 6,
+    "morning_item_count_before": 0,
+    "ingest_note": "morning append 2027-01-01: added 6 builder; kept prior 0 untouched."
+  }
+}

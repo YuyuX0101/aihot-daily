@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.0",
+  "edition_date": "2027-01-01",
+  "channel": "deals",
+  "source": "halfday-script",
+  "generated_at": "2027-01-01T10:29:46+08:00",
+  "items": [
+    {
+      "id": "deal:2138805081932001443",
+      "title": "ChatGPT / Codex 新年用量重置已落地：Tibo 宣布 full usage reset",
+      "summary": "OpenAI Codex 负责人 Tibo（@thsottiaux）在北京时间 2027 年 1 月 1 日 09:10 发帖祝贺欧洲和亚洲新年快乐，并写明 Enjoy a full usage reset。该帖引用他此前北京时间 06:10 的「5pm PST」，对应北京时间 1 月 1 日 09:00。适用订阅档位原帖未写明。",
+      "source_url": "https://x.com/thsottiaux/status/2138805081932001443",
+      "playable_url": "https://x.com/thsottiaux/status/2138759663550452084",
+      "author": "@thsottiaux（OpenAI Codex 负责人）",
+      "published_at": "2027-01-01T09:10:43+08:00",
+      "author_claim": "Happy new year to everyone in Europe and Asia. And soon to the rest of the world. Here is to an amazing 2027 ahead of us. Enjoy a full usage reset to start the year in style. / quoted: 5pm PST",
+      "verified_evidence": "北京时间 2027-01-01 上午核查：读取原帖 2138805081932001443（北京时间 09:10）及所引用的 2138759663550452084（北京时间 06:10，正文仅「5pm PST」）。回复中有用户称早上看到 ChatGPT 额度已重置，属用户反馈。原帖未列出订阅档位。",
+      "score": 10,
+      "notes": "高优先级：此前 12 月 31 日预告的跨年重置，本轮已由 Tibo 以 full usage reset 宣布。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "deal": {
+        "threshold": "无需报名，查看 ChatGPT / Codex 账号用量；原帖未说明适用订阅档位与地区（待核验）。",
+        "deadline": "北京时间 2027-01-01 09:00",
+        "restrictions": "原帖称 full usage reset，但未写明覆盖哪些计划；是否分批到账以个人账号实际用量为准。"
+      },
+      "verified_at": "2027-01-01T10:29:46+08:00"
+    }
+  ],
+  "channel_meta": {
+    "empty_message": "本次未找到同时满足最近12小时新鲜度与可核验要求的新优惠（不等于全网无优惠）。"
+  },
+  "source_meta": {
+    "window_start": "2026-12-31T22:01:31+08:00",
+    "window_end": "2027-01-01T10:03:46+08:00",
+    "slot": "morning",
+    "halfday_script": true,
+    "morning_added": 1,
+    "morning_item_count_before": 0,
+    "ingest_note": "morning append 2027-01-01: added 1 deals; kept prior 0 untouched."
+  }
+}
