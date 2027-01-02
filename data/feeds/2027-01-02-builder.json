@@ -1,0 +1,127 @@
+{
+  "schema_version": "1.0",
+  "edition_date": "2027-01-02",
+  "channel": "builder",
+  "source": "halfday-script",
+  "generated_at": "2027-01-02T10:34:28+08:00",
+  "items": [
+    {
+      "id": "builder:2139040201976750547",
+      "title": "Omenfire：用 Grok 5 做出的类 Populous 部落萨满策略游戏",
+      "summary": "独立作者以 Populous: The Beginning 为灵感，让 Grok 5 做出 Omenfire。玩家扮演部落萨满，可放闪电、火攻敌村、升起护盾并召唤巨型魔像，还能拉远看到整个世界绕成一颗小行星。网页版已上线，可直接打开试玩。",
+      "source_url": "https://x.com/larsencc/status/2139040201976750547",
+      "playable_url": "https://omenfire.apps.grok.bot",
+      "author": "@larsencc",
+      "published_at": "2027-01-02T00:45:00+08:00",
+      "author_claim": "So I had Grok 5 make me one. It's called Omenfire. You lead a tribe as a shaman, cast lightning, rain fire on enemy villages, raise shields and summon giant golems.",
+      "verified_evidence": "北京时间 2027-01-02 上午核查：打开 https://omenfire.apps.grok.bot 返回 200，页面标题为 Omenfire。未完整通关。",
+      "score": 9,
+      "notes": "一手作品，有可直接打开的网页版。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "verified_at": "2027-01-02T10:34:28+08:00"
+    },
+    {
+      "id": "builder:2139131773850366395",
+      "title": "初耳アニマル：说出没听过的动物名就能跑得更远的浏览器游戏",
+      "summary": "日本独立开发者做了一款浏览器小游戏：说出越多别人不知道的动物名字，就能跑得越远。页面标题为「初耳アニマル」，可直接在浏览器打开。",
+      "source_url": "https://x.com/A2_OZOLL/status/2139131773850366395",
+      "playable_url": "https://animalbattlestats.com/ja/rare-spawn",
+      "author": "@A2_OZOLL",
+      "published_at": "2027-01-02T06:48:52+08:00",
+      "author_claim": "誰も知らない動物の名前を言うほど、遠くまで走れるゲームを作りました。",
+      "verified_evidence": "北京时间 2027-01-02 上午核查：打开 https://animalbattlestats.com/ja/rare-spawn 返回 200，标题为「初耳アニマル」。未实际游玩计分规则。",
+      "score": 8,
+      "notes": "可直接试玩的个人开发浏览器游戏。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "verified_at": "2027-01-02T10:34:28+08:00"
+    },
+    {
+      "id": "builder:2139050204460724248",
+      "title": "救急シミュレーター：体验日本急诊一人值班的免费浏览器游戏",
+      "summary": "作者公开「救急シミュレーター」，模拟日本急诊一人值班。免费、浏览器可玩，共 77 个病例，并准备了下载版，另有英文和中文界面。itch.io 页面可直接进入。",
+      "source_url": "https://x.com/awazikat5250/status/2139050204460724248",
+      "playable_url": "https://drawazikat.itch.io/er-simulator-a-night-shift-in-a-japanese-er",
+      "author": "@awazikat5250",
+      "published_at": "2027-01-02T01:24:45+08:00",
+      "author_claim": "一人当直を体験できるゲーム「救急シミュレーター」を公開しました。要望の多かったダウンロード版を準備しました。また英語、中国語にも（一応）対応しています。無料、ブラウザですぐ遊べる。全77症例。",
+      "verified_evidence": "北京时间 2027-01-02 上午核查：打开 itch.io 页面返回 200，标题为「ER Simulator: A Night Shift in a Japanese ER by Drawazikat」。未逐一核对 77 个病例。",
+      "score": 8,
+      "notes": "可直接试玩的独立模拟游戏。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "verified_at": "2027-01-02T10:34:28+08:00"
+    },
+    {
+      "id": "builder:2139147404385583412",
+      "title": "PlateSmoke：自动识别并遮挡车牌的免费本地工具",
+      "summary": "作者为了在 X 上发汽车照片时省去手动挡车牌，做了 PlateSmoke。支持自动检测车牌和手动修正，免费、无广告、无需注册，照片不外传，并自动去除 EXIF，可离线使用。",
+      "source_url": "https://x.com/sm0k3_7000/status/2139147404385583412",
+      "playable_url": "https://platesmoke.tomoplus.com/",
+      "author": "@sm0k3_7000",
+      "published_at": "2027-01-02T07:50:59+08:00",
+      "author_claim": "Xに車の写真を投稿する際、ナンバーを隠すのが面倒なのでツールを作りました。ナンバー自動検出、手動補正可。無料、広告なし、登録不要。写真の外部送信なし。EXIF情報自動除去。オフライン対応。",
+      "verified_evidence": "北京时间 2027-01-02 上午核查：打开 https://platesmoke.tomoplus.com/ 返回 200，标题为「PlateSmoke — ナンバーぼかし」。未实际上传照片测试识别效果。",
+      "score": 8,
+      "notes": "可直接使用的小工具。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "verified_at": "2027-01-02T10:34:28+08:00"
+    },
+    {
+      "id": "builder:2139072971079897499",
+      "title": "Lean Badge：在 Solana 徽章上用 Lean 4 签名并发送交易",
+      "summary": "作者称已从 Breakpoint 徽章发出 SOL，整笔交易在徽章上用 Lean 4 构建并签名。项目开源，可在浏览器试用，也可安装到自己的徽章上。",
+      "source_url": "https://x.com/grubbyhat/status/2139072971079897499",
+      "playable_url": "https://lean-badge.vercel.app",
+      "author": "@grubbyhat",
+      "published_at": "2027-01-02T02:55:00+08:00",
+      "author_claim": "just sent SOL from my breakpoint badge. built and signed the entire tx on the badge in lean 4. open source. try it in your browser or install it on your own badge.",
+      "verified_evidence": "北京时间 2027-01-02 上午核查：打开 https://lean-badge.vercel.app 返回 200，标题为「Lean Badge · Solana Breakpoint 2026」。未实际发送链上交易。",
+      "score": 7,
+      "notes": "开源且有浏览器入口的硬件/链上实验。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "verified_at": "2027-01-02T10:34:28+08:00"
+    },
+    {
+      "id": "builder:2139010619286192207",
+      "title": "Trapman：专门诱捕 AI 攻击智能体的开源无尽迷宫蜜罐",
+      "summary": "作者把停了十多年的蜜罐重新放到网上，做成开源项目 Trapman。它伪装成一家真实公司，放置假密钥、假管理后台和写给 AI 智能体看的假 API 文档。作者称上线最初 8 小时收到约 700 次请求，来自 30 个国家。",
+      "source_url": "https://x.com/skaronis/status/2139010619286192207",
+      "playable_url": "https://github.com/colombo-77/Trapman",
+      "author": "@skaronis",
+      "published_at": "2027-01-01T22:47:27+08:00",
+      "author_claim": "It's Trapman, an open source endless maze for AI hackers. It looks like a real company. Fake secrets, fake admin panels, fake API docs written for AI agents to find. First 8 hours: ~700 requests from 30 countries",
+      "verified_evidence": "北京时间 2027-01-02 上午核查：打开 https://github.com/colombo-77/Trapman 返回 200，仓库描述为「Endless honeypot maze for AI attack agents」。请求量和来源国家数为作者自述，未独立统计。",
+      "score": 7,
+      "notes": "一手开源防御向蜜罐项目。",
+      "verification_tags": [
+        "author_claim",
+        "untested"
+      ],
+      "verified_at": "2027-01-02T10:34:28+08:00"
+    }
+  ],
+  "channel_meta": {},
+  "source_meta": {
+    "window_start": "2027-01-01T22:11:09+08:00",
+    "window_end": "2027-01-02T10:07:48+08:00",
+    "slot": "morning",
+    "halfday_script": true,
+    "morning_added": 6,
+    "morning_item_count_before": 0,
+    "ingest_note": "morning append 2027-01-02: added 6 builder; kept prior 0 untouched."
+  }
+}
